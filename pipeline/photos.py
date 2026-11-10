@@ -87,6 +87,9 @@ def _depuis_wikipedia(sujet):
     )
     pages = data.get("query", {}).get("pages", [])
     if pages and pages[0].get("pageimage"):
+        nom = pages[0]["pageimage"].lower().replace("_", " ")
+        if re.search(r"logo|\.svg|\bchart|\bgraph\b|diagram|map\b|flag|coat of arms|signature|seal", nom):
+            return None   # pas de logo ni de schéma comme photo d'article
         return _infos_fichier("File:" + pages[0]["pageimage"])
     return None
 
