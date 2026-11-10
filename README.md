@@ -23,6 +23,13 @@ La rubrique **International** (Vision Monday, presse britannique et américaine 
 française n'a pas suffi** à remplir le créneau, avec 2 articles par jour au maximum. Les articles sont écrits en français,
 et un sujet déjà traité en français n'est jamais repris depuis une source étrangère.
 
+## Newsletter « La semaine de l'optique »
+
+- Formulaire d'inscription sur le site (Brevo, liste n° 3, double confirmation par e-mail).
+- Envoi automatique **chaque lundi à 7 h** (GitHub → Actions → **Newsletter**), avec les meilleurs articles des 7 derniers jours.
+- Essai : Actions → Newsletter → Run workflow → mode `test` + ton adresse.
+- Secret nécessaire : `BREVO_API_KEY` (clé à droits limités : e-mails transactionnels, campagnes, lecture des contacts).
+
 ## Réglages
 
 Tout se règle dans `config.yaml` : nombre d'articles par jour, horaires, rubriques, sources.
