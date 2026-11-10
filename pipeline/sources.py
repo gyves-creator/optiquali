@@ -112,28 +112,61 @@ def regrouper(depeches):
     return evenements
 
 
+def _vraie_adresse(lien):
+    """Les liens Google Actualités sont des redirections : on retrouve l'adresse de l'article d'origine."""
+    if "news.google." not in lien:
+        return lien
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(lien, interval=1)
+        if r.get("status") and r.get("decoded_url"):
+            return r["decoded_url"]
+    except Exception:
+        pass
+    return None
+
+
+def _texte_page(url):
+    from bs4 import BeautifulSoup
+    r = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; " + USER_AGENT + ")",
+                                   "Accept-Language": "fr-FR,fr;q=0.9"}, timeout=12)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.content, "html.parser")
+    resume = ""
+    for attrs in ({"property": "og:description"}, {"name": "description"}, {"name": "twitter:description"}):
+        m = soup.find("meta", attrs=attrs)
+        if m and len(m.get("content", "")) > len(resume):
+            resume = nettoyer_html(m["content"])
+    for n in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
+        n.decompose()
+    zone = soup.find("article") or soup.find("main") or soup.body or soup
+    paras = [nettoyer_html(str(p)) for p in zone.find_all("p")]
+    texte = " ".join(p for p in paras if len(p) > 60)
+    if len(texte) < 200 and len(resume) > 80:
+        texte = (resume + " " + texte).strip()
+    return texte
+
+
 def enrichir(evenement, journal=print, max_pages=3):
     """Ajoute à chaque dépêche le texte de la page d'origine (début de l'article), pour que la rédaction
-    s'appuie sur des faits et non sur un simple titre. Les liens Google Actualités sont ignorés."""
-    from bs4 import BeautifulSoup
+    s'appuie sur des faits et non sur un simple titre."""
     faits = 0
     for d in evenement["depeches"]:
-        if faits >= max_pages or d.get("texte") or not d.get("lien") or "news.google." in d["lien"]:
+        if faits >= max_pages or d.get("texte") or not d.get("lien"):
+            continue
+        url = _vraie_adresse(d["lien"])
+        if not url:
+            journal("   (lien Google Actualités non décodé)")
             continue
         try:
-            r = requests.get(d["lien"], headers={"User-Agent": USER_AGENT}, timeout=12)
-            r.raise_for_status()
-            soup = BeautifulSoup(r.content, "html.parser")
-            for n in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
-                n.decompose()
-            zone = soup.find("article") or soup.find("main") or soup.body or soup
-            paras = [nettoyer_html(str(p)) for p in zone.find_all("p")]
-            texte = " ".join(p for p in paras if len(p) > 60)
-            if len(texte) > 200:
+            texte = _texte_page(url)
+            if len(texte) > 150:
                 d["texte"] = texte[:3000]
                 faits += 1
+            else:
+                journal(f"   (page lue mais presque vide : {url[:70]})")
         except Exception as exc:
-            journal(f"   (page non lue : {exc.__class__.__name__})")
+            journal(f"   (page non lue : {exc.__class__.__name__} {url[:70]})")
     return evenement
 
 
