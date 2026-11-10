@@ -180,6 +180,37 @@ rubriques:
       - https://www.acuite.fr/rss.xml
       - https://news.google.com/rss/search?q=Silmo%20OR%20Mido%20OR%20%22salon%20de%20l%27optique%22%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr
 
+  - nom: International
+    slug: international
+    quota: 2
+    secours: true      # ne publie que si l'actualité française n'a pas suffi à remplir le créneau
+    intro: "Ce qui se passe dans l'optique hors de France : États-Unis, Royaume-Uni et ailleurs. Innovations, études, marchés et tendances, expliqués en français."
+    photos_defaut: ["Eyeglasses", "Optometry", "Ophthalmology", "Contact lens", "Optical shop", "Spectacles"]
+    exclure: 'webinar|podcast|episode|obituary|passes away|job opening|hiring|registration opens|register now|sponsored|coupon|deal of the day|black friday|best .* to buy'
+    consignes: |
+      Les dépêches sont en anglais et concernent l'étranger. Règles impératives :
+      - Écris en français, avec une traduction fidèle : ne rajoute rien. Garde les noms propres, explique les sigles (FDA, NHS, AOP…).
+      - Dis clairement dès le chapeau dans quel pays cela se passe.
+      - Convertis les monnaies seulement si la dépêche donne le montant (indique « environ » et garde le montant d'origine).
+      - Ne transpose jamais une règle étrangère à la France : précise si besoin que la réglementation française est différente,
+        sans inventer ce qu'elle dit.
+    flux:
+      - "https://www.visionmonday.com/rss/business/"
+      - "https://www.visionmonday.com/rss/international-news/"
+      - "https://www.visionmonday.com/rss/eye-health/"
+      - "https://www.visionmonday.com/rss/ophthalmology/"
+      - "https://www.visionmonday.com/rss/contact-lenses/"
+      - "https://www.visionmonday.com/rss/spectacle-lenses/"
+      - "https://www.visionmonday.com/rss/frame-collections/"
+      - "https://www.visionmonday.com/rss/technology/"
+      - "https://www.visionmonday.com/rss/research-and-stats/"
+      - "https://www.bing.com/news/search?q=optometry&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=opticians&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=eyewear&format=rss&setlang=en-US&cc=US"
+      - "https://www.bing.com/news/search?q=myopia%20control&format=rss&setlang=en-US&cc=US"
+      - "https://www.bing.com/news/search?q=ophthalmology%20study&format=rss&setlang=en-US&cc=US"
+      - "https://www.bing.com/news/search?q=hearing%20aids&format=rss&setlang=en-US&cc=US"
+
 # Rubriques « conseils » : pages reprises de l'ancien site et nouveaux guides (pas alimentées par le robot).
 sections:
   - {nom: Bien choisir ses lunettes, slug: bien-choisir-ses-lunettes, intro: "Montures, verres, ajustement, achat en magasin ou en ligne : nos conseils pour choisir ses lunettes de vue."}

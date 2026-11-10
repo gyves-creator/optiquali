@@ -17,6 +17,12 @@ Le dossier `brouillons/` contient des versions réécrites et mises à jour de 5
 - **Pages du site** : `/actualite`, `/le-fil`, `/conseils`, `/conseils/vue-au-quotidien`, `/rubrique/profession`, `/a-propos`…
 - Une adresse avec `/` final ou `.html` redirige (301) vers sa version propre : jamais de page en double.
 
+## France d'abord, international en complément
+
+La rubrique **International** (Vision Monday, presse britannique et américaine via Bing) ne publie **que si l'actualité
+française n'a pas suffi** à remplir le créneau, avec 2 articles par jour au maximum. Les articles sont écrits en français,
+et un sujet déjà traité en français n'est jamais repris depuis une source étrangère.
+
 ## Réglages
 
 Tout se règle dans `config.yaml` : nombre d'articles par jour, horaires, rubriques, sources.

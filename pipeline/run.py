@@ -59,6 +59,27 @@ def deja_traite(evenement, recents, liens_utilises):
     )
 
 
+def _noms_propres(titre):
+    import re
+    mots = re.findall(r"\b[A-ZÉÈ][\w'’-]{3,}", titre)
+    return {m.lower().strip("'’") for m in mots[1:]} | ({mots[0].lower()} if mots and mots[0].isupper() else set())
+
+
+def meme_noms_propres(evenement, recents):
+    """Même sujet dans une autre langue : au moins 2 noms propres en commun avec un article récent
+    (ex. « Amplifon … GN Hearing » et « Amplifon completes GN Hearing deal »)."""
+    noms = set()
+    for d in evenement["depeches"]:
+        noms |= _noms_propres(d["titre"])
+        noms |= {m.lower() for m in d["titre"].split()[:1] if m[:1].isupper() and len(m) > 3}
+    for a in recents:
+        for t in a.get("_titres", []):
+            autres = _noms_propres(t) | {m.lower() for m in t.split()[:1] if m[:1].isupper() and len(m) > 3}
+            if len(noms & autres) >= 2:
+                return True
+    return False
+
+
 def compter_mots(texte):
     return len(texte.split())
 
@@ -87,7 +108,8 @@ def main(journal=print):
         a["_titres"] = [a["titre"]] + [s["titre"] for s in a.get("sources", [])]
     liens_utilises = set(lire_json(ETAT / "liens_utilises.json", []))
 
-    reguliers = [r for r in cfg["rubriques"] if not r.get("declenchement")]
+    secours = [r for r in cfg["rubriques"] if r.get("secours")]
+    reguliers = [r for r in cfg["rubriques"] if not r.get("declenchement") and not r.get("secours")]
     evenementiels = [r for r in cfg["rubriques"] if r.get("declenchement")]
     slugs_reg = {r["slug"] for r in reguliers}
     du_jour = lambda slug: sum(1 for a in aujourdhui if a["rubrique"] == slug)  # noqa: E731
@@ -188,6 +210,26 @@ def main(journal=print):
             if publier(ev, rub):
                 par_rub[rub["slug"]] = par_rub.get(rub["slug"], 0) + 1
                 publies += 1
+        # ── A bis. France d'abord : l'international ne complète que s'il reste de la place dans ce créneau ──
+        if publies < a_publier and secours:
+            journal(f"Actualité française insuffisante ({publies}/{a_publier}) : on complète avec l'international")
+            inter = []
+            for rub in secours:
+                deja = du_jour(rub["slug"])
+                if deja >= rub["quota"]:
+                    journal(f"[{rub['nom']}] quota du jour atteint ({deja}/{rub['quota']})")
+                    continue
+                for ev in sources.regrouper(sources.collecter(rub, cfg["publication"]["fenetre_heures"], journal)):
+                    if not deja_traite(ev, recents, liens_utilises) and not meme_noms_propres(ev, recents):
+                        inter.append((ev, rub))
+            inter.sort(key=lambda c: c[0]["score"], reverse=True)
+            for ev, rub in inter:
+                if publies >= a_publier or du_jour(rub["slug"]) >= rub["quota"]:
+                    break
+                if deja_traite(ev, recents, liens_utilises) or meme_noms_propres(ev, recents):
+                    continue
+                if publier(ev, rub):
+                    publies += 1
         publies_total += publies
 
         # ── B. Rubriques déclenchées par l'actualité (villes) ──
