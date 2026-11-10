@@ -1,0 +1,162 @@
+# ─────────────────────────────────────────────────────────────
+#  optiquali.fr — configuration (c'est le seul fichier à modifier)
+# ─────────────────────────────────────────────────────────────
+
+site:
+  nom: "Optiquali"
+  slogan: "L'actualité de l'optique, de la lunetterie et de la santé visuelle"
+  domaine: "www.optiquali.fr"
+  langue: "fr"
+  fuseau: "Europe/Paris"
+  mention_ia: "Article rédigé avec l'aide d'une intelligence artificielle à partir de sources publiques, et relu selon la charte de la rédaction. Il ne remplace pas l'avis d'un ophtalmologiste ou d'un opticien."
+  afficher_sources: true
+  # Compte AdSense (le même que libelille.fr, d'après l'ancien ads.txt). Laisse vide pour ne pas afficher de publicité.
+  adsense_client: "ca-pub-2944434087067586"
+  # Google Analytics 4 (facultatif) : identifiant du type G-XXXXXXX
+  ga4: ""
+  contact: "contact@optiquali.fr"
+
+publication:
+  articles_par_jour: 6
+  max_par_passage: 2
+  heure_debut: 7
+  heure_fin: 21
+  # Créneaux (heure de Paris → nombre d'articles cumulés à ajouter)
+  creneaux:
+    7: 2      # avant l'ouverture des magasins
+    11: 1     # pause déjeuner
+    14: 2
+    18: 1
+  fenetre_heures: 48           # l'actualité optique est moins rapide que l'actualité générale
+  mots_min: 300
+
+# Pas de brèves sur ce site
+breves:
+  par_passage: 0
+
+ia:
+  fournisseurs:   # essayés dans l'ordre : Groq (rapide, fiable), puis Gemini en secours
+    - nom: groq
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-120b"
+    - nom: gemini
+      natif: true
+      cle_env: GEMINI_API_KEY
+      modele: "gemini-3.8-flash"
+      delai: 45
+
+# Règles communes (ancre réutilisée par les rubriques santé)
+_consignes_sante: &consignes_sante |
+  Sujet de santé. Règles impératives :
+  - Distingue clairement ce qui est établi (recommandations officielles, Haute Autorité de santé, Assurance maladie,
+    sociétés savantes) de ce qui est une étude isolée ou un essai en cours : une étude n'est pas un traitement disponible.
+  - Pour une étude, précise si possible qui l'a menée, sur combien de personnes et où elle est publiée, si les dépêches le disent.
+  - Aucun conseil médical personnel. Rappelle de consulter un ophtalmologiste en cas de baisse de vision, douleur ou
+    œil rouge, et les urgences (15 ou 112) en cas de perte brutale de la vue.
+
+# Rubriques d'actualité alimentées chaque jour par le robot (ligne éditoriale : presse professionnelle de l'optique).
+# « filtre » : ne garder que les dépêches dont le titre ou le résumé correspond (expression régulière).
+rubriques:
+  - nom: Profession
+    slug: profession
+    quota: 2
+    priorite: 5
+    intro: "Réglementation, 100 % Santé, reste à charge, formation, relations avec les ophtalmologistes et les orthoptistes : l'actualité du métier d'opticien."
+    photos_defaut: ["optician fitting glasses customer", "optometry eye test equipment", "optician workshop"]
+    filtre: 'opticien|optique|lunetier|orthoptist|ophtalmolog|100 ?% santé|reste à charge|complémentaire|mutuelle|rembours|ordonnance|\bbts\b|formation|syndicat|\brof\b|fnof|synom|ameli|assurance maladie|réseau de soins|kalivia|santéclair|itelis|carte blanche|sévéane'
+    exclure: 'élection|sondage|ligue|football|cinéma'
+    consignes: |
+      Lectorat : opticiens et professionnels de la vue, mais aussi particuliers. Règles :
+      - Explique l'enjeu pour les magasins d'optique (activité, obligations, relation avec les patients).
+      - N'avance aucun chiffre, taux ou montant qui ne figure pas dans les dépêches. Attribue chaque chiffre à sa source.
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=opticiens%20OR%20%22opticien-lunetier%22%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+      - https://news.google.com/rss/search?q=%22100%25%20sant%C3%A9%22%20optique%20OR%20%22reste%20%C3%A0%20charge%22%20lunettes%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+  - nom: Marché & enseignes
+    slug: marche
+    quota: 2
+    priorite: 3
+    intro: "Enseignes, groupements, industriels, rachats et résultats : l'économie de l'optique-lunetterie et de l'audition."
+    photos_defaut: ["optical store interior", "eyewear shop window", "glasses display shop"]
+    filtre: 'essilor|luxottica|afflelou|krys|optic 2000|optical center|atol|lissac|grandoptical|générale d.optique|visual|ecouter voir|nous les opticiens|optique lafayette|jimmy fairly|sensee|zeiss|hoya|safilo|marcolin|kering eyewear|thélios|amplifon|audika|chiffre d.affaires|rachat|acquisition|ouverture|magasin|enseigne|groupement|franchis'
+    exclure: 'élection|sondage|ligue|football'
+    consignes: |
+      Sujet économie de l'optique (enseignes, industriels, rachats, ouvertures). Règles :
+      - Ton neutre et factuel, sans promotion. Attribue chaque chiffre (« selon l'entreprise… »).
+      - Situe l'entreprise (activité, taille) si c'est une connaissance bien établie.
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=EssilorLuxottica%20OR%20Afflelou%20OR%20Krys%20OR%20%22Optic%202000%22%20OR%20%22Optical%20Center%22%20OR%20Atol%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+      - https://news.google.com/rss/search?q=%22march%C3%A9%20de%20l%27optique%22%20OR%20%22enseigne%20d%27optique%22%20OR%20Amplifon%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+  - nom: Verres & lentilles
+    slug: verres-lentilles
+    quota: 1
+    intro: "Nouveaux verres, freinage de la myopie, progressifs, lentilles de contact : les innovations des verriers et des fabricants de lentilles."
+    photos_defaut: ["eyeglass lenses", "contact lenses case", "lens optical laboratory"]
+    filtre: 'verre|lentille|progressif|myopie|essilor|zeiss|hoya|nikon|rodenstock|bbgr|novacel|shamir|cooper|alcon|bausch|acuvue|johnson|traitement|antireflet|photochromique|transitions|varilux|stellest|miyosmart'
+    exclure: 'verre de vin|verrerie|vitrage|élection'
+    consignes: |
+      Sujet produits (verres, lentilles). Règles :
+      - Aucun ton publicitaire. Présente une nouveauté avec ses limites et ce qui est prouvé ou non.
+      - Pour un verre de freinage de la myopie, précise qu'il s'adapte sur prescription et que les résultats varient selon les enfants.
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=%22verres%20progressifs%22%20OR%20%22freinage%20de%20la%20myopie%22%20OR%20%22lentilles%20de%20contact%22%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+  - nom: Lunettes & montures
+    slug: lunettes
+    quota: 1
+    intro: "Collections, créateurs, fabrication française, solaire et lunettes connectées : l'actualité des montures."
+    photos_defaut: ["eyeglasses frames collection", "sunglasses fashion", "handmade eyewear workshop"]
+    filtre: 'lunette|monture|collection|créateur|solaire|lunetier|connectée|\bjura\b|morez|oyonnax|ray-ban|\bmeta\b|design'
+    exclure: 'élection|sondage|longue-vue|ligue'
+    consignes: |
+      Sujet montures et lunettes. Règles :
+      - Aucune recommandation d'achat, aucun prix qui ne figure pas dans les dépêches.
+      - Pour les lunettes connectées, mentionne les questions de vie privée si les dépêches les évoquent.
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=lunetier%20OR%20%22lunettes%20connect%C3%A9es%22%20OR%20%22monture%20de%20lunettes%22%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+  - nom: Santé & innovations
+    slug: sante
+    quota: 1
+    intro: "Ophtalmologie, études, dépistage, chirurgie : les avancées de la santé visuelle expliquées."
+    photos_defaut: ["eye examination ophthalmologist", "ophthalmology clinic equipment", "human eye close up"]
+    filtre: '\bœil|\boeil\b|\byeux\b|\bvue\b|\bvision\b|ophtalm|myopie|presbytie|cataracte|glaucome|\bdmla\b|rétine|cornée|kératocône|sécheresse oculaire|malvoyan|cécité|chirurgie (de l.œil|réfractive|oculaire)'
+    exclure: 'cinéma|élection|sondage|point de vue|en vue de|vue sur la mer|bourse'
+    consignes: *consignes_sante
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=ophtalmologie%20OR%20ophtalmologiste%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+      - https://news.google.com/rss/search?q=myopie%20OR%20cataracte%20OR%20glaucome%20OR%20DMLA%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+  - nom: Audition
+    slug: audition
+    quota: 1
+    intro: "Appareils auditifs, audioprothésistes, acouphènes, prévention : l'actualité de l'audition."
+    photos_defaut: ["hearing aid", "audiologist hearing test", "ear close up"]
+    filtre: '\baudition|auditif|auditive|surdité|\bsourd|malentend|acouphène|oreille|audioprothés|amplifon|audika'
+    exclure: 'audition (du|de la|devant|au) (sénat|tribunal|commission|ministre|juge|parquet)|auditionné|commission d.enquête|garde à vue'
+    consignes: *consignes_sante
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=%22appareils%20auditifs%22%20OR%20audioproth%C3%A9siste%20OR%20acouph%C3%A8nes%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
+  - nom: Événements
+    slug: evenements
+    quota: 1
+    intro: "Silmo, Mido, Opti, Vision Expo, congrès d'ophtalmologie : les salons et rendez-vous de la filière."
+    photos_defaut: ["trade show exhibition hall", "eyewear exhibition stand", "conference audience"]
+    filtre: 'silmo|mido|opti munich|vision expo|salon|congrès|sfo|trophée|concours|opticien de l.année'
+    consignes: |
+      Sujet salon ou événement. Règles : donne les dates, le lieu et les thèmes seulement s'ils figurent dans les dépêches.
+    flux:
+      - https://www.acuite.fr/rss.xml
+      - https://news.google.com/rss/search?q=Silmo%20OR%20Mido%20OR%20%22salon%20de%20l%27optique%22%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr
+
+# Rubriques « conseils » : pages reprises de l'ancien site et nouveaux guides (pas alimentées par le robot).
+sections:
+  - {nom: Bien choisir ses lunettes, slug: guides-lunettes, intro: "Montures, verres, ajustement, achat en magasin ou en ligne : nos conseils pour choisir ses lunettes de vue."}
+  - {nom: Marques de lunettes, slug: marques, intro: "Les marques de lunettes de vue les plus demandées chez les opticiens."}
+  - {nom: Vue au quotidien, slug: guides-vue, intro: "Entretien, perte, renouvellement, écrans : les bons réflexes pour vos lunettes et vos yeux."}
+  - {nom: Audition, slug: guides-audition, intro: "Acouphènes, tests auditifs : comprendre et protéger son audition."}
+  - {nom: Remboursement & budget, slug: guides-budget, intro: "Sécurité sociale, mutuelle, 100 % Santé, financement : tout pour payer moins cher ses lunettes."}
