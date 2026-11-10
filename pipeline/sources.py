@@ -35,6 +35,7 @@ def _lire_flux(url, timeout=20):
         flux = feedparser.parse(r.content)
     media = (flux.feed.get("title") or urlparse(url).netloc).strip()
     google = "news.google." in url
+    bing = "bing.com/news" in url
     depeches = []
     for e in flux.entries:
         titre = nettoyer_html(e.get("title"))
@@ -48,11 +49,18 @@ def _lire_flux(url, timeout=20):
             src = e.get("source", {})
             media_dep = (src.get("title") if hasattr(src, "get") else None) or media_dep
             e["summary"] = ""
+        lien = e.get("link", "")
+        if bing or "bing.com/news/apiclick" in lien:
+            # Bing Actualités : lien de redirection → adresse réelle ; nom du média dans <News:Source>
+            from urllib.parse import parse_qs, urlparse as _up
+            vrai = parse_qs(_up(lien).query).get("url", [""])[0]
+            lien = vrai or lien
+            media_dep = (e.get("news_source") or _up(lien).netloc.replace("www.", "")).strip()
         depeches.append(
             {
                 "titre": titre,
                 "resume": nettoyer_html(e.get("summary"))[:600],
-                "lien": e.get("link", ""),
+                "lien": lien,
                 "date": _date(e),
                 "media": media_dep,
             }

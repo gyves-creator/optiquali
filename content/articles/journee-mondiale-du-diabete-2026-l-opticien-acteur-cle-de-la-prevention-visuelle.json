@@ -11,16 +11,7 @@
   ],
   "rubrique": "profession",
   "publie_le": "2026-11-10T12:45:09+00:00",
-  "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Number_of_optician_retail_outlets_per_10%2C000_people.jpg/1280px-Number_of_optician_retail_outlets_per_10%2C000_people.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "Maps.interlude",
-    "licence": "CC BY 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Number_of_optician_retail_outlets_per_10,000_people.jpg",
-    "legende": "Number of optician retails in the EU",
-    "source": "Wikimedia Commons",
-    "cle": "commons:File:Number of optician retail outlets per 10,000 people.jpg"
-  },
+  "photo": null,
   "sources": [
     {
       "media": "Acuité - Actualités",

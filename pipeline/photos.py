@@ -108,7 +108,7 @@ def _recherche_commons(requete, titre_doit_contenir=None):
             continue
         if titre_doit_contenir and not any(m in res["title"].lower() for m in titre_doit_contenir):
             continue
-        if titre_doit_contenir and re.search(r"painting|still.life|vanitas|met dp|museum|map|logo|\.svg",
+        if re.search(r"painting|still.life|vanitas|met dp|museum|map|logo|\.svg|chart|graph|diagram|number of|statistic|percent|per 10|per cent|\bplot\b|infographic|\btable\b|schema|scheme|flag|coat of arms|signature|\.pdf|\.tif",
                                               res["title"].lower().replace("_", " ")):
             continue  # pour les illustrations : pas de tableaux, cartes ni logos
         infos = _infos_fichier(res["title"])
