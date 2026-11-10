@@ -23,7 +23,7 @@ Tout se règle dans `config.yaml` : nombre d'articles par jour, horaires, rubriq
 |---|---|
 | `GROQ_API_KEY`, `GEMINI_API_KEY`, `PIXABAY_API_KEY` | les mêmes clés que pour libelille |
 | `FTP_SERVER`, `FTP_USER`, `FTP_PASSWORD` | ceux de l'hébergement OVH d'optiquali |
-| `FTP_DOSSIER` | le dossier du site sur le FTP, suivi de `/` (par défaut `www/`) |
+| `FTP_DOSSIER` | le dossier du site sur le FTP, suivi de `/` (obligatoire : sans lui, rien n'est envoyé) |
 
 3. **Premier envoi** : Actions → Publication automatique → Run workflow, avec **`0`** (site seulement, sans article).
 4. Puis **`3`** pour publier les premiers articles. Ensuite, le robot tourne seul chaque heure de 6 h à 20 h.

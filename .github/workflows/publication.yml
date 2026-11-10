@@ -25,6 +25,8 @@ jobs:
   publier:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      FTP_DOSSIER: ${{ secrets.FTP_DOSSIER }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -67,7 +69,12 @@ jobs:
       - name: Générer le site
         run: python build.py
 
+      - name: Envoi FTP bloqué (dossier non renseigné)
+        if: env.FTP_DOSSIER == ''
+        run: 'echo "Secret FTP_DOSSIER absent, envoi sur OVH ignoré par sécurité."'
+
       - name: Envoyer sur l'hébergement OVH (FTP)
+        if: env.FTP_DOSSIER != ''
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -75,4 +82,4 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ${{ secrets.FTP_PROTOCOLE || 'ftp' }}
           local-dir: ./public/
-          server-dir: ${{ secrets.FTP_DOSSIER || 'www/' }}
+          server-dir: ${{ secrets.FTP_DOSSIER }}
