@@ -1,0 +1,38 @@
+{
+  "slug": "samsung-lance-ses-premieres-lunettes-connectees-precommandes-12-nov",
+  "titre": "Samsung lance ses premières lunettes connectées, précommandes 12 nov",
+  "chapeau": "Samsung a annoncé l’ouverture des précommandes de ses lunettes « Intelligent Eyewear » le 12 novembre, avec des livraisons prévues en décembre. Conçues avec Google, Warby Parker et Gentle Monster, ces lunettes ne comportent pas d’affichage numérique et intègrent un voyant LED pour répondre aux enjeux de vie privée.",
+  "corps": "## Partenariats et conception\nSamsung s’appuie sur un consortium réunissant plusieurs acteurs : le groupe fournit le matériel, Google assure la partie logicielle, tandis que les spécialistes de l’optique Warby Parker et le studio de design Gentle Monster sont chargés du design. Présentées pour la première fois lors de la conférence Google I/O 2026, ces lunettes se distinguent des casques de réalité mixte comme le Samsung Galaxy XR en privilégiant la sobriété, sans affichage numérique superposé au champ de vision.\n\n## Vie privée et régulation\nLes débats autour de la protection de la vie privée, notamment liées aux caméras intégrées, sont au cœur du dispositif. Samsung a intégré un voyant LED qui s’allume dès que les capteurs vidéo sont activés ; si le voyant est masqué, l’enregistrement est bloqué, une mesure destinée à répondre aux exigences des régulateurs internationaux.\n\n## Calendrier commercial\nLes précommandes débuteront le 12 novembre, avec une première série de livraisons prévue pour le mois de décembre. Le prix n’a pas été communiqué, mais les analystes anticipent un tarif comparable à celui d’un smartphone haut de gamme. À titre de comparaison, Atol a lancé le 2 novembre 2026 une paire de lunettes connectées « audio only » à 99 €, mais les caractéristiques et le positionnement de ces deux produits restent distincts.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Samsung",
+    "vie privée",
+    "Warby Parker",
+    "Gentle Monster"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-10T12:42:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/1280px-Samsung_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Oskar Alexanderson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+    "legende": "The Samsung headquarters",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Samsung headquarters.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Samsung officialise la date du lancement de ses premières lunettes connectées pour fin 2026",
+      "url": "https://www.acuite.fr/actualites/lunettes/lunettes-connectees/samsung-officialise-la-date-du-lancement-de-ses-a338043"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Samsung officialise la date du lancement de ses premières lunettes connectées pour fin 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQanQ1X3NKVW40aVhMb2N5T1dxckNIYS1ld3hfalZycVBoVlRPQmxTbzA0QkkwOW51bnRGRTJlZC0zd2M3ZEpPNVRzUUo3UXhqeTluRHRVRlFLMzkxV0hIdVF2SGp1UE9PSEYzMEY2VWpXT2lYbHNZUG5YeGV2UGRDd3I2azQ5c3RHUUdhZ3FId2dIN3dMTnhsZTBYQmdHS1VXZ0pNYTZPMEx0VWcyTW1WaGpkMkU5MFZH?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
