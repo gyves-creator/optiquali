@@ -110,3 +110,33 @@ def regrouper(depeches):
         ev["titre"] = ev["depeches"][0]["titre"]
     evenements.sort(key=lambda e: e["score"], reverse=True)
     return evenements
+
+
+def enrichir(evenement, journal=print, max_pages=3):
+    """Ajoute à chaque dépêche le texte de la page d'origine (début de l'article), pour que la rédaction
+    s'appuie sur des faits et non sur un simple titre. Les liens Google Actualités sont ignorés."""
+    from bs4 import BeautifulSoup
+    faits = 0
+    for d in evenement["depeches"]:
+        if faits >= max_pages or d.get("texte") or not d.get("lien") or "news.google." in d["lien"]:
+            continue
+        try:
+            r = requests.get(d["lien"], headers={"User-Agent": USER_AGENT}, timeout=12)
+            r.raise_for_status()
+            soup = BeautifulSoup(r.content, "html.parser")
+            for n in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
+                n.decompose()
+            zone = soup.find("article") or soup.find("main") or soup.body or soup
+            paras = [nettoyer_html(str(p)) for p in zone.find_all("p")]
+            texte = " ".join(p for p in paras if len(p) > 60)
+            if len(texte) > 200:
+                d["texte"] = texte[:3000]
+                faits += 1
+        except Exception as exc:
+            journal(f"   (page non lue : {exc.__class__.__name__})")
+    return evenement
+
+
+def matiere(evenement):
+    """Quantité d'information disponible (en caractères) : résumés + textes des pages."""
+    return sum(len(d.get("resume", "")) + len(d.get("texte", "")) for d in evenement["depeches"])

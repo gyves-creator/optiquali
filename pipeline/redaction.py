@@ -22,7 +22,10 @@ Règles absolues :
 6. Termine par ce que l'information change concrètement (pour les opticiens, ou pour les patients), seulement si les dépêches le permettent.
 7. Santé : tu n'établis aucun diagnostic et ne donnes aucun traitement. Pour un symptôme ou une maladie, rappelle qu'il faut consulter un ophtalmologiste (ou un médecin ORL pour l'audition).
 8. Aucune publicité : tu peux citer les entreprises dont parlent les dépêches, mais sans jamais les recommander ; aucun prix qui ne figure pas dans les dépêches.
-9. Longueur : 350 à 550 mots. Structure : un chapeau (2 phrases), puis 3 ou 4 paragraphes, avec 1 ou 2 intertitres en markdown (## ...).
+9. Ne remplis jamais : n'ajoute aucune généralité sur ce que font ou devraient faire les opticiens, les médecins ou les patients
+   si les dépêches ne le disent pas. En France, les opticiens ne posent aucun diagnostic médical. Une date de journée mondiale,
+   de salon ou d'entrée en vigueur ne s'écrit que si elle figure dans les dépêches ; vérifie sa cohérence avec la date du jour.
+10. Longueur : 280 à 550 mots selon la matière disponible. Peu d'informations = article court et précis. Structure : un chapeau (2 phrases), puis 3 ou 4 paragraphes, avec 1 ou 2 intertitres en markdown (## ...).
 
 Réponds UNIQUEMENT avec un objet JSON valide, sans texte autour :
 {
@@ -40,10 +43,17 @@ class EchecRedaction(Exception):
 
 
 def _message_utilisateur(evenement, rubrique):
-    lignes = [f"Rubrique : {rubrique['nom']}", "", "Dépêches :"]
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    auj = datetime.now(ZoneInfo("Europe/Paris"))
+    jours = "lundi mardi mercredi jeudi vendredi samedi dimanche".split()
+    lignes = [f"Date du jour : {jours[auj.weekday()]} {auj:%d/%m/%Y}", f"Rubrique : {rubrique['nom']}", "", "Dépêches :"]
     for i, d in enumerate(evenement["depeches"][:6], 1):
         date = d["date"].strftime("%d/%m/%Y %H:%M UTC") if d["date"] else "date inconnue"
-        lignes.append(f"[{i}] {d['media']} ({date})\nTitre : {d['titre']}\nRésumé : {d['resume']}\n")
+        bloc = f"[{i}] {d['media']} ({date})\nTitre : {d['titre']}\nRésumé : {d['resume']}"
+        if d.get("texte"):
+            bloc += f"\nTexte de l'article d'origine (à reformuler, jamais à recopier) : {d['texte']}"
+        lignes.append(bloc + "\n")
     return "\n".join(lignes)
 
 

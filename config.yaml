@@ -28,7 +28,8 @@ publication:
     14: 2
     18: 1
   fenetre_heures: 48           # l'actualité optique est moins rapide que l'actualité générale
-  mots_min: 300
+  mots_min: 250
+  matiere_min: 400            # caractères d'information réelle (résumés + pages) exigés pour écrire un article
 
 # Brèves du fil (titre + 2 phrases, sans page à elles) : à chaque passage, toutes les 30 minutes
 breves:
@@ -85,7 +86,7 @@ rubriques:
     intro: "Enseignes, groupements, industriels, rachats et résultats : l'économie de l'optique-lunetterie et de l'audition."
     photos_defaut: ["Optical shop", "Optician shop", "Eyewear store", "Eyeglasses store", "Opticien", "Optician"]
     filtre: 'essilor|luxottica|afflelou|krys|optic 2000|optical center|atol|lissac|grandoptical|générale d.optique|visual|ecouter voir|nous les opticiens|optique lafayette|jimmy fairly|sensee|zeiss|hoya|safilo|marcolin|kering eyewear|thélios|amplifon|audika|chiffre d.affaires|rachat|acquisition|ouverture|magasin|enseigne|groupement|franchis'
-    exclure: 'élection|sondage|ligue|football'
+    exclure: 'élection|sondage|ligue|football|cours (de l.)?action|cotation|cours de bourse|\bbourse\b.*\bcours\b|dividende'
     consignes: |
       Sujet économie de l'optique (enseignes, industriels, rachats, ouvertures). Règles :
       - Ton neutre et factuel, sans promotion. Attribue chaque chiffre (« selon l'entreprise… »).

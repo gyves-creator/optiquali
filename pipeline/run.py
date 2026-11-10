@@ -98,6 +98,13 @@ def main(journal=print):
     def publier(ev, rub):
         """Rédige et publie un événement. Renvoie True si l'article est en ligne."""
         journal(f"→ {rub['nom']} : « {ev['titre']} » ({ev['nb_medias']} média(s))")
+        if os.environ.get("LEFIL_SIMULATION") != "1":
+            sources.enrichir(ev, journal)
+            mini = cfg["publication"].get("matiere_min", 400)
+            if sources.matiere(ev) < mini:
+                journal(f"   ✗ pas assez d'informations sur ce sujet ({sources.matiere(ev)} caractères), ignoré")
+                liens_utilises.update(d["lien"] for d in ev["depeches"] if d["lien"])
+                return False
         try:
             art, modele = redaction.rediger(ev, rub, cfg, journal)
             echecs_ia[0] = 0
