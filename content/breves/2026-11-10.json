@@ -127,5 +127,24 @@
     "titres_sources": [
       "Des étudiants d'Yssingeaux sensibilisent les maternelles au port des lunettes"
     ]
+  },
+  {
+    "titre": "Dépistage du glaucome recommandé dès 40 ans",
+    "texte": "Les médecins conseillent de commencer le dépistage du glaucome à l’âge de 40 ans. Un diagnostic précoce permet de détecter la maladie avant la perte de vision et d’adapter le traitement.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-10T16:13:49+00:00",
+    "titres_sources": [
+      "À 40 ans, votre médecin vous parle de glaucome ? On vous explique pourquoi s’y intéresser",
+      "Dépistage du glaucome dès 40 ans: on vous explique pourquoi c'est important"
+    ]
+  },
+  {
+    "titre": "Cannabis quotidien pourrait réduire le risque de glaucome",
+    "texte": "Selon une étude, consommer du cannabis chaque jour serait lié à une diminution d’environ 39 % du risque de développer un glaucome. Cette association reste à confirmer par d’autres recherches avant d’en tirer des conclusions cliniques.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-10T16:13:49+00:00",
+    "titres_sources": [
+      "Glaucome : l’usage quotidien de cannabis associé à 39 % de risque en moins"
+    ]
   }
 ]
