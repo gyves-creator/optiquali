@@ -334,9 +334,11 @@ def page_accueil(actus, guides, breves=()):
     if phares:
         blocs.append('<section class="bloc"><h2 class="titre-section"><a href="/conseils">Nos guides pratiques</a></h2>'
                      f'<div class="grille">{"".join(carte(g) for g in phares)}</div></section>')
+    deja = {url_de(a) for a in actus[:5]}   # déjà affichés dans la une
+    reste = [a for a in actus if url_de(a) not in deja]
     for slug, r in ACTU.items():
-        liste = [a for a in actus if a["rubrique"] == slug][:3]
-        if liste:
+        liste = [a for a in reste if a["rubrique"] == slug][:3]
+        if len(liste) >= 3:   # un bloc par rubrique seulement quand il y a de quoi le remplir
             blocs.append(f'<section class="bloc"><h2 class="titre-section"><a href="/rubrique/{slug}">{e(r["nom"])}</a></h2>'
                          f'<div class="grille">{"".join(carte(a) for a in liste)}</div></section>')
     # tous les guides par thème : maillage interne vers les pages qui ont déjà du trafic
