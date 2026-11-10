@@ -39,6 +39,15 @@ publication:
   mots_min: 250
   matiere_min: 350            # caractères d'information réelle (résumés + pages) exigés pour écrire un article
 
+# Newsletter « La semaine de l'optique » (Brevo, compte partagé avec avissociete)
+newsletter:
+  nom: "La semaine de l'optique"
+  liste_brevo: 3
+  formulaire: "https://54119e63.sibforms.com/serve/MUIFAJTOtDhuwQZw6sZ4c4-e7ldFClfKRtTO19sDw9c-Y1hNFu8R6AsQ23pWvzJg-uSJsHJyGSZuIVrWY3B8q1z9IXUI6jCqOBLnfHwj_RgHaeJ6REo6We3YxFbCoLdA3gtbngqlXjqDkLcrWOwhAz_TCXlJokWFvEbn_15WpD_WFuoA8PNH4vkuKxXAyromhE11tdylR6tdf2jR0g=="
+  expediteur_nom: "Optiquali"
+  expediteur_email: "contact@optiquali.fr"
+  nb_articles: 8
+
 # Brèves du fil (titre + 2 phrases, sans page à elles) : à chaque passage, toutes les 30 minutes
 breves:
   par_passage: 2

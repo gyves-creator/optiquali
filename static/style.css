@@ -174,3 +174,26 @@ figcaption a { text-decoration: underline; }
 .texte-accueil .texte { max-width: 820px; font-size: 17px; line-height: 1.7; color: #24364a; }
 .texte-accueil .texte h2 { font-size: 22px; }
 .texte-accueil .texte img { max-width: 360px; }
+
+/* ── Newsletter ── */
+.newsletter { margin: 40px auto 0; padding: 26px 28px; border-radius: 14px; color: #fff; display: grid; grid-template-columns: 1fr 1fr;
+  gap: 24px; align-items: center; background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu) 65%, var(--turquoise)); }
+.newsletter.article { max-width: 740px; grid-template-columns: 1fr; gap: 14px; }
+.newsletter.page { max-width: 740px; grid-template-columns: 1fr; }
+.newsletter h2 { font-family: var(--titre); font-size: 26px; margin: 2px 0 6px; }
+.newsletter p { margin: 0; font-size: 16px; color: #e6f0fa; }
+.nl-surtitre { font-size: 12px !important; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--turquoise) !important; }
+.nl-form { display: flex; flex-wrap: wrap; gap: 10px; }
+.nl-form input[type=email] { flex: 1 1 220px; min-width: 0; padding: 13px 14px; border: 0; border-radius: 8px; font-size: 16px; }
+.nl-form button { padding: 13px 20px; border: 0; border-radius: 8px; background: var(--turquoise); color: var(--bleu-fonce);
+  font-weight: 800; font-size: 16px; cursor: pointer; }
+.nl-form button:hover { background: #fff; }
+.nl-form button:disabled { opacity: .7; cursor: wait; }
+.nl-piege { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.nl-message { flex-basis: 100%; font-weight: 600; }
+.nl-message:empty { display: none; }
+.nl-message.ok { color: #d6fff9 !important; }
+.nl-message.erreur { color: #ffe0e0 !important; }
+.nl-mentions { flex-basis: 100%; font-size: 12.5px !important; color: #c5d8ec !important; }
+.nl-mentions a { color: #fff; text-decoration: underline; }
+@media (max-width: 900px) { .newsletter { grid-template-columns: 1fr; } }

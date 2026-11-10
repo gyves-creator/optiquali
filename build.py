@@ -184,10 +184,11 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
     <p>{e(SITE['nom'])} est un site d'information indépendant sur la vue, l'optique et l'audition. Nos articles ne remplacent pas une consultation chez un professionnel de santé.</p></div>
     <nav><strong>Actualité</strong>{nav.replace('<a href="/conseils"', '<a hidden href="/conseils"')}</nav>
     <nav><strong>Conseils</strong>{pied_guides}</nav>
-    <nav><strong>Le site</strong><a href="/a-propos">Qui sommes-nous</a><a href="/charte-editoriale">Charte éditoriale</a><a href="/contact">Contact</a><a href="/mention-legales">Mentions légales</a><a href="/politique-de-confidentialite">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a><a href="/rss.xml">Flux RSS</a></nav>
+    <nav><strong>Le site</strong><a href="/a-propos">Qui sommes-nous</a><a href="/charte-editoriale">Charte éditoriale</a><a href="/contact">Contact</a><a href="/mention-legales">Mentions légales</a><a href="/politique-de-confidentialite">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a><a href="/newsletter">Newsletter</a><a href="/rss.xml">Flux RSS</a></nav>
   </div>
   <p class="copyright">© 2023-{maintenant().year} {e(SITE['nom'])}. Photos : Pixabay, Wikimedia Commons (licences libres) et {e(SITE['nom'])}.</p>
 </footer>
+{SCRIPT_NEWSLETTER if 'class="nl-form"' in contenu else ''}
 </body>
 </html>"""
 
@@ -267,6 +268,74 @@ def bloc_a_lire(titre, liste):
             f'<div class="grille">{"".join(carte(y) for y in liste)}</div></section>')
 
 
+NL = cfg.get("newsletter") or {}
+
+
+def bloc_newsletter(variante=""):
+    """Formulaire d'inscription « La semaine de l'optique » (envoyé à Brevo, double confirmation par e-mail)."""
+    if not NL.get("formulaire"):
+        return ""
+    titre = e(NL.get("nom", "Newsletter"))
+    texte = ("Chaque lundi, l'essentiel de l'actualité de l'optique dans votre boîte mail. "
+             "Gratuit, sans publicité ajoutée, désinscription en un clic.")
+    return f"""<section class="newsletter {variante}"><div class="nl-texte"><p class="nl-surtitre">Newsletter gratuite</p>
+<h2>{titre}</h2><p>{texte}</p></div>
+<form class="nl-form" method="POST" action="{e(NL['formulaire'])}" novalidate>
+<label class="sr" for="nl-{variante or 'std'}">Votre adresse e-mail</label>
+<input id="nl-{variante or 'std'}" type="email" name="EMAIL" placeholder="Votre adresse e-mail" autocomplete="email" required>
+<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" class="nl-piege" aria-hidden="true">
+<input type="hidden" name="locale" value="fr"><input type="hidden" name="html_type" value="simple">
+<button type="submit">Je m'inscris</button>
+<p class="nl-message" role="status"></p>
+<p class="nl-mentions">Vous recevrez un e-mail pour confirmer votre inscription. Vos données restent confidentielles :
+<a href="/politique-de-confidentialite">en savoir plus</a>.</p>
+</form></section>"""
+
+
+SCRIPT_NEWSLETTER = """<script>
+document.querySelectorAll('form.nl-form').forEach(function (f) {
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var m = f.querySelector('.nl-message'), email = f.EMAIL.value.trim(), b = f.querySelector('button');
+    m.className = 'nl-message';
+    if (!email) { m.textContent = "Merci d'indiquer votre adresse e-mail."; m.classList.add('erreur'); return; }
+    if (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]{2,}$/.test(email)) { m.textContent = 'Cette adresse e-mail ne semble pas valide.'; m.classList.add('erreur'); return; }
+    if (f.email_address_check.value) { return; }
+    b.disabled = true; b.textContent = 'Envoi…';
+    var d = new FormData(f); d.append('isAjax', '1');
+    fetch(f.action, { method: 'POST', mode: 'no-cors', body: d }).then(function () {
+      f.EMAIL.value = '';
+      m.textContent = "Merci ! Un e-mail de confirmation vient de vous être envoyé. Cliquez sur le lien qu'il contient pour valider votre inscription.";
+      m.classList.add('ok');
+    }).catch(function () {
+      m.textContent = "Votre inscription n'a pas pu être enregistrée. Merci de réessayer dans quelques instants.";
+      m.classList.add('erreur');
+    }).finally(function () { b.disabled = false; b.textContent = "Je m'inscris"; });
+  });
+});
+</script>"""
+
+
+def pages_newsletter():
+    if not NL.get("formulaire"):
+        return
+    contenu = (ariane([("Accueil", "/"), ("Newsletter", "/newsletter")]) + '<article class="article statique">'
+               f'<h1>{e(NL.get("nom", "Newsletter"))}</h1>'
+               '<p class="chapeau">Chaque lundi matin, recevez gratuitement l\'essentiel de l\'actualité de l\'optique : '
+               'profession, marché, verres et lentilles, montures, santé visuelle et audition.</p>'
+               '<div class="texte"><h2>Ce que vous recevrez</h2><ul>'
+               '<li>une sélection des informations les plus importantes de la semaine, résumées en quelques lignes ;</li>'
+               '<li>les liens vers nos articles complets, avec leurs sources ;</li>'
+               '<li>un seul e-mail par semaine, le lundi : jamais de publicité ajoutée ni de revente de votre adresse.</li></ul>'
+               '<p>Vous pouvez vous désinscrire à tout moment, grâce au lien présent en bas de chaque newsletter.</p></div>'
+               f'</article>{bloc_newsletter("page")}')
+    ecrire("/newsletter", page("Newsletter", contenu, "Inscrivez-vous gratuitement à La semaine de l'optique : chaque lundi, l'essentiel de l'actualité de l'optique dans votre boîte mail.", "/newsletter", actif=""))
+    merci = ('<section class="vide"><h1>Votre inscription est confirmée</h1>'
+             f'<p>Merci ! Vous recevrez <strong>{e(NL.get("nom", "la newsletter"))}</strong> chaque lundi matin.</p>'
+             '<p><a href="/">Retour à l\'accueil</a> · <a href="/le-fil">Le fil de l\'actualité</a></p></section>')
+    ecrire("/newsletter-confirmee", page("Inscription confirmée", merci, index=False))
+
+
 # ── Pages ────────────────────────────────────────────────────────────────
 
 def identite_site():
@@ -332,6 +401,7 @@ def page_accueil(actus, guides, breves=()):
     else:
         blocs.append('<section class="intro-accueil"><h1>L\'actualité de l\'optique et de la santé des yeux</h1>'
                      '<p>Les premières actualités arrivent. En attendant, découvrez nos guides pratiques.</p></section>')
+    blocs.append(bloc_newsletter("accueil"))
     phares = [g for g in guides if g.get("phare")][:6] or guides[:6]
     if phares:
         blocs.append('<section class="bloc"><h2 class="titre-section"><a href="/conseils">Nos guides pratiques</a></h2>'
@@ -444,7 +514,7 @@ def page_article(a, tous):
 <h1>{e(a['titre'])}</h1><p class="chapeau">{e(a['chapeau'])}</p>
 <p class="meta">Par <a href="/a-propos">la rédaction</a>{responsable_html(a)} · publié le <time datetime="{a['publie_le']}">{date_longue(a['publie_le'])}</time></p></header>
 {figure_photo(a.get("photo"), a["titre"])}<div class="texte">{corps}</div>{sources}
-<aside class="mention-ia">{e(SITE["mention_ia"])}</aside></article>{bloc_a_lire("À lire aussi", a_lire(a, tous))}"""
+<aside class="mention-ia">{e(SITE["mention_ia"])}</aside></article>{bloc_newsletter("article")}{bloc_a_lire("À lire aussi", a_lire(a, tous))}"""
     img = image_de(a)
     head = (ld_article("NewsArticle", a["titre"], a["chapeau"], url, a["publie_le"], None, img, nom_rub(rub), responsable_de(a))
             + ld_ariane(chemin) + og(a["titre"], a["chapeau"], img))
@@ -487,7 +557,7 @@ def page_guide(g, tous):
 <h1>{e(g.get('h1') or g['titre'])}</h1>{f'<p class="chapeau">{e(g["chapeau"])}</p>' if g.get('chapeau') else ''}{meta}</header>
 {figure}{sommaire}<div class="texte">{corps}</div>{faq}
 {'<aside class="avertissement">' + e(g['avertissement']) + '</aside>' if g.get('avertissement') else ''}</article>
-{bloc_a_lire("À lire aussi", a_lire(g, tous))}"""
+{bloc_newsletter("article")}{bloc_a_lire("À lire aussi", a_lire(g, tous))}"""
     head = (ld_article("Article", g["titre"], g.get("description") or g.get("chapeau", ""), url, g["date"], g.get("maj"), img, nom_rub(rub))
             + ld_ariane(chemin) + og(g.get("titre_exact") or g["titre"], g.get("description") or g.get("chapeau"), img))
     if g.get("faq"):
@@ -637,6 +707,7 @@ def main():
     for g in guides:
         page_guide(g, guides)
     pages_fixes(pages)
+    pages_newsletter()
     n301, n410 = htaccess()
     flux_et_sitemaps(actus, guides, pages)
     print(f"Site généré : {len(actus)} actus, {len(guides)} guides, {len(pages)} pages fixes, "

@@ -5,7 +5,14 @@ description: "Comment optiquali.fr traite vos données personnelles et utilise l
 ---
 ## Les données que nous collectons
 
-Optiquali ne vous demande **aucune inscription** et ne propose aucun formulaire de commande. Nous ne collectons directement aucune donnée personnelle, sauf si vous nous écrivez par e-mail : votre message est alors utilisé uniquement pour vous répondre, puis supprimé dans un délai de 12 mois.
+Optiquali ne propose aucun compte ni formulaire de commande. Nous collectons des données personnelles dans deux cas seulement :
+
+- **Si vous nous écrivez par e-mail** : votre message est utilisé uniquement pour vous répondre, puis supprimé dans un délai de 12 mois.
+- **Si vous vous inscrivez à la newsletter** « La semaine de l'optique » : nous conservons uniquement votre **adresse e-mail**, pour vous envoyer la newsletter une fois par semaine. L'inscription n'est validée qu'après confirmation par un lien envoyé par e-mail (double confirmation). Vous pouvez vous désinscrire à tout moment grâce au lien présent en bas de chaque envoi ; votre adresse est alors retirée de la liste.
+
+## La newsletter et Brevo
+
+La newsletter est envoyée avec **Brevo** (Sendinblue SAS, société française), qui héberge les adresses des abonnés sur des serveurs situés dans l'Union européenne. Votre adresse n'est ni vendue, ni louée, ni transmise à des tiers à des fins publicitaires. Base légale : votre consentement, que vous pouvez retirer à tout moment. Durée de conservation : jusqu'à votre désinscription, ou 3 ans sans ouverture de la newsletter.
 
 ## Les cookies
 
