@@ -145,7 +145,7 @@ LOGO_SVG = ('<svg class="oeil" viewBox="0 0 64 40" aria-hidden="true"><path d="M
             '<circle cx="36" cy="16" r="2.4" fill="#fff"/></svg>')
 
 
-def page(titre, contenu, description="", canonique="/", extra_head="", actif="", titre_exact=None, index=True):
+def page(titre, contenu, description="", canonique="/", extra_head="", actif="", titre_exact=None, index=True, sans_description=False):
     nav = f'<a href="/le-fil"{" class=actif" if actif == "fil" else ""}>Le fil</a>'
     nav += "".join(f'<a href="/rubrique/{s}"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
     nav += f'<a href="/conseils"{" class=actif" if actif == "guides" or actif in SECTIONS else ""}>Conseils</a>'
@@ -158,7 +158,7 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titre_complet)}</title>
-<meta name="description" content="{e((description or SITE['slogan'])[:300])}">
+{"" if sans_description else f'<meta name="description" content="{e((description or SITE["slogan"])[:300])}">'}
 <link rel="canonical" href="{e(absolu(canonique))}">
 {robots}<link rel="alternate" type="application/rss+xml" title="{e(SITE['nom'])}" href="/rss.xml">
 <link rel="stylesheet" href="/style.css">
@@ -235,8 +235,8 @@ def ariane(elements):
 
 
 def og(titre, description, image=None, type_="article"):
-    s = (f'<meta property="og:title" content="{e(titre)}">\n<meta property="og:description" content="{e(description or "")}">\n'
-         f'<meta property="og:type" content="{type_}">\n<meta property="og:site_name" content="{e(SITE["nom"])}">\n')
+    s = (f'<meta property="og:title" content="{e(titre)}">\n' + (f'<meta property="og:description" content="{e(description)}">\n' if description else "")
+         + f'<meta property="og:type" content="{type_}">\n<meta property="og:site_name" content="{e(SITE["nom"])}">\n')
     if image:
         s += f'<meta property="og:image" content="{e(image if image.startswith("http") else absolu(image))}">\n'
     return s
@@ -460,12 +460,14 @@ def page_guide(g, tous):
 {'<aside class="avertissement">' + e(g['avertissement']) + '</aside>' if g.get('avertissement') else ''}</article>
 {bloc_a_lire("À lire aussi", a_lire(g, tous))}"""
     head = (ld_article("Article", g["titre"], g.get("description") or g.get("chapeau", ""), url, g["date"], g.get("maj"), img, nom_rub(rub))
-            + ld_ariane(chemin) + og(g["titre"], g.get("description") or g.get("chapeau"), img))
+            + ld_ariane(chemin) + og(g.get("titre_exact") or g["titre"], g.get("description") or g.get("chapeau"), img))
     if g.get("faq"):
         head += jsonld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in g["faq"]]})
+    # pages reprises de WordPress : même title et même description qu'avant (aucune description si Yoast n'en avait pas)
+    ancienne = g.get("origine") == "wordpress"
     ecrire(url, page(g["titre"], contenu, g.get("description") or g.get("chapeau", ""), url, head, actif=rub,
-                     titre_exact=g.get("titre_exact")))
+                     titre_exact=g.get("titre_exact"), sans_description=ancienne and not g.get("description")))
 
 
 def pages_fixes(pages):

@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Ray-Ban"
-titre_exact: "Lunettes de vue Ray-Ban - Optiquali"
+titre_exact: "Lunettes de vue Ray-Ban - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-ray-ban
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:09:03+01:00"
 format: html
 origine: wordpress
-description: "Découvrez l'icône intemporelle de la mode avec les lunettes de vue Ray-Ban. Synonymes de style et de qualité, ces montures emblématiques sont un…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-ray-ban-3.png
 figure: false
 ---

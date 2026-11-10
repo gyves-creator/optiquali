@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Police"
-titre_exact: "Lunettes de vue Police - Optiquali"
+titre_exact: "Lunettes de vue Police - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-police
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:11:01+01:00"
 format: html
 origine: wordpress
-description: "Découvrez l'audace urbaine avec les lunettes de vue POLICE. Ces montures incarnent l'esprit dynamique et contemporain de la marque, alliant un design…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-police-2.png
 figure: false
 ---

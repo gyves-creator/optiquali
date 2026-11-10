@@ -6,7 +6,7 @@ rubrique: bien-choisir-ses-lunettes
 date: "2023-11-08T17:12:40+01:00"
 format: html
 origine: wordpress
-description: "Si vous portez récemment des lunettes de vue ou si vous cherchez des conseils afin d'améliorer votre quotidien avec vos lunettes de vue vous êtes au bon…"
+description: ""
 image: /wp-content/uploads/2023/11/21.png
 figure: false
 ---

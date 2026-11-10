@@ -1,12 +1,12 @@
 ---
 titre: "Peut-on acheter des lunettes sans ordonnance ?"
-titre_exact: "Peut-on acheter des lunettes sans ordonnance ? - Optiquali"
+titre_exact: "Peut-on acheter des lunettes sans ordonnance ?"
 url: /acheter-des-lunettes-de-vue-sans-ordonnance.php
 rubrique: vue-au-quotidien
 date: "2023-11-05T23:24:55+01:00"
 format: html
 origine: wordpress
-description: "Le 5 mars 2022 à 13:02 Acheter des lunettes sans ordonnance peut entraîner des risques graves pour sa vue, l'intervention et le suivi d'un professionnel…"
+description: ""
 image: /wp-content/uploads/2023/11/acheter-des-lunettes-de-vue-sans-ordonnance.webp
 ---
 Le 5 mars 2022 à 13:02<br/><p>Acheter des lunettes sans ordonnance peut entraîner des risques graves pour sa vue, l'intervention et le suivi d'un professionnel pour préserver une vision saine à long terme est indispensable.</p>

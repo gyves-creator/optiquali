@@ -6,7 +6,7 @@ rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T22:40:48+01:00"
 format: html
 origine: wordpress
-description: "Comme dans un magasin classique, vous commencez par choisir votre monture parmi une grande sélection de lunettes. Des designs très variés vous sont…"
+description: ""
 image: /wp-content/uploads/2023/11/choisir-lunettes.png
 ---
 <p>

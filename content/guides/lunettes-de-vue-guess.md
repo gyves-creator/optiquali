@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Guess"
-titre_exact: "Lunettes de vue Guess - Optiquali"
+titre_exact: "Lunettes de vue Guess - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-guess
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:12:12+01:00"
 format: html
 origine: wordpress
-description: "Plongez dans le monde de la mode avec les lunettes de vue Guess. Dotées d'un design contemporain et d'un style audacieux, ces montures ajoutent une touche…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-guess-2.png
 figure: false
 ---

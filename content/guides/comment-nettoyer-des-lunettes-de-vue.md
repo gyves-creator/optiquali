@@ -1,12 +1,12 @@
 ---
 titre: "Bien nettoyer ses lunettes de vue"
-titre_exact: "Bien nettoyer ses lunettes de vue - Optiquali"
+titre_exact: "Bien nettoyer ses lunettes de vue"
 url: /comment-nettoyer-des-lunettes-de-vue.php
 rubrique: vue-au-quotidien
 date: "2023-11-05T23:36:40+01:00"
 format: html
 origine: wordpress
-description: "Le 3 juillet 2022 à 14:34 Il existe différentes méthodes simples afin de nettoyer efficacement ses lunettes de vue au quotidien. Porter des lunettes de…"
+description: ""
 image: /wp-content/uploads/2023/11/nettoyer-lunettes-de-vue.png
 ---
 Le 3 juillet 2022 à 14:34<br/><p>Il existe différentes méthodes simples afin de nettoyer efficacement ses lunettes de vue au quotidien.</p>

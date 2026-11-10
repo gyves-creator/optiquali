@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Ralph Lauren"
-titre_exact: "Lunettes de vue Ralph Lauren - Optiquali"
+titre_exact: "Lunettes de vue Ralph Lauren - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-ralph-lauren
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:10:02+01:00"
 format: html
 origine: wordpress
-description: "Plongez dans l'élégance intemporelle avec les lunettes de vue Ralph Lauren. Ces montures incarnent le style classique et sophistiqué de la marque, avec…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-ralph-lauren-2.png
 figure: false
 ---

@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Vuarnet"
-titre_exact: "Lunettes de vue Vuarnet - Optiquali"
+titre_exact: "Lunettes de vue Vuarnet - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-vuarnet
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:02:35+01:00"
 format: html
 origine: wordpress
-description: "Plongez dans l'univers de l'élégance sportive avec les lunettes de vue Vuarnet. Conçues pour allier style et performance, ces montures offrent un…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-vuarnet-6.png
 figure: false
 ---

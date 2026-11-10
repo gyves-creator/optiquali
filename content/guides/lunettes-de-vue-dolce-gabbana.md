@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Dolce Gabbana"
-titre_exact: "Lunettes de vue Dolce Gabbana - Optiquali"
+titre_exact: "Lunettes de vue Dolce Gabbana - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-dolce-gabbana
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:14:34+01:00"
 format: html
 origine: wordpress
-description: "Découvrez l'essence du luxe et de la sophistication avec les lunettes de vue Dolce & Gabbana. Ces montures exsudent une élégance intemporelle, alliant un…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-dolce-gabbana-2.png
 figure: false
 ---

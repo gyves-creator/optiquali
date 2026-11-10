@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Boss"
-titre_exact: "Lunettes de vue Boss - Optiquali"
+titre_exact: "Lunettes de vue Boss - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-boss
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:16:12+01:00"
 format: html
 origine: wordpress
-description: "Découvrez les lunettes de vue Boss, l'incarnation du style et de la sophistication. Ces montures élégantes arborent un design contemporain, alliant une…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-boss-3.png
 figure: false
 ---

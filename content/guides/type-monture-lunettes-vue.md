@@ -6,7 +6,7 @@ rubrique: bien-choisir-ses-lunettes
 date: "2023-11-05T02:07:03+01:00"
 format: html
 origine: wordpress
-description: "Les lunettes de vue sont non seulement un accessoire essentiel pour corriger les problèmes de vue mais elles sont également un élément de mode non…"
+description: ""
 phare: true
 image: /wp-content/uploads/2023/11/monture-cerclee-1-1024x406.png
 figure: false

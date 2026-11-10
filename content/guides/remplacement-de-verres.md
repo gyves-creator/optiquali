@@ -6,7 +6,7 @@ rubrique: vue-au-quotidien
 date: "2023-11-04T22:50:02+01:00"
 format: html
 origine: wordpress
-description: "Si vous aimez votre paire de lunettes et particulièrement votre monture (une monture de marque payée très chère par exemple...) mais que vos verres ne…"
+description: ""
 image: /wp-content/uploads/2023/11/remplacement-de-verres-1.png
 ---
 <p>

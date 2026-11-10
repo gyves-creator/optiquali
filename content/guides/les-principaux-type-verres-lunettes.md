@@ -6,7 +6,7 @@ rubrique: bien-choisir-ses-lunettes
 date: "2023-11-05T03:03:33+01:00"
 format: html
 origine: wordpress
-description: "Les verres de lunettes sont un élément essentiel de toute paire de lunettes de vue ou de lunettes de soleil. Les verres influencent non seulement votre…"
+description: ""
 phare: true
 image: /wp-content/uploads/2023/11/11-2.png
 figure: false

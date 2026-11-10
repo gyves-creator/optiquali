@@ -6,7 +6,7 @@ rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T22:01:24+01:00"
 format: html
 origine: wordpress
-description: "Les secrets d'une paire parfaitement ajustée chez vous, par vous. ATTENTION: pour toutes montures plastiques ou pour toutes montures déjà utilisées se…"
+description: ""
 image: /wp-content/uploads/2023/11/ajuster-lunettes.png
 ---
 <p>

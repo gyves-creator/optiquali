@@ -6,7 +6,7 @@ rubrique: proteger-son-audition
 date: "2024-09-30T12:24:13+01:00"
 format: html
 origine: wordpress
-description: "Le 30 septembre 2024 à 12:20 Découvrez comment tester votre audition en ligne avec des outils accessibles et pratiques. Les tests auditifs en ligne…"
+description: ""
 image: /wp-content/uploads/2024/09/Design-sans-titre-2024-09-30T123152.912.png
 phare: true
 ---

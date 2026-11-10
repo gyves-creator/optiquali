@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Emporio"
-titre_exact: "Lunettes de vue Emporio - Optiquali"
+titre_exact: "Lunettes de vue Emporio - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-emporio
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:13:50+01:00"
 format: html
 origine: wordpress
-description: "Plongez dans le monde du luxe contemporain avec les lunettes de vue Emporio. Dotées d'un design sophistiqué et d'une esthétique moderne, ces montures…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-emporio-2.png
 figure: false
 ---

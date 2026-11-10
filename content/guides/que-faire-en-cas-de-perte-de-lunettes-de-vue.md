@@ -1,12 +1,12 @@
 ---
 titre: "Que faire en cas de perte de lunettes de vue"
-titre_exact: "Que faire en cas de perte de lunettes de vue - Optiquali"
+titre_exact: "Que faire en cas de perte de lunettes de vue"
 url: /que-faire-en-cas-de-perte-de-lunettes-de-vue.php
 rubrique: vue-au-quotidien
 date: "2023-11-06T00:12:29+01:00"
 format: html
 origine: wordpress
-description: "Le 2 mars 2023 à 13:59 En cas de perte de lunettes, réfléchissez aux endroits dans lesquels vous êtes allé, utilisez les réseaux sociaux afin de déposer…"
+description: ""
 image: /wp-content/uploads/2023/11/que-faire-en-cas-de-perte-de-lunettes-de-vue.webp
 ---
 Le 2 mars 2023 à 13:59<br/><p>En cas de perte de lunettes, réfléchissez aux endroits dans lesquels vous êtes allé, utilisez les réseaux sociaux afin de déposer une annonce et prendre des mesures préventives contre ce type de désagrément sont les principaux conseils pour gérer et éviter ce type de situation.</p>

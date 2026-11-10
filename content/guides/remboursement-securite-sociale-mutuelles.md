@@ -6,7 +6,7 @@ rubrique: remboursement-budget
 date: "2023-11-04T22:48:38+01:00"
 format: html
 origine: wordpress
-description: "Conditions de remboursement des lunettes Les opticiens professionnels français, agréés par la Sécurité Sociale doivent fournir avec vos lunettes une…"
+description: ""
 image: /wp-content/uploads/2023/11/remboursement-securite-sociale-mutuelles.png
 phare: true
 ---

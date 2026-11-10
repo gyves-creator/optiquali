@@ -6,7 +6,7 @@ rubrique: vue-au-quotidien
 date: "2023-11-04T22:45:22+01:00"
 format: html
 origine: wordpress
-description: "Lunettes pour PC Optiquali Les opticiens Optiquali proposent ces lunettes pour PC, conçues pour vous. Elles vous assurent plus de précision, plus de…"
+description: ""
 image: /wp-content/uploads/2023/11/lunettes-pour-pc.png
 ---
 <h2>Lunettes pour PC Optiquali</h2>

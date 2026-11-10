@@ -6,7 +6,7 @@ rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T22:43:51+01:00"
 format: html
 origine: wordpress
-description: "Trouver votre paire de lunettes de vue idéale La recherche d'une paire de lunettes de vue doit se faire avec patience et le mieux est d'avoir une paire de…"
+description: ""
 image: /wp-content/uploads/2023/11/lunettes-de-vue.png
 ---
 <h2>Trouver votre paire de lunettes de vue idéale</h2>

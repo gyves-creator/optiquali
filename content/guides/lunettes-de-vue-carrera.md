@@ -1,12 +1,12 @@
 ---
 titre: "Lunettes de vue Carrera"
-titre_exact: "Lunettes de vue Carrera - Optiquali"
+titre_exact: "Lunettes de vue Carrera - Opticien en ligne : lunettes de vue, lunettes de soleil et lentilles - Optiquali"
 url: /lunettes-de-vue-carrera
 rubrique: marques-de-lunettes
 date: "2024-03-04T23:15:24+01:00"
 format: html
 origine: wordpress
-description: "Plongez dans le monde du chic urbain avec les lunettes de vue Carrera. Ces montures emblématiques combinent un design audacieux et une qualité artisanale…"
+description: ""
 image: /wp-content/uploads/2024/03/lunettes-de-vue-carrera-2.png
 figure: false
 ---

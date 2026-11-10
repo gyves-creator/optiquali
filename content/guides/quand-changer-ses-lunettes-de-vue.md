@@ -1,12 +1,12 @@
 ---
 titre: "Vision : attention aux risques d'une mauvaise correction - changez de lunettes!"
-titre_exact: "Vision : attention aux risques d'une mauvaise correction - changez de lunettes! - Optiquali"
+titre_exact: "Vision : attention aux risques d'une mauvaise correction - changez de lunettes!"
 url: /quand-changer-ses-lunettes-de-vue.php
 rubrique: vue-au-quotidien
 date: "2023-11-08T22:32:48+01:00"
 format: html
 origine: wordpress
-description: "Le 8 novembre 2023 à 22:29 Changer de lunettes en suivant les recommandations d'un optométriste est essentiel pour maintenir une vision optimale et…"
+description: ""
 image: /wp-content/uploads/2023/11/quand-changer-ses-lunettes-de-vue.webp
 phare: true
 ---
