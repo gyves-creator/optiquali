@@ -161,7 +161,7 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
 {"" if sans_description else f'<meta name="description" content="{e((description or SITE["slogan"])[:300])}">'}
 <link rel="canonical" href="{e(absolu(canonique))}">
 {robots}<link rel="alternate" type="application/rss+xml" title="{e(SITE['nom'])}" href="/rss.xml">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={VERSION_CSS}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -269,6 +269,8 @@ def bloc_a_lire(titre, liste):
 
 
 NL = cfg.get("newsletter") or {}
+# version de la feuille de style : change dès que le style change (les navigateurs rechargent alors la nouvelle)
+VERSION_CSS = hashlib.md5((RACINE / "static" / "style.css").read_bytes()).hexdigest()[:8]
 
 
 def bloc_newsletter(variante=""):
