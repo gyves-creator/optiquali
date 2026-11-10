@@ -12,7 +12,16 @@
   ],
   "rubrique": "marche",
   "publie_le": "2026-11-10T12:42:05+00:00",
-  "photo": null,
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Vision_Express_optical_shop_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg/1280px-Vision_Express_optical_shop_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "WrS.tm.pl",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vision_Express_optical_shop_in_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg",
+    "legende": "Salon optyczny Vision Express w Tomaszowie Mazowieckim, woj. łódzkie",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vision Express optical shop in Tomaszów Mazowiecki, Poland.jpg"
+  },
   "sources": [
     {
       "media": "Acuité - Actualités",
