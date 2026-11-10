@@ -146,7 +146,8 @@ LOGO_SVG = ('<svg class="oeil" viewBox="0 0 64 40" aria-hidden="true"><path d="M
 
 
 def page(titre, contenu, description="", canonique="/", extra_head="", actif="", titre_exact=None, index=True):
-    nav = "".join(f'<a href="/rubrique/{s}/"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
+    nav = f'<a href="/le-fil/"{" class=actif" if actif == "fil" else ""}>Le fil</a>'
+    nav += "".join(f'<a href="/rubrique/{s}/"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
     nav += f'<a href="/guides/"{" class=actif" if actif == "guides" or actif in SECTIONS else ""}>Conseils</a>'
     titre_complet = titre_exact or (f"{titre} | {SITE['nom']}" if titre != SITE["nom"] else f"{SITE['nom']} : {SITE['slogan']}")
     robots = "" if index else '<meta name="robots" content="noindex, follow">\n'
@@ -274,14 +275,58 @@ def identite_site():
                       "publishingPrinciples": absolu("/charte-editoriale/"), "ethicsPolicy": absolu("/charte-editoriale/")}))
 
 
-def page_accueil(actus, guides):
+def charger_breves(jours=7):
+    """Brèves du fil (content/breves/AAAA-MM-JJ.json), les plus récentes d'abord."""
+    limite = maintenant() - timedelta(days=jours)
+    tout = []
+    for f in sorted((RACINE / "content" / "breves").glob("*.json"))[-(jours + 1):]:
+        tout += lire_json(f, [])
+    return sorted([b for b in tout if dt(b["publie_le"]) >= limite], key=lambda b: b["publie_le"], reverse=True)
+
+
+def lignes_fil(actus, breves, n=None, avec_jour=False):
+    elements = [(a["publie_le"], "article", a) for a in actus] + [(b["publie_le"], "breve", b) for b in breves]
+    elements.sort(key=lambda x: x[0], reverse=True)
+    lignes, jour_prec = [], None
+    for quand, genre, x in elements[:n]:
+        d = heure_locale(cfg, dt(quand))
+        if avec_jour and d.date() != jour_prec:
+            jour_prec = d.date()
+            lignes.append(f'<li class="jour">{d.day} {MOIS[d.month - 1]} {d.year}</li>')
+        h = f'<time datetime="{quand}">{d:%Hh%M}</time>'
+        if genre == "article":
+            lignes.append(f'<li>{h}<a href="{e(url_de(x))}">{e(x["titre"])}</a></li>')
+        else:
+            lignes.append(f'<li class="breve">{h}<details><summary>{e(x["titre"])}</summary><p>{e(x["texte"])}</p></details></li>')
+    return "".join(lignes)
+
+
+def page_fil(actus, breves):
+    limite = maintenant() - timedelta(days=7)
+    recents = [a for a in actus if dt(a["publie_le"]) >= limite]
+    contenu = (ariane([("Accueil", "/"), ("Le fil", "/le-fil/")]) + '<h1 class="titre-rubrique">Le fil de l\'optique</h1>'
+               '<p class="intro">Toutes les informations de la filière, au fil de l\'eau : nos articles et nos brèves des 7 derniers jours, mis à jour toutes les 30 minutes.</p>')
+    contenu += (f'<ol class="fil-direct fil-complet">{lignes_fil(recents, breves, avec_jour=True)}</ol>' if recents or breves
+                else "<p>Les premières brèves arrivent bientôt.</p>")
+    ecrire("/le-fil/", page("Le fil de l'optique", contenu, "Le fil d'information de l'optique-lunetterie : brèves et articles, mis à jour toutes les 30 minutes.", "/le-fil/", actif="fil"))
+
+
+def page_accueil(actus, guides, breves=()):
     blocs = []
+    breves = [b for b in breves if dt(b["publie_le"]) >= maintenant() - timedelta(hours=48)]
+    fil = ""
+    if actus or breves:
+        fil = (f'<aside class="fil-direct"><h2 class="titre-section"><a href="/le-fil/">Le fil</a></h2>'
+               f'<ol>{lignes_fil(actus[:15], breves, 12)}</ol><p><a class="voir-tout" href="/le-fil/">Tout le fil →</a></p></aside>')
     if actus:
         avec_photo = [a for a in actus[:6] if a.get("photo")] or actus[:1]
         une = avec_photo[0]
         suite = [a for a in actus if a is not une][:4]
         blocs.append(f'<section class="une-zone"><div class="une-principale">{carte(une, "une")}</div>'
-                     f'<div class="une-secondaires">{"".join(carte(a, "compacte") for a in suite)}</div></section>')
+                     f'<div class="une-secondaires">{"".join(carte(a, "compacte") for a in suite)}</div>{fil}</section>')
+    elif breves:
+        blocs.append('<section class="intro-accueil"><h1>L\'actualité de l\'optique et de la santé des yeux</h1>'
+                     '<p>Les premiers articles arrivent. Suivez déjà le fil de l\'actualité.</p></section>' + fil)
     else:
         blocs.append('<section class="intro-accueil"><h1>L\'actualité de l\'optique et de la santé des yeux</h1>'
                      '<p>Les premières actualités arrivent. En attendant, découvrez nos guides pratiques.</p></section>')
@@ -512,7 +557,7 @@ def flux_et_sitemaps(actus, guides, pages):
         lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
         return f"<url><loc>{e(absolu(u))}</loc>{lm}</url>"
     dernier = actus[0]["publie_le"] if actus else None
-    urls = [url_xml("/", dernier), url_xml("/actualite/", dernier), url_xml("/guides/")]
+    urls = [url_xml("/", dernier), url_xml("/actualite/", dernier), url_xml("/le-fil/"), url_xml("/guides/")]
     urls += [url_xml(f"/rubrique/{s}/") for s in ACTU if any(a["rubrique"] == s for a in actus)]
     urls += [url_xml(f"/guides/{s}/") for s in SECTIONS if any(g["rubrique"] == s for g in guides)]
     urls += [url_xml(url_de(a), a["publie_le"]) for a in actus]
@@ -547,7 +592,9 @@ def main():
     pages = charger_pages()
     tous = actus + guides
 
-    page_accueil(actus, guides)
+    breves = charger_breves()
+    page_accueil(actus, guides, breves)
+    page_fil(actus, breves)
     page_actualite(actus)
     for slug in ACTU:
         page_rubrique(slug, actus)

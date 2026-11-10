@@ -11,7 +11,8 @@ from .util import RACINE, ETAT, ecrire_json, heure_locale, lire_json, maintenant
 
 DOSSIER = RACINE / "content" / "breves"
 
-CONSIGNES = """Tu es journaliste dans une rédaction française sérieuse et neutre. Tu écris des brèves pour un fil d'information.
+CONSIGNES = """Tu es journaliste dans une rédaction française spécialisée dans l'optique-lunetterie, la santé visuelle et l'audition.
+Tu écris des brèves pour un fil d'information lu par des opticiens et des particuliers. Aucune publicité, aucune recommandation de marque.
 Pour chaque événement fourni (dépêches de plusieurs médias), écris UNE brève originale.
 
 Règles absolues :
@@ -61,6 +62,12 @@ def passage(cfg, rubriques, recents, liens_utilises, journal=print, nombre=None)
     h = heure_locale(cfg)
     if not nombre or h.hour < p.get("heure_debut", 6) or h.hour >= p.get("heure_fin", 23):
         return 0
+    fichier_jour = DOSSIER / f"{h.date().isoformat()}.json"
+    restant = p.get("max_par_jour", 99) - len(lire_json(fichier_jour, []))
+    if restant <= 0:
+        journal("Brèves : plafond du jour atteint")
+        return 0
+    nombre = min(nombre, restant)
     deja = breves_recentes()
     titres_deja = [b["titre"] for b in deja] + [t for b in deja for t in b.get("titres_sources", [])]
     candidats = []

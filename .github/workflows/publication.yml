@@ -2,7 +2,8 @@ name: Publication automatique
 
 on:
   schedule:
-    - cron: "23 5-19 * * *"     # toutes les heures de 6h à 20h (heure de Paris en hiver)
+    - cron: "23 5-19 * * *"     # toutes les heures : articles + brèves (6h-20h heure de Paris en hiver)
+    - cron: "53 5-19 * * *"     # à la demi-heure : brèves du fil seulement (passage court)
   workflow_dispatch:
     inputs:
       nombre:
@@ -37,6 +38,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Photos des guides (Pixabay)
+        if: github.event.schedule != '53 5-19 * * *'
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -50,6 +52,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           LEFIL_QUOTA: ${{ github.event.inputs.nombre }}
+          LEFIL_MODE: ${{ github.event.schedule == '53 5-19 * * *' && 'breves' || '' }}
         run: python -m pipeline.run
 
       - name: Enregistrer les nouveaux articles et photos
