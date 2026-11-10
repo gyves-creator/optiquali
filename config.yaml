@@ -67,7 +67,7 @@ rubriques:
     quota: 2
     priorite: 5
     intro: "Réglementation, 100 % Santé, reste à charge, formation, relations avec les ophtalmologistes et les orthoptistes : l'actualité du métier d'opticien."
-    photos_defaut: ["optician fitting glasses customer", "optometry eye test equipment", "optician workshop"]
+    photos_defaut: ["Optician", "Optometry", "Phoropter", "Eye examination", "Optical shop", "Spectacles", "Eyeglasses"]
     filtre: 'opticien|optique|lunetier|orthoptist|ophtalmolog|100 ?% santé|reste à charge|complémentaire|mutuelle|rembours|ordonnance|\bbts\b|formation|syndicat|\brof\b|fnof|synom|ameli|assurance maladie|réseau de soins|kalivia|santéclair|itelis|carte blanche|sévéane'
     exclure: 'élection|sondage|ligue|football|cinéma'
     consignes: |
@@ -83,7 +83,7 @@ rubriques:
     quota: 2
     priorite: 3
     intro: "Enseignes, groupements, industriels, rachats et résultats : l'économie de l'optique-lunetterie et de l'audition."
-    photos_defaut: ["optical store interior", "eyewear shop window", "glasses display shop"]
+    photos_defaut: ["Optical shop", "Optician shop", "Eyewear store", "Eyeglasses store", "Opticien", "Optician"]
     filtre: 'essilor|luxottica|afflelou|krys|optic 2000|optical center|atol|lissac|grandoptical|générale d.optique|visual|ecouter voir|nous les opticiens|optique lafayette|jimmy fairly|sensee|zeiss|hoya|safilo|marcolin|kering eyewear|thélios|amplifon|audika|chiffre d.affaires|rachat|acquisition|ouverture|magasin|enseigne|groupement|franchis'
     exclure: 'élection|sondage|ligue|football'
     consignes: |
@@ -98,7 +98,7 @@ rubriques:
     slug: verres-lentilles
     quota: 1
     intro: "Nouveaux verres, freinage de la myopie, progressifs, lentilles de contact : les innovations des verriers et des fabricants de lentilles."
-    photos_defaut: ["eyeglass lenses", "contact lenses case", "lens optical laboratory"]
+    photos_defaut: ["Contact lens", "Contact lenses", "Eyeglass lens", "Spectacle lens", "Lensmeter", "Progressive lens"]
     filtre: 'verre|lentille|progressif|myopie|essilor|zeiss|hoya|nikon|rodenstock|bbgr|novacel|shamir|cooper|alcon|bausch|acuvue|johnson|traitement|antireflet|photochromique|transitions|varilux|stellest|miyosmart'
     exclure: 'verre de vin|verrerie|vitrage|élection'
     consignes: |
@@ -112,7 +112,7 @@ rubriques:
     slug: lunettes
     quota: 1
     intro: "Collections, créateurs, fabrication française, solaire et lunettes connectées : l'actualité des montures."
-    photos_defaut: ["eyeglasses frames collection", "sunglasses fashion", "handmade eyewear workshop"]
+    photos_defaut: ["Eyeglasses", "Spectacles", "Sunglasses", "Eyewear", "Glasses frame", "Lunettes"]
     filtre: 'lunette|monture|collection|créateur|solaire|lunetier|connectée|\bjura\b|morez|oyonnax|ray-ban|\bmeta\b|design'
     exclure: 'élection|sondage|longue-vue|ligue'
     consignes: |
@@ -126,7 +126,7 @@ rubriques:
     slug: sante
     quota: 1
     intro: "Ophtalmologie, études, dépistage, chirurgie : les avancées de la santé visuelle expliquées."
-    photos_defaut: ["eye examination ophthalmologist", "ophthalmology clinic equipment", "human eye close up"]
+    photos_defaut: ["Ophthalmology", "Slit lamp", "Eye examination", "Human eye", "Ophthalmologist", "Retina"]
     filtre: '\bœil|\boeil\b|\byeux\b|\bvue\b|\bvision\b|ophtalm|myopie|presbytie|cataracte|glaucome|\bdmla\b|rétine|cornée|kératocône|sécheresse oculaire|malvoyan|cécité|chirurgie (de l.œil|réfractive|oculaire)'
     exclure: 'cinéma|élection|sondage|point de vue|en vue de|vue sur la mer|bourse'
     consignes: *consignes_sante
@@ -138,7 +138,7 @@ rubriques:
     slug: audition
     quota: 1
     intro: "Appareils auditifs, audioprothésistes, acouphènes, prévention : l'actualité de l'audition."
-    photos_defaut: ["hearing aid", "audiologist hearing test", "ear close up"]
+    photos_defaut: ["Hearing aid", "Hearing aids", "Audiometry", "Audiologist", "Hearing test", "Cochlear implant"]
     filtre: '\baudition|auditif|auditive|surdité|\bsourd|malentend|acouphène|oreille|audioprothés|amplifon|audika'
     exclure: 'audition (du|de la|devant|au) (sénat|tribunal|commission|ministre|juge|parquet)|auditionné|commission d.enquête|garde à vue'
     consignes: *consignes_sante
@@ -149,7 +149,7 @@ rubriques:
     slug: evenements
     quota: 1
     intro: "Silmo, Mido, Opti, Vision Expo, congrès d'ophtalmologie : les salons et rendez-vous de la filière."
-    photos_defaut: ["trade show exhibition hall", "eyewear exhibition stand", "conference audience"]
+    photos_defaut: ["Silmo", "Trade fair", "Exhibition hall", "Eyewear exhibition", "Trade show", "Conference hall"]
     filtre: 'silmo|mido|opti munich|vision expo|salon|congrès|sfo|trophée|concours|opticien de l.année'
     consignes: |
       Sujet salon ou événement. Règles : donne les dates, le lieu et les thèmes seulement s'ils figurent dans les dépêches.

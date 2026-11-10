@@ -21,7 +21,8 @@ Tout se règle dans `config.yaml` : nombre d'articles par jour, horaires, rubriq
 
 | Nom | Valeur |
 |---|---|
-| `GROQ_API_KEY`, `GEMINI_API_KEY`, `PIXABAY_API_KEY` | les mêmes clés que pour libelille |
+| `GROQ_API_KEY`, `GEMINI_API_KEY` | les mêmes clés que pour libelille |
+| `PIXABAY_API_KEY` | facultatif : sans elle, les photos viennent de Wikimedia Commons |
 | `FTP_SERVER`, `FTP_USER`, `FTP_PASSWORD` | ceux de l'hébergement OVH d'optiquali |
 | `FTP_DOSSIER` | le dossier du site sur le FTP, suivi de `/` (obligatoire : sans lui, rien n'est envoyé) |
 
