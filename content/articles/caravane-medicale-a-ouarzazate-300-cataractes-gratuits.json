@@ -1,0 +1,37 @@
+{
+  "slug": "caravane-medicale-a-ouarzazate-300-cataractes-gratuits",
+  "titre": "Caravane médicale à Ouarzazate : 300 cataractes gratuits",
+  "chapeau": "Une caravane médicale d’ophtalmologie a été lancée dimanche à Ouarzazate pour réaliser plus de 300 chirurgies de la cataracte gratuites. Au premier jour, 100 interventions ont été effectuées, accompagnées de centaines de consultations et de la distribution de lunettes et de médicaments.",
+  "corps": "## Déploiement et partenaires\n\nL’opération a débuté dimanche à Ouarzazate et se poursuit jusqu’au mercredi 11 novembre à l’Hôpital des spécialités Bougafer, rattaché au Centre hospitalier provincial d’Ouarzazate. Elle est portée par la délégation provinciale de la santé et de la protection sociale, en partenariat avec la Fondation internationale Al Basar, la préfecture de la province d’Ouarzazate et le conseil provincial du même territoire. Des responsables de la délégation provinciale ont effectué une visite de contrôle pour assurer le bon déroulement de la campagne.\n\n## Objectifs et première journée\n\nL’objectif affiché est de réaliser plus de 300 interventions chirurgicales gratuites de la cataracte, afin de renforcer l’offre de soins spécialisés, de réduire les listes d’attente et de rapprocher des services de santé de qualité des habitants de la province et des zones voisines. Lors de la première journée, 100 opérations de la cataracte ont été réalisées. En parallèle, 581 consultations médicales ont été dispensées et des médicaments ainsi que des lunettes ont été distribués aux bénéficiaires.\n\n## Implications pour les patients\n\nLa cataracte, opacification du cristallin, constitue la principale cause de perte de vision chez les personnes âgées. La chirurgie, qui consiste à remplacer le cristallin opacifié par une lentille artificielle, permet généralement de restaurer la vision. Les patients présentant une baisse de vision, des douleurs oculaires ou un œil rouge sont invités à consulter un ophtalmologiste. En cas de perte brutale de la vue, il faut appeler les services d’urgence (15 ou 112). Cette initiative montre comment des actions temporaires peuvent améliorer l’accès aux soins ophtalmologiques dans les zones où les listes d’attente sont longues.",
+  "mots_cles": [
+    "cataracte",
+    "caravane médicale",
+    "Ouarzazate",
+    "chirurgie ophtalmologique",
+    "santé visuelle"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-10T12:50:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kasbah_Taourirt_in_Ouarzazate_2011.jpg/1280px-Kasbah_Taourirt_in_Ouarzazate_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bjørn Christian Tørrissen",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kasbah_Taourirt_in_Ouarzazate_2011.jpg",
+    "legende": "The Kasbah Taourirt on Avenue Mohammed V in Ouarzazate just before sunset in April.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Aujourd'hui le Maroc",
+      "titre": "Ouarzazate : Une caravane médicale pour réaliser plus de 300 opérations de la cataracte",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3E0TzR2cXF3dDVOZ0MyXzRfTk56bmZ1WXBZaEZGaXlFcDdFdVB2VXdFRlkzOWJfSXhSYUxNanN0dzNDSHFZTlkzMVVLblN3SG1zVmlSQVp5am95dXVXWTAzQldKVDY0U0VBNG1lMXZKTUdxcGRSaTB1TUNZSWJzclFfdHN5czllYUhrX0txOFI4TzdTSGFROUNpMHlFdmFDdGoxNzhBMzFOdlB0bVpHQVlTWHotZw?oc=5"
+    },
+    {
+      "media": "Aujourd'hui Le Maroc",
+      "titre": "Ouarzazate : Une caravane médicale pour réaliser plus de 300 opérations de la cataracte",
+      "url": "https://aujourdhui.ma/societe/ouarzazate-une-caravane-medicale-pour-realiser-plus-de-300-operations-de-la-cataracte"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

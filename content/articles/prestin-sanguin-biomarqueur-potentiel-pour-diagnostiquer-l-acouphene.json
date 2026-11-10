@@ -1,0 +1,32 @@
+{
+  "slug": "prestin-sanguin-biomarqueur-potentiel-pour-diagnostiquer-l-acouphene",
+  "titre": "Prestin sanguin : biomarqueur potentiel pour diagnostiquer l’acouphène",
+  "chapeau": "Une étude américaine a mis en évidence une concentration accrue de la protéine prestin dans le sang des patients atteints d’acouphènes. Ce biomarqueur pourrait offrir, à terme, un outil objectif pour évaluer la sévérité de ce trouble auditif, qui repose aujourd’hui uniquement sur le ressenti du patient.",
+  "corps": "L’acouphène, perçu comme un bruit interne persistant sans source externe, touche environ 15 % de la population mondiale. Jusqu’à présent, le diagnostic repose exclusivement sur le témoignage du patient, faute de marqueur biologique fiable.\n\n## Une étude américaine\n\nUne recherche publiée dans la revue *Otolaryngology – Head and Neck Surgery* a analysé le sang de 82 volontaires adultes, dont la moitié souffrait d’acouphènes. L’équipe dirigée par le Dr Kourosh Parham, oto‑rhino‑laryngologiste à l’Université du Connecticut, a mesuré le niveau de la protéine appelée prestin, un moteur cellulaire présent dans les cellules ciliées externes de la cochlée. Les participants atteints d’acouphènes présentaient des concentrations de prestin supérieures d’environ 50 % par rapport aux sujets témoins, une différence statistiquement significative.\n\n## Perspectives et limites\n\nCes résultats suggèrent que le prestin pourrait servir d’indicateur objectif de l’intensité du trouble, offrant une première piste pour quantifier un symptôme habituellement subjectif. Néanmoins, l’étude reste observationnelle : elle ne prouve pas que l’excès de prestin déclenche les acouphènes, ni que ce marqueur puisse, à lui seul, établir un diagnostic définitif. D’autres facteurs environnementaux ou physiologiques peuvent également intervenir, et la précision diagnostique du prestin doit encore être confirmée dans des cohortes plus larges.\n\n## Impact pour les professionnels et les patients\n\nÀ ce stade, aucune nouvelle procédure clinique n’est disponible pour les opticiens ou les ORL. Si les investigations futures valident le prestin comme biomarqueur fiable, un test sanguin pourrait permettre de suivre objectivement l’évolution de l’acouphène, d’ajuster les prises en charge et de faciliter le développement de traitements ciblés. En attendant, les patients présentant une gêne auditive persistante doivent consulter un oto‑rhino‑laryngologiste pour un examen complet.",
+  "mots_cles": [
+    "prestin",
+    "acouphène",
+    "biomarqueur",
+    "audition",
+    "diagnostic"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-10T12:50:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Campus_view_-_University_of_Connecticut_-_DSC09948.JPG/1280px-Campus_view_-_University_of_Connecticut_-_DSC09948.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daderot",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Campus_view_-_University_of_Connecticut_-_DSC09948.JPG",
+    "legende": "University of Connecticut, Storrs, Connecticut, USA.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Fredzone",
+      "titre": "Le prestin, une piste sanguine pour diagnostiquer l’acouphène",
+      "url": "https://www.fredzone.org/le-prestin-une-piste-sanguine-pour-diagnostiquer-lacouphene/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
