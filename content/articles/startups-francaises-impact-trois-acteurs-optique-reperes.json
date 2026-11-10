@@ -1,0 +1,38 @@
+{
+  "slug": "startups-francaises-impact-trois-acteurs-optique-reperes",
+  "titre": "Startups françaises à impact : trois acteurs de l'optique repérés",
+  "chapeau": "La sixième édition du Mapping des startups à impact, publiée le 8 octobre, recense 1 382 jeunes entreprises innovantes. Parmi elles, trois sociétés françaises se distinguent dans le secteur visuel : Les Opticiens Mobiles, Zak et Wyes.",
+  "corps": "## Un panorama de l'innovation dans la filière optique\nLe classement, élaboré conjointement par Bpifrance, France Digitale et Impact France, recense 1 382 startups créées après 2010, soit une hausse de 9,3 % en un an. Dans le domaine de la vision, trois entreprises sont mises en avant. Zak et Wyes sont reconnues pour leurs travaux d’innovation produit et d’éco‑conception, répondant aux exigences environnementales croissantes. Les Opticiens Mobiles, quant à elle, propose un modèle de service dédié à l’accès aux soins visuels pour les personnes âgées, isolées ou en situation de handicap, illustrant une approche sociétale du secteur.\n\n## Enjeux de mise à l’échelle pour les acteurs du marché\nLe mapping indique que 68 % des startups répertoriées ont déjà réalisé au moins une levée de fonds, avec un total de 11,1 milliards d’euros mobilisés depuis leur création. Le principal défi identifié est désormais le passage à l’échelle, notamment via la commande publique et les partenariats avec les grands groupes. Cette dynamique s’inscrit dans un contexte où 57 % des entreprises sont implantées hors d’Île‑de‑France, soulignant une répartition territoriale équilibrée.\n\n## Implications pour les magasins d’optique et les professionnels\nPour les opticiens, la présence de Zak et Wyes dans le mapping signale l’émergence de nouvelles références en matière de produits respectueux de l’environnement, susceptibles d’enrichir l’offre en magasin. Les Opticiens Mobiles, en mettant l’accent sur la mobilité du service, ouvre la voie à des collaborations ou à des modèles complémentaires visant à toucher des clientèles traditionnellement sous‑desservies. Enfin, les acteurs du secteur peuvent envisager de participer aux appels d’offres publics ou de nouer des partenariats avec ces startups afin d’accélérer leur propre transition vers des solutions plus durables et inclusives.",
+  "mots_cles": [
+    "startups",
+    "optique",
+    "innovation",
+    "éco‑conception",
+    "accès aux soins"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-10T17:15:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_Ghanaian_Optician_finishes_up_the_glazing_process.jpg/1280px-A_Ghanaian_Optician_finishes_up_the_glazing_process.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gkbediako",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Ghanaian_Optician_finishes_up_the_glazing_process.jpg",
+    "legende": "A Ghanaian Optician completes the glazing process",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A Ghanaian Optician finishes up the glazing process.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Trois entreprises de l'optique recensées dans le mapping des startups à impact 2026",
+      "url": "https://www.acuite.fr/actualites/profession/trois-entreprises-de-loptique-recensees-dans-le-a338114"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Trois entreprises de l'optique recensées dans le mapping des startups à impact 2026",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbEZHYmt6cHZfNU1OajZueFNkWmhtT3FqRHhYNVZmOF9iNGdac1cwa3FLQkpsampFSHFDb0pLb1NWbGNiZ05IQVR3MWFIX3dLWGtCNkhJN3Jkd1Z1cGNyMVpFaU1kcXFZTmtlU1lTWDFMTHQxQXVqekFwcXZnaE1zWlVVdmNmeXpTSmZLbnZNX25mektIQndsRzUwSjFuZFB2?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
