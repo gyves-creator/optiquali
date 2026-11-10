@@ -90,5 +90,23 @@
     "titres_sources": [
       "Optique Vosgienne Lunetier à Épinal"
     ]
+  },
+  {
+    "titre": "Les appareils auditifs gagnent en popularité grâce aux innovations",
+    "texte": "Les nouvelles améliorations esthétiques, ergonomiques et technologiques des appareils auditifs atténuent les stéréotypes liés à l’âge. Cette évolution favorise une meilleure acceptation de ces aides chez les utilisateurs.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-10T14:26:25+00:00",
+    "titres_sources": [
+      "Une seconde jeunesse pour l’ouïe"
+    ]
+  },
+  {
+    "titre": "Meta intensifie son développement d’agents d’IA",
+    "texte": "Selon Orange Actualités, Meta accélérerait son travail sur les agents d’intelligence artificielle, cherchant à devancer ses concurrents dans ce domaine. Cette dynamique pourrait accélérer l’adoption de ces technologies.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-10T14:26:25+00:00",
+    "titres_sources": [
+      "Meta accélère dans la course aux agents IA - 09/11"
+    ]
   }
 ]
