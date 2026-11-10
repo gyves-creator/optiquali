@@ -14,7 +14,7 @@ site:
   # Compte AdSense (le même que libelille.fr, d'après l'ancien ads.txt). Laisse vide pour ne pas afficher de publicité.
   adsense_client: "ca-pub-2944434087067586"
   # Google Analytics 4 (facultatif) : identifiant du type G-XXXXXXX
-  ga4: ""
+  ga4: "G-WELRZ95KGY"
   contact: "contact@optiquali.fr"
   # Responsables éditoriaux affichés sur les articles d'actualité (nom + lien LinkedIn).
   # Chaque article est attribué à l'un d'eux, toujours le même (répartition équilibrée).
