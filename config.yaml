@@ -5,6 +5,7 @@
 site:
   nom: "Optiquali"
   slogan: "L'actualité de l'optique, de la lunetterie et de la santé visuelle"
+  titre_accueil: "Optiquali : lunettes de vue, lunettes de soleil et lentilles, l'actualité de l'optique"
   domaine: "www.optiquali.fr"
   langue: "fr"
   fuseau: "Europe/Paris"

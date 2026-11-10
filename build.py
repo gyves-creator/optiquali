@@ -350,10 +350,16 @@ def page_accueil(actus, guides, breves=()):
                        + "".join(f'<li><a href="{e(g["url"])}">{e(g["titre"])}</a></li>' for g in lst[:8]) + "</ul></div>")
     if themes:
         blocs.append(f'<section class="bloc themes"><h2 class="titre-section">Tous nos guides par thème</h2><div class="grille-themes">{themes}</div></section>')
+    # Texte de l'ancien accueil WordPress, gardé mot pour mot en bas de l'accueil (il amène des visites Google)
+    ft = RACINE / "content" / "accueil-texte.md"
+    if ft.exists():
+        t = lire_md(ft)
+        blocs.append(f'<section class="bloc texte-accueil"><h2 class="titre-section">{e(t["titre"])}</h2>'
+                     f'<div class="texte">{t["corps_html"]}</div></section>')
     h1 = "" if not actus else f'<h1 class="sr">{e(SITE["nom"])} : {e(SITE["slogan"])}</h1>'
     ecrire("/", page(SITE["nom"], h1 + "".join(blocs),
-                     "Optiquali : l'actualité de l'optique, de la santé des yeux et de l'audition, et des guides pratiques pour bien choisir ses lunettes, ses lentilles et se faire rembourser.",
-                     "/", identite_site(), actif="une"))
+                     description="Lunettes de vue, lunettes de soleil, lentilles de contact, santé des yeux et audition : l'actualité de l'optique et nos guides pratiques.",
+                     canonique="/", extra_head=identite_site(), actif="une", titre_exact=SITE.get("titre_accueil")))
 
 
 def page_rubrique(slug, actus):
