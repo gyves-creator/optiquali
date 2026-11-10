@@ -2,7 +2,7 @@
 titre: "Le remboursement des lunettes par la mutuelles et la sécurité sociale"
 titre_exact: "Remboursement des lunettes par la mutuelles et la sécurité sociale"
 url: /remboursement-securite-sociale-mutuelles.php
-rubrique: guides-budget
+rubrique: remboursement-budget
 date: "2023-11-04T22:48:38+01:00"
 format: html
 origine: wordpress

@@ -2,7 +2,7 @@
 titre: "Tout savoir sur les acouphènes"
 titre_exact: "Acouphène : Comprendre les acouphènes pour guérir – Optiquali"
 url: /acouphene.php
-rubrique: guides-audition
+rubrique: proteger-son-audition
 date: "2023-11-04T23:00:11+01:00"
 format: html
 origine: wordpress

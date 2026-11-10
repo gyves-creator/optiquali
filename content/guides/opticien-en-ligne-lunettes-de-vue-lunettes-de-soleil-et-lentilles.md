@@ -2,7 +2,7 @@
 titre: "L'optique : lunettes de vue, lunettes de soleil et lentilles de contact"
 titre_exact: "L'optique : lunettes de vue, lunettes de soleil et lentilles | Optiquali"
 url: /optique-lunettes-de-vue-soleil-lentilles
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T21:24:57+01:00"
 format: html
 origine: wordpress
@@ -26,7 +26,7 @@ Les principe des lunettes de vue est simple : elles modifient la trajectoire des
 Ces professionnels de la vue disposent de tout le matériel nécessaire afin de mesurer avec précision le défaut visuel du patient et de prescrire la correction adéquate.
 Une fois que vous avez votre prescription, vous pouvez vous rendre chez l'opticien pour l'achat d'une paire de lunettes de vue adaptée à vos besoins.</p>
 Cette ordonnance est impérative afin d'éviter les <a href="/quand-changer-ses-lunettes-de-vue.php">éventuelles erreurs liées à une mauvaise correction</a>.<br/>
-En outre, en cas de <a href="/que-faire-en-cas-de-perte-de-lunettes-de-vue-php">perte des lunettes de vue</a> il existe des solutions adaptées.<br/>
+En outre, en cas de <a href="/que-faire-en-cas-de-perte-de-lunettes-de-vue.php">perte des lunettes de vue</a> il existe des solutions adaptées.<br/>
 <br/>
 <p>Voici une liste non-exhaustive à prendre en compte lors de <a href="/lunettes-de-vue.php">l'achat de votre paire de lunettes de vue</a></p>
 <ul>

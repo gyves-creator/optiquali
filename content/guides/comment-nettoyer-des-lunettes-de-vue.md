@@ -2,7 +2,7 @@
 titre: "Bien nettoyer ses lunettes de vue"
 titre_exact: "Bien nettoyer ses lunettes de vue - Optiquali"
 url: /comment-nettoyer-des-lunettes-de-vue.php
-rubrique: guides-vue
+rubrique: vue-au-quotidien
 date: "2023-11-05T23:36:40+01:00"
 format: html
 origine: wordpress

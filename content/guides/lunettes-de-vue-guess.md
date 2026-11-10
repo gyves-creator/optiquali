@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Guess"
 titre_exact: "Lunettes de vue Guess - Optiquali"
 url: /lunettes-de-vue-guess
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:12:12+01:00"
 format: html
 origine: wordpress

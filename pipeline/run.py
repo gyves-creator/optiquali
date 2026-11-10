@@ -11,7 +11,7 @@ from . import breves, photos, redaction, sources
 from .util import (
     RACINE,
     ARTICLES, ETAT, charger_config, ecrire_json, heure_locale, lire_json,
-    maintenant, meme_sujet, slugifier, tous_les_articles,
+    maintenant, meme_sujet, slug_url, slugifier, tous_les_articles,
 )
 
 class _SeulementBreves(Exception):
@@ -273,7 +273,7 @@ def reparer_photos(cfg, journal=print, max_par_passage=5):
 
 def enregistrer(art, ev, rub, photo, modele):
     date = maintenant()
-    base = slugifier(art["titre"])
+    base = slug_url(art["titre"])
     slug, n = base, 2
     while (ARTICLES / f"{slug}.json").exists():
         slug, n = f"{base}-{n}", n + 1

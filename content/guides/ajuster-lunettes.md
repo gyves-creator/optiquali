@@ -2,7 +2,7 @@
 titre: "Comment ajuster des lunettes de vue ?"
 titre_exact: "Comment ajuster des lunettes de vue ? - Optiquali"
 url: /ajuster-lunettes.php
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T22:01:24+01:00"
 format: html
 origine: wordpress

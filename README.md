@@ -10,6 +10,13 @@ Ce dossier contient **tout le nouveau optiquali.fr** :
 Les textes WordPress d'origine sont aussi archivés dans `archives-wordpress/` (non publiés).
 Le dossier `brouillons/` contient des versions réécrites et mises à jour de 5 guides (règles 2026), non publiées.
 
+## Adresses (URL)
+
+- **Anciennes pages** : adresse inchangée (`/acouphene.php`, `/type-monture-lunettes-vue`…), servies directement, sans redirection.
+- **Articles d'actualité** : `/actualite/mots-importants-du-titre` (70 caractères max, sans date, sans mots vides, sans barre finale).
+- **Pages du site** : `/actualite`, `/le-fil`, `/conseils`, `/conseils/vue-au-quotidien`, `/rubrique/profession`, `/a-propos`…
+- Une adresse avec `/` final ou `.html` redirige (301) vers sa version propre : jamais de page en double.
+
 ## Réglages
 
 Tout se règle dans `config.yaml` : nombre d'articles par jour, horaires, rubriques, sources.

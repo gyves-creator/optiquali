@@ -2,7 +2,7 @@
 titre: "Les principaux types de verres de lunettes"
 titre_exact: "Les principaux types de verres de lunettes - Optiquali"
 url: /les-principaux-type-verres-lunettes
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-05T03:03:33+01:00"
 format: html
 origine: wordpress

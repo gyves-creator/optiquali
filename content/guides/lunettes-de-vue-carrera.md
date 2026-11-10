@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Carrera"
 titre_exact: "Lunettes de vue Carrera - Optiquali"
 url: /lunettes-de-vue-carrera
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:15:24+01:00"
 format: html
 origine: wordpress

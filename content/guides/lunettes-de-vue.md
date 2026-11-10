@@ -2,7 +2,7 @@
 titre: "Acheter votre paire de lunettes de vue"
 titre_exact: "Lunettes de vue : Acheter votre votre paire de lunettes - Optiquali"
 url: /lunettes-de-vue.php
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T22:43:51+01:00"
 format: html
 origine: wordpress

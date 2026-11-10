@@ -2,7 +2,7 @@
 titre: "Guide des types de montures de lunettes"
 titre_exact: "Les principaux types de montures de lunettes - Optiquali"
 url: /type-monture-lunettes-vue
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-05T02:07:03+01:00"
 format: html
 origine: wordpress

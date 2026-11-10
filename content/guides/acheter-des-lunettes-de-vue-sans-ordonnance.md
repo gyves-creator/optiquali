@@ -2,7 +2,7 @@
 titre: "Peut-on acheter des lunettes sans ordonnance ?"
 titre_exact: "Peut-on acheter des lunettes sans ordonnance ? - Optiquali"
 url: /acheter-des-lunettes-de-vue-sans-ordonnance.php
-rubrique: guides-vue
+rubrique: vue-au-quotidien
 date: "2023-11-05T23:24:55+01:00"
 format: html
 origine: wordpress

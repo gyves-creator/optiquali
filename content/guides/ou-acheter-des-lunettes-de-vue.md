@@ -2,7 +2,7 @@
 titre: "Lunettes de vue : où trouver le meilleur rapport qualité-prix ?"
 titre_exact: "Lunettes de vue : où trouver le meilleur rapport qualité-prix ? - Optiquali"
 url: /ou-acheter-des-lunettes-de-vue.php
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-09T00:11:12+01:00"
 format: html
 origine: wordpress

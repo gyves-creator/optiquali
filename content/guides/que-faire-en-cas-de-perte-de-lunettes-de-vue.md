@@ -2,7 +2,7 @@
 titre: "Que faire en cas de perte de lunettes de vue"
 titre_exact: "Que faire en cas de perte de lunettes de vue - Optiquali"
 url: /que-faire-en-cas-de-perte-de-lunettes-de-vue.php
-rubrique: guides-vue
+rubrique: vue-au-quotidien
 date: "2023-11-06T00:12:29+01:00"
 format: html
 origine: wordpress

@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Dolce Gabbana"
 titre_exact: "Lunettes de vue Dolce Gabbana - Optiquali"
 url: /lunettes-de-vue-dolce-gabbana
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:14:34+01:00"
 format: html
 origine: wordpress

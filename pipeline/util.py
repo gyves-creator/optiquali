@@ -48,6 +48,21 @@ def slugifier(texte, longueur=80):
     return s[:longueur].rstrip("-") or "article"
 
 
+MOTS_VIDES_URL = set("""le la les l un une des du de d au aux a et ou en dans sur sous pour par avec sans ce ces cette son sa ses
+    leur leurs qui que quoi dont est sont se s y il elle ils elles on nous vous plus tres comme mais ne pas n qu""".split())
+
+
+def slug_url(titre, longueur=70):
+    """Adresse courte et lisible pour le référencement : mots importants du titre, sans mots vides, 70 caractères max."""
+    mots = [m for m in re.findall(r"[a-z0-9]+", sans_accents(titre).lower()) if m not in MOTS_VIDES_URL]
+    slug = ""
+    for m in mots:
+        if len(slug) + len(m) + 1 > longueur:
+            break
+        slug = f"{slug}-{m}" if slug else m
+    return slug or slugifier(titre, longueur)
+
+
 def mots_cles(texte):
     s = sans_accents(texte or "").lower()
     mots = set()

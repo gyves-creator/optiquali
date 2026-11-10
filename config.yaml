@@ -181,8 +181,8 @@ rubriques:
 
 # Rubriques « conseils » : pages reprises de l'ancien site et nouveaux guides (pas alimentées par le robot).
 sections:
-  - {nom: Bien choisir ses lunettes, slug: guides-lunettes, intro: "Montures, verres, ajustement, achat en magasin ou en ligne : nos conseils pour choisir ses lunettes de vue."}
-  - {nom: Marques de lunettes, slug: marques, intro: "Les marques de lunettes de vue les plus demandées chez les opticiens."}
-  - {nom: Vue au quotidien, slug: guides-vue, intro: "Entretien, perte, renouvellement, écrans : les bons réflexes pour vos lunettes et vos yeux."}
-  - {nom: Audition, slug: guides-audition, intro: "Acouphènes, tests auditifs : comprendre et protéger son audition."}
-  - {nom: Remboursement & budget, slug: guides-budget, intro: "Sécurité sociale, mutuelle, 100 % Santé, financement : tout pour payer moins cher ses lunettes."}
+  - {nom: Bien choisir ses lunettes, slug: bien-choisir-ses-lunettes, intro: "Montures, verres, ajustement, achat en magasin ou en ligne : nos conseils pour choisir ses lunettes de vue."}
+  - {nom: Marques de lunettes, slug: marques-de-lunettes, intro: "Les marques de lunettes de vue les plus demandées chez les opticiens."}
+  - {nom: Vue au quotidien, slug: vue-au-quotidien, intro: "Entretien, perte, renouvellement, écrans : les bons réflexes pour vos lunettes et vos yeux."}
+  - {nom: Audition, slug: proteger-son-audition, intro: "Acouphènes, tests auditifs : comprendre et protéger son audition."}
+  - {nom: Remboursement & budget, slug: remboursement-budget, intro: "Sécurité sociale, mutuelle, 100 % Santé, financement : tout pour payer moins cher ses lunettes."}

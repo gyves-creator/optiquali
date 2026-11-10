@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Emporio"
 titre_exact: "Lunettes de vue Emporio - Optiquali"
 url: /lunettes-de-vue-emporio
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:13:50+01:00"
 format: html
 origine: wordpress

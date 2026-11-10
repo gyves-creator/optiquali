@@ -2,7 +2,7 @@
 titre: "Choisissez votre monture ou lunettes de soleil"
 titre_exact: "Bien choisir ses lunettes de vue - Optiquali"
 url: /choisir-lunettes.php
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-04T22:40:48+01:00"
 format: html
 origine: wordpress

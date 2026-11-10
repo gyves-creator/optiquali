@@ -1,6 +1,6 @@
 ---
 titre: "Charte éditoriale"
-url: /charte-editoriale/
+url: /charte-editoriale
 description: "Les règles de travail de la rédaction d'Optiquali : sources, usage de l'intelligence artificielle, santé, indépendance et corrections."
 ---
 ## Des faits vérifiables

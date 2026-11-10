@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Police"
 titre_exact: "Lunettes de vue Police - Optiquali"
 url: /lunettes-de-vue-police
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:11:01+01:00"
 format: html
 origine: wordpress

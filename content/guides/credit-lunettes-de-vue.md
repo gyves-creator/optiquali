@@ -2,7 +2,7 @@
 titre: "Financer sa paire de lunettes de vue à crédit"
 titre_exact: "Faire un crédit à la banque pour payer ses lunettes – Optiquali"
 url: /credit-lunettes-de-vue.php
-rubrique: guides-budget
+rubrique: remboursement-budget
 date: "2023-11-04T22:24:45+01:00"
 format: html
 origine: wordpress

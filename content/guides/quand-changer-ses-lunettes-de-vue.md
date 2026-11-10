@@ -2,7 +2,7 @@
 titre: "Vision : attention aux risques d'une mauvaise correction - changez de lunettes!"
 titre_exact: "Vision : attention aux risques d'une mauvaise correction - changez de lunettes! - Optiquali"
 url: /quand-changer-ses-lunettes-de-vue.php
-rubrique: guides-vue
+rubrique: vue-au-quotidien
 date: "2023-11-08T22:32:48+01:00"
 format: html
 origine: wordpress

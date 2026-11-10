@@ -2,7 +2,7 @@
 titre: "Remplacement de verres de lunettes"
 titre_exact: "Remplacement de verres de lunettes de vue - Optiquali"
 url: /remplacement-de-verres.php
-rubrique: guides-vue
+rubrique: vue-au-quotidien
 date: "2023-11-04T22:50:02+01:00"
 format: html
 origine: wordpress

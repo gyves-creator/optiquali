@@ -2,7 +2,7 @@
 titre: "Nos conseils pour le port des lunettes de vue"
 titre_exact: "Conseils pour le port des lunettes de vue"
 url: /conseils-port-lunettes-de-vue
-rubrique: guides-lunettes
+rubrique: bien-choisir-ses-lunettes
 date: "2023-11-08T17:12:40+01:00"
 format: html
 origine: wordpress

@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Ralph Lauren"
 titre_exact: "Lunettes de vue Ralph Lauren - Optiquali"
 url: /lunettes-de-vue-ralph-lauren
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:10:02+01:00"
 format: html
 origine: wordpress

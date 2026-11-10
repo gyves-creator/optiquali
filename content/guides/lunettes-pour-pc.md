@@ -2,7 +2,7 @@
 titre: "Lunette pour le travail sur ordinateur"
 titre_exact: "Lunettes pour ordinateur et PC - Optiquali"
 url: /lunettes-pour-pc.php
-rubrique: guides-vue
+rubrique: vue-au-quotidien
 date: "2023-11-04T22:45:22+01:00"
 format: html
 origine: wordpress

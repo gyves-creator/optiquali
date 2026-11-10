@@ -60,7 +60,7 @@ def nom_rub(slug):
 
 
 def lien_rub(slug):
-    return f"/rubrique/{slug}/" if slug in ACTU else f"/guides/{slug}/"
+    return f"/rubrique/{slug}" if slug in ACTU else f"/conseils/{slug}"
 
 
 # ── Chargement ───────────────────────────────────────────────────────────
@@ -99,7 +99,7 @@ def charger_pages():
 # ── Briques ──────────────────────────────────────────────────────────────
 
 def url_de(x):
-    return f"/actualite/{x['slug']}/" if x.get("type", "actu") == "actu" else x["url"]
+    return f"/actualite/{x['slug']}" if x.get("type", "actu") == "actu" else x["url"]
 
 
 def image_de(x):
@@ -146,12 +146,12 @@ LOGO_SVG = ('<svg class="oeil" viewBox="0 0 64 40" aria-hidden="true"><path d="M
 
 
 def page(titre, contenu, description="", canonique="/", extra_head="", actif="", titre_exact=None, index=True):
-    nav = f'<a href="/le-fil/"{" class=actif" if actif == "fil" else ""}>Le fil</a>'
-    nav += "".join(f'<a href="/rubrique/{s}/"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
-    nav += f'<a href="/guides/"{" class=actif" if actif == "guides" or actif in SECTIONS else ""}>Conseils</a>'
+    nav = f'<a href="/le-fil"{" class=actif" if actif == "fil" else ""}>Le fil</a>'
+    nav += "".join(f'<a href="/rubrique/{s}"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
+    nav += f'<a href="/conseils"{" class=actif" if actif == "guides" or actif in SECTIONS else ""}>Conseils</a>'
     titre_complet = titre_exact or (f"{titre} | {SITE['nom']}" if titre != SITE["nom"] else f"{SITE['nom']} : {SITE['slogan']}")
     robots = "" if index else '<meta name="robots" content="noindex, follow">\n'
-    pied_guides = "".join(f'<a href="/guides/{s}/">{e(x["nom"])}</a>' for s, x in SECTIONS.items())
+    pied_guides = "".join(f'<a href="/conseils/{s}">{e(x["nom"])}</a>' for s, x in SECTIONS.items())
     return f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -182,9 +182,9 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
   <div class="pied-grille">
     <div><a href="/" class="logo petit">{LOGO_SVG}<span>Optiquali</span></a>
     <p>{e(SITE['nom'])} est un site d'information indépendant sur la vue, l'optique et l'audition. Nos articles ne remplacent pas une consultation chez un professionnel de santé.</p></div>
-    <nav><strong>Actualité</strong>{nav.replace('<a href="/guides/"', '<a hidden href="/guides/"')}</nav>
+    <nav><strong>Actualité</strong>{nav.replace('<a href="/conseils"', '<a hidden href="/conseils"')}</nav>
     <nav><strong>Conseils</strong>{pied_guides}</nav>
-    <nav><strong>Le site</strong><a href="/a-propos/">Qui sommes-nous</a><a href="/charte-editoriale/">Charte éditoriale</a><a href="/contact">Contact</a><a href="/mention-legales">Mentions légales</a><a href="/politique-de-confidentialite">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a><a href="/rss.xml">Flux RSS</a></nav>
+    <nav><strong>Le site</strong><a href="/a-propos">Qui sommes-nous</a><a href="/charte-editoriale">Charte éditoriale</a><a href="/contact">Contact</a><a href="/mention-legales">Mentions légales</a><a href="/politique-de-confidentialite">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a><a href="/rss.xml">Flux RSS</a></nav>
   </div>
   <p class="copyright">© 2023-{maintenant().year} {e(SITE['nom'])}. Photos : Pixabay, Wikimedia Commons (licences libres) et {e(SITE['nom'])}.</p>
 </footer>
@@ -212,7 +212,7 @@ def jsonld(d):
 def ld_article(type_, titre, description, url, date=None, maj=None, image=None, section=None):
     d = {"@context": "https://schema.org", "@type": type_, "headline": titre[:110], "description": description or "",
          "inLanguage": "fr", "mainEntityOfPage": absolu(url),
-         "author": {"@type": "Organization", "name": f"La rédaction {SITE['nom']}", "url": absolu("/a-propos/")},
+         "author": {"@type": "Organization", "name": f"La rédaction {SITE['nom']}", "url": absolu("/a-propos")},
          "publisher": {"@type": "Organization", "name": SITE["nom"],
                        "logo": {"@type": "ImageObject", "url": absolu("/logo-512.png")}}}
     if date:
@@ -272,7 +272,7 @@ def identite_site():
                     "url": absolu("/"), "inLanguage": "fr"})
             + jsonld({"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": SITE["nom"],
                       "url": absolu("/"), "logo": {"@type": "ImageObject", "url": absolu("/logo-512.png"), "width": 512, "height": 512},
-                      "publishingPrinciples": absolu("/charte-editoriale/"), "ethicsPolicy": absolu("/charte-editoriale/")}))
+                      "publishingPrinciples": absolu("/charte-editoriale"), "ethicsPolicy": absolu("/charte-editoriale")}))
 
 
 def charger_breves(jours=7):
@@ -304,11 +304,11 @@ def lignes_fil(actus, breves, n=None, avec_jour=False):
 def page_fil(actus, breves):
     limite = maintenant() - timedelta(days=7)
     recents = [a for a in actus if dt(a["publie_le"]) >= limite]
-    contenu = (ariane([("Accueil", "/"), ("Le fil", "/le-fil/")]) + '<h1 class="titre-rubrique">Le fil de l\'optique</h1>'
+    contenu = (ariane([("Accueil", "/"), ("Le fil", "/le-fil")]) + '<h1 class="titre-rubrique">Le fil de l\'optique</h1>'
                '<p class="intro">Toutes les informations de la filière, au fil de l\'eau : nos articles et nos brèves des 7 derniers jours, mis à jour toutes les 30 minutes.</p>')
     contenu += (f'<ol class="fil-direct fil-complet">{lignes_fil(recents, breves, avec_jour=True)}</ol>' if recents or breves
                 else "<p>Les premières brèves arrivent bientôt.</p>")
-    ecrire("/le-fil/", page("Le fil de l'optique", contenu, "Le fil d'information de l'optique-lunetterie : brèves et articles, mis à jour toutes les 30 minutes.", "/le-fil/", actif="fil"))
+    ecrire("/le-fil", page("Le fil de l'optique", contenu, "Le fil d'information de l'optique-lunetterie : brèves et articles, mis à jour toutes les 30 minutes.", "/le-fil", actif="fil"))
 
 
 def page_accueil(actus, guides, breves=()):
@@ -316,8 +316,8 @@ def page_accueil(actus, guides, breves=()):
     breves = [b for b in breves if dt(b["publie_le"]) >= maintenant() - timedelta(hours=48)]
     fil = ""
     if actus or breves:
-        fil = (f'<aside class="fil-direct"><h2 class="titre-section"><a href="/le-fil/">Le fil</a></h2>'
-               f'<ol>{lignes_fil(actus[:15], breves, 12)}</ol><p><a class="voir-tout" href="/le-fil/">Tout le fil →</a></p></aside>')
+        fil = (f'<aside class="fil-direct"><h2 class="titre-section"><a href="/le-fil">Le fil</a></h2>'
+               f'<ol>{lignes_fil(actus[:15], breves, 12)}</ol><p><a class="voir-tout" href="/le-fil">Tout le fil →</a></p></aside>')
     if actus:
         avec_photo = [a for a in actus[:6] if a.get("photo")] or actus[:1]
         une = avec_photo[0]
@@ -332,19 +332,19 @@ def page_accueil(actus, guides, breves=()):
                      '<p>Les premières actualités arrivent. En attendant, découvrez nos guides pratiques.</p></section>')
     phares = [g for g in guides if g.get("phare")][:6] or guides[:6]
     if phares:
-        blocs.append('<section class="bloc"><h2 class="titre-section"><a href="/guides/">Nos guides pratiques</a></h2>'
+        blocs.append('<section class="bloc"><h2 class="titre-section"><a href="/conseils">Nos guides pratiques</a></h2>'
                      f'<div class="grille">{"".join(carte(g) for g in phares)}</div></section>')
     for slug, r in ACTU.items():
         liste = [a for a in actus if a["rubrique"] == slug][:3]
         if liste:
-            blocs.append(f'<section class="bloc"><h2 class="titre-section"><a href="/rubrique/{slug}/">{e(r["nom"])}</a></h2>'
+            blocs.append(f'<section class="bloc"><h2 class="titre-section"><a href="/rubrique/{slug}">{e(r["nom"])}</a></h2>'
                          f'<div class="grille">{"".join(carte(a) for a in liste)}</div></section>')
     # tous les guides par thème : maillage interne vers les pages qui ont déjà du trafic
     themes = ""
     for s, sec in SECTIONS.items():
         lst = [g for g in guides if g["rubrique"] == s]
         if lst:
-            themes += (f'<div><h3><a href="/guides/{s}/">{e(sec["nom"])}</a></h3><ul class="liste-simple">'
+            themes += (f'<div><h3><a href="/conseils/{s}">{e(sec["nom"])}</a></h3><ul class="liste-simple">'
                        + "".join(f'<li><a href="{e(g["url"])}">{e(g["titre"])}</a></li>' for g in lst[:8]) + "</ul></div>")
     if themes:
         blocs.append(f'<section class="bloc themes"><h2 class="titre-section">Tous nos guides par thème</h2><div class="grille-themes">{themes}</div></section>')
@@ -358,35 +358,35 @@ def page_rubrique(slug, actus):
     r = ACTU[slug]
     liste = [a for a in actus if a["rubrique"] == slug]
     intro = r.get("intro") or f"Toute l'actualité « {r['nom']} » suivie par la rédaction d'{SITE['nom']}."
-    contenu = (ariane([("Accueil", "/"), (r["nom"], f"/rubrique/{slug}/")]) + f'<h1 class="titre-rubrique">{e(r["nom"])}</h1>'
+    contenu = (ariane([("Accueil", "/"), (r["nom"], f"/rubrique/{slug}")]) + f'<h1 class="titre-rubrique">{e(r["nom"])}</h1>'
                f'<p class="intro">{e(intro)}</p>')
     contenu += (f'<div class="grille grille-rubrique">{"".join(carte(a) for a in liste[:60])}</div>' if liste
                 else "<p>Les premiers articles de cette rubrique arrivent bientôt.</p>")
-    ecrire(f"/rubrique/{slug}/", page(r["nom"], contenu, intro, f"/rubrique/{slug}/", actif=slug, index=bool(liste)))
+    ecrire(f"/rubrique/{slug}", page(r["nom"], contenu, intro, f"/rubrique/{slug}", actif=slug, index=bool(liste)))
 
 
 def page_actualite(actus):
-    contenu = (ariane([("Accueil", "/"), ("Actualité", "/actualite/")]) + '<h1 class="titre-rubrique">Toute l\'actualité</h1>'
+    contenu = (ariane([("Accueil", "/"), ("Actualité", "/actualite")]) + '<h1 class="titre-rubrique">Toute l\'actualité</h1>'
                '<p class="intro">Les dernières informations sur la vue, l\'optique et l\'audition, de la plus récente à la plus ancienne.</p>')
     contenu += '<div class="grille grille-rubrique">' + "".join(carte(a) for a in actus[:90]) + "</div>" if actus else "<p>Les premiers articles arrivent bientôt.</p>"
-    ecrire("/actualite/", page("Actualité", contenu, "Toute l'actualité de l'optique, de la santé des yeux et de l'audition.", "/actualite/"))
+    ecrire("/actualite", page("Actualité", contenu, "Toute l'actualité de l'optique, de la santé des yeux et de l'audition.", "/actualite"))
 
 
 def page_guides(guides):
-    contenu = ariane([("Accueil", "/"), ("Conseils", "/guides/")]) + '<h1 class="titre-rubrique">Nos conseils pratiques</h1>'
+    contenu = ariane([("Accueil", "/"), ("Conseils", "/conseils")]) + '<h1 class="titre-rubrique">Nos conseils pratiques</h1>'
     contenu += '<p class="intro">Choisir ses lunettes, entretenir ses lentilles, protéger ses yeux, se faire rembourser : nos guides répondent aux questions les plus fréquentes.</p>'
     for s, sec in SECTIONS.items():
         lst = [g for g in guides if g["rubrique"] == s]
         if not lst:
             continue
-        contenu += (f'<section class="bloc"><h2 class="titre-section"><a href="/guides/{s}/">{e(sec["nom"])}</a></h2>'
+        contenu += (f'<section class="bloc"><h2 class="titre-section"><a href="/conseils/{s}">{e(sec["nom"])}</a></h2>'
                     f'<div class="grille">{"".join(carte(g) for g in lst)}</div></section>')
-        sc = (ariane([("Accueil", "/"), ("Conseils", "/guides/"), (sec["nom"], f"/guides/{s}/")])
+        sc = (ariane([("Accueil", "/"), ("Conseils", "/conseils"), (sec["nom"], f"/conseils/{s}")])
               + f'<h1 class="titre-rubrique">{e(sec["nom"])}</h1>'
               + (f'<p class="intro">{e(sec["intro"])}</p>' if sec.get("intro") else "")
               + f'<div class="grille grille-rubrique">{"".join(carte(g) for g in lst)}</div>')
-        ecrire(f"/guides/{s}/", page(sec["nom"], sc, sec.get("intro") or f"Nos guides : {sec['nom']}.", f"/guides/{s}/", actif=s))
-    ecrire("/guides/", page("Conseils pratiques", contenu, "Tous les guides pratiques d'Optiquali sur les lunettes, les lentilles, la vue, l'audition et le remboursement.", "/guides/", actif="guides"))
+        ecrire(f"/conseils/{s}", page(sec["nom"], sc, sec.get("intro") or f"Nos guides : {sec['nom']}.", f"/conseils/{s}", actif=s))
+    ecrire("/conseils", page("Conseils pratiques", contenu, "Tous les guides pratiques d'Optiquali sur les lunettes, les lentilles, la vue, l'audition et le remboursement.", "/conseils", actif="guides"))
 
 
 def figure_photo(p, alt):
@@ -413,7 +413,7 @@ def page_article(a, tous):
     contenu = f"""{ariane(chemin[:2])}<article class="article"><header>
 <a class="etiquette" href="{lien_rub(rub)}">{e(nom_rub(rub))}</a>
 <h1>{e(a['titre'])}</h1><p class="chapeau">{e(a['chapeau'])}</p>
-<p class="meta">Par <a href="/a-propos/">la rédaction</a> · publié le <time datetime="{a['publie_le']}">{date_longue(a['publie_le'])}</time></p></header>
+<p class="meta">Par <a href="/a-propos">la rédaction</a> · publié le <time datetime="{a['publie_le']}">{date_longue(a['publie_le'])}</time></p></header>
 {figure_photo(a.get("photo"), a["titre"])}<div class="texte">{corps}</div>{sources}
 <aside class="mention-ia">{e(SITE["mention_ia"])}</aside></article>{bloc_a_lire("À lire aussi", a_lire(a, tous))}"""
     img = image_de(a)
@@ -436,10 +436,10 @@ def page_guide(g, tous):
     else:
         figure = ""
     if g.get("maj"):
-        meta = f'<p class="meta">Par <a href="/a-propos/">la rédaction</a> · mis à jour le {date_longue(g["maj"], heure=False)}</p>'
+        meta = f'<p class="meta">Par <a href="/a-propos">la rédaction</a> · mis à jour le {date_longue(g["maj"], heure=False)}</p>'
     else:
-        meta = f'<p class="meta">Par <a href="/a-propos/">la rédaction</a> · publié le {date_longue(g["date"], heure=False)}</p>'
-    chemin = [("Accueil", "/"), ("Conseils", "/guides/"), (nom_rub(rub), lien_rub(rub)), (g["titre"], url)]
+        meta = f'<p class="meta">Par <a href="/a-propos">la rédaction</a> · publié le {date_longue(g["date"], heure=False)}</p>'
+    chemin = [("Accueil", "/"), ("Conseils", "/conseils"), (nom_rub(rub), lien_rub(rub)), (g["titre"], url)]
     sommaire = ""
     titres = re.findall(r"<h2[^>]*>(.*?)</h2>", g["corps_html"], flags=re.S)
     corps = g["corps_html"]
@@ -477,9 +477,9 @@ def pages_fixes(pages):
         contenu += f'<div class="texte">{corps}</div></article>'
         ecrire(p["url"], page(p["titre"], contenu, p.get("description", ""), p["url"], index=p.get("index", True)))
     ecrire("/404.html", page("Page introuvable", '<section class="vide"><h1>Page introuvable</h1><p>Cette page n\'existe pas ou plus. '
-                             '<a href="/">Retour à l\'accueil</a> · <a href="/guides/">Nos guides</a></p></section>', index=False))
+                             '<a href="/">Retour à l\'accueil</a> · <a href="/conseils">Nos guides</a></p></section>', index=False))
     ecrire("/410.html", page("Page supprimée", '<section class="vide"><h1>Cette page a été supprimée</h1><p>'
-                             '<a href="/">Retour à l\'accueil</a> · <a href="/guides/">Nos guides</a></p></section>', index=False))
+                             '<a href="/">Retour à l\'accueil</a> · <a href="/conseils">Nos guides</a></p></section>', index=False))
 
 
 # ── .htaccess, flux, plans de site ───────────────────────────────────────
@@ -496,6 +496,7 @@ def htaccess():
         "ErrorDocument 410 /410.html",
         "AddDefaultCharset UTF-8",
         "Options -Indexes",
+        "DirectorySlash Off",
         "",
         "<IfModule mod_rewrite.c>",
         "RewriteEngine on",
@@ -509,21 +510,21 @@ def htaccess():
         "RewriteRule ^(wp-login\\.php|xmlrpc\\.php|wp-admin|wp-cron\\.php|wp-signup\\.php|wp-trackback\\.php|readme\\.html|license\\.txt) - [G,L]",
         "RewriteRule ^(feed|comments/feed)/?$ /rss.xml [R=301,L]",
         "RewriteRule ^(author|category|tag)/ / [R=301,L]",
-        "RewriteRule ^actualite/page/[0-9]+/?$ /actualite/ [R=301,L]",
-        "RewriteRule ^actualite$ /actualite/ [R=301,L]",
+        "RewriteRule ^actualite/page/[0-9]+/?$ /actualite [R=301,L]",
         "RewriteCond %{QUERY_STRING} (^|&)(p|page_id|cat|s)= [NC]",
         "RewriteRule ^(index\\.php)?$ /? [R=301,L]",
         "RewriteRule ^index\\.php$ / [R=301,L]",
         "",
-        "# Pages sans extension (anciennes adresses WordPress) : servies depuis le fichier .html du même nom",
-        "RewriteCond %{REQUEST_FILENAME} !-d",
+        "# Adresses propres, sans extension ni barre finale : /actualite/mon-article est servie depuis actualite/mon-article.html",
         "RewriteCond %{DOCUMENT_ROOT}/$1.html -f",
-        "RewriteRule ^([a-z0-9-]+)/?$ /$1.html [L]",
+        "RewriteRule ^([a-z0-9/-]+?)/$ /$1 [R=301,L]",
+        "RewriteCond %{DOCUMENT_ROOT}/$1.html -f",
+        "RewriteRule ^([a-z0-9/-]+)$ /$1.html [L]",
         "</IfModule>",
         "",
         "# Fichiers .html servis sans extension : jamais d'accès direct à « page.html » en double",
         "<IfModule mod_rewrite.c>",
-        "RewriteCond %{THE_REQUEST} \\s/([a-z0-9-]+)\\.html[\\s?] [NC]",
+        "RewriteCond %{THE_REQUEST} \\s/([a-z0-9/-]+)\\.html[\\s?] [NC]",
         "RewriteCond %{DOCUMENT_ROOT}/%1.html -f",
         "RewriteRule ^ /%1 [R=301,L]",
         "</IfModule>",
@@ -557,9 +558,9 @@ def flux_et_sitemaps(actus, guides, pages):
         lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
         return f"<url><loc>{e(absolu(u))}</loc>{lm}</url>"
     dernier = actus[0]["publie_le"] if actus else None
-    urls = [url_xml("/", dernier), url_xml("/actualite/", dernier), url_xml("/le-fil/"), url_xml("/guides/")]
-    urls += [url_xml(f"/rubrique/{s}/") for s in ACTU if any(a["rubrique"] == s for a in actus)]
-    urls += [url_xml(f"/guides/{s}/") for s in SECTIONS if any(g["rubrique"] == s for g in guides)]
+    urls = [url_xml("/", dernier), url_xml("/actualite", dernier), url_xml("/le-fil"), url_xml("/conseils")]
+    urls += [url_xml(f"/rubrique/{s}") for s in ACTU if any(a["rubrique"] == s for a in actus)]
+    urls += [url_xml(f"/conseils/{s}") for s in SECTIONS if any(g["rubrique"] == s for g in guides)]
     urls += [url_xml(url_de(a), a["publie_le"]) for a in actus]
     urls += [url_xml(g["url"], g.get("maj") or g["date"]) for g in guides]
     urls += [url_xml(p["url"]) for p in pages if p.get("index", True)]

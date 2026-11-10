@@ -1,6 +1,6 @@
 ---
 titre: "Qui sommes-nous ?"
-url: /a-propos/
+url: /a-propos
 description: "Optiquali est un site d'information indépendant sur la vue, l'optique et l'audition : actualité, guides pratiques et conseils pour les porteurs de lunettes et de lentilles."
 chapeau: "Optiquali est un site d'information indépendant consacré à la vue, à l'optique et à l'audition. Notre objectif : vous aider à comprendre, à choisir et à faire valoir vos droits."
 ---
@@ -18,7 +18,7 @@ Le site est financé par la publicité affichée sur ses pages, gérée par Goog
 
 ## Comment nous travaillons
 
-Nos articles d'actualité sont préparés avec l'aide d'une intelligence artificielle, à partir d'informations publiées par plusieurs médias et sources publiques, qui sont citées en bas de chaque article. Ils le signalent explicitement. Nos règles de travail sont détaillées dans notre [charte éditoriale](/charte-editoriale/).
+Nos articles d'actualité sont préparés avec l'aide d'une intelligence artificielle, à partir d'informations publiées par plusieurs médias et sources publiques, qui sont citées en bas de chaque article. Ils le signalent explicitement. Nos règles de travail sont détaillées dans notre [charte éditoriale](/charte-editoriale).
 
 ## Ce que nous ne sommes pas
 

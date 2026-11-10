@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Vuarnet"
 titre_exact: "Lunettes de vue Vuarnet - Optiquali"
 url: /lunettes-de-vue-vuarnet
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:02:35+01:00"
 format: html
 origine: wordpress

@@ -2,7 +2,7 @@
 titre: "Lunettes de vue Boss"
 titre_exact: "Lunettes de vue Boss - Optiquali"
 url: /lunettes-de-vue-boss
-rubrique: marques
+rubrique: marques-de-lunettes
 date: "2024-03-04T23:16:12+01:00"
 format: html
 origine: wordpress

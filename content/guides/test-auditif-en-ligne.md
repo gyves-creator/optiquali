@@ -2,7 +2,7 @@
 titre: "Tester son audition en ligne : Fonctionnement, avantages et limites"
 titre_exact: "Tester son audition en ligne : Fonctionnement, avantages et limite"
 url: /test-auditif-en-ligne.php
-rubrique: guides-audition
+rubrique: proteger-son-audition
 date: "2024-09-30T12:24:13+01:00"
 format: html
 origine: wordpress
