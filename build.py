@@ -222,6 +222,9 @@ def ld_article(type_, titre, description, url, date=None, maj=None, image=None, 
         d["image"] = [image if image.startswith("http") else absolu(image)]
     if section:
         d["articleSection"] = section
+    r = SITE.get("responsable") or {}
+    if type_ == "NewsArticle" and r.get("nom"):
+        d["editor"] = {"@type": "Person", "name": r["nom"], **({"sameAs": [r["lien"]]} if r.get("lien") else {})}
     return jsonld(d)
 
 
@@ -408,6 +411,16 @@ def figure_photo(p, alt):
             f'<figcaption><span class="credit">Photo : {e(p.get("credit", ""))}{lic}{src}</span></figcaption></figure>')
 
 
+def responsable_html():
+    r = SITE.get("responsable") or {}
+    if not r.get("nom"):
+        return ""
+    nom = e(r["nom"])
+    if r.get("lien"):
+        nom = f'<a href="{e(r["lien"])}" rel="author noopener" target="_blank">{nom}</a>'
+    return f", sous la responsabilité éditoriale d'{nom}" if r["nom"][:1].upper() in "AEIOUHÉ" else f", sous la responsabilité éditoriale de {nom}"
+
+
 def page_article(a, tous):
     rub = a["rubrique"]
     url = url_de(a)
@@ -421,7 +434,7 @@ def page_article(a, tous):
     contenu = f"""{ariane(chemin[:2])}<article class="article"><header>
 <a class="etiquette" href="{lien_rub(rub)}">{e(nom_rub(rub))}</a>
 <h1>{e(a['titre'])}</h1><p class="chapeau">{e(a['chapeau'])}</p>
-<p class="meta">Par <a href="/a-propos">la rédaction</a> · publié le <time datetime="{a['publie_le']}">{date_longue(a['publie_le'])}</time></p></header>
+<p class="meta">Par <a href="/a-propos">la rédaction</a>{responsable_html()} · publié le <time datetime="{a['publie_le']}">{date_longue(a['publie_le'])}</time></p></header>
 {figure_photo(a.get("photo"), a["titre"])}<div class="texte">{corps}</div>{sources}
 <aside class="mention-ia">{e(SITE["mention_ia"])}</aside></article>{bloc_a_lire("À lire aussi", a_lire(a, tous))}"""
     img = image_de(a)

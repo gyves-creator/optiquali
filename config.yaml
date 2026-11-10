@@ -16,6 +16,10 @@ site:
   # Google Analytics 4 (facultatif) : identifiant du type G-XXXXXXX
   ga4: ""
   contact: "contact@optiquali.fr"
+  # Responsable éditorial affiché sur les articles d'actualité (nom + lien LinkedIn)
+  responsable:
+    nom: "Henri Gilbert"
+    lien: "https://www.linkedin.com/in/henri-gilbert-a4a1b2298/"
 
 publication:
   articles_par_jour: 6

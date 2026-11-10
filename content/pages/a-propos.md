@@ -18,6 +18,9 @@ Le site est financé par la publicité affichée sur ses pages, gérée par Goog
 
 ## Comment nous travaillons
 
+Les contenus d'actualité sont publiés sous la responsabilité éditoriale d'[Henri Gilbert](https://www.linkedin.com/in/henri-gilbert-a4a1b2298/).
+
+
 Nos articles d'actualité sont préparés avec l'aide d'une intelligence artificielle, à partir d'informations publiées par plusieurs médias et sources publiques, qui sont citées en bas de chaque article. Ils le signalent explicitement. Nos règles de travail sont détaillées dans notre [charte éditoriale](/charte-editoriale).
 
 ## Ce que nous ne sommes pas
