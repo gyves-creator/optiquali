@@ -1,0 +1,37 @@
+{
+  "slug": "journee-mondiale-du-diabete-2026-l-opticien-acteur-cle-de-la-prevention-visuelle",
+  "titre": "Journée mondiale du diabète 2026 : l’opticien, acteur clé de la prévention visuelle",
+  "chapeau": "Le 14 novembre 2026, la Journée mondiale du diabète met en lumière les atteintes oculaires liées à la maladie. Les opticiens, en contact quotidien avec la clientèle, peuvent contribuer à la prévention et à la détection précoce des complications visuelles chez les patients diabétiques.",
+  "corps": "## Conséquences oculaires du diabète\nLe diabète perturbe le réseau microvasculaire, affectant particulièrement la rétine. Une hyperglycémie prolongée rend les capillaires rétiniens plus perméables, favorise la formation de micro‑anévrismes, d’hémorragies et l’occlusion progressive de certains vaisseaux. Le manque d’oxygène entraîne une ischémie rétinienne, qui déclenche la croissance de néovaisseaux fragiles. Ces nouveaux vaisseaux peuvent saigner dans le vitré ou provoquer un décollement de rétine. Parallèlement, l’augmentation de la perméabilité capillaire conduit à un œdème maculaire diabétique, responsable d’une baisse notable de l’acuité visuelle, parfois durable. En France, la rétinopathie diabétique est la première cause de cécité acquise chez les adultes de moins de 65 ans. Le diabète accélère également le développement de la cataracte et augmente le risque de glaucome, deux pathologies qui menacent respectivement la vision centrale et périphérique.\n\n## Le rôle de l’opticien dans la prévention\nLes opticiens, grâce à leurs contacts fréquents lors du renouvellement de lunettes ou d’un contrôle de la vue, sont en position d’informer les patients diabétiques sur la nécessité d’un suivi ophtalmologique régulier. Ils peuvent rappeler l’importance de consulter un ophtalmologiste pour dépister tôt les signes de rétinopathie ou d’autres complications. Cette vigilance s’inscrit dans un contexte de dépenses de santé importantes : selon la Fédération Internationale du Diabète, le reste à charge moyen après remboursement de la complémentaire s’élève à environ 150 euros par personne. En sensibilisant leurs clients, les opticiens contribuent à réduire le risque de progression vers des formes sévères de lésions rétiniennes, ce qui peut limiter les coûts et les impacts fonctionnels pour les patients.\n\n## Implications concrètes pour les magasins d’optique\nPour les professionnels du secteur, la Journée mondiale du diabète représente une occasion de mettre en avant des actions de prévention, telles que la distribution de brochures explicatives, l’organisation de campagnes de dépistage visuel ou la formation du personnel aux spécificités du suivi diabétique. Ces initiatives renforcent la relation de confiance avec la clientèle et répondent aux exigences de prise en charge globale de la santé visuelle.",
+  "mots_cles": [
+    "diabète",
+    "rétinopathie",
+    "opticien",
+    "prévention visuelle"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-10T12:45:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Number_of_optician_retail_outlets_per_10%2C000_people.jpg/1280px-Number_of_optician_retail_outlets_per_10%2C000_people.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Maps.interlude",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Number_of_optician_retail_outlets_per_10,000_people.jpg",
+    "legende": "Number of optician retails in the EU",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Number of optician retail outlets per 10,000 people.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Journée mondiale du diabète 2026 : le rôle des opticiens dans la prévention des risques visuels",
+      "url": "https://www.acuite.fr/actualites/profession/journee-mondiale-du-diabete-2026-le-role-des-a338099"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Journée mondiale du diabète 2026 : le rôle des opticiens dans la prévention des risques visuels",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjhfWFJfdkhHb0UzSmEwX0VhNk5lbEFnVWNhTjVhRDFRV2EwWU13VW9qdFJrMk9XcTZMcmdJSlZ6VzQ5QzBldGkwYzl1cEdNRC04S21xb0JYSHRHd2E1YTlWMGR1Tk5FOWxwdkZoTmZKeDdSZmZwSFZJQ01IZi1iNWVYRUN0NE9fd052LV9wUkFxVWRoSndTNXl4OWk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
