@@ -534,6 +534,7 @@ def htaccess():
         "",
         "# Fichiers .html servis sans extension : jamais d'accès direct à « page.html » en double",
         "<IfModule mod_rewrite.c>",
+        "RewriteCond %{REQUEST_URI} !^/google[a-z0-9]+\\.html$",
         "RewriteCond %{THE_REQUEST} \\s/([a-z0-9/-]+)\\.html[\\s?] [NC]",
         "RewriteCond %{DOCUMENT_ROOT}/%1.html -f",
         "RewriteRule ^ /%1 [R=301,L]",
