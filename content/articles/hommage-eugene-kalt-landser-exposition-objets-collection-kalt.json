@@ -1,0 +1,38 @@
+{
+  "slug": "hommage-eugene-kalt-landser-exposition-objets-collection-kalt",
+  "titre": "Hommage à Eugène Kalt à Landser : exposition des objets de la collection Kalt",
+  "chapeau": "L'exposition temporaire dédiée à Eugène Kalt se poursuit ce mercredi 11 novembre au caveau de la mairie de Landser. Elle présente des pièces issues de la collection Kalt, récemment cédées à la commune.",
+  "corps": "## Une exposition à Landser\nL'exposition mémorielle consacrée à Eugène Kalt, pionnier de l'ophtalmologie française, est ouverte ce mercredi 11 novembre de 10 h à 12 h puis de 14 h à 17 h dans le caveau de la mairie de Landser. Organisée par l'association Les Amis de la seigneurie de Landser (Lasela), elle rassemble plusieurs objets ayant appartenu à Antoine Hirth, un collectionneur dont les pièces proviennent de la fameuse collection Kalt.\n\n## Le legs d’Eugène Kalt pour l’optique\nEugène Kalt est reconnu pour avoir inventé la première lentille de contact souple, une avancée qui a profondément transformé la correction visuelle. Les objets exposés, issus de la collection Kalt, ont auparavant été présentés au Musée de l’optique de Biesheim avant d’être cédés à la commune de Landser. Cette donation permet à la petite ville de mettre en valeur le patrimoine scientifique et technique lié à la lunetterie et à la santé visuelle.\n\n## Un aperçu des pièces présentées\nParmi les pièces exposées, on retrouve des modèles de lentilles de contact historiques, des instruments de mesure de la courbure cornéenne et des documents d'époque illustrant les premières recherches de Kalt. La présence d'objets ayant appartenu à Antoine Hirth enrichit la visite en offrant un regard sur la manière dont la collection a été constituée et préservée au fil des décennies.\n\n## Intérêt pour les professionnels de l’optique\nCette manifestation offre aux opticiens, aux étudiants en optique‑lunetterie et aux industriels l’occasion de découvrir les origines de la lentille de contact moderne. En observant les premiers prototypes et les outils de mesure, ils peuvent mieux appréhender l’évolution des technologies de correction de la vision et la place de l'innovation historique dans leurs pratiques actuelles.\n\nL’exposition se poursuivra jusqu'à la fin de la journée, invitant le public à venir explorer le patrimoine optique de la région et à rendre hommage à l’un des grands noms de l’ophtalmologie française.",
+  "mots_cles": [
+    "Eugène Kalt",
+    "exposition optique",
+    "lentilles de contact",
+    "collection Kalt",
+    "Landser"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-11T06:19:28+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Slit_lamp_2021.jpg/1280px-Slit_lamp_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Slit_lamp_2021.jpg",
+    "legende": "Slit lamp",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Slit lamp 2021.jpg"
+  },
+  "sources": [
+    {
+      "media": "dna.fr",
+      "titre": "Landser. Hommage à Eugène Kalt, figure majeure de l’ophtalmologie française",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0dtcDBEaXhUXzRtMTJ4d0ZpQTR6dzQ4QTIyblUxa3FqZGw2aVBIeEpnV242YnZDZlZXRDFQZUFnRExGVXJ6RlprT1hZLXBSOEdBUUs2T0F5a0ZoTFJNUVljZEJwV0x3R21GVXQ2azFDMk1XX0haR01rVktJV2NDWnVKRjZKMG5MMmtUYlpUTzJWbjVtTXpEUWRaRm1kUlJweGYwRjljcGhHSjRBQnlMXw?oc=5"
+    },
+    {
+      "media": "L'Alsace",
+      "titre": "Landser Hommage à Eugène Kalt, figure majeure de l’ophtalmologie française",
+      "url": "https://www.lalsace.fr/culture-loisirs/2026/11/10/hommage-a-eugene-kalt-figure-majeure-de-l-ophtalmologie-francaise"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
