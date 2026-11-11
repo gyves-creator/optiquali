@@ -1,0 +1,33 @@
+{
+  "slug": "auracast-installe-theatre-parisien-grace-mecenat",
+  "titre": "Auracast installé dans un théâtre parisien grâce à un mécénat",
+  "chapeau": "Un théâtre du 20ᵉ arrondissement de Paris a été équipé du système audio Auracast, permettant aux personnes malentendantes d’accéder au son via leurs aides auditives compatibles. Cette installation a été financée par l’audioprothésiste Jérémy Jorno, en partenariat avec le fonds de dotation Fair Unity et l’artiste Zoé Besmond de Senneville.",
+  "corps": "## Un partenariat entre audioprothésiste, fonds de dotation et artiste\nL’initiative a réuni trois acteurs : Jérémy Jorno, audioprothésiste franchisé chez GrandAudition et Unisson, le fonds de dotation Fair Unity, créé par Xavier Temmos et Brice Farrugia, et l’artiste Zoé Besmond de Senneville, elle‑même concernée par une perte d’audition. Fair Unity a pour objectif d’améliorer l’inclusion des personnes malentendantes, notamment via le sport et la technologie, et soutient l’installation d’Auracast dans des lieux publics en s’appuyant sur des audioprothésistes locaux.\n\n## Financement et mise en œuvre du système Auracast\nJérémy Jorno, qui dirige trois centres auditifs dans les 19ᵉ et 20ᵉ arrondissements de Paris, a décidé de financer l’équipement du théâtre Les Plateaux Sauvages. Le matériel, fourni par Opus Technologies – entreprise française spécialisée dans les solutions d’accessibilité – a été installé en une demi‑journée à une journée de travaux, sans perturber la sonorisation existante de la salle. Le dispositif permet aux personnes malentendantes disposant d’aides auditives compatibles Auracast de recevoir le son diffusé directement dans leurs appareils.\n\n## Une accessibilité élargie pour le public\nAprès l’installation, de petits récepteurs avec casque ont été mis à disposition du public lors de la première séance, afin de tester la solution. Le système profitera désormais à toutes les personnes malentendantes équipées d’aides auditives compatibles lorsqu’elles assisteront à des spectacles dans ce théâtre. L’artiste Zoé Besmond de Senneville a présenté son spectacle « Sourdre, ou l’enterrement de mes oreilles », qui combine musique, poésie et vidéo, tout en intégrant plusieurs dispositifs d’accessibilité : surtitrage intégral, interprétation en langue des signes française à certaines dates, audiodescription et souffleurs d’images.\n\n## Implications pour les professionnels de l’audition\nCette réalisation montre comment les audioprothésistes peuvent jouer un rôle actif dans le déploiement de technologies d’accessibilité, en finançant et en facilitant l’installation de systèmes comme Auracast dans des espaces culturels. Pour les patients, la présence de ce dispositif élargit les possibilités d’accès à la vie culturelle sans nécessiter d’équipement supplémentaire, dès lors que leurs aides auditives sont compatibles.",
+  "mots_cles": [
+    "Auracast",
+    "accessibilité",
+    "audioprothésiste",
+    "théâtre",
+    "malentendants"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-11T17:21:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hearing_aid_20080620.jpg/1280px-Hearing_aid_20080620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jonas Bergsten",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg",
+    "legende": "Hearing aid, photo taken in Sweden",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hearing aid 20080620.jpg"
+  },
+  "sources": [
+    {
+      "media": "ouiemagazine",
+      "titre": "L’audio mécène, l’artiste et le fonds de dotation : une alliance efficace en faveur de l’accessibilité",
+      "url": "https://www.ouiemagazine.net/2026/11/10/alliance-efficace-accessibilite/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
