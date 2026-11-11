@@ -1,0 +1,48 @@
+{
+  "slug": "lunettes-connectees-nouvelle-generation-ecran-couleur-retour-ray-ban",
+  "titre": "Lunettes connectées : nouvelle génération à écran couleur et retour du Ray‑Ban Meta Gen 2",
+  "chapeau": "Une nouvelle génération de lunettes connectées équipée d’un écran couleur a été présentée mercredi, promettant un accès à l’information sans smartphone. Le modèle Ray‑Ban Meta Gen 2, de retour en stock, propose déjà la prise de photo et l’écoute de podcasts, avec des livraisons limitées via Amazon.",
+  "corps": "## Une génération d’appareils à écran couleur\nCe mercredi, Anicet Mbida a présenté la dernière génération de lunettes connectées, dotées d’un écran couleur intégré. Cette évolution technologique vise à remplacer l’usage du téléphone portable pour consulter des informations, en affichant directement les données sur les verres. Le dispositif se veut compact et ergonomique, permettant ainsi aux utilisateurs de rester connectés tout en gardant les mains libres.\n\n## Ray‑Ban Meta Gen 2 de nouveau disponible\nParallèlement, les lunettes connectées Ray‑Ban Meta Gen 2 ont été réapprovisionnées hier et sont à nouveau proposées sur la plateforme d’Amazon, avec un stock limité. Le modèle permet de prendre des photos sans sortir son téléphone et d’écouter des podcasts sans recourir à des écouteurs traditionnels. Ces fonctions s’ajoutent aux capacités déjà annoncées, telles que la diffusion de contenus audio et la visualisation d’informations en temps réel.\n\n## Usages, limites et critères de choix\nUn article de VL Média rappelle que les lunettes connectées suscitent un intérêt croissant pour leurs usages variés, mais souligne également l’existence de limites techniques et de critères de sélection à considérer. Parmi les points fréquemment évoqués figurent l’autonomie de la batterie, la qualité de l’affichage, le confort de port et la compatibilité avec les applications mobiles. Les professionnels de l’optique sont invités à se tenir informés des spécifications afin de conseiller au mieux leurs clients.\n\n## Implications pour les acteurs du secteur\nL’arrivée d’un écran couleur intégré et le retour en stock du Ray‑Ban Meta Gen 2 renforcent la visibilité des lunettes connectées sur le marché grand public. Pour les opticiens, cela implique une mise à jour des connaissances produit et la possibilité d’intégrer ces nouveaux appareils dans leurs offres. Les consommateurs, quant à eux, disposent désormais de solutions plus complètes pour accéder à l’information et aux médias sans recourir à leur smartphone.",
+  "mots_cles": [
+    "lunettes connectées",
+    "écran couleur",
+    "Ray‑Ban Meta",
+    "technologie portable",
+    "optique"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-11T10:21:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2023_Okulary_przeciws%C5%82oneczne_Ray-Ban_%281%29.jpg/1280px-2023_Okulary_przeciws%C5%82oneczne_Ray-Ban_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacek Halicki",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Okulary_przeciws%C5%82oneczne_Ray-Ban_(1).jpg",
+    "legende": "Ray-Ban sunglasses",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2023 Okulary przeciwsłoneczne Ray-Ban (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "TF1+",
+      "titre": "C'est déjà demain : Fini le téléphone avec ces lunettes connectées ?",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVdWS3FLbUZNTmhlNmlaWGFGZzZyMDlFaGNWZ2g3SjZUNzVyNXRnQVcxbzhFTUxueF9MNUt4TnRWeE5XNGZfdlRCYUlDa0VfZ0l5dW16YkYyZk1Pc1lRdzEwcDlEcDY4YUtTX0dkZmQ5WTg2cXRaYjlyMGlVQ3NpVm9Fa3YxQ1RIWV9rUFk4TG1KTlBEaWZtRDhyVDB0Q2VpbVE4ZFEzc3o4d1Jac1dWRVpaR0xuMzBXVkNOME01dkZNMlNrSm9BZmVVbw?oc=5"
+    },
+    {
+      "media": "TF1",
+      "titre": "C'est déjà demain : Fini le téléphone avec ces lunettes connectées ?",
+      "url": "https://www.tf1.fr/tf1/bonjour-la-matinale-tf1/videos/cest-deja-demain-fini-le-telephone-avec-ces-lunettes-connectees-33035670.html"
+    },
+    {
+      "media": "BFMTV via MSN",
+      "titre": "Ray-Ban Meta : de retour en stock depuis hier, ces lunettes connectées remplissent déjà les livraisons Amazon (stock limité)",
+      "url": "https://www.msn.com/fr-fr/actualite/other/ray-ban-meta-de-retour-en-stock-depuis-hier-ces-lunettes-connect%C3%A9es-remplissent-d%C3%A9j%C3%A0-les-livraisons-amazon-stock-limit%C3%A9/ar-AA2h7gsf"
+    },
+    {
+      "media": "VL Média",
+      "titre": "Lunettes connectées : usages, limites et critères de choix",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVVhcWQybWhwTnJPNWs3aVIyc0JiSWNWNGxJTjVtWEh4dWo1b21OaGNNd01nbUUyUG1HeDhFQkhqSWFLZTdnSExERHBtem1YQnFmRmdHcTdWY05NR2ZFRmt0eDNkeC1sUnlFTlVkdDd2b2c2akhZbFlRSDRDTy1wdllB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
