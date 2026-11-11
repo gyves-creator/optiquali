@@ -1,0 +1,32 @@
+{
+  "slug": "record-q3-2026-harrow-kits-eyecare-ocular-therapeutix-publie",
+  "titre": "Record Q3 2026 pour Harrow et Kits Eyecare, Ocular Therapeutix publie",
+  "chapeau": "Les résultats du troisième trimestre 2026 montrent des records de chiffre d’affaires pour Harrow aux États‑Unis et Kits Eyecare au Canada. Ocular Therapeutix, quant à elle, a publié ses résultats financiers et quelques éléments d’actualité de son activité rétinienne.",
+  "corps": "## Harrow (États‑Unis) : des revenus record grâce aux produits de marque\nHarrow, fournisseur nord‑américain de solutions de prise en charge des maladies ophtalmiques, a annoncé un chiffre d’affaires de 99,3 millions de dollars pour le trimestre clos le 30 septembre 2026. Cette performance représente une hausse de 41 % par rapport au trimestre précédent et de 39 % sur un an. Les produits de marque ont généré 83,5 millions de dollars, soit environ 84 % du total, avec une progression annuelle de 62 %. Le résultat net GAAP s’élève à 9,8 millions de dollars, incluant un gain de 5,0 millions de dollars lié à un règlement judiciaire, tandis que l’EBITDA ajusté atteint 21,2 millions de dollars.\n\n## Kits Eyecare (Canada) : croissance soutenue et EBITDA positif\nKits Eyecare Ltd., acteur intégré de la chaîne de valeur en soins oculaires basé à Vancouver, a déclaré un chiffre d’affaires de 63,7 millions de dollars pour le même trimestre, en hausse de 21,6 % d’une année à l’autre. Cette progression confirme la capacité de l’entreprise à enregistrer un EBITDA ajusté positif pour le seizième trimestre consécutif, soulignant une stabilité financière notable dans le secteur canadien de l’optique.\n\n## Ocular Therapeutix (États‑Unis) : publication des résultats du trimestre\nOcular Therapeutix, société biopharmaceutique intégrée spécialisée dans le domaine de la rétine, a communiqué ses résultats financiers du troisième trimestre 2026 ainsi que des points clés de son activité. Aucun chiffre précis n’a été fourni dans le communiqué, la société se limitant à annoncer la publication de ses performances et à présenter des faits saillants de son programme de développement rétinien.\n\nCes annonces illustrent la dynamique actuelle du marché international de l’ophtalmologie, où les entreprises américaines et canadiennes affichent des croissances de revenus significatives. Pour les professionnels de l’optique, ces résultats soulignent l’importance croissante des produits de marque et des modèles d’intégration verticale, tandis que les patients peuvent s’attendre à un renforcement de l’offre de solutions thérapeutiques, notamment dans le domaine de la rétine.",
+  "mots_cles": [
+    "chiffre d'affaires",
+    "ophtalmologie",
+    "retina",
+    "entreprises",
+    "résultats financiers"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-11T13:37:02+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Department_store%2C_Harrow_-_geograph.org.uk_-_99134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "David Hawgood",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Department_store,_Harrow_-_geograph.org.uk_-_99134.jpg",
+    "legende": "Department store, Harrow. There is an adjacent pedestrianised shopping area",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "Harrow Reports Record Third Quarter 2026 Revenue Driven by Branded Products",
+      "url": "http://www.visionmonday.com/eyecare/article/harrow-reports-record-third-quarter-2026-revenue-driven-by-branded-products/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
