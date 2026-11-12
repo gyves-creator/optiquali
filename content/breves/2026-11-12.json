@@ -191,5 +191,23 @@
     "titres_sources": [
       "Les lunettes connectées de Samsung sont arrivées. Nous connaissons leur prix, leur autonomie et leur date de sortie."
     ]
+  },
+  {
+    "titre": "Campagne gratuite de dépistage diabète et cataracte à Goma",
+    "texte": "L’ADIC lancerait à Goma une campagne gratuite de dépistage du diabète et de la cataracte. Cette initiative viserait à détecter précocement ces pathologies chez la population locale.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-12T18:35:27+00:00",
+    "titres_sources": [
+      "Goma : l’ADIC ouvre une campagne gratuite de dépistage du diabète et de la cataracte"
+    ]
+  },
+  {
+    "titre": "Châteaubourg, club amateur, affrontera le FC Nantes en Coupe de France",
+    "texte": "Le club amateur de Châteaubourg, composé notamment d’un livreur, d’un audioprothésiste et d’un chômeur, affronterait le FC Nantes en Coupe de France. Ce match illustrerait la diversité des profils au sein du football amateur breton.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-12T18:35:27+00:00",
+    "titres_sources": [
+      "Livreur, audioprothésiste, chômeur : qui sont les joueurs de Châteaubourg, qui vont défier le FC Nantes en Coupe de France"
+    ]
   }
 ]
