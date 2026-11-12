@@ -1,0 +1,32 @@
+{
+  "slug": "meta-corrige-surchauffe-lunettes-connectees",
+  "titre": "Meta corrige la surchauffe de ses lunettes connectées",
+  "chapeau": "Meta a publié une mise à jour logicielle pour ses lunettes connectées qui peuvent chauffer lorsqu’elles sont exposées à la sueur. Les utilisateurs des modèles Adventurer, Fury, Starfire, Nova et Capri peuvent bénéficier d’un remplacement gratuit.",
+  "corps": "Meta a confirmé que certaines de ses lunettes connectées, commercialisées sous son propre nom depuis plusieurs mois, peuvent atteindre des températures anormales lorsqu’elles sont en contact avec la sueur ou une humidité importante. La société a donc annoncé le déploiement d’une mise à jour logicielle qualifiée d’« importante » et propose un échange gratuit des appareils concernés.\n\n## Une mise à jour logicielle ciblée\n\nLe nouveau firmware, identifié comme la version 130, introduit une coupure d’alimentation automatique dès que la température interne dépasse un seuil prédéfini, à l’image du mécanisme de protection présent sur les smartphones. Une notification apparaît alors sur le téléphone du porteur, l’invitant à ouvrir l’application Meta AI, à accéder aux réglages des lunettes et à lancer le téléchargement de la mise à jour. Meta indique que le processus complet de diffusion peut prendre environ une journée.\n\n## Modèles concernés et procédure de remplacement\n\nCinq modèles sont mentionnés comme touchés : Adventurer, Fury, Starfire, Nova et Capri. Les versions signées Ray‑Ban ou Oakley, qui utilisent la même plateforme matérielle, ne sont pas concernées. Les utilisateurs des modèles affectés recevront un courriel les informant du problème et les guidant vers le support de la marque, où ils pourront demander une paire de remplacement sans frais. Le dispositif de remplacement est prévu pour être livré rapidement, la société ne communiquant toutefois aucun chiffre sur le nombre d’appareils concernés.\n\n## Conséquences pour les acteurs de l’optique\n\nLes professionnels de l’optique, notamment les opticiens et les revendeurs de lunettes connectées, devront être prêts à orienter les clients vers le service d’assistance Meta et à vérifier que les appareils sont à jour. Bien que les montures revendiquent une protection contre les éclaboussures d’eau (norme IPX4), le problème montre que cette étanchéité ne suffit pas à prévenir une surchauffe liée à la transpiration.\n\nCette intervention technique rappelle aux utilisateurs que les lunettes connectées restent des appareils électroniques soumis à des contraintes d’environnement, et que le suivi des mises à jour logicielles est essentiel pour garantir leur sécurité et leur bon fonctionnement.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Meta",
+    "surchauffe",
+    "mise à jour logicielle",
+    "remplacement gratuit"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-12T06:23:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "PhonAndroid",
+      "titre": "Les lunettes connectées de Meta chauffent trop si vous transpirez, vérifiez si votre modèle est touché",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeVVQaGlPSkRQdDMxLVl4ZVAxZ3Z2Z0xDYUExa1IxcWl1RzVway1kd3BjSnBSeUVJQllraVkyaU1ZZXpVaHExU0xvTXFXSG4xWFJyV3NCSkNDNEV0MmtwSThuNU1uY3JwbllvR2h6UkczaWJ2eWpjeUwyZmU2bkFsSllYS1RoNG1PMzBzNWtxb3hRUlNqUkxzVEtoNVZPSGVuM3F6a2xSNktRNzlrM3RMYUxtcm9ZS01zamF2c0hQV2V3TDlUVzlTVFpGMnpXX1k?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

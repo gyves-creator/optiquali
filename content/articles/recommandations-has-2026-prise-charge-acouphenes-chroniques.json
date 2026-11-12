@@ -1,0 +1,33 @@
+{
+  "slug": "recommandations-has-2026-prise-charge-acouphenes-chroniques",
+  "titre": "Recommandations HAS 2026 : prise en charge des acouphènes chroniques",
+  "chapeau": "La Haute Autorité de santé a publié en juillet 2026 ses premières recommandations concernant les acouphènes chroniques invalidants. Elles proposent une démarche diagnostique structurée et une prise en charge adaptée à la sévérité évaluée.",
+  "corps": "## Une démarche diagnostique structurée\nLes nouvelles recommandations insistent d’abord sur une anamnèse détaillée, incluant les circonstances d’apparition, les signes associés et les caractéristiques du bruit perçu. Pour objectiver la gêne, des questionnaires validés, comme le Tinnitus Handicap Inventory (THI), sont préconisés. En médecine générale, un simple questionnaire visuel analogique de 0 à 10, portant sur l’intensité et la gêne, peut servir d’outil rapide.\n\nUn examen auditif complet doit suivre. L’audiométrie tonale (jusqu’à 8 kHz) en conduction aérienne et osseuse, ainsi que l’audiométrie vocale, sont réalisées dans le silence et dans le bruit afin de détecter d’éventuelles surdités « cachées ». Selon les signes associés, des investigations complémentaires sont indiquées : IRM pour un acouphène unilatéral brusque afin de rechercher un schwannome vestibulaire, angio‑IRM pour un acouphène pulsatile, ou scanner des rochers en cas de suspicion de déhiscence du canal semi‑circulaire supérieur.\n\n## Stratification thérapeutique selon la sévérité\nLe score THI permet de classer la sévérité. Un résultat inférieur à 38 indique un acouphène peu invalidant ; la prise en charge repose alors sur des conseils d’évitement du bruit modéré et sur l’enrichissement sonore (bruits blancs, musique adaptée). Une consultation de synthèse doit expliquer la nature du phénomène, les mécanismes connus et les limites de la connaissance actuelle.\n\nPour les cas plus sévères, les recommandations prévoient une prise en charge plus intensive, incluant éventuellement des thérapies sonores, la rééducation auditive ou la prise en charge psychologique, en fonction du niveau de perte auditive associée. Les ordonnances types fournies par la HAS facilitent la prescription des examens et traitements adaptés.\n\n**À retenir pour les professionnels** : la première étape consiste à qualifier objectivement l’acouphène, à réaliser un bilan auditif complet et à orienter le patient vers un ORL dès qu’un acouphène soudain, unilatéral ou pulsatile apparaît. En cas de doute ou de détérioration rapide, les urgences (15 ou 112) doivent être sollicitées.",
+  "mots_cles": [
+    "acouphènes",
+    "HAS",
+    "prise en charge",
+    "audiométrie",
+    "THI"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-12T06:23:33+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Paris_comique_sous_le_second_Empire.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Etiennebernard45",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_comique_sous_le_second_Empire.png",
+    "legende": "Histoire fantaisiste du Second Empire",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris comique sous le second Empire.png"
+  },
+  "sources": [
+    {
+      "media": "Egora",
+      "titre": "Acouphènes chroniques invalidants : décryptage des premières recommandations de la HAS",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR21vaFM0UzY2aFpnNFNadkFBd1hOTUphNVI1cjF1Y3A2WVViOHdJUFRjX3FEZ241X0M5aGNha3VVdmtpOHF6Zy10eVlpczVoZTkzWTRldGd6dTNzdjRIelJ4dVdwNk1uQk1GZm9YRnlKeWhCQkJ2b3dGNHBRZUQxRXBpRHltOUV1cXgzak5EM3RPaTBva0VXUFZNMUF6ZjlVVXZpRWlSTHI2Q1JMY3BMVGJXdl9ibU9u?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
