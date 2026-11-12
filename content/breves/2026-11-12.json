@@ -26,5 +26,23 @@
     "titres_sources": [
       "Une chercheuse exécute son propre code sur des Ray-Ban Meta en 2026"
     ]
+  },
+  {
+    "titre": "La FDA autoriserait les gouttes Ryzumvi contre la presbytie",
+    "texte": "La FDA autoriserait les gouttes ophtalmiques Ryzumvi pour traiter la presbytie. Cette autorisation permettrait d’élargir les options thérapeutiques disponibles pour les patients presbytes.",
+    "rubrique": "verres-lentilles",
+    "publie_le": "2026-11-12T09:22:36+00:00",
+    "titres_sources": [
+      "La FDA autorise les gouttes ophtalmiques Ryzumvi pour le traitement de la presbytie"
+    ]
+  },
+  {
+    "titre": "La SSO lancerait la campagne 'Qui veille à la santé de vos yeux ?'",
+    "texte": "La SSO envisagerait de promouvoir la sensibilisation à la santé oculaire via une campagne intitulée 'Qui veille à la santé de vos yeux ?'. L’initiative viserait à informer le public sur les bonnes pratiques et les contrôles réguliers de la vue.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-12T09:22:36+00:00",
+    "titres_sources": [
+      "« Qui veille à la santé de vos yeux ? » – une campagne de la SSO"
+    ]
   }
 ]
