@@ -173,5 +173,23 @@
       "La Société française d’ophtalmologie rappelle l’importance de prévenir les complications oculaires du diabète",
       "La Société française d’ophtalmologie rappelle l’importance de prévenir les complications oculaires du diabète"
     ]
+  },
+  {
+    "titre": "EssilorLuxottica renonce à 1,45 %",
+    "texte": "Le groupe EssilorLuxottica a décidé de renoncer à une mesure de 1,45 %. Cette décision affecte les prévisions financières de l’entreprise.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-12T17:38:06+00:00",
+    "titres_sources": [
+      "EssilorLuxottica abandonne 1,45%"
+    ]
+  },
+  {
+    "titre": "Lunettes connectées Samsung et Google en précommande",
+    "texte": "Les lunettes connectées présentées par Samsung sont disponibles, leurs caractéristiques de prix, d’autonomie et de date de sortie étant communiquées. Samsung et Google ont lancé les précommandes officielles de ces appareils intégrant un assistant vocal.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T17:38:06+00:00",
+    "titres_sources": [
+      "Les lunettes connectées de Samsung sont arrivées. Nous connaissons leur prix, leur autonomie et leur date de sortie."
+    ]
   }
 ]
