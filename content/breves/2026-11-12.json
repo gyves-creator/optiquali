@@ -17,5 +17,14 @@
     "titres_sources": [
       "Sonova relève ses ambitions après un premier semestre robuste"
     ]
+  },
+  {
+    "titre": "Une chercheuse injecte du code non signé dans des Ray-Ban Meta",
+    "texte": "Une chercheuse aurait injecté une application non signée dans des lunettes Ray-Ban Meta via Android, permettant d’exécuter son propre code. L’étude examine la portée réelle, les limites techniques et les enjeux de protection des utilisateurs",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T07:47:18+00:00",
+    "titres_sources": [
+      "Une chercheuse exécute son propre code sur des Ray-Ban Meta en 2026"
+    ]
   }
 ]
