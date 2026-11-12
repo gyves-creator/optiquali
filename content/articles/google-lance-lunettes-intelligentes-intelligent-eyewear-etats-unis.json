@@ -1,0 +1,37 @@
+{
+  "slug": "google-lance-lunettes-intelligentes-intelligent-eyewear-etats-unis",
+  "titre": "Google lance les lunettes intelligentes Intelligent Eyewear aux États‑Unis",
+  "chapeau": "Google a présenté ses nouvelles lunettes intelligentes Intelligent Eyewear aux États‑Unis, disponibles en précommande à partir de 395 $. La gamme, conçue en partenariat avec Warby Parker, Gentle Monster et Samsung, propose des montures classiques ou audacieuses mais ne comporte pas d’affichage intégré.",
+  "corps": "## Une offre collaborative\nAprès le flop commercial de Google Glass, la firme américaine revient sur le marché des lunettes connectées avec le modèle Intelligent Eyewear. Le succès commercial des lunettes Ray‑Ban Meta a montré que les consommateurs acceptent des montures équipées de caméras dès lors qu’elles ressemblent à des lunettes classiques. Google a ainsi confié la conception du logiciel et de son assistant vocal Gemini à son équipe interne, tandis que le groupe Samsung a co‑construit la partie technologique embarquée. Les montures sont proposées par deux marques : Warby Parker, qui mise sur des designs sobres, et Gentle Monster, qui propose des modèles plus avant‑gardistes.\n\n## Fonctionnalités et limites\nLes lunettes intègrent un micro‑contrôleur activé par un interrupteur coulissant sur la tige gauche, un bouton dédié à la capture multimédia sur la tige droite et une surface tactile pour les commandes. Des haut‑parleurs orientés vers le bas et plusieurs microphones assurent la prise de parole et l’enregistrement audio spatial via Gemini. Aucun affichage n’est présent sur les verres, et la compatibilité avec les smartphones reste restreinte aux appareils Android et iOS. Les montures acceptent des verres correcteurs, des verres clairs ou teintés, mais les optiques personnalisées entraînent un coût supplémentaire.\n\n## Disponibilité et enjeux pour les opticiens\nLes pré‑commandes ont débuté le 11 novembre 2026, avec un prix de départ de 395 $ et une livraison prévue le 10 décembre 2026. Contrairement aux montures classiques, les tiges des Intelligent Eyewear ne peuvent pas être ajustées par chauffage, ce qui oblige les clients à choisir la bonne taille ou à retourner le produit en cas de mauvaise adaptation. Les opticiens devront donc informer leurs clients sur la nécessité d’un essayage préalable, notamment pour les verres correcteurs, et rappeler que le choix d’une lunette connectée ne remplace pas une consultation ophtalmologique pour le suivi de la santé visuelle.",
+  "mots_cles": [
+    "lunettes intelligentes",
+    "Google",
+    "Warby Parker",
+    "Gentle Monster"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-12T15:18:23+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_1.jpg/1280px-Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_eyeglasses_framed_on_wall_of_optiician_office,_Uptown_New_Orleans_-_1.jpg",
+    "legende": "Old eyeglasses framed on wall of optiician office, Uptown New Orleans. Pince-nez &amp;c. Rather hard to photograph as under reflective glass.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Old eyeglasses framed on wall of optiician office, Uptown New Orleans - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Android Authority",
+      "titre": "I tested Google's $395 Intelligent Eyewear smart glasses — I'm not sure why I'd buy them",
+      "url": "https://www.androidauthority.com/google-intelligent-eyewear-hands-on-3734091/"
+    },
+    {
+      "media": "NewsBytes",
+      "titre": "Google launches intelligent eyewear glasses as pre-orders start today",
+      "url": "https://www.newsbytesapp.com/news/science/google-launches-intelligent-eyewear-glasses-as-pre-orders-start-today/tldr"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

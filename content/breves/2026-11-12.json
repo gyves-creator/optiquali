@@ -144,5 +144,24 @@
     "titres_sources": [
       "Ray-Ban Meta piratées, un chercheur obtient un accès shell aux lunettes"
     ]
+  },
+  {
+    "titre": "Samsung lance 30 modèles de lunettes connectées co‑créées avec Gentle Monster et Warby Parker",
+    "texte": "Les nouvelles lunettes intelligentes, fabriquées par Samsung et dessinées par les deux marques, intègrent l’assistant Gemini, une caméra et des haut-parleurs. Elles sont compatibles avec les iPhone mais ne fonctionnent pas avec les smartphones Xiaomi ou OnePlus.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T15:18:30+00:00",
+    "titres_sources": [
+      "Samsung lance ses lunettes connectées avec 30 déclinaisons signées Gentle Monster et Warby Parker",
+      "Les lunettes Gemini de Google marchent avec l’iPhone, pas avec Xiaomi ni OnePlus"
+    ]
+  },
+  {
+    "titre": "Google étudie de nouvelles protections de vie privée pour ses lunettes IA",
+    "texte": "L’entreprise examine des solutions pour avertir les tiers de la présence d’appareils d’enregistrement, au-delà du simple voyant lumineux. Elle explore aussi des fonctions de coopération entre utilisateurs afin de renforcer la confidentialité.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T15:18:30+00:00",
+    "titres_sources": [
+      "Google explore de nouvelles fonctionnalités de protection de la vie privée pour ses lunettes connectées dotées d’IA"
+    ]
   }
 ]
