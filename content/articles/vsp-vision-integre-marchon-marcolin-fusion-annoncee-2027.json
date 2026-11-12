@@ -1,0 +1,33 @@
+{
+  "slug": "vsp-vision-integre-marchon-marcolin-fusion-annoncee-2027",
+  "titre": "VSP Vision intègre Marchon et Marcolin : une fusion annoncée pour 2027",
+  "chapeau": "Le groupe américain VSP Vision a détaillé son plan d'intégration des marques Marchon et Marcolin lors du sommet Pambianco‑PwC à Milan. L'opération, amorcée il y a un an, devrait être finalisée d'ici 2027 et modifier le paysage de la lunetterie en Europe et aux États-Unis.",
+  "corps": "## Une stratégie d'intégration sur deux ans\nLors du 31e Pambianco‑PwC Fashion Summit, tenu le 11 novembre à Milan, Nicola Zotta, président de la division lunetterie de Marchon et Marcolin, a présenté les grandes lignes de la fusion entre les deux marques. VSP Vision, déjà propriétaire de Marchon, a racheté Marcolin à PAI Partners l'année précédente. Selon les informations communiquées, le groupe réalise 50 % de son activité aux États-Unis et 40 % en Europe, ce qui place son chiffre d’affaires du secteur de l’optique intégrée à environ 10 milliards d’euros, le positionnant comme le deuxième acteur mondial du domaine de la vision.\n\nL’intégration concernera les fonctions de vente, de fabrication, d’approvisionnement, de développement produit et de design, et s’étalera sur les deux prochaines années. Aucun plan de réduction massive d’effectifs n’est annoncé ; l’accent sera mis sur des synergies de croissance.\n\n## Conséquences pour les opticiens et le marché\nLe résultat de cette union sera visible pour les professionnels du secteur lors du salon MIDO 2027, où les deux lunetiers présenteront un catalogue commun sous une nouvelle identité d’entreprise, dont le nom sera dévoilé à l’événement. Le portefeuille combiné regroupe près de 60 marques couvrant les segments du luxe, du lifestyle et de la performance, ce qui devrait renforcer l’offre disponible pour les opticiens français et européens.\n\nCette consolidation vise à renforcer la présence de VSP Vision sur le marché mondial de l’optique, en combinant les capacités de conception et de production des deux entités. Pour les points de vente, cela pourra se traduire par une gamme élargie et une harmonisation des processus d’approvisionnement, tout en conservant les marques existantes.\n\nEn résumé, la fusion de Marchon et Marcolin sous l’égide de VSP Vision, prévue pour être complète d’ici 2027, représente un mouvement majeur qui pourrait redessiner la concurrence et les choix de produits pour les opticiens.",
+  "mots_cles": [
+    "VSP Vision",
+    "Marchon",
+    "Marcolin",
+    "intégration",
+    "optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-12T13:39:30+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Optical_shop_sign_-_geograph.org.uk_-_5417166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optical_shop_sign_-_geograph.org.uk_-_5417166.jpg",
+    "legende": "Optical shop sign",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optical shop sign - geograph.org.uk - 5417166.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Nouveau géant de la lunetterie : comment le rapprochement Marchon-Marcolin va redistribuer les cartes d'ici 2027",
+      "url": "https://www.acuite.fr/actualites/profession/nouveau-geant-de-la-lunetterie-comment-le-a338167"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

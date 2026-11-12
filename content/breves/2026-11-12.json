@@ -135,5 +135,14 @@
     "titres_sources": [
       "Diabète : 4 réflexes à avoir pour protéger vos yeux des complications"
     ]
+  },
+  {
+    "titre": "Ray‑Ban Meta : un chercheur aurait accédé au shell des lunettes",
+    "texte": "Un chercheur aurait réussi à obtenir un accès shell sur les lunettes intelligentes Ray‑Ban Meta, selon les déclarations de Pasquale Pillitteri. Cette faille pourrait exposer les données des utilisateurs et nécessite une mise à jour de sécurité",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T13:39:49+00:00",
+    "titres_sources": [
+      "Ray-Ban Meta piratées, un chercheur obtient un accès shell aux lunettes"
+    ]
   }
 ]
