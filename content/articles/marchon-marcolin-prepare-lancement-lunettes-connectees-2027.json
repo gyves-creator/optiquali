@@ -1,0 +1,32 @@
+{
+  "slug": "marchon-marcolin-prepare-lancement-lunettes-connectees-2027",
+  "titre": "Marchon-Marcolin prépare le lancement de lunettes connectées en 2027",
+  "chapeau": "Le groupe Marchon‑Marcolin, racheté par VSP Vision, a annoncé lors du sommet Pambianco‑PwC à Milan son entrée sur le marché des lunettes connectées prévue pour 2027. Aucun détail technique ou commercial n’a été communiqué, le dirigeant soulignant toutefois les enjeux industriels et de protection de la vie privée.",
+  "corps": "## Annonce officielle\nLors du 31ᵉ sommet Pambianco‑PwC organisé à Milan, Nicola Zotta, président de la division lunetterie du groupe Marchon‑Marcolin, a déclaré que l’entreprise lancerait un projet de lunettes connectées en 2027. Cette initiative s’inscrit dans la stratégie du groupe, récemment intégré à VSP Vision après le rachat de Marcolin par le fonds PAI Partners. Aucun nom de marque du portefeuille Marchon‑Marcolin n’a été précisé pour ce futur produit.\n\n## Enjeux du marché\nZotta a présenté le secteur des lunettes connectées comme « en pleine expansion », insistant sur le fait qu’il ne s’agit pas d’un simple effet de mode mais d’un segment susceptible de développer le marché sans remplacer les produits traditionnels. Il a également évoqué les défis à relever, tant du point de vue industriel que de la protection des données personnelles, sans fournir d’informations supplémentaires sur les technologies envisagées ou le calendrier de commercialisation.\n\n## Contexte concurrentiel\nLe même jour, d’autres acteurs du secteur ont annoncé des initiatives similaires : Atol a lancé une paire de lunettes connectées « audio only » à 99 €, Samsung prévoit de commercialiser ses premières lunettes connectées en novembre 2026, et des marques comme Warby Parker ou Gentle Monster travaillent sur des modèles sous Android XR. Ces développements illustrent la dynamique actuelle du marché, même si aucune comparaison directe n’a été faite avec le projet Marchon‑Marcolin.\n\n## Perspectives pour les professionnels\nPour les opticiens et les industriels, l’annonce confirme l’intérêt croissant des grands groupes pour les solutions connectées. L’absence de précisions techniques implique que les acteurs du secteur devront suivre de près les évolutions du groupe afin d’anticiper les éventuelles exigences en matière de fabrication, de distribution ou de conformité aux normes de protection des données.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Marchon",
+    "Marcolin",
+    "marché optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-12T10:27:05+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Marchon-RGB-with-tagline.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "marchon eyewear",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Marchon-RGB-with-tagline.png",
+    "legende": "Marchon Eyewear Marchon-RGB-with-tagline",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marchon-RGB-with-tagline.png"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Lunettes intelligentes : le groupe Marchon-Marcolin officialise son arrivée sur les lunettes connectées en 2027",
+      "url": "https://www.acuite.fr/actualites/lunettes/lunettes-connectees/lunettes-intelligentes-le-groupe-marchon-a338169"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
