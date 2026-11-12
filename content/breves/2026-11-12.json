@@ -81,5 +81,23 @@
     "titres_sources": [
       "Une maladie des yeux de vieux chez les 20-39 ans : la Corée voit la dégénérescence maculaire doubler en dix ans"
     ]
+  },
+  {
+    "titre": "Test des Rokid Glasses : lunettes connectées aux fonctions IA",
+    "texte": "CCM indique que les Rokid Glasses, des lunettes connectées équipées d’écrans intégrés, ont été testées et présenteraient des capacités d’intelligence artificielle performantes. Ces résultats pourraient intéresser les professionnels de l’optique pour l’évolution des dispositifs numériques.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T10:45:37+00:00",
+    "titres_sources": [
+      "Test des Rokid Glasses : des lunettes connectées à écrans intégrés avec de bonnes fonctions IA - CCM"
+    ]
+  },
+  {
+    "titre": "Lunettes Meta : surchauffe par transpiration, correctif déployé",
+    "texte": "PaperGeek indique que les lunettes Meta pourraient surchauffer lorsqu’elles sont exposées à la transpiration. L’entreprise aurait déployé un correctif pour limiter ce phénomène.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-12T10:45:37+00:00",
+    "titres_sources": [
+      "Vos lunettes Meta peuvent surchauffer à cause de la transpiration, l'entreprise déploie un correctif"
+    ]
   }
 ]
