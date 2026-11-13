@@ -1,0 +1,33 @@
+{
+  "slug": "semaine-nationale-myopie-2026-prevention-depistage-suivi-chez-enfant",
+  "titre": "Semaine nationale de la myopie 2026 : prévention, dépistage et suivi chez l’enfant",
+  "chapeau": "Du 23 au 29 novembre 2026 se déroule la 4e Semaine nationale de la myopie, placée sous le slogan « Agissons ensemble contre la myopie ». Cette mobilisation vise à placer la santé visuelle des enfants au centre des préoccupations des parents et des professionnels.",
+  "corps": "La campagne, portée par l’Institut d’Éducation Médicale et de Prévention (IEMP), intervient à un moment où la prévalence de la myopie touche environ un enfant sur cinq en France. Les évolutions des modes de vie – temps d’écran accru et réduction de l’exposition à la lumière naturelle – sont identifiées comme facteurs aggravants.\n\n## Prévenir, dépister, freiner\n\n* **Prévenir** : encourager les activités en plein air, limiter la durée quotidienne devant les écrans, instaurer des pauses visuelles régulières et veiller à un sommeil suffisant. Ces gestes simples sont présentés comme les premiers leviers pour réduire le risque de développer une myopie.\n* **Dépister** : inciter les parents à faire contrôler la vue de leurs enfants dès l’âge de 3 ans, puis à 6 ans, et à poursuivre un suivi tous les deux ans pendant la scolarité. Une vigilance précoce permet de repérer rapidement une éventuelle myopie.\n* **Freiner** : suivre les recommandations de l’ophtalmologiste dès que la myopie est diagnostiquée. Un accompagnement adapté, notamment par des verres ou des lentilles spécifiques, peut ralentir la progression et diminuer le risque de complications à l’âge adulte telles que cataracte, glaucome ou décollement de rétine.\n\n## Actions concrètes sur le terrain\n\nTout au long de la semaine, les professionnels de santé – ophtalmologistes, orthoptistes, opticiens et pédiatres – seront sollicités pour relayer les messages de prévention. Des supports d’information seront distribués aux cabinets et aux points de vente afin d’aider les familles à adopter les bons réflexes. Les réseaux sociaux, notamment Instagram, diffuseront des témoignages de parents et de patients ainsi qu’un reel humoristique mettant en scène des situations de protection excessive. Au niveau local, des conférences, des interventions dans les établissements scolaires et des opérations de dépistage seront organisées par des villes, des centres hospitaliers, des associations et des orthoptistes. Le programme détaillé est disponible sur le site officiel de la campagne.\n\nCette mobilisation offre aux opticiens une occasion de renforcer le dialogue avec leurs clients, de proposer des bilans de vision réguliers et de distribuer les outils pédagogiques mis à disposition par l’IEMP. Pour les parents, elle rappelle l’importance d’un suivi visuel dès le plus jeune âge et les incite à adopter des habitudes de vie favorables à la santé oculaire.",
+  "mots_cles": [
+    "myopie",
+    "prévention",
+    "dépistage",
+    "enfants",
+    "santé visuelle"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-13T10:23:23+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Myopie_-_sc%C3%A9nario_-_btv1b53002125b_%281_of_2%29.jpg/1280px-Myopie_-_sc%C3%A9nario_-_btv1b53002125b_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Myopie_-_sc%C3%A9nario_-_btv1b53002125b_(1_of_2).jpg",
+    "legende": "Sujet : Myopie (film) Langue : français",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Myopie - scénario - btv1b53002125b (1 of 2).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "« Agissons ensemble contre la myopie » : une semaine nationale pour sensibiliser les parents et encourager le dépistage",
+      "url": "https://www.acuite.fr/actualites/profession/agissons-ensemble-contre-la-myopie-une-a338204"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
