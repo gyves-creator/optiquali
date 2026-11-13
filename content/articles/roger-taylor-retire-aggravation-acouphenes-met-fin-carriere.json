@@ -1,0 +1,33 @@
+{
+  "slug": "roger-taylor-retire-aggravation-acouphenes-met-fin-carriere",
+  "titre": "Roger Taylor se retire, l’aggravation des acouphènes met fin à sa carrière",
+  "chapeau": "Le batteur historique de Duran Duran, Roger Taylor, a annoncé sa retraite pour des raisons de santé. Il cite une aggravation de ses acouphènes chroniques comme facteur déterminant.",
+  "corps": "## Une décision motivée par la santé auditive\nLe groupe britannique a communiqué que le musicien de 66 ans, qui a rejoint Duran Duran au début des années 1980, met fin à son activité après une tournée européenne. Dans son communiqué, il explique que la détérioration de ses acouphènes l’oblige à écouter son corps et les recommandations médicales. « C’est l’une des décisions les plus difficiles que j’aie jamais eu à prendre. »\n\n## Les acouphènes, un trouble fréquent chez les musiciens\nLes acouphènes désignent la perception d’un son sans source externe. Cette affection, souvent liée à une exposition prolongée à des niveaux sonores élevés, peut devenir chronique et s’intensifier avec le temps. Les professionnels de la musique, notamment les batteurs, sont exposés à des décibels importants lors des concerts et des répétitions, ce qui augmente le risque de développer ou d’aggraver ce trouble. Les recommandations des sociétés savantes insistent sur la prévention par la protection auditive et le suivi régulier auprès d’un ORL.\n\n## Conséquences pour les patients et les praticiens\nL’annonce de la retraite de Roger Taylor souligne l’impact réel que les acouphènes peuvent avoir sur la vie professionnelle. Pour les personnes exposées à des environnements bruyants, cela rappelle l’importance d’un dépistage précoce et d’une prise en charge adaptée. En cas de perception de sons inhabituels, de gêne ou d’aggravation, il est recommandé de consulter un médecin ORL. En situation d’urgence, comme une perte brutale d’audition, il faut appeler le 15 ou le 112.\n\n## Vers une meilleure prise en charge\nCette actualité peut encourager les acteurs du secteur de l’audition à renforcer la sensibilisation aux risques liés aux niveaux sonores, notamment auprès des musiciens. Le recours à des protections auditives adaptées et à des bilans réguliers constitue une stratégie préventive reconnue. L’évolution du cas de Roger Taylor montre que, même chez des artistes de renom, les troubles auditifs peuvent imposer des limites professionnelles importantes.",
+  "mots_cles": [
+    "acouphènes",
+    "tinnitus",
+    "musiciens",
+    "auditif",
+    "retraite"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-13T13:34:26+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Roger_Taylor_Vienna_1.11.2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Kudlata.anka",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roger_Taylor_Vienna_1.11.2008.jpg",
+    "legende": "Roger Taylor @ Queen + Paul Rodgers live in Vienna, Austria",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Roger Taylor Vienna 1.11.2008.jpg"
+  },
+  "sources": [
+    {
+      "media": "20 Minuten",
+      "titre": "Roger Taylor quitte Duran Duran : le batteur historique prend sa retraite",
+      "url": "https://www.20min.ch/fr/story/musique-le-batteur-historique-de-duran-duran-quitte-le-groupe-103666722"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

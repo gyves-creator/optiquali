@@ -1,0 +1,38 @@
+{
+  "slug": "aides-auditives-bilan-liberalisation-americaine-baisse-co-paiements",
+  "titre": "Aides auditives : bilan de la libéralisation américaine et baisse des co‑paiements suisses",
+  "chapeau": "Quatre ans après la mise en vente libre des aides auditives aux États‑Unis, les résultats restent mitigés entre innovation et confusion. En Suisse, les remboursements de l’assurance invalidité et de l’AVS augmenteront de 10 % dès janvier 2027, réduisant la charge financière des usagers.",
+  "corps": "## États‑Unis : quatre ans après la libéralisation des aides auditives OTC\nDepuis la décision de la Food and Drug Administration (FDA) de autoriser la vente en libre accès d’aides auditives en 2022, le marché américain n’a pas atteint les objectifs de pénétration espérés. Selon une étude publiée dans le *Canadian Audiologist* (2026), le prix moyen d’une aide auditive sur ordonnance reste d’environ **4 700 $** (environ 700 000 ¥). Le taux d’utilisation chez les adultes atteints de perte auditive demeure inférieur à 20‑30 %, les principaux freins étant le coût et l’accès limité. Au quatrième anniversaire, les ventes n’ont pas connu la croissance prévue, plusieurs grands fabricants de technologies audio se retirant du segment. Parallèlement, des produits de mauvaise qualité, parfois présentés comme « FDA‑registered », prolifèrent sur les sites de commerce en ligne, créant une méfiance chez les consommateurs et rappelant le phénomène japonais des « sound collectors ». Les chercheurs soulignent que la perte auditive liée à l’âge augmente les risques de démence, d’isolement social et de chutes, ce qui rend l’accès à des solutions fiables d’autant plus crucial.\n\n## Suisse : réduction des restes à charge dès 2027\nLe 1er janvier 2027, les remboursements forfaitaires de l’assurance invalidité (IV) et de l’Assurance vieillesse et survivants (AVS) pour les aides auditives augmenteront de 10 %. Le montant remboursé par l’IV passera à **1 074 CHF** pour une aide et **2 115 CHF** pour deux, incluant désormais le coût des piles. L’AVS versera **693 CHF** pour une aide et **1 361 CHF** pour deux. Un nouveau paiement forfaitaire de **1 385 CHF** sera dédié aux appareils destinés aux pertes auditives unilatérales sévères, conditionné à une activité professionnelle. Les plafonds de remboursement seront également relevés pour les enfants, avec un taux plus élevé pour les moins de huit ans. En outre, des frais forfaitaires fixes seront introduits pour le remplacement des moules d’oreille (130 CHF pour les adultes et les enfants de 8 ans et plus, 150 CHF pour les plus jeunes) et pour le remplacement des récepteurs externes (50 CHF). Les frais de réparation existants (200 CHF pour les dommages électroniques, 130 CHF pour les autres) resteront inchangés. Selon le Bureau fédéral des assurances sociales (BSV), ces ajustements entraîneront des dépenses annuelles supplémentaires de quatre à cinq millions de francs pour l’IV et d’environ trois millions pour l’AVS.\n\nCes deux évolutions illustrent les défis communs de l’accès aux aides auditives : la nécessité d’allier qualité, information claire et soutien financier, tout en évitant les pièges du marché des produits de moindre valeur.",
+  "mots_cles": [
+    "aides auditives",
+    "OTC",
+    "Suisse",
+    "co‑paiement",
+    "FDA"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-13T13:34:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Johns_Hopkins_Bloomberg_School_of_Public_Health_receives_Dr_Edmond_Fernandes.jpg/1280px-Johns_Hopkins_Bloomberg_School_of_Public_Health_receives_Dr_Edmond_Fernandes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ginevrajocosa88",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johns_Hopkins_Bloomberg_School_of_Public_Health_receives_Dr_Edmond_Fernandes.jpg",
+    "legende": "Johns Hopkins Bloomberg School of Public Health receives Dr Edmond Fernandes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Johns Hopkins Bloomberg School of Public Health receives Dr Edmond Fernandes.jpg"
+  },
+  "sources": [
+    {
+      "media": "note",
+      "titre": "[Explanation] 4 Years Since the Deregulation of OTC Hearing Aids in the US: A Revolution in Medical Access, or Confusion in a 'Market of Inferior Goods'?",
+      "url": "https://note.com/challenge48/n/na589a0a41240?hl=en"
+    },
+    {
+      "media": "Bluewin",
+      "titre": "Co-payments for hearing aids will decrease in the new year",
+      "url": "https://www.bluewin.ch/en/news/co-payments-for-hearing-aids-will-decrease-in-the-new-year-li.3671187"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
