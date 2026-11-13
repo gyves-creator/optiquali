@@ -1,0 +1,33 @@
+{
+  "slug": "eyepoint-publie-resultats-financiers-troisieme-trimestre-2026",
+  "titre": "EyePoint publie ses résultats financiers du troisième trimestre 2026",
+  "chapeau": "EyePoint, société biopharmaceutique américaine en phase clinique, a présenté ses résultats financiers du troisième trimestre 2026. L'annonce, faite depuis Watertown, Massachusetts, porte sur ses activités de développement de traitements pour les maladies rétiniennes graves.",
+  "corps": "## Présentation de l’entreprise\nEyePoint, Inc. (symbole Nasdaq : EYPT), implantée à Watertown dans le Massachusetts, se situe parmi les sociétés de biotechnologie en phase clinique. Elle se consacre au développement de thérapies destinées aux patients atteints de pathologies rétiniennes sévères, un domaine où les avancées thérapeutiques restent limitées.\n\n## Publication des résultats du troisième trimestre\nAu cours du troisième trimestre 2026, se terminant le 30 septembre, la société a publié ses résultats financiers. Aucun chiffre n’est détaillé dans les informations communiquées, mais la diffusion officielle confirme que l’entreprise suit son calendrier de reporting habituel, conformément aux exigences des marchés financiers américains.\n\n## Implications pour les acteurs du secteur visuel\nBien que les données chiffrées ne soient pas précisées, la mise à jour financière d’une société spécialisée dans les traitements rétiniens peut intéresser les professionnels de l’optique et de la lunetterie, notamment pour suivre les évolutions potentielles des thérapies qui pourraient, à terme, modifier la prise en charge de certaines affections oculaires. Les opticiens restent toutefois hors du cadre de diagnostic ou de prescription médicale.\n\n## Contexte réglementaire\nAux États-Unis, les médicaments en phase clinique sont soumis aux autorisations de la Food and Drug Administration (FDA). La réglementation française diffère, la mise sur le marché nécessitant l’évaluation de l’Agence nationale de sécurité du médicament et des produits de santé (ANSM).",
+  "mots_cles": [
+    "EyePoint",
+    "résultats financiers",
+    "maladies rétiniennes",
+    "biopharmaceutique",
+    "États-Unis"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-13T15:10:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Arrival_point_at_the_London_Eye_-_geograph.org.uk_-_36407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Jack Hill",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arrival_point_at_the_London_Eye_-_geograph.org.uk_-_36407.jpg",
+    "legende": "Arrival point at the London Eye. This view shows how the gondolas revolve on a ring to remain on an even keel. Westminster Tower can be seen amidst the steelwork.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Arrival point at the London Eye - geograph.org.uk - 36407.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "EyePoint Reports Q3 Financial Results, Highlights Corporate Developments",
+      "url": "http://www.visionmonday.com/business/article/eyepoint-reports-q3-financial-results-highlights-corporate-developments/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
