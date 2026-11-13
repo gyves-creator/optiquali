@@ -1,0 +1,33 @@
+{
+  "slug": "caravane-ophtalmologique-mongo-700-cataractes-operees-gratuitement",
+  "titre": "Caravane ophtalmologique à Mongo : 700 cataractes opérées gratuitement",
+  "chapeau": "Une unité mobile de soins oculaires a démarré le 11 novembre 2026 à Mongo, dans la province du Guéra, pour offrir la chirurgie de la cataracte à 700 patients sans frais. L’opération, portée par le ministère de la Santé publique du Tchad, l'ONG Direct Aid et l’hôpital Al Dossari, s’inscrit dans le Programme national de lutte contre la cécité.",
+  "corps": "## Une campagne nationale contre la cécité\nDans le cadre du Programme national de lutte contre la cécité, le ministère de la Santé publique du Tchad a déployé une caravane ophtalmologique à Mongo. En partenariat avec l’ONG Direct Aid et l’hôpital Al Dossari, cette initiative vise à réduire le nombre de cas de cécité évitable liés à la cataracte, qui reste la principale cause de perte de vision dans de nombreux pays en développement. Le Dr Tomtinbeye Nandogngar, ophtalmologiste au Centre hospitalier universitaire de référence nationale de N’Djamena, a souligné que l’objectif est de permettre aux personnes souffrant de troubles visuels de retrouver la vue grâce à une prise en charge complète, incluant les opérations, les médicaments et les soins post‑opératoires, le tout gratuit.\n\n## Impact pour les patients et les professionnels\nLa caravane prévoit de prendre en charge jusqu’à 700 personnes atteintes de cataracte, en les invitant à se présenter pour un dépistage préalable. Cette proximité des services permet de réduire les déplacements souvent contraignants pour les populations rurales et d’accélérer l’accès à la chirurgie, procédure reconnue comme la plus efficace pour restaurer la vision. Pour les opticiens et les équipes de santé locale, la présence de la caravane représente une occasion de sensibiliser les patients aux signes précoces de la cataracte et d’orienter les cas nécessitant une prise en charge urgente vers les structures mobiles.\n\nIl est rappelé que toute diminution soudaine de la vision, douleur oculaire ou rougeur doit conduire à consulter rapidement un ophtalmologiste, et en cas de perte brutale de la vue, à appeler les services d’urgence (15 ou 112). Cette campagne illustre ainsi la mobilisation des acteurs publics et associatifs pour lutter contre la cécité évitable, tout en offrant aux habitants du Guéra une chance concrète de retrouver une vision fonctionnelle.",
+  "mots_cles": [
+    "cataracte",
+    "caravane ophtalmologique",
+    "Chad",
+    "soins gratuits",
+    "prévention cécité"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-13T06:21:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ancien_gouvernorat_dans_la_ville_de_Mongo.jpg/1280px-Ancien_gouvernorat_dans_la_ville_de_Mongo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fatakaya",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancien_gouvernorat_dans_la_ville_de_Mongo.jpg",
+    "legende": "This is an image with the theme \" Home + Habitat in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ancien gouvernorat dans la ville de Mongo.jpg"
+  },
+  "sources": [
+    {
+      "media": "Tchadinfos",
+      "titre": "Mongo : une caravane ophtalmologique pour opérer gratuitement 700 personnes atteintes de cataracte",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUll2UUpkalA1M3VWbDdBQllITmU4MlVJYzNPb3RwMHMxZGZGdXVGSEtlNFlMSkVYLTRmQVJNTTd0QjRpazlmNnlQXzJZX3FIakpTMjFScEx5X0NBLTlyMDUtSUFGZjVkbmwxaUU3ZU1xVkQtWkhIaHZyUzQ5ajhBaTR4dVJfZDBubzhkaERWT3JKNWtid1dkVjUybFBBWHlVSVAyVUllTGg1OUMxbmlKLVZJeV80N3dTc1hMT0MzNGdER0FjTURlQWw2cw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
