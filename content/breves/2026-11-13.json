@@ -16,5 +16,23 @@
     "titres_sources": [
       "Carrefours de la santé – DMLA et myopie : et si on y voyait plus clair ?"
     ]
+  },
+  {
+    "titre": "Violence des cortèges : blessures oculaires et auditives signalées",
+    "texte": "Le syndicat Alliance accuse les cortèges de provoquer des brûlures aux yeux et des acouphènes chez des manifestants, et affirme que des policiers ont également été blessés, qu’il attribue à l’État.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-13T07:45:39+00:00",
+    "titres_sources": [
+      "\"Des yeux brûlés, des acouphènes...\": blâmant la \"violence inouïe des cortèges\", le syndicat Alliance assure que les policiers ont aussi été \"blessés à cause de l'État\""
+    ]
+  },
+  {
+    "titre": "Grand Optical Poitiers lance la téléophtalmologie",
+    "texte": "L’enseigne Grand Optical à Poitiers débute un service de téléophtalmologie, permettant aux patients d’accéder à des consultations ophtalmologiques à distance.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-13T07:45:39+00:00",
+    "titres_sources": [
+      "Grand Optical Poitiers se lance dans la téléophtalmologie"
+    ]
   }
 ]
