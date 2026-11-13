@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-affiche-7-3-ca-h1-2025-developpe-lunettes-ia",
+  "titre": "EssilorLuxottica affiche +7,3 % de CA au H1 2025 et développe lunettes IA",
+  "chapeau": "Le groupe EssilorLuxottica a déclaré une hausse de 7,3 % de son chiffre d’affaires au deuxième trimestre et au premier semestre 2025, à taux de change constants. Cette progression s’accompagne d’une expansion des ventes d’appareils intelligents et d’une acquisition dans le secteur med‑tech.",
+  "corps": "## Une croissance soutenue au premier semestre\nEssilorLuxottica indique que son chiffre d’affaires a progressé de 7,3 % au deuxième trimestre ainsi qu’au premier semestre 2025, en maintenant les taux de change constants. La dynamique provient d’une accélération des ventes en Amérique du Nord, notamment dans le segment des produits de santé visuelle et des ventes directes aux consommateurs. La zone EMEA (Europe, Moyen‑Orient et Afrique) a également affiché de solides résultats, se positionnant comme la région la plus performante du groupe.\n\n## Innovations technologiques au cœur du rebond\nLe groupe met en avant l’impact de ses nouvelles technologies, avec une multiplication par plus de trois des ventes de la gamme Ray‑Ban Meta intégrant l’intelligence artificielle au cours du premier semestre. Parallèlement, les lunettes IA Oakley Meta ont été lancées à l’occasion du 50ᵉ anniversaire de la marque. Les lunettes Nuance Audio, combinant vision et son, sont désormais distribuées dans 10 000 points de vente en Amérique du Nord et en Europe, élargissant l’offre d’appareils connectés.\n\n## Diversification vers le med‑tech\nEssilorLuxottica a annoncé l’acquisition des cliniques Optegra, dans le cadre de sa stratégie de croissance med‑tech. Cette opération vise à enrichir l’expérience patient en santé visuelle, en intégrant des avancées diagnostiques et en ouvrant des possibilités de dépistage précoce de pathologies systémiques. Au même titre, la marge opérationnelle ajustée est restée stable à 18,3 % pour le premier semestre, et le cash‑flow libre s’est élevé à 951 millions d’euros.\n\nCes résultats confirment la capacité du groupe à combiner performance commerciale et développement de nouvelles solutions technologiques, tout en renforçant sa présence dans les points de vente traditionnels et numériques.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "croissance",
+    "lunettes IA",
+    "med‑tech",
+    "marché optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-13T18:08:52+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/OPAirman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Chrisjustinparr",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:OPAirman.jpg",
+    "legende": "A pair of Oliver Peoples Airman in gold frame.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:OPAirman.jpg"
+  },
+  "sources": [
+    {
+      "media": "Idéal Investisseur",
+      "titre": "Résultats positifs pour EssilorLuxottica",
+      "url": "https://www.ideal-investisseur.fr/actions-b/rsultats-positifs-pour-essilorluxottica/1716.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
