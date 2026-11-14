@@ -117,5 +117,23 @@
     "titres_sources": [
       "DMLA : ces nouveaux traitements qui soignent la baisse de la vision"
     ]
+  },
+  {
+    "titre": "Opsysweb, logiciel d'optique, visé par un piratage de 4 M de commandes",
+    "texte": "Une fuite présumée aurait exposé plus de quatre millions de commandes traitées via le logiciel Opsysweb, utilisé par de nombreux opticiens. L’incident, signalé par French Breaches, pourrait affecter la confidentialité des données clients.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-14T19:28:41+00:00",
+    "titres_sources": [
+      "Piratage présumé d’Opsysweb, logiciel d’optique, plus de 4 millions de commandes diffusées"
+    ]
+  },
+  {
+    "titre": "Optical Center, Afflelou, Krys et Optic 2000 dans la fuite de 4 M de commandes",
+    "texte": "French Breaches indique que les bases de données d’Optical Center, Afflelou, Krys et Optic 2000 figurent parmi les plus de quatre millions de commandes divulguées. Cette exposition pourrait entraîner des risques de fraude ou de phishing pour les clients concernés.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-14T19:28:41+00:00",
+    "titres_sources": [
+      "Optical Center, Afflelou, Krys et Optic 2000 cités dans une fuite de plus de 4 millions de commandes"
+    ]
   }
 ]
