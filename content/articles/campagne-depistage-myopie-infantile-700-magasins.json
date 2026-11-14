@@ -1,0 +1,33 @@
+{
+  "slug": "campagne-depistage-myopie-infantile-700-magasins",
+  "titre": "Campagne de dépistage de la myopie infantile dans 700 magasins",
+  "chapeau": "Du 2 au 30 novembre, la chaîne de magasins Écouter Voir lance une opération de prévention de la myopie chez les enfants dans 700 points de vente. Des tests d’acuité visuelle, des conseils pratiques et du matériel pédagogique autour d’Ariol sont proposés aux familles.",
+  "corps": "## Une hausse de la myopie chez les jeunes\nLa myopie, qui se traduit par une vision nette de près mais floue de loin, touche de plus en plus d’enfants et d’adolescents. Une méta‑analyse de 45 études portant sur plus de 335 000 jeunes a mis en évidence un lien entre le temps passé devant les écrans et le risque de développer ou d’aggraver la myopie. À l’inverse, la lumière naturelle et les activités en plein air apparaissent comme des facteurs protecteurs. Les comportements à surveiller incluent le plissement des yeux pour voir au loin, la proximité constante aux écrans ou au tableau, ainsi que les maux de tête après une lecture prolongée.\n\n## Le dispositif mis en place par Écouter Voir\nDans le cadre de la campagne, 700 magasins de l’enseigne Écouter Voir, en partenariat avec l’éditeur Bayard Jeunesse, proposent aux familles des tests d’acuité visuelle gratuits. Le dispositif s’appuie sur le personnage de bande dessinée Ariol et le magazine J’aime Lire pour rendre l’information ludique et accessible. Les opticiens réalisent les mesures sur place, expliquent la règle du 20‑20‑20 (toutes les 20 minutes, regarder 20 secondes à 6 mètres) et conseillent de fractionner les périodes de travail de près par des pauses ou des sorties à l’extérieur.\n\n## Solutions pour freiner la progression\nParmi les réponses proposées aux parents, les verres de freinage de la myopie sont mentionnés comme une option. Ces verres s’adaptent à la prescription individuelle et leur efficacité dépend de chaque enfant ; les résultats peuvent varier. L’accent reste toutefois mis sur le dépistage précoce, car une identification rapide de la myopie permet d’intervenir plus efficacement, notamment en orientant les familles vers un ophtalmologiste pour un suivi adapté.\n\n## Impact concret pour les professionnels\nLes opticiens participants offrent ainsi un premier niveau de dépistage, sensibilisent aux bonnes pratiques visuelles et orientent les cas suspectés vers des spécialistes. Pour les familles, l’initiative facilite l’accès à une évaluation de la vue et à des informations fiables sur les gestes à adopter pour protéger la vision de leurs enfants pendant la période critique de développement.",
+  "mots_cles": [
+    "myopie infantile",
+    "dépistage visuel",
+    "prévention",
+    "optique",
+    "lumière naturelle"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-14T06:08:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Maso_Ariol.jpg/1280px-Maso_Ariol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syrio",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maso_Ariol.jpg",
+    "legende": "Maso Ariol (Vallelaghi, Trentino, Italy)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Maso Ariol.jpg"
+  },
+  "sources": [
+    {
+      "media": "Charente Libre",
+      "titre": "La myopie des enfants progresse : les réflexes pour préserver la vision dès le plus jeune âge",
+      "url": "https://www.charentelibre.fr/sante/la-myopie-des-enfants-progresse-les-reflexes-pour-preserver-la-vision-des-le-plus-jeune-age-31469732.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
