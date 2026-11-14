@@ -98,5 +98,24 @@
     "titres_sources": [
       "TREBES – FONDS DE COMMERCE D’OPTIQUE À CÉDER – 98 000 €"
     ]
+  },
+  {
+    "titre": "Lunettes connectées : tribune Le Monde sur le risque de surveillance",
+    "texte": "Le quotidien Le Monde a publié une tribune sur les lunettes connectées dotées de caméras et de microphones, soulignant le risque d’une surveillance généralisée. Elle questionne la capacité de l’Europe à maintenir son statut de protectrice de la vie privée.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-14T16:23:08+00:00",
+    "titres_sources": [
+      "Lunettes connectées : « Où est donc l’Europe, qui aime tant se présenter comme la championne mondiale de la protection de la vie privée ? »",
+      "Lunettes connectées : « Où est donc l’Europe, qui aime tant se présenter comme la championne mondiale de la protection de la vie privée ? »"
+    ]
+  },
+  {
+    "titre": "Nouveaux traitements contre la DMLA présentés",
+    "texte": "Femina a publié un article présentant les derniers traitements destinés à ralentir la dégénérescence maculaire liée à l’âge et à restaurer partiellement la vision. Ces avancées offrent de nouvelles options thérapeutiques aux patients atteints de DMLA.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-14T16:23:08+00:00",
+    "titres_sources": [
+      "DMLA : ces nouveaux traitements qui soignent la baisse de la vision"
+    ]
   }
 ]
