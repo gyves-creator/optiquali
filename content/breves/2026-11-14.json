@@ -34,5 +34,24 @@
     "titres_sources": [
       "Les lunettes connectées d’Amazon ne rassurent pas tous les livreurs"
     ]
+  },
+  {
+    "titre": "Première montre MIDO en édition limitée vendue au Vietnam",
+    "texte": "Un client vietnamien est devenu le premier du pays à acquérir une montre MIDO en édition limitée, marquant une première pour la marque sur ce marché.",
+    "rubrique": "evenements",
+    "publie_le": "2026-11-14T07:29:12+00:00",
+    "titres_sources": [
+      "Le premier client au Vietnam à posséder une montre MIDO en édition limitée."
+    ]
+  },
+  {
+    "titre": "EssilorLuxottica : l’action aurait baissé fortement",
+    "texte": "Selon Boursier.com, l’action d’EssilorLuxottica aurait chuté de 3,46 % en une semaine et de 43,08 % sur les douze derniers mois, reflétant une forte baisse de sa valeur.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-14T07:29:12+00:00",
+    "titres_sources": [
+      "Séance en hausse pour EssilorLuxottica",
+      "Séance en hausse pour EssilorLuxottica"
+    ]
   }
 ]
