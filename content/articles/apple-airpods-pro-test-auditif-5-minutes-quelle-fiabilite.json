@@ -1,0 +1,32 @@
+{
+  "slug": "apple-airpods-pro-test-auditif-5-minutes-quelle-fiabilite",
+  "titre": "Apple AirPods Pro : test auditif en 5 minutes, quelle fiabilité ?",
+  "chapeau": "Aux États‑Unis, Apple a obtenu l’autorisation de la FDA pour proposer un test auditif de cinq minutes intégré aux AirPods Pro. Ce dépistage, présenté comme « clinically acceptable accuracy and reliability », ne remplace toutefois pas la consultation d’un audiologiste.",
+  "corps": "## Fonctionnement du test intégré\nLes modèles AirPods Pro 2 et 3 incluent depuis octobre 2024, avec iOS 18.1, une fonction de dépistage auditif basée sur l’audiométrie tonale pure. Cette méthode mesure la capacité du porteur à percevoir des sons de différentes fréquences. Le test se déclenche automatiquement, vérifie l’étanchéité des embouts et l’environnement sonore, et dure environ cinq minutes. Apple le décrit comme un outil de dépistage de niveau clinique, destiné à alerter les utilisateurs d’éventuels troubles auditifs.\n\n## Évaluation de la précision et limites d’usage\nUne étude internationale publiée en 2026 dans *Otolaryngology–Head and Neck Surgery* a comparé les résultats des AirPods Pro à ceux d’un audiogramme standard réalisé en cabinet. Les auteurs ont constaté que les écouteurs offraient une « clinically acceptable accuracy and reliability », tout en soulignant que les échantillons étudiés étaient modestes. Le test ne mesure pas la conduction osseuse ni l’état du tympan, deux paramètres essentiels à un diagnostic complet. De plus, la fiabilité dépend de conditions optimales : un bon scellement des embouts et un environnement silencieux. En cas de bruit ambiant excessif ou d’ajustement inadéquat, le dispositif signale l’impossibilité de poursuivre le test.\n\n## Conséquences pour les professionnels et les usagers\nPour les opticiens et les spécialistes de la santé auditive, ce nouveau service représente une opportunité de sensibiliser davantage de patients à la prévention de la perte auditive, en incitant à un dépistage régulier à domicile. Cependant, il reste impératif de rappeler que les résultats doivent être confirmés par un examen clinique complet chez un audiologiste ou un ORL. Les usagers, quant à eux, peuvent profiter d’un premier aperçu de leur audition, à condition de respecter les consignes d’utilisation et de consulter un professionnel en cas de résultat anormal.",
+  "mots_cles": [
+    "AirPods Pro",
+    "test auditif",
+    "FDA",
+    "audiologie",
+    "audiométrie tonale"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-14T19:10:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Engadget",
+      "titre": "Your Apple AirPods Pro can test your hearing in five minutes, but are they accurate?",
+      "url": "https://www.engadget.com/2311946/apple-airpods-pro-test-hearing-five-minutes-accuracy/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
