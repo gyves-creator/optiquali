@@ -1,0 +1,33 @@
+{
+  "slug": "atelier-saint-pierre-sensibiliser-familles-sante-auditive-tout-petits",
+  "titre": "Atelier à Saint‑Pierre : sensibiliser les familles à la santé auditive des tout‑petits",
+  "chapeau": "Le Carrefour des familles de Saint‑Pierre a organisé son premier atelier dédié à l’audition des enfants de 0 à 3 ans. Pendant quatre heures, l’audioprothésiste Catherine Crouzier a informé parents et professionnels sur les risques liés au bruit et les gestes préventifs.",
+  "corps": "## Un premier rendez‑vous dédié à l’audition des tout‑petits\nLe jeudi 12 novembre, le Carrefour des familles de Saint‑Pierre a accueilli un atelier inédit consacré à la santé auditive des enfants de la naissance à trois ans. L’événement, d’une durée de quatre heures, a réuni parents, assistantes maternelles et intervenants de la petite enfance autour de l’audioprothésiste Catherine Crouzier, qui intervient régulièrement dans l’archipel.\n\n## Sensibilisation aux bruits nocifs et aux gestes protecteurs\nAu cours de la séance, les participants ont été informés des dangers liés à une exposition excessive au bruit dès le plus jeune âge. L’intervenante a expliqué que l’oreille se développe in utero et se consolide jusqu’à environ quatre ans ; des choix néfastes pendant cette période peuvent entraîner des séquelles, notamment des pertes auditives légères sur les hautes fréquences observées chez les adolescents exposés à des écouteurs ou casques. Des gestes simples, comme limiter le volume des appareils audio et éviter les environnements très bruyants, ont été présentés comme moyens de prévention.\n\n## Supports pédagogiques et échanges pratiques\nUne vidéo ludique a illustré le trajet du son à travers l’oreille externe, moyenne et interne jusqu’au cerveau, permettant aux parents de visualiser le fonctionnement de l’appareil auditif. Les échanges ont également porté sur les bonnes pratiques à adopter au quotidien, avec la possibilité pour les assistantes maternelles de poser des questions spécifiques à leur contexte professionnel.\n\n## Implications pour les familles et les acteurs de la petite enfance\nCet atelier montre l’intérêt croissant des structures d’accueil pour jeunes enfants à intégrer la prévention auditive dans leurs programmes. En offrant un accès direct à un professionnel de santé auditive, le Carrefour des familles facilite la diffusion d’informations essentielles, souvent peu abordées dans le discours public. Les familles repartent ainsi mieux informées et capables d’appliquer des gestes protecteurs dès le plus jeune âge.\n\n> En cas de doute sur la santé auditive d’un enfant, il est recommandé de consulter un audioprothésiste ou un médecin ORL. En situation d’urgence (perte brutale de la vue ou de l’audition), composer le 15 ou le 112.",
+  "mots_cles": [
+    "audition enfant",
+    "prévention bruit",
+    "santé auditive",
+    "atelier familial",
+    "audioprothésiste"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-14T13:17:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/C%C3%A9ret_%C3%89glise_Saint-Pierre_portail.jpg/1280px-C%C3%A9ret_%C3%89glise_Saint-Pierre_portail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Palauenc05",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9ret_%C3%89glise_Saint-Pierre_portail.jpg",
+    "legende": "Portal of the parish church Saint-Pierre , Céret, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Céret Église Saint-Pierre portail.jpg"
+  },
+  "sources": [
+    {
+      "media": "la1ere.franceinfo",
+      "titre": "Les familles tendent l’oreille pour protéger l’audition des tout-petits",
+      "url": "https://la1ere.franceinfo.fr/saintpierremiquelon/les-familles-tendent-l-oreille-pour-proteger-l-audition-des-tout-petits-1757259.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
