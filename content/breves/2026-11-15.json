@@ -79,5 +79,14 @@
     "titres_sources": [
       "Boromo : Une campagne gratuite de chirurgie de la cataracte redonne espoir à plus de 300 patients - leFaso.net"
     ]
+  },
+  {
+    "titre": "Android XR : lunettes masquant les visages pour la confidentialité",
+    "texte": "Il semblerait que les lunettes intelligentes Android XR masquent les visages afin de garantir la confidentialité. Cette mesure intervient alors que le public perçoit largement les lunettes connectées comme des dispositifs intrusifs, soulevant d’importantes inquiétudes sur la vie privée.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-15T13:20:00+00:00",
+    "titres_sources": [
+      "Les lunettes intelligentes Android XR masqueront les visages pour garantir la confidentialité"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "slug": "chirurgie-gratuite-cataracte-boromo-300-operes",
+  "titre": "Chirurgie gratuite de la cataracte à Boromo : plus de 300 opérés",
+  "chapeau": "Plus de 300 habitants du district sanitaire de Boromo ont pu bénéficier d’une consultation et d’une chirurgie de la cataracte gratuites, grâce à une campagne organisée par le Centre médical avec antenne chirurgicale (CMA) de Boromo, l’ONG CBM et le ministère de la Santé du Burkina Faso. Cette initiative s’inscrit dans le projet Keneyeli 2 et prévoit d’étendre le dispositif aux districts de Nouna et Solenzo.",
+  "corps": "La cataracte, opacification du cristallin, reste la première cause de déficience visuelle évitable dans le monde. La chirurgie, qui consiste à remplacer le cristallin opacifié par une lentille artificielle, permet de restaurer la vision chez la plupart des patients.\n\n## Organisation et déroulement de la campagne\n\nDans le cadre du projet Keneyeli 2, le Centre médical avec antenne chirurgicale (CMA) de Boromo, soutenu par l’ONG CBM et le ministère de la Santé du Burkina Faso, a mis en place une campagne de dépistage, de consultation et de chirurgie de la cataracte. Plus de 300 personnes ont été prises en charge, avec la capacité prévue d’accueillir jusqu’à 350 patients. La campagne fait suite à une édition réalisée en 2025 et vise à traiter les patients identifiés lors de la précédente opération qui n’avaient pas pu être opérés faute de moyens. Après le succès à Boromo, les mêmes actions sont prévues dans les districts sanitaires de Nouna et de Solenzo.\n\n## Témoignages des patients\n\nParmi les bénéficiaires, une jeune femme de 25 ans, désignée sous le nom de Mariam, a retrouvé progressivement la capacité de voir normalement après une intervention suite à un traumatisme oculaire. De même, Tamini, environ 80 ans, a exprimé sa gratitude après des années de difficultés visuelles ; la chirurgie lui a redonné une plus grande autonomie dans ses déplacements quotidiens.\n\nCes retours illustrent l’impact direct d’une prise en charge chirurgicale gratuite sur la qualité de vie des patients. En cas de trouble visuel, il reste recommandé de consulter un ophtalmologiste, et en cas de perte brutale de la vue, d’appeler le 15 ou le 112.",
+  "mots_cles": [
+    "cataracte",
+    "chirurgie gratuite",
+    "Burkina Faso",
+    "CBM",
+    "santé visuelle"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-15T13:19:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Chondrite_meteorite._Gao%2C_Burkina_Faso-8939.jpg/1280px-Chondrite_meteorite._Gao%2C_Burkina_Faso-8939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Raimond Spekking",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chondrite_meteorite._Gao,_Burkina_Faso-8939.jpg",
+    "legende": "Chondrite meteorite. Gao, Burkina Faso",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Chondrite meteorite. Gao, Burkina Faso-8939.jpg"
+  },
+  "sources": [
+    {
+      "media": "leFaso.net - L'actualité au Burkina Faso",
+      "titre": "Boromo : Une campagne gratuite de chirurgie de la cataracte redonne espoir à plus de 300 patients - leFaso.net",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41S1d4cGdfNXJMUEhrVWl3WU9IcTE2cGtmZ25fNkc4NHNUbU5qczFSeTlXVHR6UUN3QmEwTHkxVG9OTjBRZHNsd3NQNUw2YkNtdlJZ?oc=5"
+    },
+    {
+      "media": "leFaso.net",
+      "titre": "Boromo : Une campagne gratuite de chirurgie de la cataracte redonne espoir à plus de 300 patients",
+      "url": "https://lefaso.net/spip.php?article150793"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
