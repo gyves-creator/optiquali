@@ -34,5 +34,23 @@
     "titres_sources": [
       "Alerte : Violences dans les soirées - Zoom : Killi, Krys, Saïk, Elias B4C, Evil P en replay - Set up news"
     ]
+  },
+  {
+    "titre": "20e Salon de l’optique d’Alger : 7 000 visiteurs",
+    "texte": "Le 20e Salon international de l’optique et de la lunetterie d’Alger aurait accueilli 7 000 visiteurs, selon l’organisation RH.I. Cette édition aurait mis en avant le savoir‑faire national, l’innovation technologique et l’engagement des professionnels.",
+    "rubrique": "evenements",
+    "publie_le": "2026-11-15T07:32:07+00:00",
+    "titres_sources": [
+      "7 000 visiteurs au 20e Salon international de l’optique et de la lunetterie"
+    ]
+  },
+  {
+    "titre": "Optic 2000 prépare des lunettes 100 % audio dès 99 €",
+    "texte": "Optic 2000 lancerait ses premières lunettes connectées 100 % audio, avec un prix de départ à 99 €. Ces modèles viseraient à proposer une expérience audio intégrée aux porteurs de lunettes.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-15T07:32:07+00:00",
+    "titres_sources": [
+      "Optic 2000 lance ses premières lunettes connectées 100 % audio, dès 99 €"
+    ]
   }
 ]
