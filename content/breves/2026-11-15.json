@@ -16,5 +16,23 @@
     "titres_sources": [
       "Le ministère de la Défense répond au seuil de myopie de 1,5 dioptrie pour le service militaire."
     ]
+  },
+  {
+    "titre": "RGPD et lunettes connectées : difficultés en Europe",
+    "texte": "Il semblerait que Linformatique.org analyse les obstacles du RGPD face aux lunettes connectées en Europe. Cette situation pourrait compliquer la conformité des fabricants et des utilisateurs.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-15T06:39:01+00:00",
+    "titres_sources": [
+      "Pourquoi le RGPD peine face aux lunettes connectées en Europe"
+    ]
+  },
+  {
+    "titre": "France TV alerte sur violences en soirées, replay Zoom",
+    "texte": "Il semblerait que France TV signale des violences lors de soirées et propose un replay Zoom avec Killi, Krys, Saïk, Elias B4C et Evil P. Cette diffusion vise à informer le public sur les risques.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-15T06:39:01+00:00",
+    "titres_sources": [
+      "Alerte : Violences dans les soirées - Zoom : Killi, Krys, Saïk, Elias B4C, Evil P en replay - Set up news"
+    ]
   }
 ]
