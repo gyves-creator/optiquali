@@ -1,0 +1,33 @@
+{
+  "slug": "lacune-rgpd-face-lunettes-connectees-camera-europe",
+  "titre": "Lacune du RGPD face aux lunettes connectées à caméra en Europe",
+  "chapeau": "Le texte européen sur la protection des données exclut les usages strictement personnels, ce qui crée un vide juridique pour les lunettes intelligentes équipées de caméras et de micros. Les autorités de protection des données appellent à des mesures intégrées, notamment un voyant lumineux obligatoire, pour encadrer ces dispositifs.",
+  "corps": "## Un cadre juridique inadapté aux objets portés\nLe Règlement général sur la protection des données (RGPD) prévoit, à l’article 2, paragraphe 2, point c), une exemption pour les traitements « strictement personnels ou domestiques ». Cette disposition, conçue à l’origine pour les activités réalisées à domicile, ne couvre pas les situations où les lunettes connectées enregistrent en continu des tiers dans l’espace public. Ainsi, tant que l’utilisateur filme un dîner privé ou utilise une fonction de traduction dans son foyer, il n’est pas considéré comme responsable du traitement. Dès que les mêmes appareils captent des passants, diffusent des images sur les réseaux sociaux ou sont employés dans un contexte professionnel, le porteur bascule juridiquement dans la catégorie de responsable de traitement, avec les obligations d’information et de légalité qui en découlent.\n\n## Avis du Comité européen de la protection des données\nDans une déclaration du 13 octobre 2026, le Comité européen de la protection des données (CEPD) a rappelé que l’exemption doit être interprétée de façon restrictive. Il souligne que les fabricants ne peuvent pas se décharger sur l’utilisateur final et que l’intérêt légitime ne suffit pas à justifier la réutilisation d’images de tiers à des fins d’entraînement d’intelligences artificielles. Face à l’impossibilité de contrôler chaque porteur dans la rue ou le métro, les régulateurs orientent désormais leurs exigences vers les constructeurs et les éditeurs d’applications embarquées.\n\n## Des exigences techniques en cours de définition\nL’analyse juridique d’A & O Shearman (avis 1/2026) indique que les autorités attendent des garanties intégrées dès la conception, notamment une signalisation visuelle impossible à ignorer pour les personnes filmées. Meta, qui commercialise des lunettes connectées à partir de 349 euros en France, mentionne sur sa page de confidentialité une fonction de détection anti‑sabotage destinée à bloquer la caméra si le voyant LED est masqué ou endommagé. Cette mesure reste toutefois vulnérable, car un simple rayon de soleil peut désactiver le dispositif.\n\n## Conséquences concrètes pour les acteurs du secteur\nLes fabricants de montures intelligentes devront intégrer des indicateurs lumineux permanents et garantir leur bon fonctionnement afin de répondre aux attentes du CEPD. Les autorités nationales, limitées en moyens, se concentreront sur la conformité des équipements plutôt que sur le contrôle individuel des utilisateurs. Pour les opticiens, cela implique de vérifier la présence et le bon état des voyants LED lors de la mise en vente ou de la maintenance des lunettes connectées, afin d’assurer le respect des exigences européennes en matière de protection de la vie privée.",
+  "mots_cles": [
+    "lunettes connectées",
+    "RGPD",
+    "vie privée",
+    "CEPD",
+    "LED"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-15T10:08:25+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Visit_of_the_European_Data_Protection_Board_%28EDPD%29%2C_to_the_EC_%28P-066170-00-02%29.jpg/1280px-Visit_of_the_European_Data_Protection_Board_%28EDPD%29%2C_to_the_EC_%28P-066170-00-02%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Europäische Kommission - Audiovisueller Dienst, Lukasz Kobus, Yügen, CE - Service audiovisuel, EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Visit_of_the_European_Data_Protection_Board_(EDPD),_to_the_EC_(P-066170-00-02).jpg",
+    "legende": "Handshake between Anu Talus, Chair of the European Data Protection Board, on the left and Henna Virkkunen",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Visit of the European Data Protection Board (EDPD), to the EC (P-066170-00-02).jpg"
+  },
+  "sources": [
+    {
+      "media": "Linformatique.org",
+      "titre": "Pourquoi le RGPD peine face aux lunettes connectées en Europe",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWExZOXNiTnNJLURkUjEzdC0tUjJUR0pKTlpyWXFfcGZFRDY3cEFUNS1EUWpHdGc0bW5fX2NpdDJZOU9CVG5ISmlXM3BRYndma1dDQUt1cU4yTjZXckJFWmZEQWRmUlF4OEQzenZYeFBRa1pBRzA5Y0twU1czRUdmOUdwMHktZWtRM0JnZC1YdGdkQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
