@@ -1,0 +1,32 @@
+{
+  "slug": "acouphenes-1-francais-6-concerne-has-publie-nouvelles-recommandations",
+  "titre": "Acouphènes : 1 Français sur 6 concerné, la HAS publie de nouvelles recommandations",
+  "chapeau": "Environ un Français sur six vit des acouphènes, un trouble auditif souvent mal pris en charge. La Haute Autorité de santé a publié de nouvelles recommandations visant à structurer le suivi et à favoriser une prise en charge pluridisciplinaire.",
+  "corps": "## Une prévalence élevée mais méconnue\nLe trouble des acouphènes, perçu comme des sifflements, bourdonnements ou pulsations sans source sonore externe, toucherait près d’un habitant français sur six. La plupart des cas apparaissent chez des personnes âgées de plus de soixante ans ou après une exposition répétée à des niveaux sonores élevés (concerts, écouteurs, casques). Lorsque les sensations persistent au-delà de six mois, elles sont qualifiées de chroniques et peuvent entraîner des difficultés de concentration, de sommeil, voire de l’anxiété ou de la dépression. Les formes les plus sévères concernent entre 1 % et 4 % des patients.\n\n## Nouvelles recommandations de la HAS\nFace à une prise en charge jugée insuffisante, la Haute Autorité de santé a récemment publié des recommandations destinées à structurer le parcours de soins. L’objectif principal est d’instaurer une approche personnalisée, coordonnée et pluridisciplinaire. Le protocole préconise un premier bilan réalisé par le médecin généraliste, suivi d’une orientation vers un oto‑rhabdomécanicien (ORL) pour un audiogramme. En fonction des résultats, le patient peut être intégré à une équipe composée d’un médecin, d’un psychologue et d’un audioprothésiste, souvent au sein d’un centre spécialisé du réseau Afrepa.\n\n## Vers une prise en charge adaptée\nIl n’existe pas de traitement curatif des acouphènes. Les recommandations insistent sur la réduction de la gêne grâce à l’éducation thérapeutique, aux thérapies sonores (bruits blancs, pluie) et, le cas échéant, à l’utilisation d’un dispositif auditif qui compense une perte auditive tout en diffusant des sons de masquage. L’association France Acouphènes est citée comme une source d’information et de soutien pour les patients.\n\n## Ce que cela implique pour les professionnels\nLes opticiens, audioprothésistes et autres acteurs du secteur auditif sont invités à intégrer ces repères dans leurs pratiques : orienter les patients vers le médecin généraliste, proposer des évaluations audiométriques et collaborer avec les équipes pluridisciplinaires. Une meilleure coordination devrait réduire l’errance diagnostique et améliorer la qualité de vie des personnes concernées.",
+  "mots_cles": [
+    "acouphènes",
+    "prévalence",
+    "Haute Autorité de santé",
+    "prise en charge"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-15T06:12:52+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prolapsus_positions_HAS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "HAS",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Prolapsus_positions_HAS.jpg",
+    "legende": "Les 3 types de prolapsus génital",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Prolapsus positions HAS.jpg"
+  },
+  "sources": [
+    {
+      "media": "Paris Match",
+      "titre": "Acouphènes : un Français sur six en est victime",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzdlOWhXSFpvbkIwTW55dloycHdBOTlqNWllT1NfVjBfTWI4MWFYTXRLYm56VEFFdElwNXFJZFhObHdvVVNlalBjMGppV0wwUkx1ak1CQXZLeWdGaThPb2VuVFoxX0pCaGRJYmk3dy13SnlLS3RyOGdBdDdnMUpzbnJUUzkxQWJGVVFWdnVKUGxDdTl3Tlln?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "fuite-donnees-opsysweb-4-3-m-commandes-exposees",
+  "titre": "Fuite de données Opsysweb : plus de 4,3 M de commandes exposées",
+  "chapeau": "Un pirate sous le pseudonyme ChimeraZ a publié gratuitement 18,3 Go de données liées au logiciel d'optique Opsysweb. Plus de 4,3 millions de commandes, incluant des enseignes comme Optical Center, Alain Afflelou, Krys, Atol et Optic 2000, seraient concernées.",
+  "corps": "## Détails de la fuite\nLe groupe de cybercriminels identifié comme ChimeraZ a déclaré avoir mis à disposition sur un forum spécialisé une base de données nommée « 4.3M OPSYSWEB.EU ». Selon l’inventaire fourni, les fichiers totalisent 18,3 gigaoctets et contiennent les informations de plus de 4,3 millions de commandes de produits optiques. Les données comprennent les noms et prénoms des clients, les numéros de commande, les identifiants de prescription ainsi que les caractéristiques techniques des verres (type, matériau, traitements). Un échantillon montre une commande datée du 31 octobre 2026, indiquant que les données sont récentes.\n\n## Enseignes concernées\nParmi les clients du logiciel Opsysweb, plusieurs grandes chaînes françaises d’optique apparaissent dans les fichiers : Optical Center, Alain Afflelou, Krys, Atol et Optic 2000. La présence de ces enseignes suggère que la plateforme est largement utilisée pour le traitement des commandes de verres dans le secteur. La fuite ne précise pas si chaque ligne correspond à un client distinct ; il est donc possible que le nombre réel de personnes affectées soit inférieur au nombre de commandes recensées.\n\n## Risques et mesures envisagées\nSi les informations sont authentiques, elles pourraient être exploitées pour des escroqueries ciblées, par exemple l’envoi de SMS frauduleux prétendant que les lunettes sont prêtes ou qu’un paiement supplémentaire est requis. La combinaison du nom du client, de son opticien et des détails de la prescription constitue une donnée sensible. Les clients concernés sont invités, selon les recommandations habituelles en cas de fuite, à rester vigilants face à d’éventuelles sollicitations suspectes. Les enseignes mentionnées devront probablement renforcer leurs procédures de sécurité et informer leurs bases de clientèle des mesures à prendre.\n\n## Impact pour le secteur\nCette diffusion gratuite, contrairement à d’autres fuites commercialisées, facilite la propagation rapide des données. La difficulté de retirer complètement les fichiers une fois publiés complique la gestion de l’incident. Les acteurs du marché de l’optique devront envisager des actions de suivi, telles que la vérification de l’intégrité de leurs systèmes et la mise à jour des protocoles de protection des données personnelles.",
+  "mots_cles": [
+    "fuite de données",
+    "Opsysweb",
+    "optique",
+    "sécurité",
+    "clients"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-15T06:12:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Av_de_l%27Europe_n%C2%B06%2C_ZC_du_Coudoulet%2C_Orange_%28FR84%29_2022-05-07.jpg/1280px-Av_de_l%27Europe_n%C2%B06%2C_ZC_du_Coudoulet%2C_Orange_%28FR84%29_2022-05-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JLZIMMERMANN",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Av_de_l%27Europe_n%C2%B06,_ZC_du_Coudoulet,_Orange_(FR84)_2022-05-07.jpg",
+    "legende": "Enseigne \"Optical center\" située au 6 avenue de l'Europe (près du rond-point de Pologne), dans la Zone Commerciale du Coudoulet, Orange (Vaucluse) Photo prise le 7 mai 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Av de l'Europe n°6, ZC du Coudoulet, Orange (FR84) 2022-05-07.jpg"
+  },
+  "sources": [
+    {
+      "media": "French Breaches",
+      "titre": "Optical Center, Afflelou, Krys et Optic 2000 cités dans une fuite de plus de 4 millions de commandes",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVhGbGo1bUE5NkJobEszV2F4cGVUa2c2ZTMzLXNjc2VkTEdmbWhCdGN2b251d19DZVlmT3VkcEI2NlIyRzc2SnBCNTJONzdRanA3d085M2F2WC1sOXNySHhLZUFjYzhXbFNMdXlfRVJpZ0dqQWRYZEdfMnlxZDhKZEVJMVRkRmp0bkNIYUpCWi00Z2k4bHU0NURSYnR3bWRRUGNEOEktYldhbG54aTdnRk9XV3BRMVJyam9mRTBGUWZvZFIwV0ZOLVNR?oc=5"
+    },
+    {
+      "media": "frenchbreaches",
+      "titre": "Optical Center, Afflelou, Krys et Optic 2000 cités dans une fuite de plus de 4 millions de commandes",
+      "url": "https://frenchbreaches.com/blog/optical-center-afflelou-krys-et-optic-2000-cites-dans-une-fuite-de-plus-de-4-millions-de-commandes"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
