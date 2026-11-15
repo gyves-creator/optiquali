@@ -1,0 +1,33 @@
+{
+  "slug": "concert-caritatif-sororite-delta-zeta-financer-aides-auditives",
+  "titre": "Concert caritatif de la sororité Delta Zeta pour financer des aides auditives",
+  "chapeau": "À Youngstown, Ohio, la sororité Delta Zeta de l'Université de Youngstown a organisé son quatrième concert annuel \"Hits For Hearing\". L'événement vise à collecter des fonds destinés à fournir des aides auditives gratuites dans le monde.",
+  "corps": "## Un concert au service de l'audition\nSamedi soir, le centre-ville de Youngstown a accueilli le quatrième \"Hits For Hearing\", un concert-bénéfice organisé par la branche locale de la sororité Delta Zeta. L'initiative, qui s'est déroulée à Penguin City, a réuni plusieurs groupes locaux et des stands de vente afin de mobiliser la communauté autour d'une cause commune. \"They're important to help showcase our love for the community and what's important about Youngstown,\" a déclaré Maggie Byers, porte-parole de la sororité, soulignant le rôle fédérateur de l'événement.\n\n## Les bénéficiaires de la collecte\nLes recettes du concert sont destinées à deux organisations spécialisées dans la santé auditive. Une partie alimente le Centers for Hearing Care, centre local qui propose des services d'évaluation et d'adaptation d'appareils auditifs aux résidents de la région. L'autre part est reversée à la Starkey Hearing Foundation, une association internationale qui finance la distribution d'aides auditives gratuites dans les pays en développement. Ces deux structures œuvrent, chacune à son niveau, à améliorer l'accès aux solutions auditives pour des personnes qui, autrement, n'auraient pas les moyens d'acquérir un appareil.\n\n## Un modèle de mobilisation communautaire\nL'événement illustre comment des associations étudiantes peuvent contribuer à des projets de santé publique au-delà des frontières nationales. En mobilisant des bénévoles, des fournisseurs et des artistes, le concert a permis de créer un lien entre la population locale et des initiatives mondiales de lutte contre la perte auditive. Bien que les montants collectés n'aient pas été précisés, la continuité de l'événement depuis quatre éditions suggère un impact récurrent pour les bénéficiaires.\n\n## Enjeux et perspectives\nLa perte auditive reste un problème de santé publique mondial, affectant des centaines de millions de personnes. Des actions comme celle de la sororité Delta Zeta renforcent la visibilité des besoins en aides auditives et soutiennent les organisations qui les fournissent. Pour les opticiens et les professionnels de l'audition, ces collectes offrent une opportunité de partenariat avec des associations caritatives et de sensibiliser leurs clients aux solutions disponibles.",
+  "mots_cles": [
+    "aides auditives",
+    "collecte de fonds",
+    "Delta Zeta",
+    "Starkey Hearing Foundation",
+    "Centres for Hearing Care"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-15T17:55:22+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Delta_Zeta_badge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Delta_Zeta_badge.png",
+    "legende": "From: Shepard, Francis W., ed. (1927). Baird's Manual of American College Fraternities (11th ed.). Menasha, Wisconsin: George Banta Publishing Company. – via Google Books.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Delta Zeta badge.png"
+  },
+  "sources": [
+    {
+      "media": "Yahoo",
+      "titre": "Sorority hosts fundraiser to provide hearing aids worldwide",
+      "url": "https://www.yahoo.com/news/articles/sorority-hosts-fundraiser-hearing-aids-023159805.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
