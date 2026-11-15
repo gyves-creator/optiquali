@@ -1,0 +1,33 @@
+{
+  "slug": "diy-reglage-autonome-aides-auditives-grace-logiciels-professionnels",
+  "titre": "DIY : réglage autonome des aides auditives grâce aux logiciels professionnels",
+  "chapeau": "Au Royaume-Uni comme aux États-Unis, des usagers d’aides auditives se tournent vers le réglage autonome en utilisant des logiciels destinés aux professionnels. Le phénomène, relayé sur le forum international HearingTracker, soulève des questions de sécurité et de conformité.",
+  "corps": "Les réglages d’aides auditives sont traditionnellement effectués par un professionnel dans un magasin spécialisé. Au Japon, cette pratique reste la norme, mais dans plusieurs pays occidentaux, des utilisateurs cherchent à réaliser eux‑mêmes ces ajustements.\n\n## Des communautés et des outils pour le réglage DIY\nLe forum en ligne **HearingTracker**, qui compte environ 32 000 membres et plus de 240 000 publications, possède une catégorie dédiée au « self‑fitting » (DIY). Les participants y décrivent l’achat d’un dispositif de programmation appelé **Noahlink Wireless 2**, disponible dans le commerce au Royaume‑Uni pour environ 120 £. Ce boîtier permet de connecter les aides auditives à un ordinateur sur lequel ils installent les logiciels de réglage professionnels, tels que **Target** de Phonak ou **Genie 2** d’Oticon. La plupart des usagers sauvegardent d’abord le réglage fourni par le magasin avant d’y apporter de petites modifications, motivés par le coût, la contrainte de se déplacer ou le désir d’un réglage plus fin.\n\n## Encadrement et limites du bricolage\nLe forum avertit explicitement que le DIY comporte le risque de dommages graves et permanents, même s’il continue d’héberger les discussions. Phonak décrit son logiciel Target comme un « équipement médical utilisé par les professionnels », ce qui indique que son usage autonome n’est pas prévu par le fabricant. Aux États‑Unis, les aides auditives en vente libre (OTC) autorisées depuis 2022 sont conçues dès le départ pour être auto‑ajustées, mais elles diffèrent des appareils classiques reprogrammés avec des logiciels professionnels. Des études menées en Afrique du Sud, aux États‑Unis et en Chine montrent que les aides auditives auto‑ajustées commercialisées ne sont pas significativement moins performantes que les réglages réalisés par un professionnel, bien que ces travaux portent sur des produits spécifiquement conçus pour le self‑fitting et non sur le bricolage avec des logiciels professionnels.\n\nAinsi, si le DIY de réglage d’aides auditives gagne en popularité, il demeure encadré par des avertissements de sécurité et n’est pas officiellement reconnu comme une pratique conforme aux recommandations des fabricants.",
+  "mots_cles": [
+    "aides auditives",
+    "réglage DIY",
+    "logiciel Target",
+    "forum HearingTracker",
+    "Noahlink Wireless"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-15T17:00:25+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Phonak-TDF-Paris-2006.JPG/1280px-Phonak-TDF-Paris-2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "No machine-readable author provided. Andrew Levine~commonswiki assumed (based on copyright claims).",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Phonak-TDF-Paris-2006.JPG",
+    "legende": "Team Phonak on la Rue de Rivoli, in Paris, in the final stage of the 2006 Tour de France. Taken by myself July 23, 2006. Photo altered slightly to remove a too-prominent logo in the background (which ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phonak-TDF-Paris-2006.JPG"
+  },
+  "sources": [
+    {
+      "media": "note",
+      "titre": "I Wanted Target | People Who Adjust Their Own Hearing Aids Overseas",
+      "url": "https://note.com/quirky_hare5164/n/n431e62f9b45c?hl=en"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

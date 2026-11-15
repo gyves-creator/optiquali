@@ -98,5 +98,23 @@
       "Les lunettes connectées d’Apple axées sur Siri pourraient arriver sur le marché l’année prochaine",
       "Apple : des lunettes connectées visées pour la WWDC 2027"
     ]
+  },
+  {
+    "titre": "Lunettes connectées à IA visées par de nouvelles restrictions",
+    "texte": "Des tribunaux, des établissements scolaires et d’autres lieux publics envisageraient d’appliquer des restrictions aux lunettes équipées d’intelligence artificielle. Ces mesures viseraient à encadrer leur usage dans des contextes sensibles.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-15T17:00:32+00:00",
+    "titres_sources": [
+      "Les lunettes connectées à l’IA sont soumises à des restrictions dans les tribunaux, les écoles et d’autres lieux publics"
+    ]
+  },
+  {
+    "titre": "Glaucome : nouvelles options thérapeutiques en cours d’évaluation",
+    "texte": "Des collyres, le laser et la chirurgie figureraient parmi les traitements envisagés contre le glaucome. Un dépistage régulier de la tension oculaire resterait essentiel pour protéger le nerf optique.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-15T17:00:32+00:00",
+    "titres_sources": [
+      "Glaucome : collyres, laser, chirurgie… Quelles solutions pour traiter la maladie ?"
+    ]
   }
 ]
