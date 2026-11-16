@@ -1,0 +1,33 @@
+{
+  "slug": "navette-solidaire-optic-2000-lissac-audio-2000-saint-denis-18-novembre",
+  "titre": "Navette Solidaire Optic 2000‑Lissac‑Audio 2000 à Saint‑Denis le 18 novembre 2026",
+  "chapeau": "Une unité mobile dédiée aux soins visuels et auditifs se rendra à Saint‑Denis le mercredi 18 novembre. Organisée par la Fondation d’entreprise Optic 2000‑Lissac‑Audio 2000, l’action cible les enfants et jeunes en situation de précarité.",
+  "corps": "## Un dispositif mobile au service des jeunes de Seine‑Saint‑Denis\nLe mercredi 18 novembre 2026, de 9 h à 18 h, la Navette Solidaire s’installera place du Front Populaire à Saint‑Denis (93). Cette unité mobile, portée par la Fondation d’entreprise Optic 2000‑Lissac‑Audio 2000, propose un parcours de soins complet : pré‑consultation, examen visuel, atelier de montage de lunettes et dépistage auditif. Les services sont assurés gratuitement par des professionnels de santé bénévoles.\n\n## Partenariats institutionnels et associatifs\nL’événement est mené en première collaboration avec la Direction de l’Enfance et de la Famille du Conseil départemental de la Seine‑Saint‑Denis, qui assure l’identification et l’orientation des bénéficiaires. Le soutien de l’association Mission Audition, nouvellement partenaire de la Fondation, permet d’ajouter des bilans auditifs aux prestations proposées. À l’ouverture de la navette, le Président du Conseil départemental, Stéphane Troussel, et la Vice‑présidente chargée de l’enfance, Nadia Azoug, sont attendus pour visiter le dispositif.\n\n## Objectifs et portée de l’action\nL’initiative vise à réduire les inégalités d’accès aux soins visuels et auditifs pour les jeunes en situation de précarité. En offrant des examens gratuits et, le cas échéant, des lunettes correctrices, la Navette Solidaire répond à l’engagement déclaré de la Fondation d’entreprise d’assurer une santé visuelle accessible à tous. Le partenariat avec les services départementaux renforce la présence locale de la Fondation et permet d’intervenir directement auprès des publics les plus éloignés du système de santé.\n\n## Impact attendu pour les bénéficiaires\nLes enfants et jeunes accompagnés bénéficieront d’un dépistage complet, ce qui peut faciliter leur insertion scolaire et sociale. L’accès gratuit à des lunettes correctrices et à des bilans auditifs contribue à limiter les effets des troubles sensoriels sur l’apprentissage, notamment chez les familles en difficulté.",
+  "mots_cles": [
+    "optique solidaire",
+    "soins visuels",
+    "Saint-Denis",
+    "Optic 2000",
+    "Mission Audition"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-16T15:31:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Tour_Auto_Optic_2000_Edition_2018_%283%29.jpg/1280px-Tour_Auto_Optic_2000_Edition_2018_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Auto_Optic_2000_Edition_2018_(3).jpg",
+    "legende": "Tour Auto Optic 2000 - Grand Palais",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Auto Optic 2000 Edition 2018 (3).jpg"
+  },
+  "sources": [
+    {
+      "media": "Audiologie Demain",
+      "titre": "Optique & Audition : opération solidaire inédite ce mercredi 18 nov. à Saint-Denis",
+      "url": "https://audiologie-demain.com/optique-operation-solidaire-inedite-ce-mercredi-18-nov-a-saint-denis"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

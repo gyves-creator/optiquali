@@ -1,0 +1,33 @@
+{
+  "slug": "mgp-envisagee-sein-groupe-vyv-deja-associe-mgen",
+  "titre": "MGP envisagée au sein du groupe VYV, déjà associé à la MGEN",
+  "chapeau": "La Mutuelle générale de la Police (MGP) pourrait être intégrée au groupe VYV, qui regroupe déjà la MGEN. L’opération, notifiée à l’Autorité de la concurrence, fait l’objet d’un examen avec une période de consultation jusqu’au 25 novembre.",
+  "corps": "## Un rapprochement déjà amorcé\nLa Mutuelle générale de la Police (MGP) envisage de rejoindre le groupe VYV, structure qui possède déjà la Mutuelle générale de l’Éducation nationale (MGEN). Les deux mutuelles assurent conjointement le contrat collectif de complémentaire santé des agents du ministère de l’Intérieur depuis le 1er janvier 2026. Le projet prévoit une prise de contrôle exclusive de la MGP par l’UMG, filiale du groupe VYV.\n\n## Procédure de contrôle et échéances\nL’opération a été portée à la connaissance de l’Autorité de la concurrence le 9 novembre 2026. Elle est actuellement à l’étude, et les parties tierces intéressées disposent jusqu’au 25 novembre pour soumettre leurs observations. Aucun résultat définitif n’est encore annoncé.\n\n## Envergure de la MGP\nLa MGP assure la protection de 370 000 personnes, incluant les agents du ministère de l’Intérieur (policiers, personnels administratifs, techniques et spécialisés), leurs retraités ainsi que leurs ayants droit (conjoints et enfants). Cette taille d’adhérents fait de la mutuelle un acteur important du secteur de la protection sociale.\n\n## Implications pour les professionnels de l’optique\nPour les opticiens, le regroupement éventuel de la MGP au sein du groupe VYV peut entraîner une harmonisation des conventions de prise en charge des soins optiques, notamment les lunettes et les lentilles de contact, au sein du contrat collectif déjà co‑assuré. Les magasins d’optique devront suivre les évolutions contractuelles et les éventuelles nouvelles modalités de remboursement qui pourraient résulter de la consolidation des mutuelles. Il sera donc recommandé de rester attentif aux communications officielles du groupe VYV et de la MGP afin d’ajuster les offres et les informations transmises aux patients assurés sous ce régime.",
+  "mots_cles": [
+    "mutuelle santé",
+    "groupe VYV",
+    "MGP",
+    "MGEN",
+    "optique"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-16T15:31:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US-NJ-Jersey-City-474-Warren-St-VYV-from-South.jpg/1280px-US-NJ-Jersey-City-474-Warren-St-VYV-from-South.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DutchTreat",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:US-NJ-Jersey-City-474-Warren-St-VYV-from-South.jpg",
+    "legende": "VYV building at 474 Warren St, Jersey City, NJ View from South, facing North",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:US-NJ-Jersey-City-474-Warren-St-VYV-from-South.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "MGEN et Mutuelle générale de la Police (MGP) : un rapprochement en cours au sein du Groupe VYV",
+      "url": "https://www.acuite.fr/actualites/profession/regime-complementaire/mgen-et-mutuelle-generale-de-la-police-mgp-un-a338294"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
