@@ -71,6 +71,8 @@ def _lire_flux(url, timeout=20):
 def collecter(rubrique, fenetre_heures, journal=print):
     import re
     limite = maintenant() - timedelta(hours=fenetre_heures)
+    from .util import charger_config
+    bloques = {m.lower() for m in charger_config().get("publication", {}).get("medias_exclus", [])}
     filtre = re.compile(rubrique["filtre"], re.I) if rubrique.get("filtre") else None
     exclure = re.compile(rubrique["exclure"], re.I) if rubrique.get("exclure") else None
     toutes = []
@@ -82,6 +84,9 @@ def collecter(rubrique, fenetre_heures, journal=print):
             journal(f"  ✗ {url} : {exc}")
             continue
         deps = [d for d in deps if d["date"] is None or d["date"] >= limite]
+        if bloques:   # blogs personnels, forums : pas des sources journalistiques
+            deps = [d for d in deps if d["media"].strip().lower() not in bloques
+                    and not any(b in urlparse(d["lien"]).netloc.lower() for b in bloques if "." in b)]
         if filtre:
             deps = [d for d in deps if filtre.search(d["titre"] + " " + d["resume"])]
         if exclure:

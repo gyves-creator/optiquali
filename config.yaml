@@ -37,6 +37,7 @@ publication:
     18: 1
   fenetre_heures: 48           # l'actualité optique est moins rapide que l'actualité générale
   mots_min: 250
+  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "blogspot", "wordpress.com", "tumblr"]
   matiere_min: 350            # caractères d'information réelle (résumés + pages) exigés pour écrire un article
 
 # Newsletter « La semaine de l'optique » (Brevo, compte partagé avec avissociete)
@@ -202,7 +203,8 @@ rubriques:
     secours: true      # ne publie que si l'actualité française n'a pas suffi à remplir le créneau
     intro: "Ce qui se passe dans l'optique hors de France : États-Unis, Royaume-Uni et ailleurs. Innovations, études, marchés et tendances, expliqués en français."
     photos_defaut: ["Eyeglasses", "Optometry", "Ophthalmology", "Contact lens", "Optical shop", "Spectacles"]
-    exclure: 'webinar|podcast|episode|obituary|passes away|job opening|hiring|registration opens|register now|sponsored|coupon|deal of the day|black friday|best .* to buy'
+    filtre: 'optic|optometr|ophthalm|eyewear|eyeglass|\\bglasses\\b|spectacle|\\blens|myopia|presbyopia|\\bvision\\b|eye ?care|\\beye\\b|retina|cataract|glaucoma|macular|keratoconus|hearing aid|audiolog|tinnitus|essilor|luxottica|zeiss|hoya|safilo|marcolin|warby|specsavers|vision expo|silmo|mido'
+    exclure: 'webinar|podcast|episode|obituary|passes away|job opening|hiring|registration opens|register now|sponsored|coupon|deal of the day|black friday|best .* to buy|sorority|fraternity|charity|fundraiser|fundraising|benefit concert|gala|scholarship|high school|homecoming|pageant|\\bdiy\\b|do it yourself|hack your|horoscope|celebrity|kardashian'
     consignes: |
       Les dépêches sont en anglais et concernent l'étranger. Règles impératives :
       - Écris en français, avec une traduction fidèle : ne rajoute rien. Garde les noms propres, explique les sigles (FDA, NHS, AOP…).
