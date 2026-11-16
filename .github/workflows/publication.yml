@@ -89,5 +89,7 @@ jobs:
         continue-on-error: true
         run: |
           python -m pipeline.indexnow
+          # Google : signal WebSub sur le flux RSS (Google suit ce « hub » pour découvrir les nouveaux articles)
+          curl -s -o /dev/null -w "WebSub Google : %{http_code}\n" -d "hub.mode=publish" -d "hub.url=https://www.optiquali.fr/rss.xml" https://pubsubhubbub.appspot.com/ || true
           git add state/indexnow.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "IndexNow $(date -u +'%Y-%m-%d %H:%M')" && git pull --rebase origin main && git push)
