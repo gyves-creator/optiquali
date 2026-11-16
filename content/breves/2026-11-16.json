@@ -53,5 +53,23 @@
     "titres_sources": [
       "Glaucome, peur de vieillir, ménopause, andropause… Le point avant notre conférence « Après 45 ans, mon corps change"
     ]
+  },
+  {
+    "titre": "Opsysweb d'EssilorLuxottica visée par une cyberattaque",
+    "texte": "La plateforme de commandes de verres Opsysweb, appartenant à EssilorLuxottica, aurait été ciblée par une cyberattaque. Les enseignes et les opticiens indépendants pourraient voir leurs données de commande exposées.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-16T10:07:11+00:00",
+    "titres_sources": [
+      "Commandes de verres exfiltrées : la plateforme Opsysweb (EssilorLuxottica) visée par une cyberattaque, enseignes et indépendants concernés"
+    ]
+  },
+  {
+    "titre": "Apple mise sur Siri pour concurrencer lunettes connectées",
+    "texte": "Apple travaillerait sur des lunettes connectées en misant davantage sur son assistant vocal Siri que sur le matériel, afin de rivaliser avec Meta, Google et Samsung. La société ne commercialise pas encore de dispositif, mais précise sa feuille de route.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-16T10:07:11+00:00",
+    "titres_sources": [
+      "Apple a un plan pour faire de meilleures lunettes que Meta ou Samsung (mais ça ne dépend pas de lui)"
+    ]
   }
 ]
