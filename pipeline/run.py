@@ -295,7 +295,10 @@ def reparer_photos(cfg, journal=print, max_par_passage=5):
         a = lire_json(f, None)
         if not a or a.get("photo") or _dt(a["publie_le"]) < limite or a["rubrique"] not in rubs:
             continue
-        photo = photos.trouver_photo("", rubs[a["rubrique"]], journal)
+        rub = rubs[a["rubrique"]]
+        if a.get("photos_recherche"):   # mots-clés choisis à la main pour cet article (remplacent ceux de la rubrique)
+            rub = {**rub, "photos_defaut": a["photos_recherche"], "nom": a["photos_recherche"][0]}
+        photo = photos.trouver_photo("", rub, journal)
         if photo and photo.get("telecharger"):
             import hashlib
             try:

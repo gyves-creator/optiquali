@@ -12,16 +12,7 @@
   ],
   "rubrique": "marche",
   "publie_le": "2026-11-15T06:12:47+00:00",
-  "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Av_de_l%27Europe_n%C2%B06%2C_ZC_du_Coudoulet%2C_Orange_%28FR84%29_2022-05-07.jpg/1280px-Av_de_l%27Europe_n%C2%B06%2C_ZC_du_Coudoulet%2C_Orange_%28FR84%29_2022-05-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credit": "JLZIMMERMANN",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Av_de_l%27Europe_n%C2%B06,_ZC_du_Coudoulet,_Orange_(FR84)_2022-05-07.jpg",
-    "legende": "Enseigne \"Optical center\" située au 6 avenue de l'Europe (près du rond-point de Pologne), dans la Zone Commerciale du Coudoulet, Orange (Vaucluse) Photo prise le 7 mai 2022",
-    "source": "Wikimedia Commons",
-    "cle": "commons:File:Av de l'Europe n°6, ZC du Coudoulet, Orange (FR84) 2022-05-07.jpg"
-  },
+  "photo": null,
   "sources": [
     {
       "media": "French Breaches",
@@ -34,5 +25,12 @@
       "url": "https://frenchbreaches.com/blog/optical-center-afflelou-krys-et-optic-2000-cites-dans-une-fuite-de-plus-de-4-millions-de-commandes"
     }
   ],
-  "modele": "groq/openai/gpt-oss-120b"
+  "modele": "groq/openai/gpt-oss-120b",
+  "photos_recherche": [
+    "Computer keyboard",
+    "Computer security",
+    "Laptop keyboard",
+    "Data center",
+    "Server room"
+  ]
 }
