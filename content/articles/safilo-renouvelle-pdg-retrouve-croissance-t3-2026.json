@@ -1,0 +1,33 @@
+{
+  "slug": "safilo-renouvelle-pdg-retrouve-croissance-t3-2026",
+  "titre": "Safilo renouvelle son PDG et retrouve la croissance au T3 2026",
+  "chapeau": "Le groupe italien Safilo a confirmé la reconduction du mandat de son directeur général, Angelo Trocchia, pour trois ans supplémentaires. Au troisième trimestre 2026, le groupe affiche un retour à la croissance grâce à la reprise du marché nord‑américain, malgré une légère contraction en Europe.",
+  "corps": "## Renouvellement du mandat du dirigeant\nLe conseil d'administration de Safilo Group a validé le renouvellement du mandat du PDG Angelo Trocchia pour une nouvelle période de trois ans, jusqu'à l'approbation des comptes clôturés le 31 décembre 2029. Cette décision intervient après l'approbation des indicateurs de performance du troisième trimestre et des neuf premiers mois de l'exercice 2026.\n\n## Performances régionales au troisième trimestre\nEn Europe, le chiffre d'affaires du troisième trimestre s'établit à 87,9 millions d’euros, en baisse de 3,1 % à taux de change constants. Sur les neuf premiers mois, les ventes européennes atteignent 328,4 millions d’euros, soit une diminution de 1,2 % et représentent 44,4 % du chiffre d’affaires total du groupe. En France, la contraction du marché solaire a été partiellement compensée par une performance solide du segment des montures optiques. En Allemagne, la baisse du solaire touche surtout les pure‑players internet, tandis que les opticiens indépendants et les grandes chaînes affichent une plus grande résilience. Les marchés les plus dynamiques restent l’Italie, l’Espagne et la Turquie, soutenus par les marques Carrera, David Beckham, Carolina Herrera, Isabel Marant et Polaroid.\n\n## Rebond en Amérique du Nord et contributions des marques\nÀ l’échelle mondiale, la reprise du troisième trimestre est portée par le redressement de l’Amérique du Nord, où les ventes progressent de 5,6 % pour atteindre 104,4 millions d’euros, soit 45,9 % du chiffre d’affaires trimestriel. Sur les neuf premiers mois, la zone nord‑américaine réalise 310,0 millions d’euros, en hausse de 1,1 %. Cette dynamique résulte du renforcement des relations avec les grandes chaînes américaines (Kate Spade, Tommy Hilfiger, BOSS, Marc Jacobs), de l’amélioration de la marque Blenders sur le solaire et de la croissance directe au consommateur (DTC) de la marque Smith.\n\n## Conséquences pour le réseau d’opticiens\nLa reprise du segment des montures optiques en France et la résilience observée chez les opticiens indépendants et les grandes chaînes allemandes suggèrent une demande stable voire croissante pour les produits optiques traditionnels, malgré la faiblesse du solaire. Les marchés italiens, espagnols et turcs, dynamiques grâce à plusieurs marques du groupe, offrent également des opportunités de distribution pour les opticiens qui souhaitent diversifier leur offre. Les acteurs du secteur devront suivre de près les évolutions régionales afin d’ajuster leurs assortiments et leurs stratégies commerciales.",
+  "mots_cles": [
+    "Safilo",
+    "performance",
+    "optique",
+    "marché européen",
+    "opticiens"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-16T17:35:20+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/CARRERA.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Safilo Group S.p.A.",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:CARRERA.png",
+    "legende": "CARRERA Trademark. LOGO",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CARRERA.png"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Safilo renouvelle la confiance à son PDG Angelo Trocchia et retrouve la croissance au 3ᵉ trimestre 2026",
+      "url": "https://www.acuite.fr/actualites/marche/international/safilo-renouvelle-la-confiance-son-pdg-angelo-a338298"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
