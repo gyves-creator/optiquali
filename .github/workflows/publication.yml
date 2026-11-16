@@ -83,3 +83,11 @@ jobs:
           protocol: ${{ secrets.FTP_PROTOCOLE || 'ftp' }}
           local-dir: ./public/
           server-dir: ${{ secrets.FTP_DOSSIER }}
+
+      - name: Signaler les nouvelles pages à Bing (IndexNow)
+        if: env.FTP_DOSSIER != ''
+        continue-on-error: true
+        run: |
+          python -m pipeline.indexnow
+          git add state/indexnow.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "IndexNow $(date -u +'%Y-%m-%d %H:%M')" && git pull --rebase origin main && git push)
