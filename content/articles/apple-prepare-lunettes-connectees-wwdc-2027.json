@@ -1,0 +1,47 @@
+{
+  "slug": "apple-prepare-lunettes-connectees-wwdc-2027",
+  "titre": "Apple prépare des lunettes connectées pour la WWDC 2027",
+  "chapeau": "Apple envisagerait de présenter ses premières lunettes connectées lors de la WWDC prévue en juin 2027, avec une commercialisation prévue avant la fin de l'année. Le dispositif, désigné en interne sous le nom de code N50, s’appuiera sur Siri IA, un iPhone compagnon et une architecture axée sur la confidentialité.",
+  "corps": "Apple travaille depuis plusieurs mois sur un appareil de type lunettes qui ne serait pas un casque de réalité augmentée, mais un accessoire discret destiné à être porté au quotidien. Le prototype observé présente des verres de forme ovale et des caméras intégrées à la monture, afin de limiter le volume visuel. Un connecteur magnétique propriétaire, placé sur la branche gauche, servirait à la recharge de l’appareil. Le système ne fonctionnerait qu’avec un iPhone récent, excluant toute compatibilité avec les smartphones Android.\n\n## Caractéristiques techniques et fonctionnelles\nLe cœur logiciel du produit repose sur Siri, l’assistant vocal d’Apple, enrichi d’une intelligence artificielle capable de piloter des applications iOS par la voix. Selon les informations relayées, les développeurs pourront rendre leurs services accessibles sans que l’utilisateur n’ait à sortir son téléphone. Des exemples cités incluent la réservation d’une table via OpenTable, la commande d’un café chez Starbucks, la sollicitation d’un Uber ou l’achat de billets de cinéma. L’écosystème Apple offrirait également la reconnaissance de bâtiments, la traduction de conversations, l’affichage des notifications, la gestion des appels, des messages et le contrôle de la musique ou des objets connectés du domicile. L’appareil serait doté du Wi‑Fi, permettant à certaines fonctions de rester actives même en l’absence de l’iPhone à proximité. Apple mettrait en avant la qualité sonore, notamment pour les appels et les flux audio via FaceTime.\n\n## Calendrier et enjeux pour les développeurs\nLes rumeurs, issues d’une newsletter de Bloomberg, indiquent que la présentation officielle aurait lieu lors de la WWDC 2027, événement dédié aux développeurs où les nouvelles plateformes sont habituellement dévoilées. La commercialisation serait prévue avant la fin de l’année 2027, bien que le calendrier reste sujet à modification. La confidentialité serait un pilier du dispositif, avec une architecture de sécurité renforcée. Cette orientation devrait influencer la manière dont les applications tierces intègrent les commandes vocales et les traitements de données.\n\nSi ces informations se confirment, les opticiens pourraient être amenés à proposer des montures compatibles avec ce nouveau format et à informer les clients sur les exigences d’un iPhone récent. Les utilisateurs, quant à eux, devront considérer les aspects de confidentialité et la dépendance à l’écosystème Apple avant d’adopter ces lunettes connectées.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Apple",
+    "Siri IA",
+    "WWDC 2027",
+    "confidentialité"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-16T06:55:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Mac4Ever",
+      "titre": "Lunettes IA d'Apple : voici ce que l'ont sait",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmdFUUJ5cmY5TXM2NV82c0VzZDV2UkRrSlJvVUpkLS1ZNDVyQkp5Z2FXTFVoTzBvbkNBemthc2NEMUR1OTN0LXF2QkRoQmNEcElCcDNUNlBvRHlpWXhIeUFOMEVBMkJNTzY1RFJHRjNyT2c5RkhzdXBKTFU2RkdPMkZfdFM?oc=5"
+    },
+    {
+      "media": "AppSystem",
+      "titre": "Apple : des lunettes connectées visées pour la WWDC 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlpyUWFWLXdzTllBU2wzWVJWdlRRa2R5TnBtb2o2cGIzTWVuXzM2RGx3dmFxRXBkSW5BYVcwWjlvQkJ5YWc1RDRpeXlfX2VEejNQems1czhpc3dzZDBidnFweHJJWlNFSmdWdHlOOVVMN1B1WnltV2dCT0M0LUxwQQ?oc=5"
+    },
+    {
+      "media": "iPhoneAddict.fr",
+      "titre": "Lunettes connectées d’Apple : annonce en 2027 avec Siri AI et des applications",
+      "url": "https://iphoneaddict.fr/post/news-439564-lunettes-connectees-dapple-annonce-2027-siri-ai-applications"
+    },
+    {
+      "media": "appsystem",
+      "titre": "Apple : des lunettes connectées visées pour la WWDC 2027",
+      "url": "https://www.appsystem.fr/264875/apple-lunettes-connectees-wwdc-2027-rumeur/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

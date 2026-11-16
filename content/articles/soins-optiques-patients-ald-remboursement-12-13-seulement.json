@@ -1,0 +1,32 @@
+{
+  "slug": "soins-optiques-patients-ald-remboursement-12-13-seulement",
+  "titre": "Soins optiques des patients en ALD : remboursement à 12‑13 % seulement",
+  "chapeau": "Pour les personnes reconnues en affection de longue durée (ALD), la Sécurité sociale ne prend en charge à 100 % que 12 à 13 % des dépenses d’optique. Le reste est remboursé au taux habituel, la mutuelle devant intervenir pour la plupart des frais.",
+  "corps": "## Le dispositif ALD en bref\nL’affection de longue durée (ALD) permet aux patients dont la maladie nécessite un suivi prolongé de bénéficier d’une prise en charge spécifique. Depuis 1986, le ticket modérateur – la partie du coût restant à la charge du patient – est supprimé pour les soins directement liés à l’affection. La prescription se présente sous forme de « bizone » : la partie supérieure regroupe les actes liés à la maladie, remboursés à 100 % du tarif de la Sécurité sociale, tandis que la partie inférieure concerne les soins non liés, remboursés au taux habituel.\n\nUne étude de la DREES publiée le 7 octobre 2026 indique que, en 2025, les 15 millions de patients en ALD ont généré 127 milliards d’euros de soins remboursables. Parmi ce montant, 71 % (environ 90 milliards) était lié à la maladie et donc couvert à 100 %. Les 29 % restants (environ 37 milliards) ont été remboursés au taux normal, comme pour tout assuré.\n\n## Optique, dentaire et audition : une prise en charge limitée\nDans le détail, les dépenses d’optique, de dentaire et d’audition ne bénéficient que d’une prise en charge à 100 % pour 12 à 13 % des soins. Autrement dit, la quasi‑totalité de ces actes est facturée au patient au tarif habituel, la mutuelle devant alors assurer le complément. Cette proportion est exprimée en euros, pas en nombre d’actes, et varie selon la maladie et les soins réellement consommés par chaque patient.\n\n## Implications pour les opticiens et les patients\nPour les professionnels de l’optique, ces données soulignent l’importance de bien identifier la partie « bizone » d’une ordonnance afin de distinguer les actes éligibles au remboursement intégral de ceux qui relèvent du régime standard. Une communication claire avec le patient sur le rôle de la mutuelle et sur les éventuels dépassements d’honoraires ou franchises reste essentielle.\n\nLes patients en ALD doivent, quant à eux, vérifier leurs garanties complémentaires pour anticiper la part des frais d’optique qui ne sera pas prise en charge par la Sécurité sociale. En cas de doute, il est recommandé de consulter leur mutuelle ou l’opticien pour obtenir un devis détaillé avant la réalisation des soins.\n\nCes éléments, tirés de l’étude de la DREES, permettent d’appréhender la part réellement prise en charge par le régime obligatoire et d’ajuster la gestion financière tant du côté des professionnels que des assurés.",
+  "mots_cles": [
+    "ALD",
+    "remboursement optique",
+    "mutuelle",
+    "ticket modérateur"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-16T06:55:27+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/S%C3%A9curit%C3%A9_sociale_de_l%27alimentation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9curit%C3%A9_sociale_de_l%27alimentation.png",
+    "legende": "Sécurité sociale de l'alimentation",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sécurité sociale de l'alimentation.png"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Un patient en ALD n'est remboursé à 100 % que sur 71 % de ses soins, dentaire et optique quasi exclus",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVTltNzFhTVN6VjhPLW1yS0xLNkZacDgtamdEaHg4N0xxOW91UEpLQS1rSDdEVXBQSVY5Y2t1R1E4QzNyajNCWlloOWdRU0phb084UW9oa3UtNnluR0JaaXZpVDdNQ25TTlRoWlRPNTd1ZGE5a2hsSmtsa2pHTlh6dEVoZ3pEYlBNazBpSFAyRm5tVl9ranZYZE1mOWdNTzdsb0tPaGJfMUx6VUlZVGhZam8zSkI4di15Ym94MU9NTm52dzhKaFJwd0hR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
