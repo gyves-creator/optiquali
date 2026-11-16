@@ -34,5 +34,24 @@
     "titres_sources": [
       "Mido retrouve l’Ajax lors de l’hommage à Johan Cruyff"
     ]
+  },
+  {
+    "titre": "Santé à Sfax : 875 dépistages diabète, cataracte, hypertension",
+    "texte": "Le 15 novembre 2026, une caravane sanitaire pluridisciplinaire a opéré à Menzel Chaker, Sfax, offrant 875 dépistages du diabète, de la cataracte et de l’hypertension. Ces contrôles permettent une détection précoce et un suivi médical adapté.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-16T09:57:21+00:00",
+    "titres_sources": [
+      "Diabète, cataracte, hypertension : les dépistages menés à Sfax",
+      "Diabète, cataracte, hypertension : les dépistages menés à Sfax"
+    ]
+  },
+  {
+    "titre": "Conférence sur le corps après 45 ans : glaucome, ménopause, andropause",
+    "texte": "Le Courrier picard annoncerait une conférence intitulée « Après 45 ans, mon corps change », qui aborderait le glaucome, la peur de vieillir, la ménopause et l’andropause. Cette rencontre viserait à informer les participants des évolutions de la santé visuelle et hormonale à l’âge moyen.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-16T09:57:21+00:00",
+    "titres_sources": [
+      "Glaucome, peur de vieillir, ménopause, andropause… Le point avant notre conférence « Après 45 ans, mon corps change"
+    ]
   }
 ]
