@@ -137,5 +137,23 @@
       "Johnson & Johnson s'offre Ollin",
       "Johnson & Johnson s'offre Ollin"
     ]
+  },
+  {
+    "titre": "Safilo renouvelle confiance en son PDG et retrouve croissance au T3 2026",
+    "texte": "Il semblerait que Safilo ait renouvelé sa confiance en son dirigeant Angelo Trocchia. Le groupe aurait retrouvé la croissance au troisième trimestre 2026, d’après Acuité - Actualités.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-16T16:27:19+00:00",
+    "titres_sources": [
+      "Safilo renouvelle la confiance à son PDG Angelo Trocchia et retrouve la croissance au 3ᵉ trimestre 2026"
+    ]
+  },
+  {
+    "titre": "Frente Amplio propose élargir santé bucco-dentaire, aides lunettes, appareils auditifs",
+    "texte": "Il semblerait que le parti uruguayen Frente Amplio envisage d’étendre la prise en charge de la santé bucco-dentaire. Le projet inclurait également des aides financières pour les lunettes et l’intégration des appareils auditifs dans le système de santé publique, selon Demócrata.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-16T16:27:19+00:00",
+    "titres_sources": [
+      "Frente Amplio propose d’étendre la santé bucco-dentaire, des aides pour les lunettes et d’inclure des appareils auditifs dans la santé publique"
+    ]
   }
 ]

@@ -12,7 +12,16 @@
   ],
   "rubrique": "marche",
   "publie_le": "2026-11-15T06:12:47+00:00",
-  "photo": null,
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/1280px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "W.carter",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg",
+    "legende": "Camera zoom burst , centering on the letter \"U\", on a black Microsoft Wired 600 computer keyboard with Swedish language characters. This is one photo, not a double exposure, made with tiny pauses at t",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8.jpg"
+  },
   "sources": [
     {
       "media": "French Breaches",
