@@ -1,0 +1,37 @@
+{
+  "slug": "caravane-sanitaire-menzel-chaker-depistage-cataracte-diabete",
+  "titre": "Caravane sanitaire à Menzel Chaker : dépistage de la cataracte et du diabète",
+  "chapeau": "Le dimanche 15 novembre 2026, une caravane médicale pluridisciplinaire a offert des consultations à 875 habitants de Menzel Chaker, dans le gouvernorat de Sfax. Parmi les services proposés, les examens ophtalmologiques ont mis en évidence des cas de cataracte et de rétinopathie diabétique.",
+  "corps": "## Une action mobile au service de la population\nUne équipe mixte de professionnels de santé, de cadres administratifs et de bénévoles a déployé une caravane sanitaire à Menzel Chaker, sous la supervision de la direction régionale de la Santé de Sfax. L’événement, organisé conjointement par le Lions Club Sfax Thyna et le Léo du Sud, a été coordonné avec le district sanitaire local et les autorités municipales. Au total, 875 citoyens ont pu bénéficier de consultations et de dépistages dans un dispositif visant à rapprocher les soins des habitants de zones prioritaires.\n\n## Un panel de spécialités médicales\nLes consultations ont couvert un large éventail de disciplines, dont l’ophtalmologie, la gynécologie‑obstétrique, la dermatologie, l’oto‑rhinolaryngologie, la rhumatologie, l’endocrinologie, la gastro‑entérologie, la neurologie, la pédiatrie et la psychiatrie. Des examens échographiques ont également été réalisés. Dans le cadre des soins ophtalmologiques, les praticiens ont détecté douze cas d’atteinte rétinienne liée au diabète et vingt‑et‑une cataractes nécessitant une intervention chirurgicale. Les services de gynécologie‑obstétrique ont permis de réaliser dix tests de dépistage du papillomavirus humain (HPV).\n\n## Dépistages complémentaires et actions de prévention\nParmi les autres activités, un dépistage de l’hypertension a été proposé à 165 participants et des tests de glycémie à 175 personnes, afin d’identifier les maladies chroniques et d’orienter les patients vers un suivi approprié. Des séances d’information ont abordé la santé mentale, l’autopalpation pour le dépistage précoce du cancer du sein, l’importance de l’allaitement maternel et les mesures de prévention de la bronchiolite chez les nourrissons.\n\n## Conséquences concrètes pour les acteurs du secteur\nPour les opticiens et les professionnels de la lunetterie, ce type d’initiative génère des référencements de patients présentant des pathologies oculaires nécessitant une prise en charge spécialisée, notamment la chirurgie de la cataracte ou le suivi de la rétinopathie diabétique. Les patients, quant à eux, bénéficient d’une détection précoce qui facilite l’accès à des traitements adaptés, tout en sensibilisant la population aux enjeux de la santé visuelle et des maladies chroniques. En cas de symptômes oculaires inquiétants, il reste indispensable de consulter un ophtalmologiste ; en situation d’urgence, le numéro d’appel d’urgence (112) doit être composé.",
+  "mots_cles": [
+    "dépistage",
+    "cataracte",
+    "diabète",
+    "santé publique",
+    "Sfax"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-17T06:22:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Sfax%2Cfa%C3%A7ades_de_l%E2%80%99immeuble.jpg/1280px-Sfax%2Cfa%C3%A7ades_de_l%E2%80%99immeuble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gigi sorrentino",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sfax,fa%C3%A7ades_de_l%E2%80%99immeuble.jpg",
+    "legende": "Hôtel de ville, Sfax",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Tunisie Numerique",
+      "titre": "Diabète, cataracte, hypertension : les dépistages menés à Sfax",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMmJaT1FicDEzbVZvZzQwMWI1QUg5cXZ4cUtFRWJjSUtucEJTQmdjREFsaDZiRVk2VmdsbDh1OXM5eGNNX1dxQWltNEtoZ1NfZ1lsSDQ4QXZqc09ZUjVic1lvTjY2V1Itb0pySFF6YWI0OWFuejBxMmgzNXM2aHJLMzZ6cFdiRTR1QnE0NE9vSF9OQzJOdS1J?oc=5"
+    },
+    {
+      "media": "Tunisie Numérique",
+      "titre": "Diabète, cataracte, hypertension : les dépistages menés à Sfax",
+      "url": "https://www.tunisienumerique.com/diabete-cataracte-hypertension-les-depistages-menes-a-sfax/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
