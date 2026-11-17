@@ -120,5 +120,23 @@
     "titres_sources": [
       "Racine, une collection aux coloris uniques signés Lunetier Saint Martin"
     ]
+  },
+  {
+    "titre": "Cambriolage à la voiture-bélier chez l'opticien Krys de Vendôme",
+    "texte": "L'opticien Krys de Vendôme serait victime d'un cambriolage à la voiture-bélier, selon lanouvellerepublique.fr. Aucun dégât n'est encore précisé.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-17T17:26:34+00:00",
+    "titres_sources": [
+      "L’opticien Krys de Vendôme victime d’un cambriolage à la voiture-bélier"
+    ]
+  },
+  {
+    "titre": "Renouvellement triennal des lunettes : impact budgétaire incertain",
+    "texte": "Le renouvellement des lunettes tous les trois ans pourrait entraîner des économies initiales mais coûter davantage à l'État, selon Acuité - Actualités. Le dispositif reste à l'étude pour évaluer son impact budgétaire.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-17T17:26:34+00:00",
+    "titres_sources": [
+      "Renouvellement des lunettes à trois ans : les économies attendues pourraient coûter cher à l'État"
+    ]
   }
 ]

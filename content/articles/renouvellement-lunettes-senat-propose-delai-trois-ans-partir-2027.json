@@ -1,0 +1,37 @@
+{
+  "slug": "renouvellement-lunettes-senat-propose-delai-trois-ans-partir-2027",
+  "titre": "Renouvellement des lunettes : le Sénat propose un délai de trois ans à partir de 2027",
+  "chapeau": "Le Sénat a adopté en première lecture un amendement qui porterait le délai de renouvellement des équipements optiques de deux à trois ans pour les assurés de 16 ans et plus. Cette mesure, qui entrerait en vigueur dès le 1er janvier 2027, reste soumise à l’examen du Parlement et à d’éventuelles modifications.",
+  "corps": "## Un texte législatif en cours d’examen\nLe 17 novembre 2026, le Sénat a voté en première lecture l’amendement n° 585 rectifié bis au projet de loi de financement de la Sécurité sociale (PLFSS) 2027. Déposé par la sénatrice Marie‑Claude Lermytte, il prévoit de passer le délai de renouvellement des équipements optiques – monture et deux verres – de deux à trois ans pour les assurés âgés de 16 ans et plus. Les règles applicables aux moins de seize ans restent inchangées. L’amendement précise que les renouvellements anticipés restent possibles selon la liste des produits et prestations (LPP), notamment en cas d’évolution de la correction ou de situation particulière.\n\n## Portée pour l’Assurance maladie et les complémentaires santé\nSelon le texte, le nouveau délai de trois ans s’appliquerait aux équipements délivrés à compter du 1er janvier 2027 pour l’Assurance maladie. La même périodicité serait imposée aux contrats de complémentaires santé responsables souscrits ou renouvelés à partir de cette même date. L’objectif déclaré est de limiter les dépenses de santé en réduisant la fréquence des renouvellements.\n\n## Le processus législatif reste ouvert\nL’adoption du texte au Sénat ne constitue pas une validation définitive. Un vote public solennel sur l’ensemble du PLFSS 2027 est prévu le 18 novembre 2026 au Sénat, suivi d’une nouvelle lecture à l’Assemblée nationale. En cas de désaccord, le projet pourrait être renvoyé en commission mixte paritaire. Le gouvernement pourrait également recourir à l’article 49.3 de la Constitution pour imposer le texte, ce qui entraînerait la mise en cause de la responsabilité du gouvernement sur le budget de la Sécurité sociale.\n\n## Conséquences concrètes pour les professionnels et les patients\nPour les magasins d’optique, un allongement du cycle de renouvellement pourrait réduire la fréquence des achats de montures et de verres, impactant ainsi le volume de ventes récurrentes. Les opticiens devront toutefois rester vigilants aux cas de renouvellement anticipé prévus par la LPP, qui maintiennent la possibilité de proposer de nouveaux équipements lorsqu’une évolution de la correction ou une situation particulière le justifie. Pour les assurés, le passage à un intervalle de trois ans signifie qu’ils devront attendre davantage avant de pouvoir changer de lunettes, sauf s’ils remplissent les critères d’un renouvellement anticipé.",
+  "mots_cles": [
+    "renouvellement optique",
+    "Assurance maladie",
+    "complémentaire santé",
+    "PLFSS 2027"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-17T17:26:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Palais_Luxembourg_Sunset.JPG/1280px-Palais_Luxembourg_Sunset.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benh LIEU SONG with some parts cloned out by Nicolas SANCHEZ",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Luxembourg_Sunset.JPG",
+    "legende": "The palace of Luxembourg , in the Luxembourg garden , Paris , at sunset.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palais Luxembourg Sunset.JPG"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Renouvellement optique tous les 3 ans : que prévoit l’amendement adopté par le Sénat pour 2027 ?",
+      "url": "https://www.acuite.fr/actualites/profession/legislation/renouvellement-optique-tous-les-3-ans-que-a338343"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Renouvellement optique tous les 3 ans : que prévoit l’amendement adopté par le Sénat pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnFRU2JfemNQWVlNTjAzOWY5S0pwZUNjaG8yNHhqM2I5REhGYnA2Wm1wQ2F4MzVVNWlFSTFLTkFrX2o4ZUtxM0d0eExUMUVEYmFnN2FWSXpMRDBsYVRSOGR4MFFkS1BYMnhka2F5MUxsMkRQRkx6emNtSmxKM2xwbDFBY3R2T2VrR0Jqb25LUDJvSzJJdjI5TjU2em1QZGdPNzF1VVhxWGQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
