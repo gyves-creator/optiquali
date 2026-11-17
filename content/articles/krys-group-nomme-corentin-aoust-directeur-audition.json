@@ -1,0 +1,42 @@
+{
+  "slug": "krys-group-nomme-corentin-aoust-directeur-audition",
+  "titre": "Krys Group nomme Corentin d’Aoust directeur de l’audition",
+  "chapeau": "Krys Group a annoncé la nomination de Corentin d’Aoust à la tête de son activité audition, avec son intégration au comité de direction. Cette décision s’inscrit dans la stratégie du groupe visant à renforcer sa présence dans la santé sensorielle en France.",
+  "corps": "## Nomination et missions\r\nKrys Group, le réseau coopératif d’optique et d’audition, a confié la direction de son secteur audition à Corentin d’Aoust. Issu d’Amplifon, où il a occupé le poste de directeur Retail Excellence en Belgique puis en France, il rejoint le comité de direction du groupe. Sa mission principale est d’accompagner le développement de l’activité audition, en structurant une équipe dédiée, en simplifiant les processus opérationnels et en renforçant la qualité de service pour le réseau de points de vente.\r\n\r\n## Enjeux de croissance pour le groupe\r\nLe groupe indique être en passe d’atteindre 500 centres d’audition en 2026, avec un chiffre d’affaires prévisionnel de 67,2 millions d’euros, soit une progression de 20 % sur un an. L’objectif à moyen terme est de porter le nombre de points de vente à 715 d’ici 2030, consolidant ainsi sa position d’acteur majeur de la santé sensorielle en France. Cette ambition repose sur la synergie entre les activités d’optique et d’audition, renforcée par le modèle coopératif de Krys.\r\n\r\n## Impact pour les professionnels et les patients\r\nL’arrivée de Corentin d’Aoust au sein du comité de direction devrait favoriser une meilleure coordination entre les équipes d’audition et les opticiens du réseau, facilitant la mise en œuvre de projets communs et l’amélioration du parcours patient. Pour les patients, cela se traduit par un accès élargi à des services d’audition intégrés à leurs besoins visuels, dans un cadre où la qualité de service est explicitement renforcée.\r\n\r\n## Contexte sectoriel\r\nCette nomination intervient dans un contexte où les réseaux de santé sensorielle cherchent à consolider leurs offres pour répondre à la demande croissante de soins auditifs, notamment avec le vieillissement de la population. Krys Group mise sur une organisation plus structurée pour rester compétitif face aux acteurs spécialisés et aux nouvelles technologies d’audition.",
+  "mots_cles": [
+    "Krys Group",
+    "audition",
+    "Corentin d’Aoust",
+    "santé sensorielle"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-17T13:38:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Krys_group_codir.jpg/1280px-Krys_group_codir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Agencewise",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krys_group_codir.jpg",
+    "legende": "Entrepôt de la centrale d'achat CODIR à Bazainville ( Yvelines )",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Krys group codir.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Ouïe Magazine",
+      "titre": "Krys nomme un directeur Audition et l’intègre au comité de direction",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVG9RNWhqRk9IVGtYdnkyYkxkWi1TVm0tU0lvZmZSTkpwdmVMaEphSnIyd1Jjb0IxaG82ZGZMZzd3SFg2ckU5WFdKc1ItTmdndTFHa3dqRFA5REZiUl9lSFNhS2NIU1huekdQdmQwMUZnTDFHY0ZDR2hyMzU3MWRzc2M3c0R6VnJzdXRfOQ?oc=5"
+    },
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Krys Group confie la direction de son activité audition à Corentin d’Aoust",
+      "url": "https://www.acuite.fr/actualites/profession/krys-group-confie-la-direction-de-son-activite-a338323"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Krys Group confie la direction de son activité audition à Corentin d’Aoust",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGF0UHlaUWpPOVBUUU82ZTg3ZV9ja2NBYm94Q3c5NG5QQjhHOXB0MkFFcnktQVdsWGdBNEZCQ05NQ240RDE0cXJadWpCX1dJNEhEVWZmUXpNYmZUcWk2WUFHOTJSRW0zNXh6R1JUR21wbVYwRnJ6dzY5MjBkVDJ6NGFHQUNPZGdna3EzOUtwRG93VXp2dktGSVllM1Y2aEk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
