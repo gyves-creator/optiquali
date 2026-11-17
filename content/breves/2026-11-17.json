@@ -65,5 +65,23 @@
     "titres_sources": [
       "Meilleure mutuelle familiale : guide et comparatif 2026"
     ]
+  },
+  {
+    "titre": "Ouverture du magasin Les Lunettes d’Alicia à Savigné",
+    "texte": "Le nouveau commerce d’optique Les Lunettes d’Alicia a inauguré son magasin à Savigné, élargissant l’offre locale de lunettes et services optiques. Les habitants pourront désormais se procurer des verres correcteurs et accessoires sur place.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-17T12:41:21+00:00",
+    "titres_sources": [
+      "Le magasin d’optique Les Lunettes d’Alicia a ouvert ses portes à Savigné"
+    ]
+  },
+  {
+    "titre": "Pétition contre l’IA sur les lunettes connectées",
+    "texte": "Il semblerait qu’une pétition en ligne appellerait à interdire l’usage de l’intelligence artificielle sur les lunettes connectées, invoquant le respect de la liberté individuelle. Les signataires demanderaient aux législateurs de légiférer rapidement.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-17T12:41:21+00:00",
+    "titres_sources": [
+      "Stop à l'intelligence artificielle sur les lunettes connectées ! Oui à la liberté pour tous !"
+    ]
   }
 ]
