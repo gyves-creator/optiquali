@@ -92,5 +92,24 @@
     "titres_sources": [
       "Méfiez-vous de ce café très courant : il serait lié à une grave maladie des yeux"
     ]
+  },
+  {
+    "titre": "Environ 3 millions de Français privés de prise en charge totale santé",
+    "texte": "Une association d'opticiens signale qu'environ trois millions de Français ne bénéficient pas du dispositif 100 % santé, faute de mutuelle ou de prise en charge suffisante. Ces personnes rencontrent des difficultés pour financer leurs soins optiques.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-18T10:44:45+00:00",
+    "titres_sources": [
+      "Face à la précarité, près de \"3 millions de personnes n'ont pas accès au 100% santé\", alerte une association d'opticiens",
+      "Précarité financière : \"Environ 3 millions de personnes en France n'ont pas accès au 100% santé\", alerte une association"
+    ]
+  },
+  {
+    "titre": "IA et stimulants menacent l'intégrité du suneung en Corée du Sud",
+    "texte": "Une affaire de triche aurait impliqué l'intelligence artificielle, alimentant les craintes de fraudes aux lunettes connectées lors du suneung, l'examen d'entrée à l'université en Corée du Sud. Les autorités envisagent de renforcer les contrôles pour préserver l'équité de l'épreuve.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-18T10:44:45+00:00",
+    "titres_sources": [
+      "En Corée du Sud, l’examen crucial du “suneung” bousculé par l’IA et les stimulants"
+    ]
   }
 ]
