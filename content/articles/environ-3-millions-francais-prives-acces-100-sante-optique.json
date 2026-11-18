@@ -1,0 +1,38 @@
+{
+  "slug": "environ-3-millions-francais-prives-acces-100-sante-optique",
+  "titre": "Environ 3 millions de Français privés d’accès au 100 % santé optique",
+  "chapeau": "Près de trois millions de personnes ne bénéficient pas du dispositif 100 % santé pour leurs soins optiques. L’association Vision Solidarité, représentée par l’opticienne Élodie Vacherot, propose des lunettes neuves et gratuites aux publics en situation de précarité.",
+  "corps": "## Un besoin de prise en charge qui augmente\nSelon la troisième vague de la consultation « Dites‑le ICI » réalisée avec Odoxa, plus de la moitié des Français (55 %) déclarent rencontrer des difficultés financières pour se soigner. Dans le domaine de l’optique, le dispositif 100 % santé garantit le remboursement intégral des lunettes aux personnes disposant d’une sécurité sociale et d’une mutuelle ou de la complémentaire santé solidaire. Cependant, les dépêches indiquent qu’environ trois millions de personnes ne remplissent pas ces conditions et se retrouvent exclues du plein remboursement, ce qui rend le coût d’une paire de lunettes – estimé à 120 € pour des verres classiques et à 300 € pour des verres progressifs – difficilement supportable.\n\n## Une réponse solidaire via Vision Solidarité\nL’association Vision Solidarité, portée par l’opticienne Élodie Vacherot, a mis en place un réseau d’aide destiné aux personnes en situation de précarité. Elle s’appuie sur plus de 300 organismes sociaux et collectivités locales pour orienter les bénéficiaires vers des permanences de professionnels de santé bénévoles. Le réseau, d’abord implanté en Île‑de‑France, compte désormais plus de 34 points d’accueil répartis sur l’ensemble du territoire. Toutes les lunettes distribuées sont neuves, adaptées à la correction visuelle du patient et offertes sans frais.\n\n## Conséquences concrètes pour les opticiens et les patients\nPour les magasins d’optique, le développement de ces permanences implique une coordination accrue avec les acteurs sociaux et une gestion des délais d’attente, qui se sont allongés à un peu plus d’un mois selon les déclarations de l’association. Les opticiens peuvent être sollicités pour participer à ces actions bénévoles ou pour orienter les clients vers les structures d’accompagnement. Du côté des patients, la connaissance de ce dispositif permet d’accéder à une prise en charge complète même en l’absence de mutuelle, en se rapprochant du Centre communal d’action sociale (CCAS) de leur commune ou d’une permanence Vision Solidarité proche.",
+  "mots_cles": [
+    "100% santé",
+    "précarité",
+    "optique",
+    "Vision Solidarité",
+    "lunettes gratuites"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-18T13:40:17+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Hans_Anders_optician_shop%2C_Wetteren%2C_2024.jpg/1280px-Hans_Anders_optician_shop%2C_Wetteren%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DimiTalen",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Hans_Anders_optician_shop,_Wetteren,_2024.jpg",
+    "legende": "Hans Anders optician shop, Wetteren, 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hans Anders optician shop, Wetteren, 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "Franceinfo",
+      "titre": "Face à la précarité, près de \"3 millions de personnes n'ont pas accès au 100% santé\", alerte une association d'opticiens",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZVhPQ1k2YlNENVB4TzdYTUMwLVZadW9ORjBPMFpmUlYzUTBETU9NcS1GYWhrYWJaVUZPQ2pZTmdsbDFjbmFMdXFwZzR2UF9BRTFSM3paX0ZFYzRJV0dHU0pKZXFWMVozVGE4bG8xcDNLUG1LVk1aN29vbnVmU2daaGN4QUZGVEtyamdXX2dWSlZ2R2R5QzFVS0lIcTJGSHZRUV85VlczaXRhZU5HNWg4Z1FIUGNSNEJHS3VGR2dXUzhGMkFSSnN5dWRxMnpLQ01VNjVwa2cyZTBHMzRqcWpVRGY3Vlp6dXdGeGJxbVpCSnhMdw?oc=5"
+    },
+    {
+      "media": "ici",
+      "titre": "Précarité financière : \"Environ 3 millions de personnes en France n'ont pas accès au 100% santé\", alerte une association",
+      "url": "https://www.ici.fr/emissions/l-invite-d-actu-ici-paris-ile-de-france/precarite-financiere-environ-3-millions-de-personnes-en-france-n-ont-pas-acces-au-100-sante-alerte-une-association-8954168"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

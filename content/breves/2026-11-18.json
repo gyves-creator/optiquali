@@ -147,5 +147,23 @@
     "titres_sources": [
       "Les Galaxy Glasses et le divertissement nomade"
     ]
+  },
+  {
+    "titre": "HSBC revoit à Hold la recommandation sur EssilorLuxottica",
+    "texte": "Selon TradingView, HSBC aurait abaissé sa recommandation sur EssilorLuxottica à Hold, invoquant des soucis de gouvernance et le manque de catalyseurs. Cette décision pourrait accentuer l'incertitude des investisseurs.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-18T13:40:30+00:00",
+    "titres_sources": [
+      "HSBC cuts EssilorLuxottica to Hold as governance, lack of catalysts creates uncertainty"
+    ]
+  },
+  {
+    "titre": "Corée du Sud inspectera les lunettes des candidats à l'examen",
+    "texte": "D'après 7sur7.be, la Corée du Sud envisagerait de vérifier chaque paire de lunettes portée lors de l'examen national d'entrée à l'université, afin de contrer les fraudes à l'IA. Cette mesure viserait à garantir l'intégrité des épreuves.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-18T13:40:30+00:00",
+    "titres_sources": [
+      "Les Sud-Coréens obligés de retirer leurs lunettes lors des examens après des cas de triche avec l’IA"
+    ]
   }
 ]

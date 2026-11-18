@@ -1,0 +1,33 @@
+{
+  "slug": "caravane-ophtalmologique-guera-716-cataractes-operees-gratuitement",
+  "titre": "Caravane ophtalmologique au Guéra : 716 cataractes opérées gratuitement",
+  "chapeau": "Une caravane ophtalmologique, lancée le 11 novembre à Mongo, a permis la prise en charge chirurgicale gratuite de 716 cataractes. L’opération, organisée par le ministère de la Santé publique du Tchad avec l’ONG Direct Aid et l’hôpital Al Dossari, s’inscrit dans le Programme national de lutte contre la cécité.",
+  "corps": "## Une campagne de santé publique\n\nDu 11 au 17 novembre 2026, une équipe médicale venue de N’Djamena s’est rendue à Mongo, dans la province du Guéra, pour mettre en œuvre une caravane ophtalmologique. Cette initiative a été coordonnée par le ministère de la Santé publique du Tchad, en partenariat avec l’ONG Direct Aid et l’hôpital Al Dossari. Au terme de la semaine, 716 patients diagnostiqués avec une cataracte ont bénéficié d’une intervention chirurgicale gratuite, réalisée dans le cadre du Programme national de lutte contre la cécité. La cérémonie de clôture s’est déroulée dans la cour de l’hôpital provincial de Mongo, en présence du président du Conseil provincial, Ahmat Sorto Ramadane, et du délégué provincial de la Santé publique, Dr Abdoulaye Moustapha Fadoul.\n\n## Impact sur la population locale\n\nLa cataracte, opacification du cristallin, représente la principale cause de cécité évitable dans le monde. Une chirurgie adaptée permet de restaurer la vision dans la grande majorité des cas. En offrant des opérations gratuites à plus de sept cents personnes, la caravane a considérablement amélioré l’accès aux soins spécialisés pour les habitants du Guéra, souvent confrontés à des distances importantes et à un manque d’infrastructures ophtalmologiques. Les autorités locales ont souligné que cette mobilisation contribue à réduire le taux de cécité dans la région et à renforcer la sensibilisation aux problèmes de santé visuelle.\n\n## Perspectives et continuité\n\nLe succès de cette campagne a été salué comme un modèle à reproduire dans d’autres provinces du pays. Le président du Conseil provincial a encouragé la multiplication d’initiatives similaires, notamment pour les populations vulnérables. Les responsables sanitaires ont indiqué que le ministère de la Santé publique envisage de planifier d’autres caravannes au cours de l’année, afin de poursuivre la lutte contre la cécité évitable et d’améliorer l’équité d’accès aux soins ophtalmologiques dans tout le Tchad. Les patients présentant des symptômes de baisse de vision, de douleur oculaire ou d’œil rouge sont invités à consulter un ophtalmologiste, et en cas de perte brutale de la vue, à appeler les urgences (15 ou 112).",
+  "mots_cles": [
+    "cataracte",
+    "caravane ophtalmologique",
+    "santé publique",
+    "Tchad",
+    "chirurgie oculaire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-18T13:40:25+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gu%C3%A9ra-3.jpg/1280px-Gu%C3%A9ra-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "120",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9ra-3.jpg",
+    "legende": "granitic landscape of Guéra, central Chad",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Guéra-3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Tchadinfos",
+      "titre": "Guera : 716 patients opérés de la cataracte à l’issue d’une caravane ophtalmologique",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1B4SmVOWkJpQUFtcng2TE9wS2lzWkVQUVN5d3EwbGtIU3o5Y1BwRmlXOGFUUlF6emJXLTNFV3pfZmUtSEdlVEtYUndpUVFqUkJJbTFJaEFWMElBVXNrelllcjdkOWltMDZ3NTBjSVhlbjQtVzNTOTJLOHB1Z1lPSUU3d3NuWTZublBJZzViMkNRWFlNVzlsWV9YcTI5d0VEVXRtRXpyX1haSkpEcnZRSjRMYkxpQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
