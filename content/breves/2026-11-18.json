@@ -213,5 +213,14 @@
     "titres_sources": [
       "Qui est Francesco Milleri, patron le mieux payé des entreprises du CAC40 ?"
     ]
+  },
+  {
+    "titre": "Le Grand Conseil vaudois veut encadrer les lunettes IA",
+    "texte": "Le Grand Conseil du canton de Vaud envisagerait d’établir un cadre juridique plus précis pour les lunettes équipées d’intelligence artificielle. Cette mesure viserait à clarifier les obligations des fabricants et à garantir la protection des utilisateurs.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-18T16:46:44+00:00",
+    "titres_sources": [
+      "Lunettes connectées à l'IA : le Grand Conseil vaudois souhaite un encadrement plus clair"
+    ]
   }
 ]
