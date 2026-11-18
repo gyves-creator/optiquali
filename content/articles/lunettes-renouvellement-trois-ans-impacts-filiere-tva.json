@@ -1,0 +1,32 @@
+{
+  "slug": "lunettes-renouvellement-trois-ans-impacts-filiere-tva",
+  "titre": "Lunettes : renouvellement à trois ans, impacts sur la filière et la TVA",
+  "chapeau": "Le Sénat a adopté un amendement prévoyant d’allonger à trois ans le délai de renouvellement des lunettes remboursées pour les assurés de 16 ans et plus. Cette mesure, censée réduire les dépenses de santé, pourrait toutefois entraîner une baisse d’activité pour les opticiens et diminuer les recettes de TVA.",
+  "corps": "## Objectif de l'amendement\nLe 16 novembre, le Sénat a voté l'amendement n° 585 rectifié bis, intégré au projet de loi de financement de la sécurité sociale (PLFSS) 2027. Il propose de porter de deux à trois ans le délai de renouvellement des équipements optiques remboursés, tout en maintenant la possibilité de renouvellements anticipés en cas d’évolution de la correction visuelle. L’objectif déclaré est d’espacer les remboursements afin de contenir les dépenses de santé.\n\n## Financement actuel de l’optique médicale\nPour les équipements de classe B à prix libres, la participation de l’Assurance maladie obligatoire (AMO) reste très faible : 3 centimes pour la monture et 3 centimes par verre, soit 9 centimes pour un ensemble complet. La majeure partie du financement provient des organismes complémentaires d’assurance maladie (OCAM) et des ménages. Selon la Drees, en 2025, les complémentaires ont couvert 69,4 % des dépenses d’optique médicale, les ménages 26,2 % et la Sécurité sociale 4,4 %.\n\n## Conséquences économiques attendues\nUne allongement du délai de renouvellement pourrait réduire la fréquence d’achat des lunettes, affectant ainsi le chiffre d’affaires des opticiens, des fabricants et de leurs fournisseurs. La baisse des ventes d’équipements optiques, soumis à la TVA, risquerait de diminuer les recettes fiscales de l’État. Le texte précise que le report d’achat pourrait simplement décaler les recettes de TVA dans le temps plutôt que les éliminer définitivement, selon le comportement des consommateurs.\n\n## Implications concrètes\nPour les professionnels de l’optique, la mesure pourrait se traduire par une moindre rotation de stock et une pression sur le volume de ventes. Pour les assurés, l’allongement du délai implique de conserver leurs lunettes plus longtemps, avec la nécessité de surveiller l’évolution de leur correction visuelle et, le cas échéant, de consulter un ophtalmologiste.",
+  "mots_cles": [
+    "renouvellement lunettes",
+    "TVA",
+    "optique médicale",
+    "assurance complémentaire"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-18T06:24:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hemicycle_Senat_France.jpg/1280px-Hemicycle_Senat_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jackintosh",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hemicycle_Senat_France.jpg",
+    "legende": "Senate of France Amphitheater Sculptures from left to right: Turgot; Daguesseau; Lhopital; Colbert; Mole Malesherbes Portalis",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hemicycle Senat France.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Renouvellement des lunettes à trois ans : les économies attendues pourraient coûter cher à l'État",
+      "url": "https://www.acuite.fr/actualites/profession/legislation/renouvellement-des-lunettes-trois-ans-les-a338346"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

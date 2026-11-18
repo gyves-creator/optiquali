@@ -1,0 +1,33 @@
+{
+  "slug": "conference-orleans-prevention-myopie-chez-enfants",
+  "titre": "Conférence à Orléans sur la prévention de la myopie chez les enfants",
+  "chapeau": "Une conférence intitulée « Enfant, écrans, myopie : comprendre et agir » se tiendra le 18 novembre à la Médiathèque d’Orléans, dans le cadre de la quatrième Semaine nationale de la myopie. L’événement vise à informer les parents sur trois actions simples – prévention, dépistage et ralentissement – pour limiter l’apparition et la progression de la myopie chez les jeunes.",
+  "corps": "## Une conférence au cœur de la Semaine nationale de la myopie\nDans le cadre de la quatrième édition de la Semaine nationale de la myopie, qui se déroulera du 23 au 29 novembre 2026, la Médiathèque d’Orléans accueille le mercredi 18 novembre une rencontre ouverte au public. Intitulée « Enfant, écrans, myopie : comprendre et agir », la séance réunit le Dr Spela Trdina, ophtalmologiste, et Christophe Rocher, opticien, pour présenter les facteurs favorisant la progression de la myopie chez les enfants et les mesures concrètes que les parents peuvent mettre en œuvre.\n\n## Trois gestes simples pour les parents\nL’organisateur rappelle trois piliers d’action : \n1. **Je préviens** – encourager les bonnes habitudes visuelles : davantage de temps passé à l’extérieur, réduction du temps d’écran, pauses visuelles régulières et sommeil suffisant. \n2. **Je dépiste** – faire contrôler la vision de l’enfant dès les premiers signes d’alerte, puis à 3 ans, 6 ans et tous les deux ans pendant la scolarité. \n3. **Je freine** – suivre les recommandations de l’ophtalmologiste, notamment le port éventuel de verres ou de lentilles spécifiques, pour ralentir la progression et prévenir les complications futures comme la cataracte, le glaucome ou le décollement de rétine.\n\nUne campagne d’affichage illustrant ces trois gestes sera diffusée dans les cabinets de pédiatrie, d’ophtalmologie, d’orthoptie et chez les opticiens, afin d’amplifier le message auprès des familles.\n\n## Un enjeu mondial\nLe programme souligne que la moitié de la population mondiale pourrait être myope d’ici 2050, ce qui rend la sensibilisation et les actions de prévention d’autant plus cruciales. L’intervention du Dr Trdina et de M. Rocher vise à rendre ces enjeux compréhensibles pour le grand public et à inciter les parents à adopter les comportements recommandés.\n\n**Impact pour les professionnels** : les opticiens recevront les affiches de la campagne et seront invités à informer leurs clients sur les critères de dépistage et les options de freinage de la myopie. Pour les patients, la conférence propose des repères clairs pour agir dès le plus jeune âge et ainsi réduire le risque de progression importante de la myopie.",
+  "mots_cles": [
+    "myopie",
+    "prévention",
+    "enfants",
+    "conférence",
+    "opticien"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-18T06:25:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/M%C3%A9diath%C3%A8que_d%27Orl%C3%A9ans_-_vue_Est.jpg/1280px-M%C3%A9diath%C3%A8que_d%27Orl%C3%A9ans_-_vue_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U4you",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9diath%C3%A8que_d%27Orl%C3%A9ans_-_vue_Est.jpg",
+    "legende": "Médiathèque d'Orléans - vue Est",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Médiathèque d'Orléans - vue Est.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Comprendre et agir contre la myopie chez les plus jeunes, une conférence à Orléans",
+      "url": "https://actu.fr/centre-val-de-loire/orleans_45234/comprendre-et-agir-contre-la-myopie-chez-les-plus-jeunes-une-conference-a-orleans_65062081.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
