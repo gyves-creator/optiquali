@@ -1,0 +1,33 @@
+{
+  "slug": "mutuelles-prise-charge-lunettes-focus-offres-april",
+  "titre": "Mutuelles et prise en charge des lunettes : focus sur les offres APRIL",
+  "chapeau": "Les mutuelles différencient leurs remboursements optiques, notamment grâce aux forfaits et aux réseaux partenaires. APRIL propose jusqu’à 500 € de prise en charge pour une paire complète, dans le cadre du dispositif 100 % Santé.",
+  "corps": "## Remboursement de base et rôle du 100 % Santé\nEn France, la Sécurité sociale ne rembourse qu’une fraction très faible du prix des équipements optiques à tarif libre. Le dispositif \"100 % Santé\" permet toutefois aux assurés qui choisissent les offres correspondantes de bénéficier d’une prise en charge totale, incluant les verres progressifs, sans reste à charge. Cette règle s’applique dès lors que la mutuelle complète le remboursement de la Sécurité sociale.\n\n## Ce que les mutuelles peuvent offrir de plus\nToutes les complémentaires santé affichent une couverture optique, mais les montants varient. Le critère principal reste le plafond de remboursement par paire de lunettes (monture + verres) sur une période généralement de deux ans. Selon le texte, les meilleures formules atteignent 500 € par équipement. Un réseau de soins partenaires et le tiers‑payant permettent aux clients de ne pas avancer les frais chez l’opticien, ce qui simplifie la transaction.\n\n## L’offre APRIL pour les opticiens et leurs patients\nAPRIL se positionne parmi les assureurs proposant les niveaux les plus élevés de prise en charge optique. Selon la formule souscrite, la mutuelle peut couvrir jusqu’à 500 € pour une paire complète, dans les limites du contrat. L’offre Flexi Santé permet de renforcer spécifiquement le poste optique (et dentaire) sans impacter les garanties des autres postes. De plus, APRIL indique que le niveau de prise en charge peut augmenter automatiquement après 1, 2 ou 3 ans d’adhésion, sans démarche supplémentaire de la part de l’assuré.\n\n## Conséquences concrètes pour les magasins d’optique\nPour les opticiens, la présence d’une mutuelle comme APRIL dans le portefeuille de leurs clients implique :\n- La possibilité d’appliquer le tiers‑payant, ce qui évite le décaissement initial du client.\n- Un intérêt à proposer des équipements correspondant aux critères du panier \"100 % Santé\" afin de garantir le zéro reste à charge.\n- Un besoin de connaître les plafonds de remboursement afin d’ajuster les devis et d’informer clairement les patients sur le reste à charge éventuel.\nEn maîtrisant ces éléments, les professionnels de la lunetterie peuvent optimiser la satisfaction client tout en sécurisant leurs ventes.",
+  "mots_cles": [
+    "mutuelle",
+    "remboursement optique",
+    "APRIL",
+    "100 % Santé",
+    "tiers payant"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-18T10:26:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Pearl_Assurance_House%2C_Kirkgate%2C_Bradford_%2820_April_2024%29.jpg/1280px-Pearl_Assurance_House%2C_Kirkgate%2C_Bradford_%2820_April_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mtaylor848",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pearl_Assurance_House,_Kirkgate,_Bradford_(20_April_2024).jpg",
+    "legende": "Pearl Assurance House, Kirkgate, Bradford, West Yorkshire. Taken on the afternoon of Saturday the 20th April 2024.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pearl Assurance House, Kirkgate, Bradford (20 April 2024).jpg"
+  },
+  "sources": [
+    {
+      "media": "Femme Actuelle",
+      "titre": "Quelle mutuelle santé rembourse bien les lunettes ? Le guide complet 2026",
+      "url": "https://www.femmeactuelle.fr/sante/quelle-mutuelle-sante-rembourse-bien-les-lunettes-le-guide-complet-2026-2213342"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

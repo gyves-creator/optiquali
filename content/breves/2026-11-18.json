@@ -73,5 +73,24 @@
     "titres_sources": [
       "Les élus veulent encadrer ces lunettes qui filment «à notre insu»"
     ]
+  },
+  {
+    "titre": "Johnson & Johnson acquiert Ollin Biosciences, biotech rétinienne",
+    "texte": "Johnson & Johnson a annoncé l'acquisition d'Ollin Biosciences, une société de biotechnologie spécialisée dans les maladies de la rétine. Cette opération renforce la présence du groupe dans le secteur des traitements oculaires.",
+    "rubrique": "verres-lentilles",
+    "publie_le": "2026-11-18T10:26:13+00:00",
+    "titres_sources": [
+      "Johnson & Johnson va acquérir Ollin Biosciences, une biotech spécialisée dans les pathologies rétiniennes",
+      "Johnson & Johnson va acquérir Ollin Biosciences, une biotech spécialisée dans les pathologies rétiniennes"
+    ]
+  },
+  {
+    "titre": "Un café très répandu pourrait être lié à une maladie oculaire grave",
+    "texte": "Selon La santé au quotidien, la consommation d'un café très répandu serait associée à une maladie oculaire grave. Cette hypothèse incite les professionnels à surveiller les patients présentant ce facteur de risque.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-18T10:26:13+00:00",
+    "titres_sources": [
+      "Méfiez-vous de ce café très courant : il serait lié à une grave maladie des yeux"
+    ]
   }
 ]
