@@ -1,0 +1,33 @@
+{
+  "slug": "francesco-milleri-pdg-essilorluxottica-devient-dirigeant-mieux",
+  "titre": "Francesco Milleri, PDG d'EssilorLuxottica, devient le dirigeant le mieux rémunéré du CAC40",
+  "chapeau": "Le chef d'EssilorLuxottica a perçu 33,3 millions d’euros pour l’exercice 2025, dépassant largement la moyenne des cadres du CAC40. Son parcours, mêlant finance, conseil et technologies numériques, est détaillé dans les dernières informations publiées.",
+  "corps": "## Une rémunération hors norme\nSelon une étude du cabinet Proxinvest, le président‑directeur général d’EssilorLuxottica, Francesco Milleri, a reçu 33,3 millions d’euros au titre de l’exercice 2025. Ce montant représente une hausse par rapport aux 23,1 millions perçus l’année précédente et le place bien au‑dessus de la moyenne de 7,5 millions d’euros des dirigeants du CAC40. En termes de pouvoir d’achat, il équivaut à environ 1 540 ans de SMIC brut, soulignant l’écart important entre cette rémunération et les salaires standards en France.\n\n## Un parcours atypique au cœur de l’optique mondiale\nFrancesco Milleri a construit sa carrière entre la finance internationale, le conseil et le numérique avant de prendre la tête du groupe leader mondial de l’optique. Diplômé en droit à l’université de Florence, il a enseigné l’économie politique de 1984 à 1986. Il a ensuite obtenu un master en gestion à l’université Bocconi de Milan en 1987, avant de se spécialiser en finance d’entreprise à l’université de New York. Il débute en 1988 comme consultant auprès de multinationales et fonde en 1996 un groupe dédié aux technologies d’automatisation numérique, qu’il développe pendant près de vingt ans avant d’intégrer la direction de Luxottica.\n\nÀ partir de janvier 2017, il pilote l’intégration d’Essilor et de Luxottica aux côtés de Paul du Saillant. Nommé directeur général en décembre 2020, il devient président‑directeur général le 28 juin 2022. En dehors de ses fonctions opérationnelles, il siège aux instances de la Fondation Leonardo Del Vecchio et de l’Institut européen d’oncologie, et a reçu en 2025 le titre honorifique de « Cavaliere del Lavoro » décerné par le président de la République italienne.\n\n## Implications pour le secteur\nCette rémunération record reflète la position financière solide d’EssilorLuxottica, groupe qui concentre une part importante du marché mondial de l’optique et de la lunetterie. Bien que le montant ne modifie pas directement les pratiques des opticiens, il souligne l’importance stratégique du groupe dans les décisions d’investissement et de développement de nouvelles technologies, susceptibles d’impacter l’offre de produits disponibles pour les professionnels et les consommateurs.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "Francesco Milleri",
+    "rémunération",
+    "CAC40",
+    "optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-18T17:27:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Luxottica_Furniture_Hand_Carving%2C_No_CNC.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Khizerhayat7786",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxottica_Furniture_Hand_Carving,_No_CNC.webp",
+    "legende": "Tha Hand Carving By Manufacturing Company, Luxottica Furniture",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Luxottica Furniture Hand Carving, No CNC.webp"
+  },
+  "sources": [
+    {
+      "media": "20 Minutes",
+      "titre": "Qui est Francesco Milleri, patron le mieux payé des entreprises du CAC40 ?",
+      "url": "https://www.20minutes.fr/economie/4263918-20261118-francesco-milleri-patron-mieux-paye-entreprises-cac40"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
