@@ -16,5 +16,26 @@
     "titres_sources": [
       "Atol confie trois créations à Jenifer, déjà disponibles à moins de 30 euros"
     ]
+  },
+  {
+    "titre": "Recommandations d'analystes revues pour EssilorLuxottica et L'Oréal",
+    "texte": "Des analystes de plusieurs maisons, dont Investir Les Echos et Boursorama, ont modifié leurs avis sur EssilorLuxottica, L'Oréal, Air France‑KLM, Dassault Systèmes, Eramet, Alstom, Siemens et Deutsche Boerse. Le groupe Santander a également changé d'opinion sur Air France‑KLM et L'Oréal à la Bourse de Paris.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-18T08:00:12+00:00",
+    "titres_sources": [
+      "EssilorLuxottica, L'Oréal, Air France-KLM, Dassault Systèmes, Eramet, Alstom mais aussi Siemens et Deutsche Boerse ailleurs en Europe : toutes les recommandations des analystes",
+      "Les changements de recommandations : Eramet, Essilorluxottica",
+      "EssilorLuxottica, L'Oréal, Air France-KLM, Dassault Systèmes, Eramet, Alstom mais aussi Siemens et Deutsche Boerse ailleurs en Europe : toutes les recommandations des analystes"
+    ]
+  },
+  {
+    "titre": "Test des lunettes connectées Rokid AI Glasses à 700 €",
+    "texte": "Rokid proposerait des lunettes connectées AI Glasses, présentées à 700 €, intégrant écran, caméra et intelligence artificielle dans une monture de 49 g. Rotek aurait testé ces modèles, soulignant leurs fonctions d’affichage et de capture d’image.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-18T08:00:12+00:00",
+    "titres_sources": [
+      "Rokid AI Glasses : notre test de ces lunettes connectées avec écran à 700 euros",
+      "Rokid AI Glasses : notre test de ces lunettes connectées avec écran à 700 euros"
+    ]
   }
 ]
