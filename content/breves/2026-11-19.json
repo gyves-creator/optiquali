@@ -16,5 +16,24 @@
     "titres_sources": [
       "Apple Glass : présentation à la WWDC 2027 pour les lunettes connectées IA d'Apple"
     ]
+  },
+  {
+    "titre": "L’hôpital du Confluent à Rezé développe l’ophtalmologie et la chirurgie",
+    "texte": "L’hôpital privé du Confluent, installé près de Rezé depuis 2003, ajoute de nouveaux espaces de consultation et salles de bloc opératoire. Ces aménagements permettront d’élargir l’offre en ophtalmologie, chirurgie de la main et endoscopie.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-19T06:45:26+00:00",
+    "titres_sources": [
+      "Près de Nantes, cet hôpital s’agrandit avec de nouveaux espaces de consultation et salles de bloc opératoire"
+    ]
+  },
+  {
+    "titre": "Meilleurtaux publie comparatifs mutuelles 2026 pour retraités et seniors",
+    "texte": "Meilleurtaux a diffusé un comparatif des mutuelles destinées aux retraités de la fonction publique pour l’année 2026. Un second tableau recense les meilleures mutuelles dentaires pour les seniors la même année.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-19T06:45:26+00:00",
+    "titres_sources": [
+      "Mutuelle retraité fonction publique 2026 : comparatif des offres, garanties et conseils pour bien choisir",
+      "Meilleure mutuelle dentaire senior 2026 : comparatif"
+    ]
   }
 ]
