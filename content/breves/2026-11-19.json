@@ -53,5 +53,23 @@
     "titres_sources": [
       "Audioprothésiste H/F L’Isle d’Abeau (38)"
     ]
+  },
+  {
+    "titre": "EssilorLuxottica : l'action rebondirait de 1,5 % grâce à Morgan Stanley",
+    "texte": "L'action d'EssilorLuxottica aurait rebondi de 1,5 %, soutenue par Morgan Stanley. Cette hausse pourrait refléter un regain d'intérêt des investisseurs.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-19T08:04:57+00:00",
+    "titres_sources": [
+      "L'action EssilorLuxottica rebondit de 1,5 %, portée par Morgan Stanley"
+    ]
+  },
+  {
+    "titre": "Corée du Sud surveillerait les lunettes connectées aux concours nationaux",
+    "texte": "Après un scandale, la Corée du Sud aurait intensifié le suivi des lunettes connectées lors des concours nationaux. Cette mesure viserait à prévenir les fraudes et à garantir l'équité des compétitions.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-19T08:04:57+00:00",
+    "titres_sources": [
+      "Après un scandale, la Corée du Sud traque les lunettes connectées aux concours nationaux"
+    ]
   }
 ]
