@@ -101,5 +101,23 @@
     "titres_sources": [
       "Le groupe Afflelou augmente ses ventes de 2,2 % en 2026 pour atteindre 987,9 millions et l’Espagne progresse de 6,5 %"
     ]
+  },
+  {
+    "titre": "Amazon supprime 15 % de remise sur les lunettes connectées HTC lors du Black Friday",
+    "texte": "Amazon a annoncé la suppression de la réduction de 15 % appliquée aux nouvelles lunettes connectées de HTC à l'occasion du Black Friday. Les clients ne bénéficieront plus de cette remise sur le site.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-19T11:40:40+00:00",
+    "titres_sources": [
+      "Amazon profite du Black Friday pour retirer 15 % aux nouvelles lunettes connectées de HTC"
+    ]
+  },
+  {
+    "titre": "Un chirurgien ophtalmologue tunisien primé à l'échelle mondiale",
+    "texte": "Un ophtalmologiste tunisien a reçu une distinction internationale pour ses travaux. Cette reconnaissance met en lumière l'expertise tunisienne en chirurgie oculaire.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-19T11:40:40+00:00",
+    "titres_sources": [
+      "Un chirurgien ophtalmologue tunisien récompensé à l’échelle mondiale"
+    ]
   }
 ]
