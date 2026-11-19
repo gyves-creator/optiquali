@@ -1,0 +1,38 @@
+{
+  "slug": "alain-afflelou-atteint-1-15-milliard-euros-mise-audio-magic",
+  "titre": "Alain Afflelou atteint 1,15 milliard d’euros, mise sur l’audio et Magic",
+  "chapeau": "Le groupe Afflelou clôture son exercice au 31 juillet 2026 avec un chiffre d’affaires de 1,15 milliard d’euros, soit une hausse de 2,2 %. La croissance de l’activité audio et le lancement du concept Magic sont au cœur de la stratégie de développement pour 2027.",
+  "corps": "## Une progression globale modérée\nLe groupe, présent dans 19 pays, a enregistré une augmentation de 2,2 % de son chiffre d’affaires TTC sur l’ensemble de ses réseaux, atteignant 1,15 milliard d’euros. Sur les quatre dernières années, le chiffre d’affaires cumulé a progressé d’environ 25 %. En France, le chiffre d’affaires a progressé de 1 %, tandis que l’activité optique n’a augmenté que de 0,5 % dans un marché légèrement en décroissance. Anthony Afflelou a rappelé que « L’ensemble de nos pays est en croissance ». Le réseau mondial compte désormais 1 512 points de vente, dont plus de 870 magasins d’optique en France et une centaine de centres audio exclusifs, soit plus de 970 points de vente au total.\n\n## L’audio, principal moteur de croissance\nL’audio se distingue comme le secteur le plus dynamique, avec une hausse de 7,5 % du chiffre d’affaires en France. À l’international, l’Espagne, deuxième marché du groupe, a vu son chiffre d’affaires augmenter de 6,5 %, dont 16 millions d’euros générés par l’audio, qui a lui‑même progressé de 10 % dans le pays. La Suisse et la Belgique affichent une croissance combinée de 3,5 %. Le groupe a ajouté 55 points de vente audio, dont 7 centres exclusifs, et prévoit de poursuivre ce double développement, même si le rythme d’implantation a légèrement ralenti.\n\n## Le concept Magic et les perspectives d’expansion\nLancé en juin 2025, le format Magic Afflelou, dédié aux lunettes à technologie avancée, compte déjà huit implantations (six en France, deux en Espagne). Les ventes de la première paire de lunettes Magic représentent 35 % du chiffre d’affaires global du groupe et 50 % en Espagne. Le groupe envisage de doubler le nombre de magasins d’ici la fin de l’année calendaire, avec un objectif de 28 nouvelles ouvertures nettes d’optique et 55 points audio supplémentaires. Ces nouvelles implantations seront réservées aux franchisés, renforçant ainsi la présence du groupe sur les marchés existants et nouveaux.",
+  "mots_cles": [
+    "Alain Afflelou",
+    "chiffre d'affaires",
+    "audio",
+    "Magic",
+    "expansion"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-19T18:11:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Alain_Afflelou_Marly-le-Roi_2.jpg/1280px-Alain_Afflelou_Marly-le-Roi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sn-wp78",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alain_Afflelou_Marly-le-Roi_2.jpg",
+    "legende": "Vue de la partie gauche de l'opticien Alain Afflelou situé à Marly-le-Roi.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Alain Afflelou Marly-le-Roi 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Alain Afflelou atteint 1,15 milliard d’euros de chiffre d'affaires et mise sur l’audio, sur Magic et sur l’innovation pour 2027",
+      "url": "https://www.acuite.fr/actualites/marche/international/alain-afflelou-atteint-115-milliard-deuros-de-a338442"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Alain Afflelou atteint 1,15 milliard d’euros de chiffre d'affaires et mise sur l’audio, sur Magic et sur l’innovation pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHVkY3RuSkdOT0txVGF4SjNubnVkNnVLZDhjOVpiWkNrMmFsNVlaakpXX01yUWpyNU1EVklCSEZhOTVlLUhPaTNVZThBQ0c1U3J6R3VBbUZaWWVGeVBCaWYzdWRld0FWZ2d1MlBURmhtZkVLdHozYmFFQWl4bGtqN1d3dElxVF9VbURRc3JDWmV1NHV6QnNiWFhHMFVZY1JfNHlJbGVocWpUanM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
