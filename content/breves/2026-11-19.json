@@ -119,5 +119,23 @@
     "titres_sources": [
       "Un chirurgien ophtalmologue tunisien récompensé à l’échelle mondiale"
     ]
+  },
+  {
+    "titre": "Nouvelle enseigne d'optique haut de gamme à Beaune",
+    "texte": "Selon Le Bien Public (Beaune), une nouvelle enseigne dédiée à l'optique haut de gamme serait en cours d'ouverture. Elle viserait à proposer des produits et services premium aux clients de la région.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-19T12:20:14+00:00",
+    "titres_sources": [
+      "Beaune. Une nouvelle enseigne dédiée à l’optique haut de gamme"
+    ]
+  },
+  {
+    "titre": "Le nombre d'opticiens dépasserait 53 000 en France",
+    "texte": "D'après L'Opticien Lunetier Magazine, le nombre d'opticiens en France franchirait les 53 000, selon les chiffres du Drees. Cette hausse refléterait une expansion du secteur professionnel.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-19T12:20:14+00:00",
+    "titres_sources": [
+      "Le nombre d’opticiens franchit la barre des 53 000 professionnels en France (chiffres Drees)"
+    ]
   }
 ]
