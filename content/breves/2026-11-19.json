@@ -147,5 +147,24 @@
       "Handicap visible ou invisible : la branche de l’optique-lunetterie donne la parole à ses professionnels",
       "Handicap visible ou invisible : la branche de l’optique-lunetterie donne la parole à ses professionnels"
     ]
+  },
+  {
+    "titre": "Prothèses auditives de nouvelle génération intègrent quatre IA",
+    "texte": "Selon Le Point, les appareils auditifs de dernière génération intégreraient quatre intelligences artificielles capables d’analyser en temps réel les bruits ambiants. Ils s’ajusteraient automatiquement pour optimiser l’expérience d’écoute de l’utilisateur.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-19T13:43:45+00:00",
+    "titres_sources": [
+      "Quatre IA dans votre oreille : la prothèse auditive se réinvente",
+      "Quatre IA dans votre oreille : la prothèse auditive se réinvente"
+    ]
+  },
+  {
+    "titre": "Fraude au Suneung impliquant lunettes connectées et caméras",
+    "texte": "Selon le journal 재경일보, 98 personnes auraient été identifiées pour avoir utilisé des lunettes connectées, micro‑caméras et smartphones afin de photographier les candidats dans les toilettes lors du Suneung. Cette pratique soulève des enjeux de protection de la vie privée.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-19T13:43:45+00:00",
+    "titres_sources": [
+      "98 fraudeurs épinglés au Suneung : lunettes connectées, micro-caméras et smartphones utilisés pour photographier les sujets dans les toilettes"
+    ]
   }
 ]

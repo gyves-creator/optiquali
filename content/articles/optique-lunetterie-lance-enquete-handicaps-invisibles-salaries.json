@@ -1,0 +1,38 @@
+{
+  "slug": "optique-lunetterie-lance-enquete-handicaps-invisibles-salaries",
+  "titre": "L’optique‑lunetterie lance une enquête sur les handicaps invisibles des salariés",
+  "chapeau": "Une nouvelle initiative de la branche vise à recueillir les témoignages d’opticiens et de leurs équipes sur les difficultés peu visibles au travail. Un questionnaire en ligne, diffusé jusqu’au 18 décembre 2026, servira de base à des actions futures d’inclusion.",
+  "corps": "## Un appel à la parole des professionnels\nL’optique‑lunetterie, représentée par la Confédération Professionnelle de la Profession de l’Optique Lunetterie (CPPNI), a mis en place un dispositif destiné à mettre en lumière les handicaps visibles et invisibles rencontrés par les salariés du secteur. Plusieurs opticiens, collaborateurs et chefs d’entreprise ont accepté de partager leurs expériences à travers des portraits vidéo et des affiches. Un questionnaire en ligne, accessible via le site de la CPPNI, permet aux participants de décrire les situations rencontrées, leurs besoins et leurs attentes.\n\n## Objectifs et cadre de l’enquête\nL’objectif principal est de renforcer le dialogue interne au sein des magasins d’optique et de mieux identifier les réalités du terrain. Les réponses recueillies seront analysées pour alimenter de futures actions adaptées aux besoins exprimés par les professionnels. La CPPNI encourage l’ensemble des acteurs de la branche à répondre avant le 18 décembre 2026 et à relayer l’appel auprès de leurs équipes.\n\n## Pourquoi cette démarche est importante pour les magasins d’optique\nLes difficultés peu visibles – telles que le handicap auditif, les troubles de l’attention, les douleurs chroniques ou le burn‑out – peuvent générer des incompréhensions et des préjugés au quotidien. En donnant la parole aux salariés, les entreprises du secteur peuvent identifier les obstacles organisationnels, adapter leurs pratiques de management et favoriser un environnement de travail plus inclusif. Cette prise de conscience est également susceptible d’améliorer la qualité du service rendu aux clients, en assurant que les équipes travaillent dans des conditions optimales.\n\n## Perspectives\nLes résultats de l’enquête constitueront une base de travail pour la branche, qui envisage de développer des actions concrètes en fonction des besoins exprimés. Cette mobilisation collective marque une première initiative d’envergure visant à rendre visibles les difficultés souvent ignorées dans le secteur de l’optique‑lunetterie.",
+  "mots_cles": [
+    "handicap invisible",
+    "optique lunetterie",
+    "enquête professionnelle",
+    "inclusion",
+    "CPPNI"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-19T13:43:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Boots_Opticians_Coney_Street_York_Feb25.jpg/1280px-Boots_Opticians_Coney_Street_York_Feb25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Malcolmxl5",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Boots_Opticians_Coney_Street_York_Feb25.jpg",
+    "legende": "Boots Opticians, 8-10 Coney Street, York, YO1 9NA",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Boots Opticians Coney Street York Feb25.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Handicap visible ou invisible : la branche de l’optique-lunetterie donne la parole à ses professionnels",
+      "url": "https://www.acuite.fr/actualites/profession/handicap-visible-ou-invisible-la-branche-de-l-a338423"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Handicap visible ou invisible : la branche de l’optique-lunetterie donne la parole à ses professionnels",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOEdjNFRfeEtnTXNxS0lyTUtfcVl6M3l2aml1ZkxqZVNVUmMtSmRrd0pUUWQ2VWNxNE82b1dob05vNHNjMU9LLWxnQS1xcEwxRGtlUFhyWnN6MVVsWGMtSW1jV1RCT0hNV2hmMzRoeGpRSVFyUHZlZmloZVR6V1RybVkyU01kd0VObTg0d1kxZGpGc0xjWUItUWc0NXJYUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
