@@ -1,0 +1,38 @@
+{
+  "slug": "fresque-myopie-nouvel-atelier-pedagogique-enfants-adultes",
+  "titre": "La Fresque de la Myopie, nouvel atelier pédagogique pour enfants et adultes",
+  "chapeau": "Optic 2000 et Maison Lissac lancent un dispositif ludique destiné à sensibiliser aux risques de la myopie. Les ateliers, validés par l'Institut Français de Myopie, seront proposés dans les écoles et collectivités dès janvier 2027.",
+  "corps": "## Un outil pédagogique validé par les spécialistes\nL'initiative, fruit d'une collaboration entre la chaîne d'optique Optic 2000 et le laboratoire Maison Lissac, repose sur une série de cartes thématiques approuvées par l'Institut Français de Myopie (IFM). Cet institut, reconnu pour ses travaux sur la prévention et la prise en charge de la myopie, a vérifié le contenu des informations diffusées lors des ateliers. Deux formats ont été conçus : une version adulte d'une heure, destinée aux parents, enseignants et professionnels de la santé scolaire, et une version enfant de vingt minutes, présentée sous forme de jeu de société. La version adulte mobilise quarante cartes à relier pour illustrer les mécanismes de la vision, les signes d'alerte (comme les yeux plissés ou les maux de tête) et les bonnes pratiques permettant de freiner la progression de la myopie. La version enfant, adaptée à des groupes de cinq à dix participants, invite les plus jeunes à identifier les facteurs qui « abîment » ou « protègent » leurs yeux.\n\n## Phase pilote et perspectives de déploiement\nEn 2026, une phase pilote a réuni 140 participants, dont 95 enfants de 6 à 10 ans et 45 adultes, lors de deux expérimentations : une journée portes ouvertes au siège d'Optic 2000 et un test grandeur nature dans une école primaire de Crozon, en Bretagne. Les retours ont confirmé l'intérêt du format ludique et la pertinence des messages transmis. À compter de janvier 2027, les ateliers seront proposés progressivement sur l'ensemble du territoire, à la demande des établissements scolaires, des associations et des collectivités locales.\n\n## Implications pour les professionnels de l'optique\nPour les opticiens, la Fresque de la Myopie constitue un support supplémentaire à proposer aux écoles ou aux familles souhaitant sensibiliser leurs enfants aux risques de la myopie. Elle permet d'aborder, de façon interactive, les habitudes favorables à la santé visuelle (temps passé à l'extérieur, pauses numériques, contrôle régulier de la vue). En cas de doute sur la vision d'un patient, il reste recommandé de le diriger vers un ophtalmologiste pour un examen complet.\n\nEn résumé, ce dispositif offre une approche éducative structurée, validée par des experts, qui pourra être déployée à l'échelle nationale dès le début de l'année prochaine, renforçant ainsi les actions de prévention menées par les acteurs de la santé visuelle.",
+  "mots_cles": [
+    "myopie",
+    "sensibilisation",
+    "atelier pédagogique",
+    "optique",
+    "santé visuelle"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-19T06:22:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tour_Auto_Optic_2000_Edition_2018_%287%29.jpg/1280px-Tour_Auto_Optic_2000_Edition_2018_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Auto_Optic_2000_Edition_2018_(7).jpg",
+    "legende": "Tour Auto Optic 2000 - Grand Palais",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Auto Optic 2000 Edition 2018 (7).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "La Fresque de la Myopie : un atelier ludique pour sensibiliser enfants et adultes à la santé visuelle",
+      "url": "https://www.acuite.fr/actualites/profession/la-fresque-de-la-myopie-un-atelier-ludique-pour-a338394"
+    },
+    {
+      "media": "Acuité",
+      "titre": "La Fresque de la Myopie : un atelier ludique pour sensibiliser enfants et adultes à la santé visuelle",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNblJPczJYdWtMakh6c2NZdDNpYlZHZ3hiVEF1MVJoMzRjQWJYTGJjaGlBeC1KTEZzUVZ4MGE4cEJuUUt3eHFPdHdZck1JMDlSclc4VkRrTXg5TF9IbmN6RDhVUnFmaVd3OUktUE5aVDZ1clVfTW1vOEM4VjFzTllIV2hGMVVrYVpxSE1IOFFCZlNTVlhDc2VrVHVzalZVYXNw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

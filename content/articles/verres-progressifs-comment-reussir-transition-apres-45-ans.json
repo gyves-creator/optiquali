@@ -1,0 +1,38 @@
+{
+  "slug": "verres-progressifs-comment-reussir-transition-apres-45-ans",
+  "titre": "Verres progressifs : comment réussir la transition après 45 ans",
+  "chapeau": "La presbytie apparaît généralement autour de 45 ans et conduit de nombreux usagers à envisager les verres progressifs. Une adaptation réussie repose sur des mesures précises, un suivi opticien et les dispositifs de prise en charge comme le 100 % Santé.",
+  "corps": "## Comprendre la presbytie\nLa perte de souplesse du cristallin, appelée presbytie, débute vers 45 ans et se poursuit jusqu’à environ 60 ans. Il s’agit d’un phénomène physiologique, non d’une maladie, qui réduit la capacité de mise au point de près. Tous les individus, même ceux qui n’ont jamais porté de lunettes, peuvent être concernés. Pour les personnes actives, alternant écran d’ordinateur, conduite et lecture, les verres progressifs offrent une solution unique qui couvre plusieurs distances focales.\n\n## Faciliter l’adaptation aux verres progressifs\nL’ajustement aux verres progressifs dure généralement quelques jours. Une prise de mesures rigoureuse et un suivi rapproché par un opticien facilitent ce processus. En France, une ordonnance de lunettes est valable trois ans à partir de 43 ans, ce qui permet à l’opticien de renouveler les verres et d’ajuster la correction après un contrôle de la vue. Le dispositif 100 % Santé, proposé par les complémentaires santé responsables, rend possible l’équipement sans reste à charge.\n\n## Exemple d’accompagnement local\nÀ Strasbourg, le magasin Optic Duroc, situé à la Montagne Verte près du parking du centre Auchan, propose le contrôle de la vue sur place ainsi que des réglages et un entretien gratuits et illimités des lunettes. Cette prise en charge continue pendant les premières semaines d’utilisation des verres progressifs permet aux porteurs de revenir autant de fois que nécessaire pour affiner le confort. Le magasin, fondé en 1980, fait partie d’un réseau de plus de 60 boutiques en France et bénéficie d’une note élevée sur les plateformes d’avis.\n\nCes éléments montrent que, malgré les appréhensions fréquentes, la combinaison d’une prescription adaptée, d’un suivi opticien accessible et des aides financières disponibles rend le passage aux verres progressifs largement réalisable pour les personnes de plus de 45 ans.",
+  "mots_cles": [
+    "verres progressifs",
+    "presbytie",
+    "adaptation",
+    "opticien",
+    "100% Santé"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-19T06:22:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Eye_with_contact_lens.jpg/1280px-Eye_with_contact_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Reinhard Müller",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eye_with_contact_lens.jpg",
+    "legende": "an eye with a contact lens",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eye with contact lens.jpg"
+  },
+  "sources": [
+    {
+      "media": "DNA.fr",
+      "titre": "Santé. Verres progressifs : bien passer le cap après 45 ans",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjN4LWFsQnZFZlU5VG85MjV6Y3VTdVpreHFUcklEamdLdWMyQUJsTUN2R25lb1lDeC0wZTdNYW9aaXFwVVdydW1yUkRXQmp2VWlPTUJZSWxwRl9OTHRnYXAzNEVTVHVTWjktOTVRb1N4Nmx5MWo4VjV3R09FMXp4QlJETUxtNm1HZmtvNVBKbTRkZmtoUlV3OXVsdGpUb2RaVDAwQ0J3?oc=5"
+    },
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Santé Verres progressifs : bien passer le cap après 45 ans",
+      "url": "https://www.dna.fr/paroles-de-partenaires/2026/11/19/verres-progressifs-bien-passer-le-cap-apres-45-ans"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
