@@ -111,5 +111,23 @@
     "titres_sources": [
       "Commercy. Une seconde boutique Krys ouvre à la Louvière"
     ]
+  },
+  {
+    "titre": "ECOO rappelle le rôle des professionnels de la vue dans le sport",
+    "texte": "L'ECOO souligne l'importance des opticiens et optométristes pour la santé visuelle des sportifs. Cette mise en garde vise à renforcer le suivi visuel dans les pratiques sportives.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-20T11:41:26+00:00",
+    "titres_sources": [
+      "Santé visuelle et sport : l'ECOO rappelle le rôle des professionnels de la vue"
+    ]
+  },
+  {
+    "titre": "Lunettes Google et Samsung au cœur du débat vie privée face à Meta",
+    "texte": "Le blog NT indique que les lunettes connectées de Google et Samsung suscitent des inquiétudes sur la protection des données, opposées aux pratiques de Meta. Aucun détail supplémentaire n'est fourni.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-20T11:41:26+00:00",
+    "titres_sources": [
+      "Lunettes Google et Samsung : la vie privée contre Meta"
+    ]
   }
 ]
