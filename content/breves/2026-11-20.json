@@ -18,5 +18,23 @@
       "Test des Even Realities G2 : les lunettes connectées qui donnent enfin du sens à l’IA",
       "Test des Even Realities G2 : les lunettes connectées qui donnent enfin du sens à l’IA"
     ]
+  },
+  {
+    "titre": "Mido accuse le Zamalek de ne pas tenir ses engagements",
+    "texte": "Selon le footballeur Mido, le club égyptien Zamalek n’aurait pas respecté les promesses qui lui avaient été faites, selon le site Yalla Shoot.",
+    "rubrique": "evenements",
+    "publie_le": "2026-11-20T06:44:57+00:00",
+    "titres_sources": [
+      "Mido : le Zamalek n'a pas tenu ses promesses enver… | Yalla Shoot"
+    ]
+  },
+  {
+    "titre": "Glaucome : procédure pour obtenir indemnisation après échec opératoire",
+    "texte": "Hassan KOHEN explique que la victime d’une chirurgie du glaucome ratée doit établir la faute, saisir la Chambre de Commerce et d’Industrie et poursuivre une indemnisation.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-20T06:44:57+00:00",
+    "titres_sources": [
+      "Opération du glaucome ratée : prouver la faute, saisir la CCI et obtenir l’ indemnisation"
+    ]
   }
 ]
