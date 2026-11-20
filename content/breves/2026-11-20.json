@@ -147,5 +147,24 @@
     "titres_sources": [
       "Regeneron, la biotech qui se rachète une croissance au prix d'un laboratoire mature"
     ]
+  },
+  {
+    "titre": "Sportconnect vend des lunettes IA moins chères que Ray‑Ban Meta chez Boulanger",
+    "texte": "Sportconnect commercialise des lunettes connectées équipées d’intelligence artificielle, proposées à prix nettement inférieur aux Ray‑Ban Meta. Ces modèles sont actuellement déstockés en grande quantité chez le distributeur Boulanger.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-20T15:18:14+00:00",
+    "titres_sources": [
+      "Moins chères que les Rayban Meta, voici les lunettes connectées qui se font déstocker en masse chez Boulanger",
+      "Moins chères que les Rayban Meta, voici les lunettes connectées qui se font déstocker en masse chez Boulanger"
+    ]
+  },
+  {
+    "titre": "L’Oréal vise 10 % de Giorgio Armani, EssilorLuxoticca 5 % après le décès",
+    "texte": "L’Oréal envisagerait d’acquérir 10 % du capital de la maison Giorgio Armani, tandis qu’EssilorLuxoticca viserait 5 %. Le créateur étant décédé fin 2025, ses héritiers ont accepté de céder 15 % du groupe à un acteur majeur du luxe.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-20T15:18:14+00:00",
+    "titres_sources": [
+      "Luxe : L’Oréal envisage d’acquérir 10% de Giorgio Armani, EssilorLuxoticca 5%, LVMH se retire de la course"
+    ]
   }
 ]
