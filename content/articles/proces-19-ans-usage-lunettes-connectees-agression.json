@@ -1,0 +1,47 @@
+{
+  "slug": "proces-19-ans-usage-lunettes-connectees-agression",
+  "titre": "Procès d’un 19‑ans pour usage de lunettes connectées et agression",
+  "chapeau": "Un jeune homme de 19 ans, se présentant comme « expert en séduction », sera jugé le 5 mai 2027 à Paris pour avoir filmé des femmes à leur insu avec des lunettes connectées Meta et diffusé les vidéos sur TikTok. Il est poursuivi pour agression sexuelle, tentative d’extorsion et délit d’enregistrement et de diffusion d’images sans consentement, un délit puni de deux ans de prison et 45 000 € d’amende, alors que les plaintes liées à ces appareils augmentent.",
+  "corps": "## Des faits reprochés\nL’homme, âgé de 19 ans, a publié sur la plateforme TikTok des vidéos où il aborde et drague des femmes dans la rue, les filmant à leur insu grâce à des lunettes connectées de la marque Meta. Les enregistrements, réalisés avec des caméras intégrées, ont été mis en ligne sans le consentement des personnes filmées. Une des victimes, reconnue dans une vidéo, a porté plainte en juin, évoquant également une tentative de chantage financier : le suspect aurait demandé 100 € pour supprimer la séquence.\n\n## Enjeux juridiques et technologiques\nLe tribunal correctionnel de Paris doit statuer le 5 mai 2027 sur plusieurs chefs d’accusation : agression sexuelle, tentative d’extorsion et délit spécifique lié à l’enregistrement et à la diffusion d’images sans autorisation. Le parquet rappelle que ce type d’infraction est passible de deux ans de prison et d’une amende pouvant atteindre 45 000 €. Depuis septembre, le parquet de Paris signale une hausse des plaintes concernant des femmes filmées à l’aide de lunettes connectées, soulignant les questions de vie privée soulevées par ces dispositifs. Les enquêteurs ont saisi le téléphone du suspect, les lunettes Meta et d’autres paires dont l’indicateur de capture était masqué.\n\nCette affaire constitue l’un des premiers dossiers judiciaires portant sur les dérives potentielles des lunettes connectées, un secteur en pleine expansion où les fonctions de capture vidéo soulèvent des problématiques de consentement et de protection des données personnelles.",
+  "mots_cles": [
+    "lunettes connectées",
+    "procès",
+    "agression sexuelle",
+    "vie privée",
+    "TikTok"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-20T06:24:45+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Lunettes connectées : un homme de 19 ans sera jugé en mai à Paris pour avoir filmé des femmes à leur insu",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZzVtOUV1SUV4ei16QklaUllyNDNZdjFTWi11Y0twSmcwZTdCZTZlTlRFWWlzX096aTZKVkpKX2w1cVpnclU2cFZNYmJMTEp6TjZidFRPY2pmTlR4dTVpc3lBQ29Hb2c5OUhKVDNXU3JVUTJvTm9JMWZSaWhkWFhLcnFPT3hQNWpCSDZuckJiSGw1c1gxSl8teXdTdnBhZ0NCdmhVeVZLbENKMDI4U1FZODlBSTFPbHJRTnE3eUpGX0NqcTF6dVdyVWtqUVZ4OTZzNktGSlFvR0kzcWdSUzVJQ0VYd3RfRm5GdU9oME1uUnV4QkhmUkxLcHh4U1g?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Lunettes connectées : un homme de 19 ans sera jugé en mai à Paris pour avoir filmé des femmes à leur insu",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMkhSNWp2QVMxQU5wamZEcng0M0lubEJrTVlfSHU4ajI0SFhRN2c5TmYtc3h5WWthYnJ4X1hoQU9DRjl2UGJVS09vQ1hXQkNDUkxZNDA3enJtckY3dDRvaHk5dllGUDBVOXVqeWJlZkE2cGpPMnliakQ0YzFZYk11OGRvc0hLS2p6eURzVFJpVTJNX1NtZEFVakdTcmNoYVdwQWZuaFEzcXpSUXkwZjNTOXBuam1GZFpxOVQ1Yk1qWk0xeE5Vb2N5dzFINEZJUzZhcVZmXzZyTEdMNF9iT1pIUXZCOWRHbVdodmREZ1NrYTV2YVNSbjdNQ0thRHZWNVlQa1dHOWFldnlNOHJXTDJfZ0V3?oc=5"
+    },
+    {
+      "media": "20 Minutes",
+      "titre": "Lunettes connectées : Un « expert en séduction » parisien sera jugé pour avoir filmé des femmes à leur insu",
+      "url": "https://www.20minutes.fr/justice/4264098-20261119-lunettes-connectees-expert-seduction-parisien-juge-avoir-filme-femmes-insu"
+    },
+    {
+      "media": "Sud Ouest",
+      "titre": "Lunettes connectées : un « expert en séduction » jugé en mai à Paris pour avoir filmé des femmes à leur insu",
+      "url": "https://www.sudouest.fr/france/lunettes-connectees-un-expert-en-seduction-juge-en-mai-a-paris-pour-avoir-filme-des-femmes-a-leur-insu-31584028.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "titre": "Le tabac menace la santé visuelle, favorise la DMLA",
+    "texte": "Des études récentes soulignent que le tabac endommage directement la rétine et accélère la dégénérescence maculaire liée à l’âge. Ainsi, fumer augmente le risque de perte de vision, en plus des effets cardiovasculaires déjà connus.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-20T06:24:57+00:00",
+    "titres_sources": [
+      "Santé. Tabac : la cigarette, une menace aussi pour la vision",
+      "Santé Tabac : la cigarette, une menace aussi pour la vision"
+    ]
+  },
+  {
+    "titre": "Les lunettes Even Realities G2 intègrent IA et réalité augmentée",
+    "texte": "Un test récent a évalué les Even Realities G2, des lunettes connectées associant caméra, affichage en réalité augmentée et assistant vocal basé sur l’intelligence artificielle. Le dispositif montre un potentiel d’usage quotidien, bien que son intégration reste à affiner.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-20T06:24:57+00:00",
+    "titres_sources": [
+      "Test des Even Realities G2 : les lunettes connectées qui donnent enfin du sens à l’IA",
+      "Test des Even Realities G2 : les lunettes connectées qui donnent enfin du sens à l’IA"
+    ]
+  }
+]
