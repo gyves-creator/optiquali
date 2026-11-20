@@ -1,0 +1,38 @@
+{
+  "slug": "optique-domicile-lucie-bernard-deploie-150-montures-mayenne",
+  "titre": "Optique à domicile : Lucie Bernard déploie 150 montures en Mayenne",
+  "chapeau": "Lucie Bernard, opticienne à domicile en Mayenne, propose l’ensemble des prestations classiques d’un magasin d’optique directement chez les patients. Son activité, intégrée au réseau Les Opticiens Mobiles, répond aux besoins de personnes à mobilité réduite ou vivant en établissements spécialisés.",
+  "corps": "## Un service complet à domicile\nLucie Bernard appartient au réseau Les Opticiens Mobiles et intervient dans le département de la Mayenne ainsi que dans les départements limitrophes. Elle assure toutes les prestations habituellement offertes en boutique : examen de la vue, conseil en correction, essayage de montures, ajustement et réparation. Le déplacement se fait avec une valise contenant une collection d’environ 150 montures, ce qui permet à chaque client de choisir un modèle adapté à son style et à ses besoins sans devoir se rendre en magasin.\n\n## Une logistique adaptée aux contraintes des patients\nL’opticienne mobile transporte également le matériel nécessaire pour réaliser les ajustements sur place, dont une chaufferette qui permet de façonner les branches des lunettes directement chez le patient. Ce dispositif est particulièrement utile pour les personnes isolées, les résidents d’EHPAD ou les patients dont la mobilité est limitée, comme le témoigne le cas d’un travailleur accidenté qui ne peut plus conduire. Lucie Bernard souligne que « L'Humain est beaucoup plus au centre de mon métier ». Cette approche personnalisée vise à s’intégrer au quotidien et à l’environnement du client.\n\n## Conséquences pour les professionnels de l’optique\nLe modèle des Opticiens Mobiles montre qu’une offre à domicile peut compléter l’activité traditionnelle des boutiques, en facilitant l’accès aux soins optiques pour une clientèle qui ne se rend pas facilement en magasin. Pour les opticiens, cela représente une opportunité d’élargir leur champ d’action sans créer de nouveaux points de vente, tout en conservant la qualité du service. Les patients bénéficient d’un suivi complet, de la prise de mesures à la livraison de la monture, sans devoir se déplacer.\n\nEn résumé, l’activité de Lucie Bernard illustre comment la mobilité des services optiques peut répondre à des besoins spécifiques de la population locale, tout en maintenant les standards de la profession.",
+  "mots_cles": [
+    "opticienne à domicile",
+    "Mayenne",
+    "Les Opticiens Mobiles",
+    "accessibilité",
+    "montures"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-20T13:39:05+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Optician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "MatthiasChurchill",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optician.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optician.jpg"
+  },
+  "sources": [
+    {
+      "media": "ici.fr",
+      "titre": "Lucie Bernard est opticienne à domicile en Mayenne et dans les départements voisins",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWk45Wi1GUDdqX1J6aE1mZnQyLS0yU1dEdURrSWdfZkhnUUpFY2F1NUxyanpLU3ZoLU5CRlRabC1xSE5Ua1htVVloazhNUkd5ZTBBQ2NMeTF5VnA1aUQ2X1FjMHIyVzBPQ1hfRTd0Wk1KSk1PRzNsMnNUUUs4VG0wakJPRkJ5Wnk1X2FMUDFGekpmaktnbXFxUzZST2xGLUJvaXNqZ2o4R21Ra1lRM1lRZkQ0bW5hWmJYeVd6bDFDdTNJYUZxeGFjQWtwblFJQzB5OFZMVUlKM2dEMWd6b3JySA?oc=5"
+    },
+    {
+      "media": "ici",
+      "titre": "Lucie Bernard est opticienne à domicile en Mayenne et dans les départements voisins",
+      "url": "https://www.ici.fr/emissions/c-est-clairement-mayennais/lucie-bernard-est-opticienne-a-domicile-en-mayenne-et-dans-les-departements-voisins-7536981"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
