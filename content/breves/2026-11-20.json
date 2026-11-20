@@ -36,5 +36,25 @@
     "titres_sources": [
       "Opération du glaucome ratée : prouver la faute, saisir la CCI et obtenir l’ indemnisation"
     ]
+  },
+  {
+    "titre": "Autorité néerlandaise met en garde contre lunettes connectées à IA",
+    "texte": "L’autorité néerlandaise de protection des données a étudié six modèles de lunettes intégrant caméra et intelligence artificielle. Elle signale des réponses erronées et des enregistrements difficilement détectables, et recommande la prudence avant l’achat.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-20T08:00:38+00:00",
+    "titres_sources": [
+      "Lunettes connectées : un avertissement qui change la donne avant l’achat",
+      "Lunettes connectées : un avertissement qui change la donne avant l’achat"
+    ]
+  },
+  {
+    "titre": "Vuzix dévoile les Ultralite Color, lunettes IA de moins de 40 g",
+    "texte": "Le fabricant américain Vuzix a présenté les Ultralite Color, des lunettes connectées pesant moins de 40 grammes et dotées d’une intelligence artificielle. L’annonce, faite le 18, propose une nouvelle approche ultra‑légère du marché.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-20T08:00:38+00:00",
+    "titres_sources": [
+      "Vuzix Ultralite Color : des lunettes connectées couleur de moins de 40 grammes",
+      "Vuzix Ultralite Color : des lunettes connectées couleur de moins de 40 grammes"
+    ]
   }
 ]
