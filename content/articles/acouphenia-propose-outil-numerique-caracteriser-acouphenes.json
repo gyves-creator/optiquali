@@ -1,0 +1,33 @@
+{
+  "slug": "acouphenia-propose-outil-numerique-caracteriser-acouphenes",
+  "titre": "Acouphénia propose un outil numérique pour caractériser les acouphènes",
+  "chapeau": "Xavier Carriou, audioprothésiste, et son fils Louis, directeur R&D, présentent une nouvelle méthode de mesure du bruit perçu par les patients. Leur logiciel Tinnitometer V3 permet d’identifier précisément le type de son et d’ajuster les réglages d’appareils auditifs.",
+  "corps": "## Une approche fondée sur la description fine des sons\nLes acouphènes, perçus comme des sifflements, bourdonnements ou chuintements, touchent environ 14 % de la population mondiale, dont près de 3 % déclarent des formes invalidantes. Dans la grande majorité des cas (environ 95 %), le bruit n’est audible que par le patient, ce qui rend son évaluation difficile. Xavier Carriou, audioprothésiste, précise que l’acouphène est un symptôme et non une maladie, dont les manifestations varient largement.\n\n## Le Tinnitometer V3, de la caractérisation au traitement\nEn 2013, la société Acouphénia a déposé un brevet sur la classification de cinq familles de sons : sifflements, chuintements, bourdonnements, vrombissements et sons purs. Le dispositif développé, nommé Tinnitometer V3, implique le patient dans la reproduction du bruit qu’il entend, afin d’en déterminer les fréquences exactes. Selon Louis Carriou, cet outil offre une précision supérieure à celle d’un audiomètre classique, qui ne mesure que l’audition globale.\n\n## Un système expert pour optimiser les aides auditives\nUne fois le profil sonore établi, le logiciel propose des réglages spécifiques des appareils auditifs, en ajustant canaux et niveaux d’amplification pour atténuer le bruit perçu. Cette démarche s’inscrit dans le cadre d’un réseau international de professionnels formés à la méthode Acouphénia, visant à enrichir l’environnement sonore du patient et à réduire l’impact fonctionnel des acouphènes.\n\n## Implications pour les praticiens et les patients\nPour les audioprothésistes, le Tinnitometer V3 représente un outil supplémentaire permettant de passer d’une prise en charge générique à une approche personnalisée. Les patients, quant à eux, peuvent bénéficier d’une meilleure compréhension de leur acouphène et d’une adaptation plus ciblée de leurs aides auditives. En cas de nouveaux symptômes, il demeure recommandé de consulter un ORL ou un ophtalmologiste en cas de troubles visuels associés, et de recourir aux urgences (15 ou 112) si la perte auditive survient brutalement.",
+  "mots_cles": [
+    "acouphènes",
+    "tinnitus",
+    "Tinnitometer V3",
+    "audioprothésiste",
+    "Acouphénia"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-20T10:26:14+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sonotone_77_hearing_aid_with_ruler.jpg/1280px-Sonotone_77_hearing_aid_with_ruler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Karitxa",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonotone_77_hearing_aid_with_ruler.jpg",
+    "legende": "Sonotone 77 hearing aid",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sonotone 77 hearing aid with ruler.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro",
+      "titre": "Acouphénia : une nouvelle approche pour mieux comprendre et soulager les acouphènes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeUlON21QM0JDNEhseUlSVm5fOXcyVVdlMWxTNHZoeTRfNWhWTVZCTzlKMnIwOEF0aE84dXBsdzVyVHU4LTc1dnRyLTZNY21FZTRhOTlpZUV2cnNvdGpvaHFZczNtQk8yQm5Vbm1sT0p0d3lRNUVTS21qVDZuU0lTMGZxeTFYdVl6YmtJNTc3OVJGMHFjNllCcjB1bFhwRDFXRWlBYmRDUXZpRlUzRkR6Q1EzSy1HNW91dGFPSl9mN0Q?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
