@@ -193,5 +193,14 @@
     "titres_sources": [
       "Le salon des seniors fait le point sur les innovations pour adapter son matériel auditif et de vue en vidéo"
     ]
+  },
+  {
+    "titre": "L'Est Républicain publie un éditorial sur les lunettes connectées",
+    "texte": "L'Est Républicain aurait publié un éditorial intitulé « Lunettes connectées : ouvrons les yeux ! » dans la rubrique L'oeil de la rédaction. L’article soulignerait l’émergence de ces dispositifs et inviterait les lecteurs à s’y intéresser.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-20T19:28:05+00:00",
+    "titres_sources": [
+      "L'oeil de la rédaction. L’édito. Lunettes connectées : ouvrons les yeux !"
+    ]
   }
 ]
