@@ -1,0 +1,33 @@
+{
+  "slug": "diana-m-monea-48-ans-optometrie-raconte-parcours",
+  "titre": "Diana M. Monea, 48 ans d'optométrie, raconte son parcours",
+  "chapeau": "Aux États-Unis, Diana M. Monea, docteur en optométrie depuis 1978, partage les leçons tirées de ses 48 années de pratique. Elle évoque notamment le leadership, l’indépendance et la nécessité de se réinventer face aux évolutions du secteur.",
+  "corps": "## Un parcours de presque cinq décennies\nDiana M. Monea exerce l’optométrie depuis 1978, ce qui représente aujourd’hui près de cinq décennies d’activité. Titulaire du titre OD (Doctor of Optometry), elle est également membre de la FAAO (Fellow of the American Academy of Optometry) et possède un diplôme en gestion des ressources humaines (MHRM). Ces qualifications reflètent une combinaison rare de compétences cliniques et de management, souvent valorisée dans les cabinets indépendants.\n\n## Leçons tirées de l’évolution du métier\nAu fil de ses 48 ans d’expérience, Monea souligne l’importance du leadership et de l’autonomie dans un secteur qui a connu d’importantes transformations, notamment la consolidation d’entreprises et l’émergence de grands groupes. Elle insiste sur la capacité à anticiper les changements et à se réinventer, afin de rester compétitif tout en conservant une offre de soins de qualité. Bien que son parcours ait débuté sans ambition de créer une entreprise de plusieurs millions, il illustre comment la vision à long terme peut conduire à la construction d’une activité prospère.\n\n## Un témoignage qui éclaire les professionnels\nLe récit de Monea constitue un point de référence pour les opticiens, les étudiants en BTS opticien‑lunetier et les dirigeants d’entreprises du secteur. Il rappelle que la réussite durable repose sur la capacité à allier expertise clinique, gestion d’entreprise et adaptation aux nouvelles exigences du marché. Aucun détail supplémentaire n’est fourni sur les stratégies précises mises en œuvre, mais le témoignage met en avant les thèmes récurrents de la gouvernance, de la planification de la succession et de la réponse aux tendances de consolidation.\n\n## Implications concrètes\nPour les praticiens, ce retour d’expérience souligne la nécessité de développer des compétences en gestion et en leadership, au-delà des seules aptitudes cliniques. Les futurs optométristes peuvent ainsi envisager leur carrière sous l’angle d’une évolution continue, où la réinvention professionnelle devient un levier de pérennité.",
+  "mots_cles": [
+    "optométrie",
+    "leadership",
+    "Diana M. Monea",
+    "pratique",
+    "industrie"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-21T10:10:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Eyeglasses_%28AM_71518-7%29.jpg/1280px-Eyeglasses_%28AM_71518-7%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-7).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-7).jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "A Woman’s Journey Through Five Decades of Optometry",
+      "url": "http://www.visionmonday.com/business/international-news/article/a-womans-journey-through-five-decades-of-optometry/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
