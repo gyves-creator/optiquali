@@ -1,0 +1,37 @@
+{
+  "slug": "atol-propose-clips-magnetiques-jenifer-edition-limitee-29-90",
+  "titre": "Atol propose des clips magnétiques Jenifer, édition limitée à 29,90 €",
+  "chapeau": "L'enseigne Atol lance une gamme de trois clips aimantés signés Jenifer, vendus 29,90 € l'unité. Ces accessoires s'installent sur la monture Refine de la collection Multitude et sont présentés comme une édition limitée exclusive.",
+  "corps": "## Une collaboration artistique\nAtol, réseau d'opticiens, a annoncé la sortie d'une petite collection d'accessoires pour lunettes, fruit d'un partenariat avec la chanteuse Jenifer. Trois modèles de clips aimantés – un motif zèbre, un effet cuir noir et un vinyle rouge – sont proposés à 29,90 € chacun. Chaque référence (CLMUB06BC22, CLMUB06CC20, CLMUB06DC21) apparaît comme disponible en stock sur le site officiel de l'enseigne.\n\n## Fonctionnement et compatibilité\nLe système repose sur un clip magnétique qui se fixe sur la face avant de la monture Refine, appartenant à la ligne Multitude. Cette monture, de forme oversize et plutôt carrée, accepte les clips sans modification de la lunette elle‑même. L'installation se fait en quelques secondes et le clip se retire tout aussi facilement. Il s'agit d'un accessoire de style, non d'un élément correctif ; la correction visuelle reste assurée par les verres de la monture, qui doit être adaptée en magasin.\n\n## Positionnement commercial\nLa collection est présentée comme une édition limitée et est disponible exclusivement chez Atol, tant en boutique qu'en ligne. Le prix de 29,90 € correspond uniquement à l'accessoire, le coût de la monture n'étant pas indiqué sur la page produit. Cette offre permet aux clients de varier l'apparence d'une même paire de lunettes sans acquérir une nouvelle monture.\n\n## Implications pour les opticiens et les porteurs\nPour les points de vente Atol, ces clips élargissent la gamme d'articles proposés, offrant une option de personnalisation rapide. Les porteurs de lunettes peuvent ainsi changer de style au quotidien en changeant simplement le clip, à condition de vérifier la compatibilité avec la monture Refine. En cas de doute, il est recommandé de se rendre en magasin pour tester l'ajustement et la visibilité.",
+  "mots_cles": [
+    "clips magnétiques",
+    "Atol",
+    "Jenifer",
+    "accessoires lunettes",
+    "édition limitée"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-21T15:09:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/ATOL_BIEN_VOIR_BIEN_ETRE.jpg/1280px-ATOL_BIEN_VOIR_BIEN_ETRE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Atol les Opticiens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ATOL_BIEN_VOIR_BIEN_ETRE.jpg",
+    "legende": "Logo Atol",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Toutes les Box",
+      "titre": "Jenifer x Atol : trois clips aimantés à 29,90 €, zèbre, cuir ou vinyle",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNenc1SzFFX25HVkpnYUM0ZmsxanI1OUFIN05fMDY3MndPUVE4dmFEeVZYTDhWV2p0NUh0MXF6REZESkM1SU5hQ25tbUpya3RncERxTi10WHNTY19VYjdhekZuNG0xT1hOZmwtUS1ucGFBMGZuZHNTaHNxWlVxNjg4THVUMTh5SmlxNGc?oc=5"
+    },
+    {
+      "media": "touteslesbox",
+      "titre": "Jenifer chez Atol : trois clips aimantés à 29,90 €, zèbre, cuir ou vinyle",
+      "url": "https://touteslesbox.fr/jenifer-atol-clips-aimantes-29-90-euros-zebre-cuir-vinyle/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
