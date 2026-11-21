@@ -1,0 +1,33 @@
+{
+  "slug": "ecoo-incite-professionnels-vue-renforcer-suivi-visuel-sportifs",
+  "titre": "L’ECOO incite les professionnels de la vue à renforcer le suivi visuel des sportifs",
+  "chapeau": "Le Conseil européen d'optométrie et d'optique (ECOO) a publié un document de position rappelant le rôle des opticiens et optométristes dans le sport. Il propose trois axes d’intervention pour améliorer la santé visuelle des pratiquants, du loisir à l’élite.",
+  "corps": "## Un cadre stratégique pour la santé visuelle en sport\nLe 26 octobre 2026, l’ECOO a diffusé un texte intitulé *The Strategic Role of Eye Care Professionals in Optimising Vision in Sport*. Ce document souligne que la prise en charge visuelle des sportifs ne se limite pas à la simple correction optique. Il identifie trois domaines d’action : l’évaluation de la santé oculaire et des fonctions visuelles, la prescription et l’adaptation d’équipements optiques et de protection, ainsi que, le cas échéant, l’entraînement visuel et sensorimoteur.\n\n## Des exigences spécifiques selon les disciplines\nSelon le texte, les besoins visuels varient fortement d’un sport à l’autre. Parmi les paramètres à analyser figurent la distance de vision requise, la vitesse de déplacement des objets, la vision périphérique, les conditions d’éclairage, le risque d’éblouissement et la coordination visuomotrice. Ces critères orientent le choix des verres, des lentilles de contact ou des protections oculaires conformes aux normes de sécurité. L’accent est mis sur la prévention des traumatismes oculaires, notamment par le port de protections adaptées aux exigences de chaque activité.\n\n## Formation et coopération comme leviers d’évolution\nLe positionnement de l’ECOO encourage les professionnels de l’optique à développer leurs compétences spécifiques au sport, notamment via des formations dédiées. Il invite également à renforcer les collaborations avec les acteurs du monde sportif (clubs, fédérations, entraîneurs) afin d’intégrer la santé visuelle dans les programmes d’accompagnement des athlètes.\n\n## Implications concrètes pour les opticiens\nEn pratique, les opticiens pourront élargir leur offre en proposant des bilans visuels ciblés pour les sportifs, des conseils personnalisés sur les protections (lunettes de sport, masques anti‑éblouissement) et, le cas échéant, des programmes d’entraînement visuel. Cette orientation s’inscrit dans le contexte de la Semaine nationale de la myopie (23‑29 novembre), qui met également en lumière l’importance d’une prise en charge précoce et adaptée de la vision.\n\nCes recommandations, bien que non contraignantes, offrent un repère pour structurer l’intervention des professionnels de la vue auprès des pratiquants de sport, du loisir à la haute performance.",
+  "mots_cles": [
+    "santé visuelle",
+    "sport",
+    "opticien",
+    "protection oculaire",
+    "ECOO"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-21T06:16:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Retina_Group_slit_lamp_%28side_view%29.jpg/1280px-Retina_Group_slit_lamp_%28side_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ben Schumin",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retina_Group_slit_lamp_(side_view).jpg",
+    "legende": "Slit lamp machine at the Rockville, Maryland office of the Retina Group of Washington. This is a side view of the machine.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Retina Group slit lamp (side view).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Santé visuelle et sport : l'ECOO rappelle le rôle des professionnels de la vue",
+      "url": "https://www.acuite.fr/actualites/profession/sante-visuelle-et-sport-lecoo-rappelle-le-role-a338479"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

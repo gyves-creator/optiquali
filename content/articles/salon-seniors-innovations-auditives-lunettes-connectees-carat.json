@@ -1,0 +1,33 @@
+{
+  "slug": "salon-seniors-innovations-auditives-lunettes-connectees-carat",
+  "titre": "Salon des seniors : innovations auditives et lunettes connectées à Carat",
+  "chapeau": "Les 20 et 21 novembre, le salon des seniors et de la retraite active a réuni, à Carat, des exposants autour des nouvelles solutions pour la vue et l’audition. Christelle Rougerie, de la chaîne Krys, a présenté les dernières avancées technologiques destinées aux personnes âgées.",
+  "corps": "## Des appareils auditifs plus performants\nLe salon a permis de rappeler que l’audition et la vision sont deux repères essentiels pour l’autonomie des seniors. Au fil des années, les appareils auditifs ont bénéficié d’importantes améliorations : meilleure qualité sonore, connectivité Bluetooth et réglages automatiques selon l’environnement. Ces évolutions, présentées lors des conférences organisées par Charente Libre, visent à réduire les difficultés d’écoute liées au vieillissement sans recourir à des solutions invasives.\n\n## Lunettes connectées : au‑delà de la simple correction\nParmi les démonstrations, les lunettes connectées ont suscité un intérêt particulier. Selon les exposants, ces appareils peuvent désormais intégrer des capteurs capables d’interpréter l’environnement et, à titre d’exemple, d’informer l’utilisateur du contenu de son réfrigérateur. Cette fonctionnalité, illustrée lors d’une présentation de Krys, montre la tendance à fusionner la correction visuelle avec des services d’assistance au quotidien.\n\n## Vers une prise en charge plus accessible\nLes intervenants ont souligné que les nouvelles technologies, bien que plus performantes, restent accessibles à un large public grâce à des modèles diversifiés et à des aides financières éventuelles. Aucun dispositif présenté ne remplace le suivi médical ; en cas de perte soudaine de l’audition ou de la vision, il est recommandé de consulter un professionnel de santé (ophtalmologiste ou ORL) ou de contacter les urgences (15 ou 112).\n\nLe salon des seniors a ainsi offert un panorama des solutions actuelles, permettant aux professionnels du secteur et aux participants de mieux comprendre les options disponibles pour accompagner le vieillissement auditif et visuel.",
+  "mots_cles": [
+    "auditif",
+    "lunettes connectées",
+    "senior",
+    "innovation",
+    "Krys"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-21T06:16:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Boutique_Krys_-_Plaisir.jpg/1280px-Boutique_Krys_-_Plaisir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mickael Denet",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boutique_Krys_-_Plaisir.jpg",
+    "legende": "Boutique Krys de Plaisir",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Boutique Krys - Plaisir.jpg"
+  },
+  "sources": [
+    {
+      "media": "Charente Libre",
+      "titre": "Le salon des seniors fait le point sur les innovations pour adapter son matériel auditif et de vue en vidéo",
+      "url": "https://www.charentelibre.fr/charente/le-salon-des-seniors-fait-le-point-sur-les-innovations-pour-adapter-son-materiel-auditif-et-de-vue-en-video-31595063.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
