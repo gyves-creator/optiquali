@@ -1,0 +1,32 @@
+{
+  "slug": "google-introduit-lunettes-android-xr-hotword-hey-gemini",
+  "titre": "Google introduit les lunettes Android XR avec le hotword \"Hey Gemini\"",
+  "chapeau": "Google lance ses premières lunettes Android XR, où l’assistant vocal s’active désormais avec la formule \"Hey Gemini\". Ce changement de mot-clé implique des ajustements techniques, d’usage et de protection des données à connaître avant d’adopter ces lunettes connectées.",
+  "corps": "## Un nouveau mot‑clé dédié aux lunettes\nL’annonce de Google porte sur la première génération de lunettes sous Android XR. Sur cet appareil porté, l’invocation de l’assistant se fait avec l’expression \"Hey Gemini\" au lieu de \"Hey Google\" utilisée sur les téléphones et les enceintes. Cette modification n’est pas uniquement marketing ; elle répond aux contraintes spécifiques du format porté, notamment la proximité du microphone avec la bouche et la variabilité du bruit ambiant.\n\n## Fonctionnement technique et impact sur la confidentialité\nLe déclenchement du hotword repose sur une première couche de filtrage légère, toujours active, qui repère des sons proches du mot attendu. Sur les lunettes, ce filtre s’exécute en local afin de limiter la consommation de bande passante et de préserver la vie privée. Si la détection est confirmée, le dispositif peut soit traiter la requête sur l’appareil, soit la transmettre au cloud selon la fonction sollicitée. Cette architecture locale implique toutefois un modèle plus restreint, ce qui peut entraîner des faux négatifs (le mot‑clé n’est pas reconnu) ou, plus rarement, des faux positifs.\n\n## Consignes d’utilisation pour les porteurs\nLes tests indiquent que parler distinctement et orienter légèrement la tête vers le microphone améliore la reconnaissance. Le port d’écouteurs peut modifier la captation du son, en isolant la voix ou en générant des retours audio perturbateurs. En cas de détection simultanée sur plusieurs appareils, des réponses en double ou des actions déclenchées sur le mauvais dispositif peuvent survenir ; les fabricants mettent en place des mécanismes de proximité ou de hiérarchie pour limiter ces conflits. Il est recommandé d’autoriser l’écoute locale tout en exigeant une confirmation explicite avant tout envoi de données vers le cloud.\n\n## Ce que cela signifie pour les professionnels de l’optique\nLes opticiens qui proposent ces lunettes devront informer les utilisateurs des spécificités du hotword, des bonnes pratiques de prise de parole et des paramètres de confidentialité. La mise à jour logicielle pourra ajuster les seuils de détection, d’où l’importance de maintenir les appareils à jour. Cette évolution souligne la nécessité d’accompagner les clients dans la prise en main d’appareils à commande vocale intégrée, afin d’optimiser l’expérience tout en respectant la protection des données personnelles.",
+  "mots_cles": [
+    "lunettes connectées",
+    "assistant vocal",
+    "confidentialité",
+    "Android XR",
+    "hotword"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-21T19:14:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Teknologik.fr",
+      "titre": "Pourquoi Google passe de Hey Google à Hey Gemini et ce que ça implique ?",
+      "url": "https://teknologik.fr/mobilite/pourquoi-google-passe-de-hey-google-a-hey-gemini-et-ce-que-ca-implique/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
