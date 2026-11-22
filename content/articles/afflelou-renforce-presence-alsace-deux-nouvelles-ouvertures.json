@@ -1,0 +1,33 @@
+{
+  "slug": "afflelou-renforce-presence-alsace-deux-nouvelles-ouvertures",
+  "titre": "Afflelou renforce sa présence en Alsace avec deux nouvelles ouvertures",
+  "chapeau": "Le groupe Afflelou, acteur majeur de la franchise en optique et en acoustique, annonce le lancement de deux nouveaux points de vente dans le Grand Est. Le PDG Anthony Afflelou a rappelé, lors d’une réunion à Strasbourg, la stratégie historique de la marque axée sur l’accessibilité tarifaire et les innovations utiles.",
+  "corps": "## Deux nouveaux points de vente dans le Grand Est\nLe groupe Afflelou, présent dans toute la France, vient de confirmer deux projets d’ouverture de boutiques en Alsace. Ces nouvelles implantations s’inscrivent dans la continuité de son développement régional, visant à renforcer la couverture du réseau de franchise dans le Grand Est. Aucun détail supplémentaire n’a été communiqué sur les emplacements exacts ou les dates d’inauguration.\n\n## Stratégie de prix et d’innovation\nLors d’une rencontre à Strasbourg avec les franchisés du Grand Est, le président‑directeur‑général Anthony Afflelou a rappelé la philosophie de la marque, héritée de son père Alain Afflelou, fondateur du groupe en 1972. Selon le PDG, la réussite d’Afflelou repose sur une « accessibilité prix et des innovations utiles », des principes qui continuent de guider le choix des produits et des services proposés aux clients.\n\n## Contexte du groupe Afflelou\nAfflelou est l’un des poids lourds de la franchise en optique et en acoustique en France. Son modèle repose sur un réseau de franchisés qui exploitent des points de vente sous la marque, offrant à la fois des lunettes de vue, des lunettes de soleil et des solutions auditives. La stratégie de prix compétitifs, combinée à des innovations fonctionnelles, a permis à la marque de maintenir une forte présence sur le marché depuis plus de cinquante ans.\n\n## Implications pour les professionnels du secteur\nL’annonce de ces deux nouvelles ouvertures crée des opportunités pour les acteurs locaux, notamment les opticiens franchisés qui pourront élargir leur offre dans la région. Elle confirme également la volonté du groupe de consolider son ancrage régional, ce qui peut influencer les dynamiques concurrentielles dans le secteur de l’optique et de l’audition en Alsace.",
+  "mots_cles": [
+    "Afflelou",
+    "optique",
+    "acoustique",
+    "franchise",
+    "Grand Est"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-22T06:16:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Haguenau_afflelou_grand_rue116.jpg/1280px-Haguenau_afflelou_grand_rue116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didivo67",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haguenau_afflelou_grand_rue116.jpg",
+    "legende": "Optique Alain Afflelou Grand rue à Haguenau",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Haguenau afflelou grand rue116.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Alsace",
+      "titre": "Le groupe d'optique et acoustique Afflelou entretient son ancrage régional",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGxpYnV6aUdwc0x0T2dJV0JrUmdsY3pLWlZManBYN2RMaENid0FLaUpzLUg3ZXhIT3dqUUp0LS11UW9BSEtrV1dXVGxNUmdPWVYySExBZGZKYV9LUWhadmp2X0dPVmlNUWNpRUVPTFhjVkZUSFNYdW4xZzBxUDdiamxEYnlYdzdYY19mZXVkdWRZNXNVc2pBRQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
