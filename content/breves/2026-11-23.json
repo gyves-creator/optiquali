@@ -119,5 +119,25 @@
     "titres_sources": [
       "Lunettes RayNeo GT et GT Max, un écran de cinéma posé sur le nez"
     ]
+  },
+  {
+    "titre": "Un instituteur allemand poursuit suite à des acouphènes d’une comptine",
+    "texte": "Un instituteur d’Allemagne affirme que la comptine chantée par des élèves de CE1 a déclenché ses acouphènes et a saisi la justice. La justice allemande estime que cet épisode ne peut être qualifié d’accident du travail.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-23T15:29:21+00:00",
+    "titres_sources": [
+      "Un instituteur allemand attribue ses acouphènes à la comptine « Si tu es heureux, tape des mains » chantée par des CE1 et saisit la justice",
+      "Un instituteur allemand attribue ses acouphènes à la comptine « Si tu es heureux, tape des mains » chantée par des CE1 et saisit la justice"
+    ]
+  },
+  {
+    "titre": "EssilorLuxottica perd 43,5 % en un an malgré de bons résultats",
+    "texte": "L’action EssilorLuxottica a enregistré une baisse de 43,5 % sur un an, même si les derniers chiffres se sont avérés positifs. Le titre recule légèrement alors que le marché parisien progresse, poursuivant la correction amorcée après la publication des résultats trimestriels.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-23T15:29:21+00:00",
+    "titres_sources": [
+      "L'action EssilorLuxottica sous sa MM200, -43,5 % sur un an malgré de bons chiffres",
+      "L'action EssilorLuxottica sous sa MM200, -43,5 % sur un an malgré de bons chiffres"
+    ]
   }
 ]

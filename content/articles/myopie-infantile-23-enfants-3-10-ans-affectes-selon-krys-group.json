@@ -1,0 +1,38 @@
+{
+  "slug": "myopie-infantile-23-enfants-3-10-ans-affectes-selon-krys-group",
+  "titre": "Myopie infantile : 23 % des enfants de 3 à 10 ans affectés, selon Krys Group",
+  "chapeau": "L’Observatoire de la vue des enfants, réalisé par Ipsos pour Krys Group, révèle que près d’un quart des enfants de 3 à 10 ans sont myopes. Malgré l’existence de solutions de freinage dès l’âge de 4 ans, seules trois enfants sur dix en bénéficient.",
+  "corps": "## Un constat alarmant\nDurant la quatrième édition de la Semaine nationale de la myopie (23‑29 novembre 2026), Krys Group a publié les résultats de son Observatoire de la vue des enfants. L’enquête, menée du 10 au 17 juin 2026 auprès de 1 000 parents d’enfants âgés de 3 à 10 ans, indique que 23 % des enfants de cette tranche d’âge sont atteints de myopie. Le taux de suivi d’un problème de vue chez les enfants a progressé de 30 % il y a dix ans à 47 % aujourd’hui, selon les déclarations des parents. Parmi les familles concernées, 71 % signalent des difficultés d’apprentissage, notamment en lecture, en concentration ou face au tableau.\n\n## Recommandations pour les familles et les professionnels\nKrys rappelle trois gestes clés pour limiter la progression de la myopie : encourager les activités en plein air, réduire le temps d’écran et instaurer des pauses visuelles régulières. Un contrôle de la vue est recommandé tous les deux ans, ou dès l’apparition de signes d’alerte, et, sur avis d’un ophtalmologiste, envisager une solution de freinage adaptée. Malgré la disponibilité de dispositifs dès l’âge de 4 ans, seuls 30 % des enfants myopes bénéficient d’une telle prise en charge, ce qui souligne un manque d’information jugé par 80 % des parents.\n\nCes données renforcent le rôle des opticiens et des ophtalmologistes dans la détection précoce et l’orientation des familles vers des solutions de prévention. La Semaine nationale de la myopie vise à améliorer la diffusion d’informations claires et à faciliter l’accès aux contrôles visuels réguliers pour les jeunes patients.",
+  "mots_cles": [
+    "myopie",
+    "enfants",
+    "prévention",
+    "Krys Group",
+    "optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-23T15:29:14+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Photo_du_site_de_production_KRYS_GROUP_%C3%A0_Bazainville_%28Yvelines%29.jpg/1280px-Photo_du_site_de_production_KRYS_GROUP_%C3%A0_Bazainville_%28Yvelines%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Agencewise",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Photo_du_site_de_production_KRYS_GROUP_%C3%A0_Bazainville_(Yvelines).jpg",
+    "legende": "Photo du site de production KRYS GROUP à Bazainville (Yvelines)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Photo du site de production KRYS GROUP à Bazainville (Yvelines).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Myopie : près d’un enfant de 3 à 10 ans sur quatre est concerné, selon l’Observatoire de la vue Krys Group",
+      "url": "https://www.acuite.fr/actualites/profession/myopie-pres-dun-enfant-de-3-10-ans-sur-quatre-a338576"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Myopie : près d’un enfant de 3 à 10 ans sur quatre est concerné, selon l’Observatoire de la vue Krys Group",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUtvd0pZVmNUM1VKSm1SbXY4SHRGUWdXZGZkbjRHSk5FVXVlem5kOUJiaFRqYy1iYjVqWFVDQ3FjOGV3N0tuOFM3N3d6WWFpNWI1Qk5iVjlVYjNxRjJGTlBlVnNmR25ILVh0RktMV2QzUy1EODJLYmRHanZ5Q3lKYTFUYnh2ZVQzOTMydl9rcklIMmt0aFplNFVzUXhXdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
