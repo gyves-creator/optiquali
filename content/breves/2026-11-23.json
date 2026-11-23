@@ -65,5 +65,23 @@
     "titres_sources": [
       "Ray-Ban Meta Audio"
     ]
+  },
+  {
+    "titre": "Caravane de chirurgie de la cataracte prévue à Rehamna pour 474 patients",
+    "texte": "Une caravane de chirurgie de la cataracte serait organisée à Rehamna pour prendre en charge 474 patients. Cette initiative viserait à améliorer l’accès aux interventions ophtalmologiques dans la région.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-23T10:33:29+00:00",
+    "titres_sources": [
+      "Cataracte : 474 personnes bénéficiaires d’une caravane de chirurgie à Rehamna"
+    ]
+  },
+  {
+    "titre": "Horus Pharma et Epitech pourraient collaborer sur une nouvelle molécule ophtalmologique",
+    "texte": "Horus Pharma envisagerait de s’associer à la société italienne Epitech afin de développer une nouvelle molécule ophtalmologique. Ce partenariat viserait à enrichir le pipeline thérapeutique en vue de futures solutions pour les maladies oculaires.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-23T10:33:29+00:00",
+    "titres_sources": [
+      "Horus Pharma s'associe à l'italien Epitech pour développer une nouvelle molécule en ophtalmologie"
+    ]
   }
 ]

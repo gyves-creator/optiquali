@@ -1,0 +1,32 @@
+{
+  "slug": "balouzat-opticiens-fete-60-ans-activite-familiale-depuis-fontainebleau",
+  "titre": "Balouzat Opticiens fête 60 ans d’activité familiale depuis Fontainebleau",
+  "chapeau": "L’enseigne d’optique fondée en 1966 à Fontainebleau célèbre son 60ᵉ anniversaire. Elle compte aujourd’hui dix points de vente, dont six en Seine‑et‑Marne, et développe un service d’optique à domicile depuis 2016.",
+  "corps": "## Une présence régionale qui s’est élargie\n\nCréée par Philippe Balouzat en 1966, l’entreprise a débuté avec une boutique unique à Fontainebleau. Au fil des décennies, le réseau s’est développé pour atteindre dix magasins, six d’entre eux situés en Seine‑et‑Marne, parmi les villes de Fontainebleau, Melun et Villiers‑en‑Bière. Le siège social se trouve aujourd’hui à Thomery, témoignant d’une implantation progressive au-delà du département d’origine.\n\n## Un service centré sur le client\n\nLe fondateur a fait du conseil personnalisé le socle de son activité, en insistant sur l’adaptation des montures aux besoins visuels, au confort et à la morphologie de chaque porteur. Cette approche se poursuit dans les magasins, où les équipes, dont certaines sont en poste depuis plus de dix ans, sont formées régulièrement aux évolutions du secteur. En 2016, Balouzat Opticiens a ajouté un service d’optique à domicile, destiné aux personnes manquant de temps ou rencontrant des difficultés de déplacement, afin de prolonger la proximité avec la clientèle.\n\n## Reconnaissances et partenariats\n\nEn 1993, l’enseigne a été désignée « Opticien de l’année » par le Syndicat des importateurs et distributeurs d’optique, une distinction qui reflète la réputation acquise depuis les débuts à Fontainebleau. Le partenariat historique avec le verrier Essilor, ainsi que la diversité des montures proposées, illustrent l’engagement de Balouzat à offrir des solutions de qualité tout en restant indépendant dans son approche du métier.\n\nCette célébration de six décennies d’activité confirme la capacité d’une structure familiale à conjuguer croissance régionale, service de proximité et innovation dans le secteur de l’optique.",
+  "mots_cles": [
+    "optique",
+    "Balouzat Opticiens",
+    "anniversaire",
+    "service à domicile"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-23T10:33:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sign_of_an_optician_in_Paris_%282%29.jpg/1280px-Sign_of_an_optician_in_Paris_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ibex73",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sign_of_an_optician_in_Paris_(2).jpg",
+    "legende": "Enseigne d'un opticien à Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sign of an optician in Paris (2).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Balouzat Opticiens, 60 ans d'une histoire familiale visionnaire qui a commencé à Fontainebleau",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORUpXM0ZkYk81bngxNWZ3bkpMRHRxa3VBdnprbUlqQlhxWHZGWXV1aENWTWtQbXZ3MFJPOVVHUXlBdk1wZjM1Nl8wT2RoWHZ4R2pPaERGZzBBR1d3TU9Uc3ctazZBNGFydkRhODkwblNYTzkzQ3pMRnBrVTZ4NF9wR1Z1Y0FHaFhCZ2s1R0hadnBONTdXSUEwbDlJZjQyQ1Y2UHF3N19SVXJ6M2tTWm5yWGpyUFV5SFU2TlQtVzVkNTBWR1o3X1l0aklRR1gtUDRDOTVyX1o5Umt1TVRPcWZCZlFNY0lBNjFFTVlEYg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
