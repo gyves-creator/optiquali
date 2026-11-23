@@ -1,0 +1,38 @@
+{
+  "slug": "port-lunettes-connectees-travail-risques-precautions",
+  "titre": "Port de lunettes connectées au travail : risques et précautions",
+  "chapeau": "La CNIL et une avocate spécialisée en droit social précisent les sanctions possibles pour un salarié qui porte des lunettes connectées au bureau. Les employeurs peuvent encadrer l’usage lorsqu’ils fournissent l’appareil, mais le port individuel expose le salarié à des infractions liées à la vie privée.",
+  "corps": "## Cadre juridique et responsabilités\nLes lunettes connectées, capables d’enregistrer images et sons, soulèvent des questions de conformité au droit français. Selon la Commission nationale de l'informatique et des libertés (CNIL), le simple fait de pouvoir filmer ou enregistrer dans l’entreprise crée une responsabilité civile et pénale pour le salarié. Le Code civil et le Code pénal interdisent la captation d’images ou de paroles dans un lieu privé sans le consentement des personnes concernées. Ainsi, un employé qui utilise ses propres lunettes connectées risque d’enfreindre le droit à l’image, le respect de la vie privée, l’interdiction d’enregistrement dans un espace privé, ainsi que les obligations de discrétion et de secret professionnel applicables aux agents publics et aux salariés.\n\n## Position des acteurs et recommandations\nL’Association nationale des directeurs des ressources humaines (ANDRH) n’a pas encore formulé de position officielle, le sujet étant encore en discussion interne. L’avocate en droit social Mathilde Paquelier indique que, contrairement à un téléphone dont l’état d’enregistrement est visible, il est plus difficile de déterminer si les lunettes sont actives, ce qui complique la surveillance du respect des règles internes. La CNIL recommande donc d’informer préalablement l’employeur et les collègues de l’usage prévu, à l’instar des pratiques de consentement avant l’enregistrement d’une visioconférence. Elle suggère également d’éteindre les lunettes lorsqu’elles ne sont pas utilisées, afin de limiter les risques de captation non autorisée.\n\n## Encadrement par l’employeur\nLorsque l’entreprise fournit les lunettes pour une tâche précise, elle peut définir les conditions d’utilisation, les restrictions d’enregistrement et les procédures de contrôle. En revanche, si le salarié les apporte de son propre chef, l’employeur ne maîtrise pas le dispositif et les sanctions potentielles sont plus nombreuses. La CNIL prévoit prochainement une consultation du ministère du Travail pour préciser les modalités d’encadrement de ces appareils au sein des organisations.\n\n## Conséquences concrètes pour les acteurs du secteur\nPour les opticiens et les distributeurs de lunettes connectées, ces précisions imposent de sensibiliser les clients professionnels aux obligations légales et aux bonnes pratiques d’usage. Les salariés, quant à eux, sont invités à déclarer leur intention d’utiliser ces dispositifs et à désactiver les fonctions d’enregistrement lorsqu’elles ne sont pas nécessaires, afin d’éviter toute mise en cause juridique.",
+  "mots_cles": [
+    "lunettes connectées",
+    "CNIL",
+    "vie privée",
+    "droit du travail",
+    "sanctions"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-23T06:31:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Paris_-_IMG20260403163139.jpg/1280px-Paris_-_IMG20260403163139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "El Pantera",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_IMG20260403163139.jpg",
+    "legende": "Paris - National Commission on Informatics and Liberty",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris - IMG20260403163139.jpg"
+  },
+  "sources": [
+    {
+      "media": "JDN",
+      "titre": "Un salarié peut-il porter des lunettes connectées au bureau sans risquer de sanction ? La réponse de la Cnil et d'une avocate",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ1BadXUteFVUaTVIS1lxNWJpRmE4OHl1MTVES0pjcV9UWm56MGFhX1BnU09pZmw2S2xWSUdjR21NZFlrXzY1ZFZWcHBRTE9uWEZDY0UwOThNcFYyanBRWkU5RlUxd19Db3RBZUdjMk1JSzlUN1N6Vk9lbnpJLWg1dm9id3Q1SXJhOWZmaDNsUl9GaE0wTVdnLW55cFkzRHhY?oc=5"
+    },
+    {
+      "media": "Journal du Net",
+      "titre": "Un salarié peut-il porter des lunettes connectées au bureau sans risquer de sanction ? La réponse de la Cnil et d'une avocate",
+      "url": "https://www.journaldunet.com/management/vie-personnelle/1557995-rv1-lunettes-connectees-au-travail/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

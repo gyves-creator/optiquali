@@ -1,0 +1,33 @@
+{
+  "slug": "myopie-infantile-prevalence-prevention-solutions-optiques",
+  "titre": "Myopie infantile : prévalence, prévention et solutions optiques",
+  "chapeau": "En France, environ un enfant sur cinq est déjà myope, une proportion qui augmente rapidement. Les professionnels de l'optique sont appelés à jouer un rôle clé dans le dépistage et la prise en charge précoce.",
+  "corps": "## Une progression préoccupante\nLa myopie, trouble de la vision où les objets lointains apparaissent flous, touche aujourd'hui près de 20 % des enfants français. Les études internationales projettent que la moitié de la population mondiale pourrait être concernée d'ici 2050, ce qui reflète l'impact des changements de mode de vie, notamment le temps accru passé devant les écrans et la réduction du temps passé à l'extérieur.\n\n## Facteurs de risque et importance du dépistage\nL'allongement excessif du globe oculaire, souvent hérité, conduit à la formation de l'image en avant de la rétine. Un antécédent familial double le risque, et la présence de deux parents myopes le multiplie environ six fois. Un examen de la vue est recommandé à 3 ans, à 6 ans, puis tous les deux ans, ou plus tôt en cas de signes d'alerte (plisser les yeux, rapprochement de l'écran, maux de tête, etc.).\n\n## Mesures de prévention quotidiennes\nLes spécialistes conseillent aux enfants de passer au moins deux heures par jour à l'extérieur, la lumière du jour ralentissant l'allongement axial de l'œil. Limiter la durée d'exposition aux écrans et encourager des activités de loin (lecture, sport) complètent ces gestes simples.\n\n## Options pour freiner l'évolution de la myopie\nLorsque la progression est rapide, l'ophtalmologiste peut proposer des verres de lunettes spécifiques, des lentilles de contact conçues pour la myopie progressive ou des gouttes d'atropine très diluées. Ces dispositifs s'adaptent à la prescription individuelle et nécessitent un suivi régulier ; les résultats varient selon les enfants et ne remplacent pas une correction adaptée.\n\n## Semaine nationale de la myopie\nDu 23 au 29 novembre, la Semaine nationale de la myopie organise des dépistages, conférences et interventions dans les écoles à travers la France. Ces actions visent à sensibiliser les familles et à faciliter l'accès à un examen ophtalmologique précoce.\n\n**Implications concrètes** : les opticiens doivent renforcer la proposition de bilans de vue réguliers, informer les parents sur les mesures de prévention et connaître les solutions optiques disponibles pour ralentir la myopie, afin d'orienter les patients vers le suivi adéquat.",
+  "mots_cles": [
+    "myopie",
+    "enfants",
+    "prévention",
+    "lunettes",
+    "lentilles"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-23T06:31:57+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Contact_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Contact_lens.JPG",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Contact lens.JPG"
+  },
+  "sources": [
+    {
+      "media": "ici",
+      "titre": "Myopie chez l’enfant : pourquoi de plus en plus de jeunes voient-ils mal de loin ?",
+      "url": "https://www.ici.fr/emissions/les-conseils-du-docteur-kierzek/myopie-chez-l-enfant-pourquoi-de-plus-en-plus-de-jeunes-voient-ils-mal-de-loin-2685729"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
