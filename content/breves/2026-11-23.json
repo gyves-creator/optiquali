@@ -158,5 +158,26 @@
     "titres_sources": [
       "À Gourin, quatre soignants viennent renforcer l’offre de soins en ophtalmologie"
     ]
+  },
+  {
+    "titre": "Le tabac, facteur aggravant de la dégénérescence maculaire et de la cataracte",
+    "texte": "Le tabac serait responsable de lésions oculaires, favorisant la dégénérescence maculaire liée à l’âge, la cataracte et la sécheresse oculaire. Ces risques s’ajoutent aux effets déjà connus sur les poumons et le cœur.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-23T16:40:45+00:00",
+    "titres_sources": [
+      "Tabac : la cigarette, une menace aussi pour la vision",
+      "Tabac : la cigarette, une menace aussi pour la vision",
+      "Tabac : la cigarette, une menace aussi pour la vision"
+    ]
+  },
+  {
+    "titre": "Incertitude sur le taux de remboursement des aides auditives en 2027",
+    "texte": "Le taux de remboursement des aides auditives à partir du 1er janvier 2027 resterait encore indéfini. Cette incertitude pourrait impacter la prise en charge financière des patients.",
+    "rubrique": "profession",
+    "publie_le": "2026-11-23T16:40:45+00:00",
+    "titres_sources": [
+      "Remboursement des aides auditives : le nouveau taux de remboursement au 1er janvier 2027 toujours inconnu",
+      "Remboursement des aides auditives : le nouveau taux de remboursement au 1er janvier 2027 toujours inconnu"
+    ]
   }
 ]
