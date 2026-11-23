@@ -83,5 +83,14 @@
     "titres_sources": [
       "Horus Pharma s'associe à l'italien Epitech pour développer une nouvelle molécule en ophtalmologie"
     ]
+  },
+  {
+    "titre": "France TV aborde l’usage des lentilles contre la myopie",
+    "texte": "France TV aurait présenté un volet santé consacré à la myopie, expliquant comment choisir et porter des lentilles correctrices. Le reportage vise à informer les patients et les professionnels sur les bonnes pratiques d’utilisation.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-23T10:48:34+00:00",
+    "titres_sources": [
+      "Santé - Myopie, comment utiliser les lentilles ?"
+    ]
   }
 ]
