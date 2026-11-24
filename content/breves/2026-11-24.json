@@ -187,5 +187,24 @@
     "titres_sources": [
       "Le Médicobus 58 à Rouy : neuf bilans auditifs réalisés au marché du Colibri"
     ]
+  },
+  {
+    "titre": "EssilorLuxottica : l'action glisse de 0,2 % et cumule -43 % en 12 mois",
+    "texte": "L'action EssilorLuxottica a reculé de 0,2 % à la mi-journée, poursuivant une perte de 43 % sur les douze derniers mois. La tendance s'inscrit dans le redressement amorcé après la publication des résultats trimestriels.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-24T12:49:52+00:00",
+    "titres_sources": [
+      "L'action EssilorLuxottica cède 0,2 % et accuse -43 % sur douze mois",
+      "L'action EssilorLuxottica cède 0,2 % et accuse -43 % sur douze mois"
+    ]
+  },
+  {
+    "titre": "Amazon propose -30 % sur les Ray‑Ban Meta Gen 2 Wayfarer pour le Black Friday",
+    "texte": "Une remise de 30 % est appliquée aux lunettes Ray‑Ban Meta Gen 2 Wayfarer vendues sur Amazon pendant le Black Friday. Cette offre réduit le prix d'achat de ces modèles connectés.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-24T12:49:52+00:00",
+    "titres_sources": [
+      "30 % de moins pour les Ray-Ban Meta Gen 2 Wayfarer grâce à cette offre d'Amazon pendant le Black Friday"
+    ]
   }
 ]
