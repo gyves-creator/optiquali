@@ -1,0 +1,37 @@
+{
+  "slug": "tabac-facteur-aggravant-degenerescence-maculaire-cataracte-secheresse",
+  "titre": "Le tabac, facteur aggravant de la dégénérescence maculaire, de la cataracte et de la sécheresse oculaire",
+  "chapeau": "Le tabac ne menace pas uniquement les poumons et le cœur, il agit directement sur la santé visuelle. Fumer augmente le risque de dégénérescence maculaire liée à l’âge, de cataracte et de sécheresse oculaire.",
+  "corps": "## Le tabac, un ennemi des yeux\nSelon plusieurs dépêches publiées le 23 novembre, la cigarette agit comme un facteur de risque direct pour plusieurs affections oculaires. Le tabagisme favorise le développement de la dégénérescence maculaire liée à l’âge (DMLA), une pathologie qui touche la zone centrale de la rétine et qui est la première cause de perte de vision chez les personnes de plus de 60 ans. Il contribue également à l’apparition de la cataracte, opacification du cristallin qui rend la vision floue, ainsi qu’à la sécheresse oculaire, source d’inconfort et de troubles visuels.\n\n## Pourquoi le tabac affecte-t-il la vision ?\nLes substances contenues dans la fumée de cigarette, notamment la nicotine et les radicaux libres, entraînent une détérioration des vaisseaux sanguins de la rétine et du cristallin. Cette altération vasculaire réduit l’apport en oxygène et en nutriments, favorisant ainsi les processus dégénératifs. De plus, le tabac augmente le stress oxydatif, un facteur aggravant pour la DMLA et la cataracte.\n\n## Implications pour les professionnels de l’optique\nPour les opticiens et les étudiants en optique‑lunetterie, ces informations soulignent l’importance d’interroger les patients sur leur consommation de tabac lors de la prise de mesures ou de la vente de produits correctifs. Sensibiliser les porteurs de lunettes ou de lentilles de contact aux risques oculaires du tabac peut encourager des démarches de sevrage, tout en justifiant une surveillance plus fréquente de la santé visuelle.\n\n## Conseils aux patients\nEn présence de symptômes tels qu’une vision trouble, une sensation de corps étranger, ou une rougeur persistante, il est recommandé de consulter un ophtalmologiste. En cas de perte brutale de la vue, il faut appeler les services d’urgence (15 ou 112). Le sevrage tabagique apparaît ainsi comme une mesure de prévention supplémentaire pour préserver la santé des yeux.",
+  "mots_cles": [
+    "tabac",
+    "vision",
+    "dégénérescence maculaire",
+    "cataracte",
+    "sécheresse oculaire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-24T06:19:20+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Cigarette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "photo taken by Geierunited",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cigarette.jpg",
+    "legende": "2 Cigarette of the east-german brand f6",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "ladepeche.fr",
+      "titre": "Tabac : la cigarette, une menace aussi pour la vision",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLU5VeWNTV3hDd2V2MWtSWUthT2hLSzE4bGpSWTVqU1c1QUs1MEtqaThub0haMFZWOUtMYlBMNkFMcmRKeVJMMUJ5ZGFIUWdleldOZHVkdDZNS2xRcHI4QVc0eFlIUE0wMmoya2hmWWR0dkZkX1BvcTdQdThHU3Jac04ycGJfZGM4eWgzS0xzcWllSXRaR3JPcVlpX0pTVzF2?oc=5"
+    },
+    {
+      "media": "Destination santé via MSN",
+      "titre": "Tabac : la cigarette, une menace aussi pour la vision",
+      "url": "https://www.msn.com/fr-fr/actualite/other/tabac-la-cigarette-une-menace-aussi-pour-la-vision/ar-AA2i3vcq"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
