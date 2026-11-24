@@ -1,0 +1,38 @@
+{
+  "slug": "atol-mobilise-opticiens-4e-semaine-nationale-myopie",
+  "titre": "Atol mobilise ses opticiens pour la 4e Semaine nationale de la myopie",
+  "chapeau": "Du 23 au 29 novembre 2026, la quatrième édition de la Semaine nationale de la myopie se déroule en France. L’enseigne Atol organise plusieurs actions de dépistage gratuit dans trois villes afin de sensibiliser enfants, jeunes adultes et salariés.",
+  "corps": "### Une campagne nationale soutenue par Atol\nLa Semaine nationale de la myopie, organisée par l’I.E.M.P., vise à informer les familles sur les risques liés à la progression myopique et à encourager le dépistage précoce. Pour la troisième année consécutive, le groupe Atol, acteur majeur du réseau d’opticiens en France, mobilise ses magasins autour d’opérations locales de prévention.\n\n## Carcassonne, Boulogne‑sur‑Mer et Purple Campus\nÀ Carcassonne, les 25 et 26 novembre, l’opticienne Aurore Do Rosario et l’orthoptiste Charlotte Correa proposeront des dépistages gratuits aux enfants au sein de la Cité des Sports. Le 27 novembre, une journée de sensibilisation sera organisée pour les étudiants du Purple Campus. À Boulogne‑sur‑Mer, l’opticienne associée Adeline Abeya animera deux journées de dépistage et d’examens de vue à la Maison des Étudiants, une initiative qu’elle porte depuis dix ans.\n\n## Cogolin : dépistage en entreprise\nDans le centre commercial E.Leclerc de Cogolin, les opticiennes du magasin Atol Access offrent, du 9 au 21 novembre, des examens de vue gratuits aux salariés. Cette action anticipe la semaine nationale et permet de toucher une population adulte souvent moins sensibilisée aux problèmes de myopie.\n\n### Impacts attendus pour les patients et les opticiens\nCes interventions gratuites renforcent la visibilité du rôle préventif des opticiens, incitent les jeunes à consulter rapidement et offrent aux patients un accès facilité à un premier examen de la vue. Pour les magasins Atol, ces actions s’inscrivent dans une stratégie de proximité et de responsabilité sociétale, tout en rappelant l’importance du suivi visuel dès le plus jeune âge.",
+  "mots_cles": [
+    "myopie",
+    "dépistage gratuit",
+    "Atol",
+    "prévention visuelle",
+    "opticiens"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-24T17:22:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Optical_shop%2C_Carrollton_Riverbend%2C_New_Orleans%2C_6_July_2022_-_02.jpg/1280px-Optical_shop%2C_Carrollton_Riverbend%2C_New_Orleans%2C_6_July_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optical_shop,_Carrollton_Riverbend,_New_Orleans,_6_July_2022_-_02.jpg",
+    "legende": "Optical shop, St. Charles Avenue at downtown river corner of Carrollton Avenue, Carrollton Riverbend, New Orleans, 6 July 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optical shop, Carrollton Riverbend, New Orleans, 6 July 2022 - 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Atol se mobilise pour la 4e Semaine nationale de la myopie avec plusieurs actions sur le territoire",
+      "url": "https://www.acuite.fr/actualites/profession/atol-se-mobilise-pour-la-4e-semaine-nationale-de-a338624"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Atol se mobilise pour la 4e Semaine nationale de la myopie avec plusieurs actions sur le territoire",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTWs0QkVkR0RSYWwyeFhHSFg2WlJwYkF1SG1yTmxXYzRWQXpCc1Vsb2R1VGdibWo1cVZZU0djd0dSdW1lX2twNlJUdlpNSi1hVlZDTTRpc2pwUlByTmt2dWZrMEdnM1A3Vmd2NVdIcXBLUUsyem8zWDFrUXRpcnhjUVFlNDdLbU54Tm40SXZJOXpHOGk2LTdQX0ZWTTBSc1NSY3c?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
