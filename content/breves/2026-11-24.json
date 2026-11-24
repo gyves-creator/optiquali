@@ -151,5 +151,23 @@
     "titres_sources": [
       "Les géantes au Ventoux : l'engagement de Krys pour le cyclisme féminin"
     ]
+  },
+  {
+    "titre": "Myopie : guérison ou simple correction ?",
+    "texte": "Un article de femina.fr examine les possibilités de traitement de la myopie, en distinguant les approches curatives des simples corrections optiques. Le texte ne propose pas de solution définitive, mais souligne les limites actuelles des traitements.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-24T11:41:05+00:00",
+    "titres_sources": [
+      "Myopie : peut-on vraiment en guérir ou seulement la corriger ?"
+    ]
+  },
+  {
+    "titre": "Palmarès du 39e concours IREF dévoilé par CNews",
+    "texte": "CNews publie la liste des meilleurs franchisés et partenaires de France, issue de la 39e édition du concours IREF. Cette sélection met en avant les acteurs les plus performants du secteur.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-24T11:41:05+00:00",
+    "titres_sources": [
+      "«Meilleurs Franchisés & Partenaires de France» : découvrez le palmarès de la 39e édition du concours IREF"
+    ]
   }
 ]
