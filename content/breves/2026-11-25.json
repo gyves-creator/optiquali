@@ -16,5 +16,24 @@
     "titres_sources": [
       "Lightform : des verres progressifs imprimés en 3D de qualité commerciale"
     ]
+  },
+  {
+    "titre": "Employeurs : possible d’interdire les lunettes connectées au travail ?",
+    "texte": "Il serait possible que l’employeur interdise le port de lunettes connectées sur le lieu de travail, selon Ouest‑France. Cette mesure viserait à prévenir les risques de surveillance, d’atteinte à la vie privée ou de harcèlement liés à ces dispositifs.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-25T06:47:14+00:00",
+    "titres_sources": [
+      "L’employeur peut-il interdire à ses salariés de porter des lunettes connectées dans l’entreprise ? On vous répond",
+      "L’employeur peut-il interdire à ses salariés de porter des lunettes connectées dans l’entreprise ? On vous répond"
+    ]
+  },
+  {
+    "titre": "Écrans : impact réel sur la myopie infantile ?",
+    "texte": "Le Point indique que le lien entre l’usage d’écrans et la progression de la myopie chez les enfants demeure incertain. Il suggère que d’autres facteurs, comme le temps passé en extérieur, pourraient jouer un rôle plus déterminant.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-25T06:47:14+00:00",
+    "titres_sources": [
+      "Les écrans augmentent-ils vraiment le risque de myopie chez les enfants ?"
+    ]
   }
 ]
