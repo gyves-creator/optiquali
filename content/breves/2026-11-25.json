@@ -161,5 +161,26 @@
     "titres_sources": [
       "UBS anticipe « moins de facteurs de pression » pour EssilorLuxottica au titre de l’exercice 2027 ; objectif de cours et estimations mis à jour"
     ]
+  },
+  {
+    "titre": "EssilorLuxottica confirme fuite de données sur Opsysweb",
+    "texte": "EssilorLuxottica a confirmé une fuite de données affectant la plateforme de commande Opsysweb, révélée le 14 novembre par deux sites spécialisés en cybersécurité. Le groupe indique que la faille technique a exposé des informations client, sans préciser l’étendue.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-25T15:43:10+00:00",
+    "titres_sources": [
+      "Cyberattaque Opsysweb : EssilorLuxottica confirme la fuite de données, détaille la faille technique",
+      "Cyberattaque Opsysweb : EssilorLuxottica confirme la fuite de données, détaille la faille technique",
+      "Cyberattaque Opsysweb : EssilorLuxottica confirme la fuite de données, détaille la faille technique"
+    ]
+  },
+  {
+    "titre": "Un sport de raquette lié à risques de glaucome et déchirure rétinienne",
+    "texte": "Des médecins alertent sur le danger oculaire lié à un sport de raquette, où une balle lancée à grande vitesse peut provoquer un glaucome ou une déchirure rétinienne. Ils recommandent une protection adaptée pour limiter ces blessures.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-25T15:43:10+00:00",
+    "titres_sources": [
+      "Glaucome, déchirure rétinienne : ce sport de raquette peut mettre vos yeux en danger",
+      "Glaucome, déchirure rétinienne : ce sport de raquette peut mettre vos yeux en danger"
+    ]
   }
 ]
