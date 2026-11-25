@@ -150,7 +150,8 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
     nav += "".join(f'<a href="/rubrique/{s}"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
     nav += f'<a href="/conseils"{" class=actif" if actif == "guides" or actif in SECTIONS else ""}>Conseils</a>'
     titre_complet = titre_exact or (f"{titre} | {SITE['nom']}" if titre != SITE["nom"] else f"{SITE['nom']} : {SITE['slogan']}")
-    robots = "" if index else '<meta name="robots" content="noindex, follow">\n'
+    robots = ('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">\n'
+              if index else '<meta name="robots" content="noindex, follow">\n')
     pied_guides = "".join(f'<a href="/conseils/{s}">{e(x["nom"])}</a>' for s, x in SECTIONS.items())
     return f"""<!DOCTYPE html>
 <html lang="fr">
