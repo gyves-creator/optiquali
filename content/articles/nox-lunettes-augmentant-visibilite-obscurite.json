@@ -1,0 +1,32 @@
+{
+  "slug": "nox-lunettes-augmentant-visibilite-obscurite",
+  "titre": "Nox : lunettes augmentant la visibilité dans l’obscurité",
+  "chapeau": "Quentin Millet, jeune entrepreneur atteint de rétinite pigmentaire, a créé des lunettes capables d’améliorer la perception en faible lumière. Le dispositif, nommé Nox, utilise une caméra et un traitement d’image en temps réel pour restituer une image plus claire directement dans les verres.",
+  "corps": "## Un dispositif d’aide à la vision nocturne\nLe projet Nox repose sur l’intégration d’une petite caméra fixée sur la monture des lunettes. Celle‑ci capte le champ de vision du porteur, puis un algorithme traite le flux vidéo afin d’accentuer la luminosité et le contraste. L’image ainsi optimisée est projetée à l’intérieur des verres, offrant une vision améliorée sans délai perceptible et sans enregistrement du contenu. L’objectif affiché par le créateur est de proposer une paire légère, esthétique et simple d’utilisation, distincte des lunettes connectées classiques qui affichent des informations supplémentaires.\n\n## Publics ciblés et déclinaisons du produit\nNox s’adresse d’abord aux personnes dont la vision se dégrade dans les environnements sombres, notamment les patients atteints de rétinite pigmentaire, maladie génétique rare qui entraîne une perte progressive de la vue et ne bénéficie d’aucun traitement curatif. Le dispositif vise également les seniors dont la sensibilité à la lumière diminue avec l’âge, ainsi que les professionnels travaillant de nuit (agents de sécurité, policiers, techniciens de maintenance).\n\nDeux versions sont envisagées : une version « grand public » avec les batteries intégrées dans les branches de la monture, et une version « professionnelle » disposant d’une batterie externe reliée par câble, interchangeable pour des usages intensifs. Cette modularité permet d’adapter l’autonomie de l’appareil aux besoins spécifiques de chaque utilisateur.\n\n## Implications pour les opticiens et les patients\nL’apparition de Nox ajoute une option technologique aux solutions d’aide à la mobilité nocturne. Les opticiens, en tant que premier point de contact pour les personnes présentant des difficultés de vision, pourront informer leurs clients de cette innovation et orienter les patients vers le fabricant ou les structures spécialisées. Pour les patients, le dispositif propose une alternative non médicale visant à restaurer une partie de l’autonomie dans les environnements peu éclairés, tout en restant compatible avec les exigences de légèreté et d’esthétique.",
+  "mots_cles": [
+    "lunettes connectées",
+    "rétinite pigmentaire",
+    "vision nocturne",
+    "aide visuelle"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-25T14:37:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_2.jpg/1280px-Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_eyeglasses_framed_on_wall_of_optiician_office,_Uptown_New_Orleans_-_2.jpg",
+    "legende": "Old eyeglasses framed on wall of optiician office, Uptown New Orleans. Pince-nez &amp;c. Rather hard to photograph as under reflective glass.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Old eyeglasses framed on wall of optiician office, Uptown New Orleans - 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Atteint d'une maladie génétique rare, un entrepreneur imagine et développe des lunettes pour voir dans l'obscurité",
+      "url": "https://www.acuite.fr/actualites/specialites/basse-vision/atteint-dune-maladie-genetique-rare-un-a338669"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

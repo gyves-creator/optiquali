@@ -1,0 +1,33 @@
+{
+  "slug": "campagne-gabonaise-obscurite-lumiere-chirurgie-gratuite-cataracte",
+  "titre": "Campagne gabonaise « De l’obscurité à la lumière » : chirurgie gratuite de la cataracte",
+  "chapeau": "Le Samu social gabonais lance du 23 au 29 novembre 2026 sa 20ᵉ édition de la campagne « De l’obscurité à la lumière », dédiée à la prise en charge chirurgicale gratuite de la cataracte. Plus de 12 000 Gabonais ont déjà bénéficié de ces interventions depuis le début du programme.",
+  "corps": "## Une initiative humanitaire pérenne\nLe Samu social gabonais poursuit son action en faveur des populations vulnérables avec une nouvelle campagne de chirurgie de la cataracte. Cette 20ᵉ édition, prévue du lundi 23 novembre au dimanche 29 novembre 2026, propose des interventions sans frais aux personnes diagnostiquées avec cette pathologie oculaire. Le dispositif s’appuie sur la mobilisation de partenaires locaux et le soutien déclaré du président Brice Clotaire Oligui Nguema, ce qui permet de maintenir l’offre malgré les contraintes logistiques.\n\n## Objectifs clairs et retombées attendues\nL’objectif principal est de restaurer la vision des patients afin de leur redonner autonomie et participation sociale. La cataracte, caractérisée par l’opacification progressive du cristallin, peut conduire à une perte de vision sévère voire à la cécité si elle n’est pas traitée. La chirurgie, réalisée sous anesthésie locale, consiste à remplacer le cristallin opacifié par une lentille artificielle, ce qui rétablit généralement une vision fonctionnelle. Le Samu social souligne que les campagnes précédentes ont déjà permis de prendre en charge plus de 12 000 Gabonais atteints de cataracte, illustrant l’impact durable de l’action.\n\n## Ce que cela signifie pour les patients et les acteurs du secteur\nPour les patients, l’accès gratuit à la chirurgie élimine un obstacle financier majeur et favorise une amélioration rapide de la qualité de vie. Les professionnels de la santé visuelle, notamment les opticiens et les ophtalmologistes, peuvent s’appuyer sur ce dispositif pour orienter les personnes présentant des symptômes de cataracte (vision trouble, halos lumineux, besoin accru d’éclairage) vers une prise en charge adaptée. En cas de doute ou de détérioration de la vision, il reste recommandé de consulter un ophtalmologiste ; une perte brutale de la vue doit être signalée aux services d’urgence (15 ou 112).\n\n## Perspectives\nCette campagne s’inscrit dans la continuité d’une politique de santé publique visant à réduire les inégalités d’accès aux soins ophtalmologiques en Afrique centrale. La réussite de chaque édition dépend de la coopération entre les autorités, les partenaires financiers et les équipes médicales, et constitue un modèle potentiellement reproductible dans d’autres pays confrontés à des besoins similaires.",
+  "mots_cles": [
+    "cataracte",
+    "chirurgie gratuite",
+    "Samu social gabonais",
+    "santé visuelle",
+    "campagne humanitaire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-25T14:37:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Optometry_Clinic_at_The_Ohio_State_University_-_Slit_lamp_and_chairs.jpg/1280px-The_Optometry_Clinic_at_The_Ohio_State_University_-_Slit_lamp_and_chairs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Issa not",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Optometry_Clinic_at_The_Ohio_State_University_-_Slit_lamp_and_chairs.jpg",
+    "legende": "A slit lamp and two chairs in an exam room at The Optometry Clinic at The Ohio State University",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:The Optometry Clinic at The Ohio State University - Slit lamp and chairs.jpg"
+  },
+  "sources": [
+    {
+      "media": "Gabon Media Time",
+      "titre": "Cataracte : plus de 12 000 compatriotes pris en charge par le Samu social gabonais",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2V0UjNWanRoUWhOdjFTeXB0b0k4MGVNZnZ0Zi1LeDVtS09CVHhYa3JPQzZjdVlzRGhva0VsSEZyb3Job2NLTVp6WjA4bTN6YmZjUlk3b21pQk1jQ3VJRVk0QVR2amx3ak1JWi1kaXR5SS1Jb1Bnd1lqbUUxejZ4Z2JYeGZRY1pCN3E5TFdTa2VTX29panRTbUstVnpTbDhwdmQ3U2hac1FKeV9V?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
