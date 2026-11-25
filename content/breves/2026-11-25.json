@@ -35,5 +35,23 @@
     "titres_sources": [
       "Les écrans augmentent-ils vraiment le risque de myopie chez les enfants ?"
     ]
+  },
+  {
+    "titre": "L'association allemande poursuit Meta et Ray‑Ban pour leurs lunettes connectées",
+    "texte": "L'association de consommateurs en Allemagne aurait intenté une action judiciaire contre Meta et Ray‑Ban au sujet de leurs lunettes connectées. La procédure viserait à faire cesser les pratiques jugées trompeuses et à obtenir réparation pour les utilisateurs.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-25T07:53:00+00:00",
+    "titres_sources": [
+      "Lunettes connectées : l'association allemande de consommateurs attaque Meta et Ray-Ban en justice"
+    ]
+  },
+  {
+    "titre": "Les livreurs d'Amazon équipés de lunettes connectées dès demain",
+    "texte": "Selon RMC, les livreurs d'Amazon seraient dotés de lunettes connectées à partir du 25 novembre. Cette technologie devrait améliorer la logistique en affichant en temps réel les informations de livraison.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-25T07:53:00+00:00",
+    "titres_sources": [
+      "C'est déjà demain : Les livreurs d'Amazon seront équipés de lunettes connectées - 25/11"
+    ]
   }
 ]
