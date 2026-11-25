@@ -107,5 +107,23 @@
     "titres_sources": [
       "Ophtalmologie en Centre-Bretagne : deux nouvelles professionnelles dans une maison de santé"
     ]
+  },
+  {
+    "titre": "Test MCE TV des Ray‑Ban Meta Audio sans caméra, prix à partir de 349 €",
+    "texte": "MCE TV a testé les écouteurs Ray‑Ban Meta Audio dépourvus de caméra. Le reportage précise que le dispositif démarre à 349 €.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-25T11:22:16+00:00",
+    "titres_sources": [
+      "Ray-Ban Meta Audio sans caméra : le test révèle pourquoi, dès 349 €"
+    ]
+  },
+  {
+    "titre": "Replay France TV : la cataracte, fatalité liée à l’âge ?",
+    "texte": "France TV propose en replay un débat sur la cataracte, questionnant son inévitabilité liée à l’âge et les préjugés associés. Le programme explore les facteurs de risque et les options de prise en charge.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-25T11:22:16+00:00",
+    "titres_sources": [
+      "La cataracte est-elle une fatalité liée à l’âge ? en replay - Âge et préjugés"
+    ]
   }
 ]

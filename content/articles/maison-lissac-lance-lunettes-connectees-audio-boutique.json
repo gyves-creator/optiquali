@@ -1,0 +1,33 @@
+{
+  "slug": "maison-lissac-lance-lunettes-connectees-audio-boutique",
+  "titre": "Maison Lissac lance des lunettes connectées audio en boutique",
+  "chapeau": "Maison Lissac, chaîne d’optique française, commercialise sa première paire de lunettes connectées axée sur l’audio. Le dispositif, disponible dans tous ses magasins, associe Bluetooth, protection solaire et possibilité d’adaptation optique.",
+  "corps": "## Une monture audio au cœur du marché des lunettes connectées\n\nMaison Lissac, enseigne française d’optique, propose sa première paire de lunettes connectées dédiée à l’audio. La monture solaire noire, disponible dans l’ensemble des points de vente de la chaîne, intègre un système audio directionnel sans caméra, permettant de passer des appels, d’écouter des podcasts ou de suivre un itinéraire GPS.\n\n## Caractéristiques techniques et ergonomie\n\nLes lunettes fonctionnent avec la norme Bluetooth 5.0 et sont compatibles avec les systèmes iOS et Android. Deux boutons discrets situés sur les branches assurent le contrôle des fonctions audio. Le dispositif offre jusqu’à cinq heures d’écoute continue et se recharge en 90 minutes. Le poids de la monture est de 30 g et les verres solaires de catégorie 3 garantissent une protection UV à 100 %.\n\n## Adaptation optique et perspective commerciale\n\nLes verres peuvent être personnalisés selon la correction visuelle du client, les opticiens de Maison Lissac réalisant les lentilles sur mesure. Le lancement s’inscrit dans une stratégie d’accessibilité, privilégiant le confort et l’esthétique d’une monture classique tout en introduisant la connectivité. Cette offre place l’enseigne parmi les premiers distributeurs français à commercialiser des lunettes connectées à vocation audio.\n\n## Contexte du marché\n\nSix mois après la présentation officielle de ces lunettes, Samsung a annoncé la commercialisation de ses propres modèles aux États-Unis, tandis que d’autres acteurs comme Marchon, Marcolin, Warby Parker ou Gentle Monster prévoient des lancements en 2027. Ces annonces soulignent l’accélération du développement des lunettes connectées, mais aucune donnée supplémentaire n’est fournie dans les dépêches.\n\nPour les opticiens, la possibilité d’associer des verres correcteurs à une monture connectée ouvre de nouvelles opportunités de vente croisée, sans toutefois modifier leur rôle de conseil et de fabrication de verres.",
+  "mots_cles": [
+    "lunettes connectées",
+    "audio",
+    "Bluetooth",
+    "Maison Lissac",
+    "optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-25T11:22:12+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Optical_shop%2C_Carrollton_Riverbend%2C_New_Orleans%2C_6_July_2022_-_01.jpg/1280px-Optical_shop%2C_Carrollton_Riverbend%2C_New_Orleans%2C_6_July_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optical_shop,_Carrollton_Riverbend,_New_Orleans,_6_July_2022_-_01.jpg",
+    "legende": "Optical shop, St. Charles Avenue at downtown river corner of Carrollton Avenue, Carrollton Riverbend, New Orleans, 6 July 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optical shop, Carrollton Riverbend, New Orleans, 6 July 2022 - 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Maison Lissac lance sa première paire de lunettes connectées",
+      "url": "https://www.acuite.fr/actualites/lunettes/lunettes-connectees/maison-lissac-lance-sa-premiere-paire-de-lunettes-a338664"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
