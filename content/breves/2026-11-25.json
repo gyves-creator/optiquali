@@ -71,5 +71,23 @@
     "titres_sources": [
       "Amplifon : une ligne de crédit de 1,2 milliard d’euros pour l’acquisition de GN Hearing"
     ]
+  },
+  {
+    "titre": "Priorité aux urgences ophtalmologiques au Pays du roi Morvan",
+    "texte": "Il semblerait que le Pays du roi Morvan accorde une priorité accrue aux urgences ophtalmologiques. Cette orientation viserait à réduire les délais de prise en charge des pathologies oculaires graves.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-25T09:39:49+00:00",
+    "titres_sources": [
+      "Pays du roi Morvan. Priorité aux urgences ophtalmologiques"
+    ]
+  },
+  {
+    "titre": "Quatorze facteurs évitables liés à 45 % des démences, dont l’audition",
+    "texte": "Il semblerait que quatorze facteurs évitables, parmi lesquels les troubles auditifs et le taux de cholestérol, expliquent 45 % des cas de démence, selon Le Lancet. Des mesures de prévention comme le dépistage auditif gratuit, le bilan sanguin et le renouvellement de lunettes sont déjà remboursées.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-25T09:39:49+00:00",
+    "titres_sources": [
+      "14 facteurs évitables expliquent 45 % des démences comme Alzheimer, l'audition arrive en tête avec le cholestérol"
+    ]
   }
 ]
