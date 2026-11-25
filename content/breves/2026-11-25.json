@@ -134,5 +134,23 @@
     "titres_sources": [
       "Optique : le Groupe Afflelou passe un cap symbolique"
     ]
+  },
+  {
+    "titre": "Enfants : 1 sur 5 serait myope, préconisent les ophtalmologistes",
+    "texte": "Les ophtalmologistes indiqueraient qu'un enfant sur cinq présenterait déjà une myopie, et recommanderaient aux parents de surveiller les premiers signes tels que la fatigue oculaire ou la difficulté à voir de loin.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-25T12:28:32+00:00",
+    "titres_sources": [
+      "1 enfant sur 5 est myope : ces premiers signes qui doivent alerter les parents, selon les ophtalmologistes"
+    ]
+  },
+  {
+    "titre": "Phonak proposerait un jeu-concours de fin d'année aux audioprothésistes",
+    "texte": "Selon L'Ouïe Magazine, la société lancerait un jeu-concours destiné aux audioprothésistes en vue de clôturer l'année, avec des récompenses à la clé.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-25T12:28:32+00:00",
+    "titres_sources": [
+      "Phonak lance un jeu-concours de fin d’année pour les audioprothésistes"
+    ]
   }
 ]
