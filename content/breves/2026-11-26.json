@@ -194,5 +194,23 @@
     "titres_sources": [
       "39e concours de l’Iref : les enseignes d’optique gagnantes"
     ]
+  },
+  {
+    "titre": "Cannes lance la semaine nationale de prévention de la myopie",
+    "texte": "La municipalité de Cannes s’est jointe à la Semaine nationale de la myopie, visant à sensibiliser aux risques de ce trouble visuel dès le plus jeune âge. L’initiative encourage le dépistage précoce et les bonnes pratiques d’hygiène visuelle.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-26T18:38:02+00:00",
+    "titres_sources": [
+      "Semaine nationale de la myopie : prévenir dès l’enfance"
+    ]
+  },
+  {
+    "titre": "GAES publie cinq mesures de prévention des otites cet automne",
+    "texte": "GAES a diffusé cinq recommandations destinées à réduire le risque d’otite et d’autres infections de l’oreille pendant la période automnale. Les conseils portent sur l’hygiène, la protection contre le froid et la consultation médicale précoce.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-26T18:38:02+00:00",
+    "titres_sources": [
+      "GAES offre 5 conseils pour prévenir l’otite et autres infections de l’oreille cet automne"
+    ]
   }
 ]
