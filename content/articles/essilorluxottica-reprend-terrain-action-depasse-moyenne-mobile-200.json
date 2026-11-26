@@ -1,0 +1,32 @@
+{
+  "slug": "essilorluxottica-reprend-terrain-action-depasse-moyenne-mobile-200",
+  "titre": "EssilorLuxottica reprend du terrain : l'action dépasse sa moyenne mobile 200 jours",
+  "chapeau": "Les titres de l'optique‑lunetterie ont rebondi ce jeudi, l'action EssilorLuxottica s'élevant de plus de 2 %. Le cours franchit la moyenne mobile à 200 jours, repoussant ainsi le seuil de référence pour la séance.",
+  "corps": "## Performance boursière\nAprès une légère baisse la veille, l'action du groupe EssilorLuxottica a gagné 2,08 % pour atteindre 178,80 € en séance, contre 175,15 € à la clôture précédente. Ce rebond place le titre au-dessus de sa moyenne mobile à 200 jours (MM200) qui s'établit à 177,11 €, soit un écart de +0,95 %. La moyenne mobile à 50 jours (MM50) reste bien plus basse, à 164,55 €, tandis que la moyenne à 20 jours (MM20) se situe à 182,8 €, encore au-dessus du cours actuel (écart de -2,19 %). Sur les trois derniers mois, le titre a progressé de 10,58 %, mais il a perdu 41,13 % sur l'année. L'indice de force relative (RSI) se situe à 53, indiquant une position neutre.\n\n## Avis des analystes\nLe courtier UBS a revu à la baisse son objectif de cours, le passant de 244 € à 238 €, tout en conservant un avis d'achat. Cette cible laisse un potentiel de hausse d'environ 33 % par rapport au cours de 178,80 €. Le groupe a publié, pour les neuf premiers mois 2026, une progression de 24 % de ses solutions de gestion de la myopie et une hausse de 10,6 % du segment de vente directe au troisième trimestre. Ces éléments sont suivis de près par les analystes, dont les avis et le consensus restent disponibles en détail.\n\n## Repère technique pour la suite\nLe franchissement de la MM200 à 177,11 € constitue désormais le niveau de référence à surveiller pour la suite de la séance. Tant que le cours reste au-dessus de cette moyenne, il pourra soutenir la dynamique positive observée ce matin, tandis qu'une nouvelle remontée vers la MM20 pourrait renforcer la tendance haussière.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "action",
+    "MM200",
+    "CAC 40"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-26T06:20:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JSargeantReynoldsCC_LuxotticaRetail_%285867166941%29.jpg/1280px-JSargeantReynoldsCC_LuxotticaRetail_%285867166941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Virginia Department of Education",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JSargeantReynoldsCC_LuxotticaRetail_(5867166941).jpg",
+    "legende": "June 16, 2011 - VDOE “Creating Excellence” Award. Category: Community Colleges. Award: Regional Business and Industry Partnership Community College — Luxottica Retail and J. Sargeant Reynolds Communit",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:JSargeantReynoldsCC LuxotticaRetail (5867166941).jpg"
+  },
+  "sources": [
+    {
+      "media": "Idéal Investisseur",
+      "titre": "L'action EssilorLuxottica repasse au-dessus de sa MM200 et rebondit de 2 %",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNENVbjhNdko1eUx1VGt5elQybmNSUDhhT0ZuYml4M3NjWnlZSWtuSng3UDRORWJkbU5FUEltckpuV1o4bnNZVW9pQjJLeGVFVFJUQV9HU2l4TEJsRGcwLW50Y3gyUVRGem1BN29fRERKb19qdDBaQmR4dTc2SjZ6RENKNWhrOENsb0tyRGhCV0xpbzVBNU40R3loQ21XUFRGbFQ1VklvZVZ2c01GdWNqaGx3YzJ6SkRsamJoMzRHV0VaNWJK?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

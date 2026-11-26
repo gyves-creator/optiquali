@@ -1,0 +1,32 @@
+{
+  "slug": "pickleball-choc-oculaire-peut-declencher-glaucome",
+  "titre": "Pickleball : un choc oculaire peut déclencher un glaucome",
+  "chapeau": "Des médecins alertent sur le risque de glaucome après un impact de balle à grande vitesse lors d'une partie de pickleball. Un cas publié dans BMJ Case Reports montre que le traumatisme oculaire peut entraîner une pression intraoculaire élevée et des lésions du nerf optique.",
+  "corps": "## Un cas révélateur\nUn rapport de cas décrit une joueuse de pickleball qui a reçu un coup direct d'une balle lancée à grande vitesse. Immédiatement après l’incident, elle a présenté une vision floue, une douleur intense et une photophobie. L’examen a révélé une pression intraoculaire (PIO) anormalement élevée dans l’œil atteint, ainsi qu’un hyphéma, c’est‑à‑dire une accumulation de sang entre la cornée et l’iris, condition considérée comme une urgence médicale. Deux semaines plus tard, la patiente signalait encore des troubles visuels et des douleurs persistantes. Malgré une amélioration progressive, la PIO restait élevée, et trois mois après le traumatisme, des lésions structurelles du nerf optique ainsi qu’une déficience visuelle ont été constatées. Le glaucome, qui s’est installé malgré une intervention chirurgicale, expose la patiente à un risque accru de cataracte.\n\n## Vers une prévention renforcée\nLe pickleball, sport combinant des éléments de badminton, de tennis et de tennis de table, connaît une popularité croissante, notamment aux États-Unis. Les joueurs, souvent d’âge avancé, évoluent à courte distance du filet et la balle peut atteindre des vitesses élevées, créant un profil de blessure distinct. Les auteurs du cas soulignent que ces caractéristiques favorisent des traumatismes oculaires lorsqu’aucune protection n’est portée. Ils recommandent l’instauration de mesures de sécurité spécifiques, parmi lesquelles le port systématique de lunettes de protection adaptées.\n\nPour les professionnels de l’optique, cette information implique de sensibiliser les pratiquants de pickleball aux risques oculaires et de proposer des protections appropriées. En cas de traumatisme, il convient d’orienter rapidement le patient vers un ophtalmologiste pour évaluer la PIO et le risque de glaucome, notamment en présence de signes tels que hyphéma ou douleur oculaire aiguë.",
+  "mots_cles": [
+    "pickleball",
+    "glaucome",
+    "traumatisme oculaire",
+    "protection oculaire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-26T06:20:27+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Pickleball_Paddle_Materials_Exploring_T700_Raw_Carbon_Technology.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Strokess.S.S",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Pickleball_Paddle_Materials_Exploring_T700_Raw_Carbon_Technology.png",
+    "legende": "T700 Raw Carbon technology is a unique material used in pickleball paddles, offering enhanced control, power, and durability.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pickleball Paddle Materials Exploring T700 Raw Carbon Technology.png"
+  },
+  "sources": [
+    {
+      "media": "Santé Magazine",
+      "titre": "Glaucome, déchirure rétinienne : ce sport de raquette peut mettre vos yeux en danger",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTzNYQi1BZXVlTzhhX0dhUlJLLUI0WGt6dkFuSllyWEpRVGlpSnBwUHV1TGc0OWw1TlFvam4zeEFJOWtRS1dMUzlISnBRS1puNFNaUFo3UU5CaWRhTGZPQUlKVENwZjBNWTVjSkRGd1AwT3FnUkFoZDY2ZXdxODFYR3NUeVVJSzVnLUQ4b0xsT2R3UWRDRGdVUy1nREcyMloxSjNIWm50ZmJYM0h1aFZ5WFlwRlF1ckN3bnUzcU9Rd2Z3bGdxbnBSdDhZVnAyNEJpLUN3bHBkRm9faXA1bEtZ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
