@@ -1,0 +1,38 @@
+{
+  "slug": "optic-2000-lance-offre-2e-paire-vraiment-utile-trois-magasins-bretons",
+  "titre": "Optic 2000 lance l’offre « 2e paire vraiment utile » dans trois magasins bretons",
+  "chapeau": "Jusqu’au 31 décembre, les points de vente Optic 2000 de Bruz, Janzé et Bain‑de‑Bretagne proposent une seconde paire de lunettes adaptée aux usages quotidiens. L’opération inclut également une paire de lunettes connectées à 99 € pour tout achat d’une première paire.",
+  "corps": "## Une seconde paire pensée pour le quotidien\nDans les trois boutiques concernées, l’offre « 2e paire vraiment utile » vise à couvrir des besoins spécifiques comme le travail sur écran, la conduite nocturne, le sport ou les déplacements urbains. Les clients peuvent choisir parmi des lunettes anti‑lumière bleue, des verres à teinte progressive pour la conduite, des modèles sport ou des verres photochromiques Transitions®. L’opticien réalise également le contrôle de la vue et propose un assortiment complet de lunettes de vue, de lunettes de soleil et de lentilles de contact, avec des gammes couvrant différents budgets.\n\n## Une nouveauté connectée à prix promotionnel\nEn complément de la promotion traditionnelle, les magasins offrent une paire de lunettes intelligentes à 99 € dès lors qu’une première paire est achetée. Cette monture connectée permet de gérer les appels, d’écouter de la musique et de suivre les indications GPS, répondant ainsi à la demande croissante de dispositifs portables intégrés à la vie quotidienne.\n\n## Contexte pour les professionnels du secteur\nOptic 2000, réseau français d’optique appartenant au groupe GrandVision, exploite plus de 400 points de vente en France. L’initiative locale de Bruz, Janzé et Bain‑de‑Bretagne s’inscrit dans la stratégie de l’enseigne d’attirer les clients pendant la période des fêtes en proposant des solutions à forte valeur ajoutée. Pour les opticiens, l’opération constitue une occasion de mettre en avant la diversité des produits disponibles et de rappeler l’importance du contrôle de la vision avant tout achat.\n\n## Impact pour les consommateurs\nLes clients bénéficient d’une seconde paire adaptée à un usage quotidien, ce qui peut réduire le besoin de remplacer fréquemment leurs lunettes. La proposition de lunettes connectées à un prix limité offre également une porte d’entrée abordable vers les technologies portables, tout en incitant à l’achat d’une première paire avant la fin de l’année.",
+  "mots_cles": [
+    "Optic 2000",
+    "promotion",
+    "lunettes",
+    "deuxième paire",
+    "connectées"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-26T11:19:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tour_Auto_Optic_2000_Edition_2018_%288%29.jpg/1280px-Tour_Auto_Optic_2000_Edition_2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Auto_Optic_2000_Edition_2018_(8).jpg",
+    "legende": "Tour Auto Optic 2000 - Grand Palais",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Auto Optic 2000 Edition 2018 (8).jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Chez Optic 2000 Bruz, Janzé et Bain-de-Bretagne, une deuxième paire vraiment utile au quotidien",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYXkzaDV3cGowZW5KVlAtbl8tcjh6TnlKR0xWLXFiRnEwM1FORzh0YkNkbFlxNXBrc1NaOXlpbzcxQkJHMXpBakQ4UU52T2FVeE53cHE2ZWd2dGJYazRvODVLeXctLTVFVkNtQVhIMGtIbVZ4SGJIcFZydlJkdVcwenVvQ1BWMEljZW1LNUFoWTNLVURMZVd4aGRURzhpeEpKS1ZJZFMzSW5BVUJyTmhaSGtSeW5HbjA5R1JzRUNrRUFpSWZ6OUt6Uk9xcFZCazNxNU0yNWNFemJtQmc1bG9iRTZPUjFGOXZ2T1FLS1RR?oc=5"
+    },
+    {
+      "media": "Rennes Maville",
+      "titre": "Chez Optic 2000 Bruz, Janzé et Bain-de-Bretagne, une deuxième paire vraiment utile au quotidien",
+      "url": "https://rennes.maville.com/actu/actudet_-chez-optic-2000-bruz-janze-et-bain-de-bretagne-une-deuxieme-paire-vraiment-utile-au-quotidien_loc-7583226_actu.Htm"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
