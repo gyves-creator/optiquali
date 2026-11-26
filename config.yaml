@@ -9,7 +9,7 @@ site:
   domaine: "www.optiquali.fr"
   langue: "fr"
   fuseau: "Europe/Paris"
-  mention_ia: "Article rédigé avec l'aide d'une intelligence artificielle à partir de sources publiques, et relu selon la charte de la rédaction. Il ne remplace pas l'avis d'un ophtalmologiste ou d'un opticien."
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction d'Optiquali dans sa charte éditoriale. Il ne remplace pas l'avis d'un ophtalmologiste ou d'un opticien."
   afficher_sources: true
   # Compte AdSense (le même que libelille.fr, d'après l'ancien ads.txt). Laisse vide pour ne pas afficher de publicité.
   adsense_client: "ca-pub-2944434087067586"
