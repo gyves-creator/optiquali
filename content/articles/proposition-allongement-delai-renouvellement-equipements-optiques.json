@@ -1,0 +1,38 @@
+{
+  "slug": "proposition-allongement-delai-renouvellement-equipements-optiques",
+  "titre": "Proposition d’allongement du délai de renouvellement des équipements optiques à trois ans abandonnée",
+  "chapeau": "La commission mixte paritaire n’a pas trouvé d’accord sur l’amendement visant à porter le délai de renouvellement des lunettes et lentilles de deux à trois ans. Le texte retourne donc à l’Assemblée nationale, laissant le rythme actuel inchangé pour les assurés de 16 ans et plus.",
+  "corps": "## Un échec parlementaire qui maintient le statut quo\nLe 26 novembre, la commission mixte paritaire (CMP), composée de sept députés et sept sénateurs, a conclu qu’aucun compromis n’était possible sur l’amendement n° 585 rectifié bis du projet de loi de financement de la Sécurité sociale (PLFSS) 2027. Cet amendement visait à allonger à trois ans le délai de renouvellement des équipements optiques remboursés, contre le délai de deux ans en vigueur. En l’absence d’accord, le texte repart en nouvelle lecture à l’Assemblée nationale puis sera réexaminé au Sénat.\n\n## Ce que la mesure aurait impliqué pour les opticiens et leurs clients\nLe report du renouvellement à trois ans était présenté comme un moyen de contenir les dépenses de santé, notamment en réduisant la fréquence d’achat de lunettes ou de lentilles. Pour les magasins d’optique, cela aurait pu entraîner une baisse du nombre de ventes de renouvellement, tout en conservant les possibilités de renouvellement anticipé prévues par la liste des produits et prestations (LPP) en cas d’évolution de la correction visuelle ou de situation particulière. La même périodicité aurait également concerné les contrats de complémentaire santé responsables.\n\n## Le dispositif actuel reste en vigueur\nEn l’état, les assurés de 16 ans et plus conservent le délai de deux ans entre deux renouvellements, avec la possibilité d’avancer l’achat selon les critères de la LPP. Aucun changement n’est prévu avant le prochain examen du PLFSS 2027. Le texte mentionne également que la réforme du remboursement des aides auditives, prévue au 1er janvier 2027, et le retour de la « taxe lapin », déjà censurée, font partie du même projet de loi, mais ces points restent distincts du débat sur le renouvellement optique.\n\n## Contexte du secteur\nLes dernières données publiées en novembre 2026 indiquent que la France compte 53 550 opticiens‑lunetiers, en hausse de 4,6 % sur un an. Cette croissance du nombre de professionnels se poursuit alors même que la fréquence de renouvellement des équipements reste inchangée, maintenant le niveau d’activité habituel pour les points de vente.\n\nEn résumé, l’abandon de la proposition d’allongement du délai de renouvellement laisse les opticiens dans la continuité de leurs pratiques actuelles, sans modification du rythme d’achat pour les patients.",
+  "mots_cles": [
+    "renouvellement optique",
+    "PLFSS 2027",
+    "commission mixte paritaire",
+    "opticiens",
+    "sécurité sociale"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-26T17:26:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Beim_Optiker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Anonymous Unknown author (illegibly signed)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Beim_Optiker.jpg",
+    "legende": "Beim Optiker. Mischtechnik, undeutlich signiert. 31 x 25,5 cm",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Beim Optiker.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Renouvellement à 3 ans en optique : la proposition finalement enterrée",
+      "url": "https://www.acuite.fr/actualites/profession/legislation/renouvellement-3-ans-en-optique-la-proposition-a338721"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Renouvellement à 3 ans en optique : la proposition finalement enterrée",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHVSZ040MF9GaVZscWxnZWpaRDhIcHZxTmFPQzNUckNUU3JtVmNqYTQzU2gtVWxIOVZUQkZwajNsaVBKZDRXQzQ0WWNhTnFMMWN6Wi1LeUtrSWdmZDh5bFhQUmc0QWdMUGo0ZndTUU11VTcwUzQzVEMzODhiZWJZdzJZMUhSWmY0YVNnYmZ3OUV4Tm1yUTY2dUJYREpMOGI1and3MVRzMVFidnpmTFBN?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
