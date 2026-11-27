@@ -1,0 +1,33 @@
+{
+  "slug": "campagne-ophtalmologie-sandiara-350-depistes-45-chirurgies",
+  "titre": "Campagne d'ophtalmologie à Sandiara : 350 dépistés, 45 chirurgies",
+  "chapeau": "Une action gratuite menée les 24 et 25 novembre à Sandiara a permis d’examiner 350 habitants du district de Thiadiaye. Quarante‑cinq d’entre eux ont été orientés vers une prise en charge chirurgicale intégralement financée.",
+  "corps": "## Une mobilisation importante dans le district de Thiadiaye\nDans le cadre du district sanitaire de Thiadiaye, l’association locale Vision for All Sénégal a organisé une campagne de consultations ophtalmologiques gratuites à Sandiara les 24 et 25 novembre. Au total, 350 personnes provenant de Sandiara et des villages voisins ont bénéficié d’un examen complet de la vue. Les équipes médicales, composées d’ophtalmologistes et de techniciens, ont détecté principalement des allergies oculaires, des sécheresses oculaires et, chez certains, des cataractes nécessitant une intervention chirurgicale.\n\n## Des interventions chirurgicales entièrement prises en charge\nSuite aux dépistages, 45 patients ont été identifiés comme nécessitant une chirurgie. L’association a assuré le financement complet de ces interventions, en orientant les patients vers la clinique Swiss Visio de Saly, spécialisée dans la prise en charge de la cataracte et d’autres pathologies oculaires. Le président de la Fondation Vision for All, le Pr Madoune Robert Ndiaye, a souligné que la forte affluence reflète une demande sociale réelle dans les zones rurales.\n\n## Un constat de pénurie de personnel spécialisé\nLe médecin‑chef du district, le Dr Djibril Diène, a rappelé que le district de Thiadiaye, qui compte plus de 212 000 habitants, ne dispose que d’un seul technicien en ophtalmologie. Cette insuffisance de ressources humaines complique l’accès aux soins spécialisés et rend les actions ponctuelles comme celle‑ci essentielles pour le dépistage précoce des maladies oculaires. Le Dr Mermoud, président de la Fondation Vision for All Suisse, a présenté cette première mission au Sénégal comme une étape encourageante, appelant à la répétition de telles initiatives.\n\n## Implications pour les acteurs du secteur\nCes chiffres illustrent l’importance des campagnes de dépistage mobile dans les zones où l’offre de soins ophtalmologiques est limitée. Pour les opticiens et les professionnels de la lunetterie, la détection précoce de pathologies telles que la cataracte peut conduire à des orientations rapides vers les spécialistes, améliorant ainsi le suivi des patients. En cas de symptômes visuels inquiétants, il reste recommandé de consulter un ophtalmologiste, et d’appeler les urgences (15 ou 112) en cas de perte brutale de la vue.",
+  "mots_cles": [
+    "ophtalmologie",
+    "campagne de dépistage",
+    "Sénégal",
+    "cataracte",
+    "Vision for All"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-27T06:24:05+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Horseman_in_Senegal%2C_photo_postcard_by_Joann%C3%A8s_Barbier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Joannès Barbier",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Horseman_in_Senegal,_photo_postcard_by_Joann%C3%A8s_Barbier.jpg",
+    "legende": "Horseman in Senegal, photo postcard by Joannès Barbier. The horseman is Madior Tioro Fall, son of Damel Madiodio Déguen Coddou. [ 1 ] Summary of the history before this photo: History given with the p",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Horseman in Senegal, photo postcard by Joannès Barbier.jpg"
+  },
+  "sources": [
+    {
+      "media": "AllAfrica.com",
+      "titre": "Sénégal: District sanitaire de Thiadiaye - 350 personnes consultées lors d'une campagne gratuite d'ophtalmologie",
+      "url": "https://fr.allafrica.com/stories/202611260587.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
