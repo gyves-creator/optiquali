@@ -1,0 +1,33 @@
+{
+  "slug": "semaine-nationale-myopie-prevention-suivi-chez-enfants",
+  "titre": "Semaine nationale de la myopie : prévention et suivi chez les enfants",
+  "chapeau": "Du 27 au 29 novembre, la quatrième édition de la Semaine nationale de la myopie sensibilise les parents aux gestes simples pour freiner ce trouble. L'Institut d'éducation médicale et de prévention propose des repères de dépistage et des solutions optiques adaptées.",
+  "corps": "## Qu’est‑ce que la myopie chez l’enfant ?\nLa myopie, défaut de vision le plus répandu en France, affecte aujourd’hui un enfant sur cinq. Elle se traduit par une vision floue de loin, alors que la vision de près reste nette. Le phénomène résulte d’une focalisation de la lumière en avant de la rétine, souvent liée à un allongement de l’œil ou à une anomalie du cristallin.\n\n## Prévention et suivi recommandés\nLa campagne, portée par le collectif « Ensemble contre la myopie », encourage trois réflexes : prévenir, dépister, freiner. Parmi les mesures de prévention, on recommande d’augmenter le temps passé à l’extérieur sous lumière naturelle, de limiter les activités prolongées en vision de près – notamment sur les écrans – et d’instaurer des pauses visuelles régulières. Un sommeil suffisant complète ces bonnes habitudes.\n\nLe suivi visuel doit débuter dès l’âge de trois ans, se poursuivre à six ans, puis tous les deux ans. Les parents sont invités à rester vigilants face à certains signes : plisser les yeux pour regarder au loin, se rapprocher de la télévision ou d’un livre, difficultés à lire au tableau, fatigue oculaire, maux de tête ou baisse d’attention. En présence de ces indicateurs, il convient de consulter un ophtalmologiste.\n\n## Solutions optiques pour ralentir la progression\nLorsque la myopie est confirmée, l’ophtalmologiste peut proposer des verres ou des lentilles de freinage, ainsi que des collyres spécifiques. Les verres de freinage sont adaptés à la prescription individuelle de chaque enfant, et les résultats peuvent varier d’un patient à l’autre. Cette prise en charge précoce vise à réduire le risque de complications à l’âge adulte, telles que cataracte, glaucome ou décollement de la rétine.\n\nDurant la semaine, des affiches récapitulant ces recommandations sont diffusées dans les cabinets de pédiatrie, d’ophtalmologie, d’orthoptie et chez les opticiens, afin d’assurer une visibilité maximale auprès des familles.",
+  "mots_cles": [
+    "myopie",
+    "enfants",
+    "prévention",
+    "verres",
+    "lentilles"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-27T10:27:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Corrective_soft_contact_lenses%2C_with_high_oxigen_permeability.jpg/1280px-Corrective_soft_contact_lenses%2C_with_high_oxigen_permeability.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Albarubescens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corrective_soft_contact_lenses,_with_high_oxigen_permeability.jpg",
+    "legende": "Lenti a contatto morbide, correttive, con alta permeabilità all'ossigeno ed idratazione.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Corrective soft contact lenses, with high oxigen permeability.jpg"
+  },
+  "sources": [
+    {
+      "media": "Mutualistes",
+      "titre": "Agir pour freiner la myopie chez l’enfant",
+      "url": "https://mutualistes.com/agir-pour-freiner-la-myopie-chez-lenfant/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
