@@ -193,5 +193,23 @@
     "titres_sources": [
       "Un homme interpellé dans le tribunal d'Alès et placé en garde à vue parce qu'il porte des lunettes connectées"
     ]
+  },
+  {
+    "titre": "Test de six heures en vol des lunettes XReal 1 Pro+",
+    "texte": "Les Numériques ont testé les lunettes XReal 1 Pro+ pendant un vol de six heures, afin d’évaluer leur potentiel pour le cinéma nomade. Le test montre que ces dispositifs pourraient permettre de consommer des contenus vidéo en déplacement, sans infrastructure fixe.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-27T16:51:07+00:00",
+    "titres_sources": [
+      "On a testé les lunettes XReal 1 Pro+ pendant 6 h de vol : le futur du cinéma nomade est-il enfin là ?"
+    ]
+  },
+  {
+    "titre": "Possible interdiction des lunettes connectées Meta aux Pays‑Bas",
+    "texte": "Vietnam.vn indique que les lunettes connectées de Meta risquent d’être interdites aux Pays‑Bas. Si l’interdiction se confirme, les utilisateurs néerlandais ne pourront plus commercialiser ou utiliser ces appareils sur le territoire.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-27T16:51:07+00:00",
+    "titres_sources": [
+      "Les lunettes connectées Meta pourraient être interdites aux Pays-Bas."
+    ]
   }
 ]
