@@ -1,0 +1,33 @@
+{
+  "slug": "lissac-audition-ouvre-barberey-saint-sulpice-service-auditif-proximite",
+  "titre": "Lissac Audition ouvre à Barberey‑Saint‑Sulpice : un service auditif de proximité",
+  "chapeau": "Une nouvelle boutique Lissac Audition a inauguré son espace dans la galerie du centre commercial Auchan à Barberey‑Saint‑Sulpice. Elle propose, sur rendez‑vous, des évaluations auditives et le choix d’appareillages pour les habitants du secteur.",
+  "corps": "## Un centre spécialisé au cœur du centre commercial\nLissac Audition, deuxième projet de l’entrepreneur Ophélie Gottvallès sur le site, s’installe à côté du magasin d’optique déjà présent depuis près de 30 ans. Deux audioprothésistes diplômés d’État y accueillent les clients pour traiter des troubles tels que la perte d’audition, les acouphènes ou l’hyperacousie. La responsable précise : \"Il n’est pas nécessaire d’avoir une ordonnance, un diagnostic sera fait sur place.\" Si le bilan nécessite un avis complémentaire, l’équipe oriente le patient vers un spécialiste et prend le rendez‑vous.\n\n## Services proposés et modalités d’accès\nLe centre fonctionne du lundi au vendredi, de 10 h à 18 h, exclusivement sur rendez‑vous. Il propose une gamme complète d’appareillages, du dispositif 100 % santé aux modèles rechargeables et discrets, adaptés à toutes les bourses. Un suivi personnalisé est assuré pendant quatre ans, « avec la même qualité qu’en optique », selon la direction.\n\n## Bonnes pratiques pour la santé auditive\nLes professionnels rappellent l’importance du port de protections auditives (bouchons en mousse, silicone ou casques) pour les personnes exposées à des niveaux sonores élevés, ainsi que l’usage de protections anti‑eau lors d’activités nautiques. Ces gestes simples contribuent à prévenir la détérioration de l’audition.\n\n## Impact pour les habitants et les professionnels\nL’ouverture de Lissac Audition offre aux résidents de Barberey‑Saint‑Sulpice et des communes avoisinantes un accès de proximité à des services d’audiologie, réduisant ainsi les déplacements vers des centres plus éloignés. Pour les opticiens du même site, cela crée une synergie entre les soins de la vue et de l’ouïe, renforçant l’offre globale de santé visuelle et auditive dans la galerie.",
+  "mots_cles": [
+    "audioprothésiste",
+    "perte d'audition",
+    "acouphènes",
+    "hyperacousie",
+    "Barberey-Saint-Sulpice"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-27T13:43:14+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sonotone_77_hearing_aid_back.jpg/1280px-Sonotone_77_hearing_aid_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Karitxa",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonotone_77_hearing_aid_back.jpg",
+    "legende": "Sonotone 77 hearing aid",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sonotone 77 hearing aid back.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Est Éclair",
+      "titre": "Quelle est cette nouvelle enseigne qui a ouvert sa boutique dans la galerie d’Auchan à Barberey-Saint-Sulpice ?",
+      "url": "https://www.lest-eclair.fr/id842858/article/2026-11-27/quelle-est-cette-nouvelle-enseigne-qui-ouvert-sa-boutique-dans-la-galerie"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
