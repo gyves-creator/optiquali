@@ -116,5 +116,25 @@
     "titres_sources": [
       "Bovann feat Krys M - OCD ( les opportunités c’est dehors )"
     ]
+  },
+  {
+    "titre": "Atol dévoile eKonnect, ses premières lunettes connectées à 99 €",
+    "texte": "Atol a présenté eKonnect, sa première paire de lunettes connectées, disponible à 99 €. Ce dispositif introduit le marché français des accessoires optiques intelligents.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-27T11:39:59+00:00",
+    "titres_sources": [
+      "Atol lance eKonnect, ses premières lunettes connectées",
+      "Atol lance eKonnect, ses premières lunettes connectées à 99 €"
+    ]
+  },
+  {
+    "titre": "Plus de 3 000 consultations à Al Haouz dans la campagne du FIFM",
+    "texte": "Plus de 3 000 personnes ont bénéficié de consultations lors de la campagne de lutte contre la cécité organisée par la Fondation du FIFM à Al Haouz. L’initiative vise à dépister et prévenir la perte de vision.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-27T11:39:59+00:00",
+    "titres_sources": [
+      "Al Haouz : plus de 3 000 consultations lors de la campagne de lutte contre la cécité de la Fondation du FIFM",
+      "Al Haouz : plus de 3 000 consultations lors de la campagne de lutte contre la cécité de la Fondation du FIFM"
+    ]
   }
 ]
