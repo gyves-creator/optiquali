@@ -1,0 +1,38 @@
+{
+  "slug": "black-friday-2026-promos-lunettes-connectees-htc-engo",
+  "titre": "Black Friday 2026 : promos sur les lunettes connectées HTC et ENGO",
+  "chapeau": "Le week‑end du Black Friday voit deux marques de lunettes connectées proposer des réductions importantes. HTC et la société grenobloise ENGO offrent des prix réduits jusqu’à la fin du mois de novembre.",
+  "corps": "## HTC Vive Eagle : une remise de 25 %\n\nDu 19 novembre au 31 décembre 2026, HTC propose les Vive Eagle à 349 €, soit une baisse de 120 € par rapport au tarif habituel de 469 €. La version avec verres adaptatifs est également soldée, passant de 559 € à 479 €. Ces lunettes ne comportent pas d’écran intégré dans les verres ; elles intègrent une caméra de 12 Mpx capable d’enregistrer en 3 K, quatre microphones, des haut‑parleurs ouverts et un ensemble de fonctions d’intelligence artificielle (IA) alimentées par Gemini ou OpenAI GPT selon la zone géographique. Elles permettent la capture de photos et de vidéos, la traduction en temps réel, la prise de notes assistée par IA et la diffusion en direct sur des plateformes comme YouTube ou Twitch. HTC met en avant la protection de la vie privée : les données personnelles ne sont pas utilisées pour entraîner les modèles IA, les requêtes sont anonymisées et un voyant lumineux indique clairement l’enregistrement. Une commande vocale (« Arrêtez de filmer ») permet d’interrompre la capture, une mesure destinée à rassurer l’entourage.\n\n## ENGO : -20 % sur les modèles sport\n\nEntre le 28 novembre et le 1er décembre 2026, ENGO applique une remise de 20 % sur trois de ses lunettes de réalité augmentée dédiées au sport : l’engo3, l’engo3 Cyclist et l’engo Titanium. Les prix débutent à 279,20 € au lieu de 349 € sur le site engoeyewear.com. Conçues et assemblées en France, ces lunettes affichent directement dans le champ de vision des métriques telles que la fréquence cardiaque, l’allure, la puissance ou la cadence, évitant ainsi le recours à une montre ou à un smartphone pendant l’effort. L’engo3 propose près de 40 paramètres personnalisables, se synchronise avec les montres Garmin et Apple Watch via l’application engo Compagnon, pèse 38,5 g et offre plus de 20 heures d’autonomie. La version Cyclist ajoute une monture élargie et l’intégration du radar Garmin Varia pour signaler les véhicules arrière. L’engo Titanium, avec une monture en titane imprimée en 3 D, pèse 28,9 g, propose un affichage couleur, plus de 41 métriques et une autonomie d’au moins 24 heures, mais reste limité à 500 exemplaires.\n\n## Conséquences pour les professionnels et les usagers\n\nCes promotions offrent aux opticiens et aux revendeurs l’opportunité de proposer des modèles de lunettes connectées à des tarifs compétitifs, notamment face aux Ray‑Ban Meta. Pour les clients, les baisses de prix rendent plus accessibles des appareils capables de capturer des contenus en haute résolution, d’utiliser des assistants IA et, dans le cas d’EN​GO, de suivre des données sportives en temps réel. Les arguments de confidentialité avancés par HTC peuvent également rassurer les utilisateurs soucieux de la protection de leurs données personnelles.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Black Friday",
+    "HTC Vive Eagle",
+    "ENGO",
+    "réalité augmentée"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-27T18:10:15+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_3.jpg/1280px-Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_eyeglasses_framed_on_wall_of_optiician_office,_Uptown_New_Orleans_-_3.jpg",
+    "legende": "Old eyeglasses framed on wall of optiician office, Uptown New Orleans. Pince-nez &amp;c. Rather hard to photograph as under reflective glass.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Old eyeglasses framed on wall of optiician office, Uptown New Orleans - 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Rotek",
+      "titre": "Au Black Friday, les lunettes connectées HTC Vive Eagle sont à 350 € seulement (-25%) !",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2dyTmh3Mk5kZ25ORGhUY1BSWTU0aVBHNXR3ZEJFZEk5Rzk4SlA0bXhoWFQ0cFl1elZHMkQ2RndEbmxCYVRhdHBRMFRjR3diZEtsY1RVY0RXTE1LT3lHUzFkWmZGbXduT05qejFKQi1nQUhVb3Z2RlNhUk94RF9uZ0paekxKSE8zNTNLUFMwc19JWF9h?oc=5"
+    },
+    {
+      "media": "rotek",
+      "titre": "Au Black Friday, les lunettes connectées HTC Vive Eagle sont à 350 € seulement (-25%) !",
+      "url": "https://rotek.fr/black-friday-2026-lunettes-connectees-htc-vive-eagle-350-euros-seulement/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
