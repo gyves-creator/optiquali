@@ -1,0 +1,38 @@
+{
+  "slug": "krys-group-recompense-satisfaction-client-reseau-expansion",
+  "titre": "Krys Group récompensé pour sa satisfaction client, réseau en expansion",
+  "chapeau": "Delphine et Memmie Janson, associés de Krys Group depuis 2004, ont reçu le Grand Prix du Commerce Coopératif pour l’excellence de la satisfaction client. Leur réseau, désormais composé de 11 établissements et 32 collaborateurs, s’appuie sur la formation, l’innovation technologique et des services de proximité.",
+  "corps": "## Un prix qui valorise une approche collaborative\nLe 24 novembre 2026, les associés Delphine et Memmie Janson ont été honorés lors de la 39e édition des trophées de l’Iref. Le Grand Prix du Commerce Coopératif, avec la mention « excellence de la Satisfaction Clients », souligne la politique de management de Krys Group, qui mise sur la participation des équipes, des horaires flexibles, un intéressement aux résultats et des actions de formation continue.\n\n## Croissance du réseau et investissement dans les compétences\nInstallé dans les Hauts‑de‑France, le groupe est passé d’un seul point de vente à un réseau de 11 établissements : six magasins Krys, quatre centres Krys Audition et un magasin Le Collectif des Lunetiers. Deux nouvelles ouvertures sont prévues. L’effectif atteint aujourd’hui 32 collaborateurs, dont 30 sont diplômés en optique ou en audition. En 2025, six salariés ont été accompagnés pour préparer le BTS Opticien Lunetier ou une licence professionnelle, illustrant l’engagement de l’entreprise dans la montée en compétences de son personnel.\n\n## Innovation technologique et services de proximité\nKrys Group intègre plusieurs outils numériques, notamment le casque de réalité virtuelle Eyesoft, des machines de réfraction assistées par intelligence artificielle et la prise de mesures en 3D. Ces technologies complètent des services de proximité comme les visites à domicile et le prêt de montures, renforçant ainsi la relation client.\n\n## Le secteur de l’optique et de l’audition en France\nSelon les données publiées en novembre 2026, la France compte 53 550 opticiens‑lunetiers au 1er janvier 2026, soit une hausse de 4,6 % sur un an. Le nombre d’audioprothésistes s’élève à 7 034, en progression de 10,4 % (664 professionnels) par rapport à l’année précédente. Ces tendances de croissance offrent un contexte favorable aux enseignes qui, comme Krys, misent sur la formation et l’innovation pour se différencier.\n\nCes éléments indiquent que les pratiques de Krys Group, reconnues par l’Iref, s’inscrivent dans une dynamique sectorielle positive, où la qualité de service et l’adoption de nouvelles technologies sont des leviers clés pour répondre aux attentes des clients.",
+  "mots_cles": [
+    "Krys",
+    "satisfaction client",
+    "optique",
+    "innovation",
+    "formation"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-28T06:20:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Krys_M_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "BACHELOR45",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krys_M_(cropped).jpg",
+    "legende": "Artiste musicienne chanteuse",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Krys M (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "39e grand prix du commerce coopératif : deux associés Krys récompensés par l’Iref pour leur satisfaction clients",
+      "url": "https://www.acuite.fr/actualites/profession/39e-grand-prix-du-commerce-cooperatif-deux-a338766"
+    },
+    {
+      "media": "Acuité",
+      "titre": "39e grand prix du commerce coopératif : deux associés Krys récompensés par l’Iref pour leur satisfaction clients",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBsenhoblUwR3VVOU5ERVUzTUp2a1pOLXNJT2h2dlBINEpyTF9pVFprRE0zVS03VXlIWGk4UEc2RGJzUnBxb0VTd3c4a3AtdW9CV1I1dm5uM1U3S1RBZ3lLckNRcEV6WTYxM3dTeU96OC0tZkNBcGJCcWo2OW9pNFBmdVBFemljRFNJNndfazFhWm9yZ1J3bUZB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
