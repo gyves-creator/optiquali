@@ -1,0 +1,33 @@
+{
+  "slug": "specsavers-wick-elu-pratique-services-renforces-annee-ecosse",
+  "titre": "Specsavers Wick élu Pratique de Services Renforcés de l'Année en Écosse",
+  "chapeau": "Le magasin Specsavers de Wick, en Écosse, a reçu le prix Enhanced Services Practice of the Year lors des Scottish Optometry Awards. C’est la deuxième victoire consécutive du cabinet dans cette cérémonie nationale.",
+  "corps": "## Un prix national pour un service local\nLe jury des Scottish Optometry Awards, organisé à Glasgow, a décerné à la succursale de Specsavers située à Wick le titre de *Enhanced Services Practice of the Year*. Cette distinction valorise les soins cliniques fournis au-delà des examens de la vue classiques, notamment la capacité à détecter et à gérer précocement des pathologies oculaires grâce à des services spécialisés accessibles directement dans la communauté de Caithness.\n\n## Des services renforcés au cœur de Caithness\nLe magasin de Wick, implanté sur Bridge Street, a été reconnu pour son rôle dans la prise en charge locale des patients. En proposant des prestations supplémentaires, l’équipe permet à certains usagers de recevoir des soins sans devoir se déplacer vers des centres plus éloignés. Cette proximité contribue à un dépistage plus précoce des affections oculaires et à une prise en charge plus rapide.\n\n## Deux années de succès aux Scottish Optometry Awards\nL’obtention de ce prix marque la deuxième année consécutive où le cabinet de Wick est honoré lors de cet événement. Lors de la première édition en 2025, le même magasin avait reçu le titre de *Multiple Practice of the Year* et le partenaire en optométrie, Ian Morris, était finaliste du prix d’excellence. Cette continuité souligne la reconnaissance nationale du travail réalisé par l’équipe de Wick.\n\nPour les professionnels du secteur, ces distinctions illustrent l’importance croissante des services élargis au sein des cabinets d’optique, tandis que les patients de la région bénéficient d’un accès facilité à des soins plus complets.",
+  "mots_cles": [
+    "Specsavers Wick",
+    "Scottish Optometry Awards",
+    "services renforcés",
+    "optométrie",
+    "Caithness"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-28T17:11:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Specsavers%2C_Front_Street%2C_Acomb%2C_York_%2830th_November_2019%29.jpg/1280px-Specsavers%2C_Front_Street%2C_Acomb%2C_York_%2830th_November_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mtaylor848",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Specsavers,_Front_Street,_Acomb,_York_(30th_November_2019).jpg",
+    "legende": "Specsavers, Front Street, Acomb, York, North Yorkshire. Taken on the afternoon of Saturday the 30th of November 2019.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Specsavers, Front Street, Acomb, York (30th November 2019).jpg"
+  },
+  "sources": [
+    {
+      "media": "John O'Groat Journal",
+      "titre": "Surprise national award for Wick opticians named Enhanced Services Practice of the Year",
+      "url": "https://www.johnogroat-journal.co.uk/news/surprise-national-award-for-wick-opticians-451242/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
