@@ -72,5 +72,25 @@
     "titres_sources": [
       "EssilorLuxottica confirme une fuite de données par Opsysweb"
     ]
+  },
+  {
+    "titre": "Ouverture d’une boutique Alain Afflelou au centre Carrefour de Rots",
+    "texte": "Un nouveau point de vente Alain Afflelou a démarré dans le centre Carrefour de Rots, Calvados, à proximité de Caen. Il représente la quatrième implantation du même franchisé dans la région.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-28T09:12:35+00:00",
+    "titres_sources": [
+      "Lunettes et contrôle de la vue : une nouvelle enseigne ouvre dans ce centre commercial près de Caen",
+      "Lunettes et contrôle de la vue : une nouvelle enseigne ouvre dans ce centre commercial près de Caen"
+    ]
+  },
+  {
+    "titre": "Plus de 300 déplacés internes opérés de la cataracte au Mali",
+    "texte": "Plus de 300 personnes déplacées internes ont été opérées de la cataracte au Mali. Par ailleurs, 250 millions de FCFA d’équipements ont été remis au CHU‑IOTA, renforçant les services ophtalmologiques.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-28T09:12:35+00:00",
+    "titres_sources": [
+      "Mali : Plus de 300 déplacés internes opérés de la cataracte et 250 millions de FCFA d’équipements remis au CHU-IOTA",
+      "Mali : Plus de 300 déplacés internes opérés de la cataracte et 250 millions de FCFA d’équipements remis au CHU-IOTA"
+    ]
   }
 ]
