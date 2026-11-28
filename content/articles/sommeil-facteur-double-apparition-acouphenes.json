@@ -1,0 +1,33 @@
+{
+  "slug": "sommeil-facteur-double-apparition-acouphenes",
+  "titre": "Le sommeil, facteur double dans l’apparition des acouphènes",
+  "chapeau": "Des neuroscientifiques d’Oxford ont montré que le sommeil peut à la fois atténuer et renforcer les acouphènes après une exposition sonore traumatique. Les résultats, issus d’expériences sur des furets et des souris, soulignent la complexité de l’interaction entre repos nocturne et plasticité cérébrale.",
+  "corps": "## Une influence ambivalente du sommeil\nLes acouphènes, perçus comme des sifflements ou bourdonnements internes, sont générés par le cerveau et touchent des millions de personnes dans le monde. Selon les nouvelles observations, le sommeil n’agit pas uniquement comme un facteur réparateur. Il pourrait aussi servir d’interrupteur modulant l’intensité du phénomène auditif, parfois dans le sens d’une aggravation après le réveil.\n\n## Données issues d’études animales\nL’équipe dirigée par Linus Milinski a étudié le comportement de furets exposés à un bruit intense. Pendant la phase de repos, les animaux ont d’abord présenté un soulagement temporaire, ce qui suggérait un effet protecteur du sommeil. Cependant, des observations cliniques humaines rapportent que certains patients constatent une augmentation de leurs acouphènes au réveil, indiquant que le sommeil peut également consolider le symptôme.\n\nDans une étude complémentaire menée sur des souris, les rongeurs maintenus éveillés pendant six heures après l’exposition à un son aigu ont montré moins de signes comportementaux d’acouphènes que ceux autorisés à dormir. Les animaux qui ont dormi ont développé le symptôme de façon plus marquée, pointant vers la consolidation mnésique nocturne comme mécanisme possible. Durant le sommeil non paradoxal, les ondes lentes favorisent normalement l’apprentissage et la mémoire ; dans ce contexte, elles pourraient également ancrer des signaux auditifs pathologiques.\n\nCes résultats suggèrent que le rôle du sommeil dans les acouphènes est dynamique et dépend de facteurs individuels ainsi que du stade du trouble. Les chercheurs insistent sur la nécessité de préciser les conditions qui font basculer le sommeil d’un allié à un facteur aggravant, avant de pouvoir envisager des approches thérapeutiques ciblées.\n\n> En cas de gêne auditive persistante, il est recommandé de consulter un ORL ou un ophtalmologiste en cas de symptômes visuels associés. En urgence (perte brutale de la vue ou douleur intense), composer le 15 ou le 112.",
+  "mots_cles": [
+    "acouphènes",
+    "sommeil",
+    "tinnitus",
+    "neurosciences",
+    "plasticité cérébrale"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-11-28T10:13:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/University_Of_Oxford_The_Bridge_Of_Sighs.jpg/1280px-University_Of_Oxford_The_Bridge_Of_Sighs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Michael D Beckwith",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:University_Of_Oxford_The_Bridge_Of_Sighs.jpg",
+    "legende": "Here is a photograph taken from The Bridge of Sighs (Hertford Bridge) in the University of Oxford. Located in Oxford, Oxfordshire, England, UK.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:University Of Oxford The Bridge Of Sighs.jpg"
+  },
+  "sources": [
+    {
+      "media": "Fredzone",
+      "titre": "Le sommeil révèle son rôle ambigu dans la genèse des acouphènes",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUDlaVTJQclNBODczYk9GT3ppX3JrOXFEdnpQUmtubEh4Ri1lNENXOVR6V2JNbnB1bEJNTzhGWURCN21kbWRnQzFyOE1NbW1yZUp4cU9zU3Y5YVFjeUR1Yms0SUVQdVFSMXRaNzBKSURFd18xN2xENWRKN2U1azlYLUZ5NDkwYWdjblZfZjZOcTY5amM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
