@@ -149,5 +149,23 @@
     "titres_sources": [
       "Snap Specs : les lunettes AR qui défient le smartphone"
     ]
+  },
+  {
+    "titre": "Le batteur de Duran Duran suspend sa carrière à cause d’acouphènes",
+    "texte": "Le batteur du groupe Duran Duran, Sharko, a annoncé interrompre son activité musicale en raison d’acouphènes persistants. Il a partagé son expérience pour sensibiliser aux troubles auditifs chez les musiciens.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-28T13:27:23+00:00",
+    "titres_sources": [
+      "Le batteur de Duran Duran arrête à cause de ses acouphènes : Sharko raconte les siens"
+    ]
+  },
+  {
+    "titre": "Police de Ca Mau organise des examens de la vue pour 1 200 personnes",
+    "texte": "Les forces de police de la province de Ca Mau ont déployé du matériel afin de réaliser des bilans visuels pour plus de 1 200 habitants. Cette initiative vise à dépister précocement les problèmes oculaires dans la région.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-28T13:27:23+00:00",
+    "titres_sources": [
+      "La police provinciale de Ca Mau a mobilisé des ressources pour offrir des examens de la vue à plus de 1 200 personnes."
+    ]
   }
 ]
