@@ -167,5 +167,23 @@
     "titres_sources": [
       "La police provinciale de Ca Mau a mobilisé des ressources pour offrir des examens de la vue à plus de 1 200 personnes."
     ]
+  },
+  {
+    "titre": "Le ministre de la Santé rend hommage à l’ophtalmologue Yassine Belghith",
+    "texte": "Le ministre de la Santé a décoré Yassine Belghith, ophtalmologue reconnu, lors d’une cérémonie officielle. Cette distinction met en avant ses contributions à la recherche et à la pratique ophtalmologique en France.",
+    "rubrique": "sante",
+    "publie_le": "2026-11-28T17:30:00+00:00",
+    "titres_sources": [
+      "Innovation médicale : le ministre de la santé honore l’ophtalmologue Yassine Belghith"
+    ]
+  },
+  {
+    "titre": "Yahoo Finance publie le graphique des rendements de Krystal Biotech",
+    "texte": "Yahoo Finance France a présenté un graphique illustrant les rendements saisonniers de la société Krystal Biotech, cotée sous le ticker KRYS. L’analyse offre aux investisseurs une vue des performances historiques selon les périodes de l’année.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-28T17:30:00+00:00",
+    "titres_sources": [
+      "Graphique des rendements saisonniers Krystal Biotech, Inc. (KRYS)"
+    ]
   }
 ]
