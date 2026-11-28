@@ -54,5 +54,23 @@
     "titres_sources": [
       "Offrir à une jeune fille née sourde la possibilité d'entendre à nouveau, lorsque ses appareils auditifs ne suffisent plus."
     ]
+  },
+  {
+    "titre": "Afflelou confirme sa croissance en 2026",
+    "texte": "Le groupe Afflelou a publié ses résultats 2026, indiquant une progression de son activité. Cette évolution confirme la dynamique positive du groupe dans le secteur de l'optique.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-28T07:59:07+00:00",
+    "titres_sources": [
+      "Résultats 2026 : Le groupe AFFLELOU confirme sa croissance"
+    ]
+  },
+  {
+    "titre": "EssilorLuxottica confirme une fuite de données via Opsysweb",
+    "texte": "EssilorLuxottica a confirmé qu'une fuite de données impliquait le prestataire Opsysweb. L'incident pourrait affecter les informations clientèles gérées par le fabricant de lunettes.",
+    "rubrique": "marche",
+    "publie_le": "2026-11-28T07:59:07+00:00",
+    "titres_sources": [
+      "EssilorLuxottica confirme une fuite de données par Opsysweb"
+    ]
   }
 ]
