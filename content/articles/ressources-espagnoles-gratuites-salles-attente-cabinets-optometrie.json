@@ -1,0 +1,33 @@
+{
+  "slug": "ressources-espagnoles-gratuites-salles-attente-cabinets-optometrie",
+  "titre": "Ressources espagnoles gratuites pour les salles d'attente des cabinets d'optométrie aux États-Unis",
+  "chapeau": "North Star Marketers propose aux cabinets d'optométrie américains des outils éducatifs en espagnol à imprimer. Ces documents, issus de plusieurs institutions, visent à faciliter l’accès à l’information oculaire pour les patients hispanophones.",
+  "corps": "## Des outils prêts à imprimer pour les patients hispanophones\nNorth Star Marketers, société basée aux États-Unis, a réuni un ensemble de fiches d’information et de kits pédagogiques en espagnol destinés aux salles d’attente des cabinets d’optométrie. L’objectif déclaré est d’aider les praticiens à communiquer plus efficacement avec les patients qui parlent espagnol ou sont bilingues, sans nécessiter de nouvelles technologies ou de formation du personnel.\n\n## Principaux fournisseurs de contenus\nParmi les ressources identifiées, le **National Eye Institute** (NEI) propose trois kits bilingues : un module sur le diabète et la santé des yeux, un kit sur le glaucome intitulé « Keep Vision in Your Future », et un ensemble dédié aux personnes âgées, « See Well for a Lifetime ». Chaque kit comprend des affiches, des fiches à distribuer et des supports de présentation.\n\nD’autres organismes offrent des documents complémentaires. **Prevent Blindness** met à disposition des fiches illustrées sur la rétinopathie diabétique, le glaucome et la dégénérescence maculaire liée à l’âge. Le **National Center for Children’s Vision and Eye Health** propose un kit axé sur le diabète et la santé oculaire des enfants. Enfin, l’**American Optometric Association** (AOA) diffuse des brochures sur la cataracte, la dégénérescence maculaire, les éclairs et les corps flottants, ainsi que sur les troubles visuels courants.\n\n## Un outil de communication distinct du phrasebook\nNorth Star Marketers précise également l’existence d’un phrasebook en espagnol destiné aux échanges pendant la consultation (questions d’anamnèse, consignes d’examen). Ce support ne remplace pas l’interprétation professionnelle, mais il complète les documents d’information destinés à être lus et conservés par les patients.\n\n## Implications pratiques\nLes gestionnaires de cabinets d’optométrie peuvent télécharger ces ressources, les imprimer et les placer dans leurs salles d’attente dès maintenant. En enrichissant l’environnement d’attente avec du matériel en langue espagnole, ils réduisent les barrières linguistiques et offrent aux patients une première prise de conscience des enjeux de santé oculaire avant même la consultation.",
+  "mots_cles": [
+    "santé oculaire",
+    "ressources espagnoles",
+    "optométrie",
+    "salle d'attente",
+    "éducation patient"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-29T11:12:17+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Dora_Angelaki_at_NEI_50th_Symposium_on_Vision_and_the_Brain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "National Institutes of Health Center for Information Technology",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dora_Angelaki_at_NEI_50th_Symposium_on_Vision_and_the_Brain.jpg",
+    "legende": "Dora Angelaki , Ph.D., Baylor College of Medicine, speaks on Dynamics of Eye Movements During Visual Path Integration at the National Eye Institute 50th Symposium on Vision and the Brain in 2017. Air ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Dora Angelaki at NEI 50th Symposium on Vision and the Brain.jpg"
+  },
+  "sources": [
+    {
+      "media": "financialcontent",
+      "titre": "Spanish Eye Health Resources for Optometry Waiting Rooms: Free Guides Listed",
+      "url": "https://www.financialcontent.com/article/marketersmedia-2026-11-29-spanish-eye-health-resources-for-optometry-waiting-rooms-free-guides-listed"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
