@@ -52,5 +52,24 @@
     "titres_sources": [
       "Caen. La belle histoire de Noël d’un opticien pas comme les autres"
     ]
+  },
+  {
+    "titre": "Lunettes connectées : fonctions multiples et risques pour la vie privée",
+    "texte": "Des lunettes connectées capables de filmer, d’enregistrer le son, de répondre aux questions et d’afficher des informations suscitent des inquiétudes quant à la vie privée. Les autorités et les professionnels de santé surveillent leur usage.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-30T12:28:57+00:00",
+    "titres_sources": [
+      "Lunettes connectées, les inquiétudes qui se cachent derrière une technologie qui fascine",
+      "Lunettes connectées, les inquiétudes qui se cachent derrière une technologie qui fascine"
+    ]
+  },
+  {
+    "titre": "Nouvelle prise en charge des acouphènes annoncée par France TV",
+    "texte": "France TV signale qu’une nouvelle prise en charge des acouphènes a été instaurée. Cette mesure devrait élargir les options de traitement et de remboursement pour les patients concernés.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-30T12:28:57+00:00",
+    "titres_sources": [
+      "Santé - Nouvelle prise en charge des acouphènes"
+    ]
   }
 ]
