@@ -1,0 +1,38 @@
+{
+  "slug": "essilorluxottica-leonardo-del-vecchio-ouvre-capital-delfin",
+  "titre": "EssilorLuxottica : Leonardo Del Vecchio ouvre le capital de Delfin",
+  "chapeau": "Leonardo Maria Del Vecchio, fils du fondateur de Luxottica, envisage l’entrée de nouveaux investisseurs dans la holding qui possède un tiers du groupe. Il précise que la famille doit rester maître du contrôle.",
+  "corps": "## Delfin détient 32,4 % du capital d’EssilorLuxottica\nLa holding luxembourgeoise Delfin, contrôlée par les enfants et la veuve du fondateur, possède 32,4 % des actions d’EssilorLuxottica, le premier groupe mondial d’optique. Les huit actionnaires de Delfin détiennent chacun 12,5 % du capital, et toute cession ou décision stratégique importante doit être approuvée à l’unanimité.\n\n## Offre de 30 milliards d’euros rejetée\nFin octobre, l’homme d’affaires tchèque Michal Strnad a proposé d’acquérir la totalité de Delfin pour 30 milliards d’euros, soit l’ensemble des 32,4 % du groupe. Selon la presse italienne, cette offre a été refusée par certains actionnaires, qui n’ont pas donné leur accord unanime.\n\n## Proposition de rachat de 22 milliards d’euros\nLeonardo Maria Del Vecchio a réagi en proposant de racheter les parts des autres actionnaires de Delfin, après avoir obtenu un financement pouvant atteindre 22 milliards d’euros auprès de la banque américaine Citi. La proposition a rencontré l’opposition de la moitié des actionnaires, quatre sur huit, qui ont rejeté le plan.\n\n## Vers de nouveaux partenaires pour rompre le blocage familial\nL’héritier indique que l’entrée de nouveaux investisseurs pourrait débloquer la situation familiale qui complique la prise de décision depuis le décès du fondateur en 2022. Il exclut toutefois toute vente de la participation de Delfin dans EssilorLuxottica, affirmant que le contrôle familial doit être préservé.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "Delfin",
+    "investisseurs",
+    "actionnariat",
+    "Leonardo Del Vecchio"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-11-30T14:40:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ray_Ban_Giant.jpg/1280px-Ray_Ban_Giant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Peter.shaman",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ray_Ban_Giant.jpg",
+    "legende": "Carbon fibre applications",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ray Ban Giant.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "EssilorLuxottica : un héritier de Del Vecchio envisage l’arrivée de nouveaux investisseurs",
+      "url": "https://www.acuite.fr/actualites/profession/essilorluxottica-un-heritier-de-del-vecchio-a338844"
+    },
+    {
+      "media": "Acuité",
+      "titre": "EssilorLuxottica : un héritier de Del Vecchio envisage l’arrivée de nouveaux investisseurs",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkIwc2dXWjZQbDFVcEN5NkVKdW92QUxFekV3c195aGFyQzdCU3M5elh0STRNZW5GUHIxRWR4X1pxbmV1NGNGRE5GTUtSbG95QUtsLVIxQVZDcURTNi1kMXZNRE9Hd0ZRYmEtekZkcFprVlN6UDJ1ekxlLTJJLTNnY1l3QWRhYnhYYTRzdmQ2T044bEdwbi1xWXE1OA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

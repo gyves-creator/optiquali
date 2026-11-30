@@ -110,5 +110,23 @@
       "Le Royaume-Uni veut contrôler les lunettes connectées, avant l’arrivée d’Apple",
       "Le Royaume-Uni veut contrôler les lunettes connectées, avant l’arrivée d’Apple"
     ]
+  },
+  {
+    "titre": "Ordre national des audioprothésistes : meilleure protection des patients",
+    "texte": "Selon www.rcf.fr, la mise en place d’un Ordre national des audioprothésistes pourrait renforcer la protection des patients en encadrant davantage les pratiques professionnelles. Cette mesure viserait à améliorer la sécurité et la qualité des soins auditifs.",
+    "rubrique": "audition",
+    "publie_le": "2026-11-30T14:41:14+00:00",
+    "titres_sources": [
+      "Ordre national des audioprothésistes : Pourquoi sa création pourrait mieux protéger les patients"
+    ]
+  },
+  {
+    "titre": "Espionnage croissant via lunettes connectées dans les usines de puces",
+    "texte": "Science et vie indique que le nombre d’incidents d’espionnage utilisant des lunettes connectées se serait accru dans les usines de semi-conducteurs. Cette tendance pourrait menacer la confidentialité des données de conception et la sécurité industrielle.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-30T14:41:14+00:00",
+    "titres_sources": [
+      "Les cas d'espionnages grâce aux lunettes connectées se multiplient dans les usines de puces"
+    ]
   }
 ]

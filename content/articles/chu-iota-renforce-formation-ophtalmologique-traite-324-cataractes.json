@@ -1,0 +1,38 @@
+{
+  "slug": "chu-iota-renforce-formation-ophtalmologique-traite-324-cataractes",
+  "titre": "CHU-IOTA renforce formation ophtalmologique et traite 324 cataractes",
+  "chapeau": "Le Centre hospitalier universitaire de l’Institut d’ophtalmologie tropicale d’Afrique (CHU‑IOTA) a élargi son programme de formation ophtalmologique grâce à un projet financé par l’Agence espagnole de coopération internationale pour le développement. Le même dispositif a permis de prendre en charge 324 cataractes chez des déplacés internes.",
+  "corps": "Le CHU‑IOTA, créé en 1953, a reçu le soutien de la Fondation Ojos del mundo et de l’Agence espagnole de coopération internationale pour le développement (AECID) pour un projet de renforcement des capacités en santé oculaire. Le taux d’exécution du projet s’établit à 72,38 %.\n\n## 324 cataractes opérées parmi 838 consultations\nSur les 838 personnes consultées dans le cadre de la prise en charge des déplacés internes, 324 cas opérables de cataracte ont été identifiés, dépassant l’objectif initial de 300 interventions. Les chirurgies, réalisées par des ophtalmologistes expérimentés, ont donné des suites postopératoires simples, aucune complication n’ayant été signalée lors des premiers contrôles.\n\n## Formation de 15 praticiens et acquisition d’équipements\nLe premier axe du projet a concerné la formation de dix ophtalmologistes formateurs et de cinq étudiants en fin de cycle. Le cursus comprenait des cours en ligne à Bamako, des travaux pratiques sur simulateurs à Barcelone, puis une mise en situation réelle au CHU‑IOTA sous supervision. Parallèlement, le centre a renforcé son plateau technique : ordinateurs, ouvrages physiques et numériques, phacoémulsificateur, échographe oculaire, boîtes de chirurgie de la cataracte et microscopes d’enregistrement ont été acquis.\n\n## Consolidation du système de santé oculaire\nLe troisième axe prévoit l’organisation d’un atelier national de restitution réunissant les acteurs du secteur, afin de produire un document de synthèse avec des recommandations destinées aux autorités compétentes. À ce jour, le CHU‑IOTA a formé 1 044 professionnels de santé oculaire issus de 23 pays africains, consolidant ainsi son rôle de référence régionale.\n\nLe projet poursuit son objectif de moderniser les méthodes d’apprentissage et de renforcer les compétences du personnel, tout en améliorant l’accès aux soins oculaires pour les populations vulnérables.",
+  "mots_cles": [
+    "cataracte",
+    "formation ophtalmologique",
+    "CHU-IOTA",
+    "AECID",
+    "Ojos del mundo"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-11-30T14:41:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Slit-lamp_Examination.jpg/1280px-Slit-lamp_Examination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JeevaMuthuramalingam",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Slit-lamp_Examination.jpg",
+    "legende": "Slit-lamp Examination at Mugavari Eye Hospital",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Slit-lamp Examination.jpg"
+  },
+  "sources": [
+    {
+      "media": "Mali 24",
+      "titre": "SANTÉ : Le CHU-IOTA renforce la formation ophtalmologique et prend en charge 324 cas de cataracte chez les déplacés internes",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenJiMXgyczVlcjRidUhPSGFuaHQ4TzF2cHR5ejRMX2JFaldaNDdmX2QzbGVucG9IbG9tMm5RaEtkREVRZk9UMEZEdVJuRDhXMm1wU3lvSndqLXVHdGotT0FzbTYwT1JWVWliYXltb2kxckE2enR0Qlc5d2dPdkRZMFMtT1ZLNmlsSk9BLThpWDZieW4xUWgxS1lLRHV6d3VILXJwSmJOMzFoeVl4UVRZWFNlY0FpajM2S21CNk1ybklQQVdrV1hsdXFyMGdWcG5oQlI4RUlZZm12QTQ?oc=5"
+    },
+    {
+      "media": "mali24",
+      "titre": "SANTÉ : Le CHU-IOTA renforce la formation ophtalmologique et prend en charge 324 cas de cataracte chez les déplacés internes",
+      "url": "https://mali24.info/sante-le-chu-iota-renforce-la-formation-ophtalmologique-et-prend-en-charge-324-cas-de-cataracte-chez-les-deplaces-internes/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
