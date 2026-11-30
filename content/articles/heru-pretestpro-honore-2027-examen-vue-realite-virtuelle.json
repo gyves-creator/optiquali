@@ -1,0 +1,33 @@
+{
+  "slug": "heru-pretestpro-honore-2027-examen-vue-realite-virtuelle",
+  "titre": "Heru PretestPro honoré au CES 2027 pour son examen de la vue en réalité virtuelle",
+  "chapeau": "Aux États‑Unis, à Miami, la société Heru voit son dispositif PretestPro récompensé au CES 2027 dans la catégorie Digital Health. Cette distinction intervient alors que la plateforme a déjà testé plus de deux millions d'yeux et collabore avec la plupart des grands groupes de soins visuels américains.",
+  "corps": "## Un examen visuel propulsé par l’intelligence artificielle et la réalité virtuelle\nHeru, entreprise spécialisée dans les technologies de soins visuels, propose des examens oculaires automatisés grâce à l’intelligence artificielle (IA) intégrée dans des casques de réalité virtuelle (VR) grand public. Le dispositif, nommé PretestPro, combine la puissance de l’IA pour analyser les données de l’examen et l’immersion du casque VR pour guider le patient à travers les différents tests. Selon le communiqué, plus de deux millions d’yeux ont déjà été évalués avec cette solution, ce qui témoigne d’une adoption rapide dans le secteur.\n\n## Une reconnaissance internationale au Consumer Electronics Show\nLe Consumer Technology Association (CTA), organisme qui organise le Consumer Electronics Show (CES), a désigné Heru PretestPro comme lauréat du CES Innovation Awards 2027 dans la catégorie Digital Health. Il s’agit du troisième prix CES remporté par la société, le premier étant attribué dans la catégorie Virtual & Augmented Reality. Cette fois‑ci, la reconnaissance porte spécifiquement sur l’impact du dispositif dans le domaine de la santé numérique.\n\n## Partenariats avec les principaux acteurs du secteur visuel aux États‑Unis\nL’annonce précise que Heru travaille aujourd’hui avec douze des quinze plus grands groupes de soins visuels du pays. Cette présence auprès des acteurs majeurs du marché américain renforce la visibilité du dispositif et ouvre la voie à une diffusion plus large, notamment dans les cabinets d’opticiens et les cliniques spécialisées.\n\n## Que signifie cette distinction pour les professionnels du secteur ?\nPour les opticiens et les fournisseurs de services de santé visuelle, la reconnaissance du CES souligne le potentiel des technologies immersives et de l’IA pour améliorer l’efficacité des examens préliminaires. Elle peut inciter les acteurs du marché à explorer l’intégration de solutions similaires, tout en rappelant que la validation clinique et la conformité aux réglementations locales restent essentielles avant tout déploiement en France.",
+  "mots_cles": [
+    "réalité virtuelle",
+    "examen de la vue",
+    "intelligence artificielle",
+    "CES 2027",
+    "Heru"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-30T06:42:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Eyeglasses_%28AM_1948.112-8%29.jpg/1280px-Eyeglasses_%28AM_1948.112-8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_1948.112-8).jpg",
+    "legende": "Eyeglasses, ladies folding - cover made from pearl shell. 'glasses fold into pearl shell case. suspension ring attached.' eth card",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 1948.112-8).jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "Heru PretestPro Named Honoree for CES Innovation Awards 2027, Joins Lineup of Optical and Vision Tech Products",
+      "url": "http://www.visionmonday.com/eyecare/article/heru-pretestpro-named-honoree-for-ces-innovation-awards-2027-joins-lineup-of-optical-and-vision-tech-products/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

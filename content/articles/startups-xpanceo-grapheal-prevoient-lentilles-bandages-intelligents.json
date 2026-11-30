@@ -1,0 +1,38 @@
+{
+  "slug": "startups-xpanceo-grapheal-prevoient-lentilles-bandages-intelligents",
+  "titre": "Startups Xpanceo et Grapheal prévoient des lentilles et bandages intelligents",
+  "chapeau": "Xpanceo annonce la mise au point d’un prototype de lentille de contact intégrant affichage, connectivité et suivi santé pour le début 2027. Grapheal développe, quant à elle, des bandages en graphène capables de mesurer pH, température et signes d’infection et de transmettre les données via NFC.",
+  "corps": "## Lentilles de contact intelligentes\n\nLors de la Dubai Future Week, la société Xpanceo, basée à Dubaï, a présenté son projet de lentille de contact « intelligente ». Le dispositif prévu pour le premier semestre 2027 devrait combiner plusieurs fonctions : affichage d’images directement sur l’œil, alimentation sans fil, connectivité à un smartphone et capteurs de suivi de la santé. Les fondateurs de Xpanceo envisagent de porter ces lentilles sur scène afin de démontrer leurs capacités en temps réel. Aucun détail technique supplémentaire n’a été communiqué, et le prototype reste à l’état de démonstration.\n\n## Bandages à base de graphène\n\nGrapheal, start‑up deep‑tech issue de Grenoble, travaille sur des pansements intelligents intégrant des biocapteurs en graphène. Selon le directeur général, ces bandages pourraient surveiller en continu des plaies diabétiques ou postopératoires en mesurant le pH, la température et les premiers indicateurs d’infection. Les données seraient enregistrées via la technologie NFC et transmises à l’appareil mobile de l’infirmière ou du patient, permettant un suivi à distance sans devoir ouvrir le pansement. Le dispositif vise à réduire les changements de pansement inutiles, qui peuvent perturber la cicatrisation, et à détecter précocement les infections.\n\n## Implications pour les professionnels et les patients\n\nCes deux projets illustrent la tendance à rapprocher les capteurs numériques du corps. Pour les opticiens, le développement d’une lentille intégrant affichage et suivi santé indique qu’une nouvelle catégorie de produits pourrait émerger, mais aucune commercialisation n’est prévue avant 2027. Les patients ne peuvent donc pas encore bénéficier de ces technologies, qui restent à l’étape de prototype et devront encore faire l’objet d’évaluations cliniques et réglementaires avant d’être mises sur le marché.\n\n## Perspectives\n\nSi les prototypes se concrétisent, ils pourraient offrir des interfaces plus fluides que les montres ou lunettes connectées actuelles, en centralisant plusieurs fonctions sur un seul dispositif porté. Cependant, les informations disponibles se limitent aux intentions de développement et aux démonstrations prévues ; aucune donnée d’efficacité ou de sécurité n’a été publiée à ce jour.",
+  "mots_cles": [
+    "lentilles intelligentes",
+    "bandages connectés",
+    "graphène",
+    "suivi santé",
+    "prototype"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-11-30T06:41:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bausch_%26_Lomb_contact_lens_containers_-_JM.56610_1-2.jpg/1280px-Bausch_%26_Lomb_contact_lens_containers_-_JM.56610_1-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jönköpings läns museum",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bausch_%26_Lomb_contact_lens_containers_-_JM.56610_1-2.jpg",
+    "legende": "Mixing bottles, a pair, made of transparent hard plastic, for cleaning contact lenses together with cleaning tablets and fresh distilled water (recommended once a week). The bottles are marked on the ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bausch & Lomb contact lens containers - JM.56610 1-2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Mezha.net",
+      "titre": "Les startups explorent les lentilles de contact et les bandages intelligents comme interfaces corporelles",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0RxakRfeUQ0aHBfdGdPWDExdi1DdVpRQUNWY0MwZW1GM1V3Z0JMd1p6YlZFaEJETjVmai1ka2gwbzZMNUItSzRJQm5SNFlrSVYwQ0h2NTZLaV8tVFRpalpwd0JfbTN1M1A3c2dKUkdHdDRpcDlST2VmWHFnd1l5dHVnRzdYb0tUc2JuQzFmVVdFd1BaTk5MR3ZjRlprQQ?oc=5"
+    },
+    {
+      "media": "Mezha",
+      "titre": "Les startups explorent les lentilles de contact et les bandages intelligents comme interfaces corporelles",
+      "url": "https://mezha.net/fr/news/mezha-ae1e2b094076044ef85ede5d_les-startups-explorent-les-lentilles-de/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
