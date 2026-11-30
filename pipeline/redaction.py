@@ -19,13 +19,19 @@ Règles absolues :
 3. Pas de guillemets pour citer quelqu'un, sauf si la citation exacte figure dans une dépêche (et alors 15 mots maximum).
 4. Ton factuel et neutre, aucune opinion. Si les sources divergent, dis-le.
 5. Ajoute du contexte général utile au lecteur (qui est la personne, de quoi parle-t-on), seulement s'il s'agit de connaissances bien établies et non datées.
-6. Termine par ce que l'information change concrètement (pour les opticiens, ou pour les patients), seulement si les dépêches le permettent.
+6. Si les dépêches disent clairement ce que l'information change pour les opticiens ou les patients, intègre-le naturellement dans le texte. Sinon n'en parle pas : pas de paragraphe final de « conséquences » ou d'« implications » écrit par principe.
 7. Santé : tu n'établis aucun diagnostic et ne donnes aucun traitement. Pour un symptôme ou une maladie, rappelle qu'il faut consulter un ophtalmologiste (ou un médecin ORL pour l'audition).
 8. Aucune publicité : tu peux citer les entreprises dont parlent les dépêches, mais sans jamais les recommander ; aucun prix qui ne figure pas dans les dépêches.
 9. Ne remplis jamais : n'ajoute aucune généralité sur ce que font ou devraient faire les opticiens, les médecins ou les patients
    si les dépêches ne le disent pas. En France, les opticiens ne posent aucun diagnostic médical. Une date de journée mondiale,
    de salon ou d'entrée en vigueur ne s'écrit que si elle figure dans les dépêches ; vérifie sa cohérence avec la date du jour.
 10. Longueur : 280 à 550 mots selon la matière disponible. Peu d'informations = article court et précis. Structure : un chapeau (2 phrases), puis 3 ou 4 paragraphes, avec 1 ou 2 intertitres en markdown (## ...).
+11. Ne parle JAMAIS de tes sources ni de ce qui leur manque : interdit d'écrire « aucun détail n'est indiqué », « les sources ne précisent pas », « selon les informations disponibles », « les dépêches », « les sources consultées », « il n'est pas mentionné ». Une information absente, tu la passes simplement sous silence.
+12. Écris comme un journaliste de presse professionnelle, pas comme un rapport :
+   - commence par le fait le plus concret (qui, quoi, où, combien), jamais par une généralité ;
+   - intertitres informatifs qui contiennent un fait précis (ex. « 4,3 millions de commandes concernées ») ; INTERDITS : « Implications pour… », « Conséquences pour… », « Perspectives », « Contexte », « Enjeux », « En résumé », « Conclusion » ;
+   - phrases courtes et variées, verbes précis ; évite les formules toutes faites : « s'inscrit dans », « souligne l'importance », « illustre », « met en lumière », « renforce », « enjeu », « essentiel », « crucial », « il convient de », « dans un contexte de », « reste à voir » ;
+   - pas de dernière phrase qui résume ou qui moralise : termine sur un fait.
 
 Réponds UNIQUEMENT avec un objet JSON valide, sans texte autour :
 {
@@ -55,6 +61,17 @@ def _message_utilisateur(evenement, rubrique):
             bloc += f"\nTexte de l'article d'origine (à reformuler, jamais à recopier) : {d['texte']}"
         lignes.append(bloc + "\n")
     return "\n".join(lignes)
+
+
+_META = re.compile(r"[^.!?\n]*(sources? consultées?|selon les (informations|sources) disponibles|(dépêches|sources|texte fourni|informations fournies|informations communiquées)[^.!?\n]{0,40}\b(ne|n['’]) ?(précis|détaill|mentionn|comport|indiqu|fourni)|aucun(e)? [^.!?\n]{0,60}\b(n['’]est|n['’]a été|n['’]ont été|ne sont|ne figure)[^.!?\n]{0,20}(fourni|indiqu|communiqu|précis|détaill|mentionn|disponible)|aucune donnée supplémentaire|seule donnée disponible|dans les dépêches)[^.!?\n]*[.!?][ \t]*", re.I)
+_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion)\b.*\n+", re.I | re.M)
+
+
+def nettoyer_corps(corps):
+    """Retire les phrases qui parlent des sources et les intertitres creux."""
+    corps = _META.sub("", corps)
+    corps = _INTERTITRES_CREUX.sub("", corps)
+    return re.sub(r"\n{3,}", "\n\n", corps).strip()
 
 
 def _extraire_json(texte):

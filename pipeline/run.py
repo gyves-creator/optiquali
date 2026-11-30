@@ -136,6 +136,8 @@ def main(journal=print):
             if "absente" in str(exc) or "quota" in str(exc) or echecs_ia[0] >= 3:
                 raise
             return False
+        art["corps"] = redaction.nettoyer_corps(art["corps"])
+        art["chapeau"] = redaction.nettoyer_corps(art["chapeau"]) or art["chapeau"]
         nb_mots = compter_mots(art["chapeau"] + " " + art["corps"])
         if nb_mots < cfg["publication"]["mots_min"]:
             journal(f"   ✗ trop court ({nb_mots} mots), rejeté")
