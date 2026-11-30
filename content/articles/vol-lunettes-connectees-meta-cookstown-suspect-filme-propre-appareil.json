@@ -1,0 +1,33 @@
+{
+  "slug": "vol-lunettes-connectees-meta-cookstown-suspect-filme-propre-appareil",
+  "titre": "Vol de lunettes connectées Meta à Cookstown : le suspect filmé par son propre appareil",
+  "chapeau": "Un individu a dérobé des lunettes connectées Meta dans un magasin d'optique à Cookstown, au Canada, en activant involontairement la fonction vidéo. L’enregistrement, réalisé en temps réel, a permis à la police de diffuser l’image du voleur pour faciliter son identification.",
+  "corps": "## Un cambriolage involontairement filmé\nDans la petite ville de Cookstown, un client s’est rendu dans un magasin d’optique le 11 novembre pour essayer les nouvelles lunettes connectées Meta, commercialisées sous la marque Ray‑Ban. Le dispositif, qui intègre une caméra capable de prendre des photos et d’enregistrer des vidéos, a été activé par le suspect alors qu’il se regardait dans le miroir. Cette mise en route a généré un enregistrement vidéo de haute qualité montrant le voleur en plein acte.\n\n## Le vol et la découverte\nLe malfaiteur avait dissimulé dans sa poche une paire de lunettes très similaires à celles exposées. Profitant d’un moment d’inattention du vendeur, il a échangé les modèles, rendant ainsi au commerçant un exemplaire moins cher tout en s’emparant des lunettes Meta. Ce n’est qu’après la fermeture du magasin que le personnel a constaté l’erreur et a vérifié le contenu des données stockées sur le téléphone lié aux lunettes. La vidéo capturée sur place a immédiatement été transmise aux forces de l’ordre.\n\n## Réaction des autorités et enjeux de confidentialité\nLes policiers ont partagé l’extrait vidéo sur les réseaux sociaux, appelant à l’aide du public pour identifier le suspect. Cette diffusion souligne la capacité des lunettes connectées à enregistrer des images sans que l’utilisateur en soit conscient, soulevant ainsi des questions de protection de la vie privée. Parallèlement, la Norvège a exprimé le souhait d’instaurer une interdiction partielle de ces appareils, tandis que Meta développe des modèles dépourvus de caméra afin de répondre aux préoccupations soulevées.\n\n## Conséquences pour les professionnels de l’optique\nCet incident montre que les appareils connectés vendus en boutique peuvent générer des traces numériques inattendues, tant pour les clients que pour les commerçants. Les opticiens doivent être vigilants quant à la manipulation de ces technologies et aux éventuelles obligations de sécuriser les données générées en magasin. Pour les usagers, il reste essentiel de connaître les fonctions de leurs lunettes connectées et d’en désactiver les modes d’enregistrement lorsqu’ils ne sont pas souhaités.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Meta",
+    "vol",
+    "vie privée",
+    "police"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-11-30T10:44:27+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Meta_-_Facebook%2C_Instagram%2C_Whatsapp_-_Nein_Danke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fritzober",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_-_Facebook,_Instagram,_Whatsapp_-_Nein_Danke.png",
+    "legende": "Meta - Facebook, Instagram, Whatsapp - Nein Danke",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Meta - Facebook, Instagram, Whatsapp - Nein Danke.png"
+  },
+  "sources": [
+    {
+      "media": "7sur7.be",
+      "titre": "Il vole des lunettes Meta, mais se trahit en activant la fonction vidéo dans le magasin",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0R1V1FQT25LOFhlUlFxM2w0VlVXQU96YjVIbWNiaHowLUpLUmZKWTc3Vl9wR0hHalEwSEJWV3NERXJIR1QzbzRtQ212X3FJVmFrSi1jZkVqTHhkZ1RDcTRBUzdKVlhtTFVJaDlLb25VUDJEWTJhMW5Dbzl1UFV6eXBqYldVakUwTUZrX0JiV2F0M3pHTEN1anpJWldudWp0a0lRaGQ3Z1Q0RXd5TlpnejZzTUQ5MjkwWkdCRTNuRGZzRXhk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

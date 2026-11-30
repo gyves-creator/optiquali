@@ -16,5 +16,23 @@
     "titres_sources": [
       "Glaucome : éviter l’épidémie annoncée"
     ]
+  },
+  {
+    "titre": "EQT vend le fabricant chinois de lentilles Ginko International",
+    "texte": "EQT a cédé Ginko International, fabricant chinois de lentilles de contact, à un acquéreur non précisé. Cette transaction modifie le paysage de la production de lentilles en Chine.",
+    "rubrique": "verres-lentilles",
+    "publie_le": "2026-11-30T10:44:30+00:00",
+    "titres_sources": [
+      "EQT cède le fabricant chinois de lentilles de contact Ginko International"
+    ]
+  },
+  {
+    "titre": "Pixel Watch bénéficiera de nouvelles fonctions via les lunettes connectées Google",
+    "texte": "Google prévoit d'étendre les capacités de la Pixel Watch grâce à ses lunettes connectées, offrant ainsi de nouvelles interactions. Cette intégration pourrait enrichir l'expérience des utilisateurs d'appareils wearables.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-11-30T10:44:30+00:00",
+    "titres_sources": [
+      "Votre Pixel Watch va gagner un pouvoir inattendu grâce aux lunettes connectées de Google"
+    ]
   }
 ]

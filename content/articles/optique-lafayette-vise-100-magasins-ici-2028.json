@@ -1,0 +1,38 @@
+{
+  "slug": "optique-lafayette-vise-100-magasins-ici-2028",
+  "titre": "Optique Lafayette vise 100 magasins d'ici 2028",
+  "chapeau": "L'enseigne annonce vouloir atteindre cent points de vente d'ici la fin de 2028, après une croissance de plus de 10 % et une douzaine d'ouvertures en 2026. Elle lance également le dispositif « Match », destiné à mettre en relation ses pharmacies partenaires et les opticiens.",
+  "corps": "## Une croissance soutenue et une cible ambitieuse\nOptique Lafayette a enregistré une hausse de son chiffre d'affaires supérieure à 10 % en 2025 et poursuit une dynamique de plus de 10 % à la fin du mois d’octobre 2026. Au cours de l'année, douze nouveaux magasins ont été ouverts, renforçant ainsi son réseau. L'objectif affiché par la direction est d'atteindre cent magasins d'ici la fin de l'année 2028.\n\n## Le dispositif « Match » pour associer pharmacies et opticiens\nLe groupe a présenté « Match », un dispositif de mise en relation entre les titulaires de pharmacies Lafayette et les opticiens. Dès son lancement, onze pharmaciens ont sollicité l'intégration d'un opticien dans leur écosystème de santé, et plusieurs opticiens ont exprimé leur intérêt pour des villes où la chaîne n'est pas encore implantée. L’enjeu principal identifié par la direction est de trouver des opticiens entrepreneurs prêts à former des binômes avec les pharmaciens, plutôt que de se concentrer uniquement sur la recherche de locaux.\n\n## Stratégie tarifaire et actions commerciales\nL'enseigne mise sur une politique de prix justes, présentée comme son ADN, plutôt que sur des promotions ponctuelles. Parmi les temps forts de l'année, l'opération « TVA offerte » a rappelé la possibilité de réduire le taux de TVA appliqué aux lunettes de 20 % à 5,5 %, à l'instar de l'audition. D'autres actions ont mis en avant le surclassement des verres progressifs (jusqu'à 100 €), la célébration des 90 ans de la monture Pilote avec des prix inférieurs à 100 €, ainsi que des offres sur les montures à clips solaires également en dessous de 100 € pendant deux mois. Ces initiatives visent à attirer du trafic supplémentaire en magasin malgré un marché globalement contracté.\n\nCes développements offrent aux opticiens de nouvelles perspectives d'implantation, notamment grâce aux partenariats avec les pharmacies et à une politique de prix qui peut favoriser le volume de clientèle. Les opticiens souhaitant rejoindre le réseau sont invités à se manifester pour les villes encore non couvertes.",
+  "mots_cles": [
+    "Optique Lafayette",
+    "expansion",
+    "pharmacies",
+    "partenariat",
+    "Match"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-11-30T10:44:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Optique_Lafayette_Trie-sur-Ba%C3%AFse.jpg/1280px-Optique_Lafayette_Trie-sur-Ba%C3%AFse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Андрей Романенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optique_Lafayette_Trie-sur-Ba%C3%AFse.jpg",
+    "legende": "Optique Lafayette Trie-sur-Baïse",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optique Lafayette Trie-sur-Baïse.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Optique Lafayette : « Notre ambition est d’atteindre 100 magasins à la fin 2028 »",
+      "url": "https://www.acuite.fr/actualites/magasin/enseignes/optique-lafayette-notre-ambition-est-d-a338490"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Optique Lafayette : « Notre ambition est d’atteindre 100 magasins à la fin 2028 »",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3I1cjNOaUpNdzVJUWtXUjBnNlE1NV8tYjFWYjlQOWRpZXNQN3hIbEJ3S1dyUVBLZ21Yamg1SGJiLV90R0NaNzNKZzdULVNjbkJEVnBxZUl4MGJjQjB5U3ppSktobnM2RElwcHJxZ2xSVkh1bHhiWUp5Z3YtM3otZG5VUDl6SFZhSGlCSGk5YWxERTZ1MEZGVzI5TXlGdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
