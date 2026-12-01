@@ -54,5 +54,23 @@
     "titres_sources": [
       "En Italie depuis 43 ans, cet Italo-Algérien se mobilise pour les malvoyants en Algérie"
     ]
+  },
+  {
+    "titre": "Cyberattaque chez Direct Optic : fuite de commandes de lunettes",
+    "texte": "Direct Optic aurait confirmé qu’une cyberattaque a entraîné la diffusion en ligne des commandes de lunettes de ses clients. L’enseigne informe les personnes concernées et invite à surveiller leurs comptes pour détecter d’éventuelles fraudes.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-01T11:06:12+00:00",
+    "titres_sources": [
+      "Direct Optic : les commandes de lunettes de ses clients diffusés après une cyberattaque"
+    ]
+  },
+  {
+    "titre": "L’ophtalmologie mise sur la coopération entre professionnels",
+    "texte": "Le secteur de l’ophtalmologie envisagerait de réorganiser ses services en privilégiant la coopération entre spécialistes. Cette approche viserait à répondre à la hausse de la demande de soins, en modifiant les consultations et en redéfinissant les rôles.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-01T11:06:12+00:00",
+    "titres_sources": [
+      "L'ophtalmologie mise sur la coopération"
+    ]
   }
 ]
