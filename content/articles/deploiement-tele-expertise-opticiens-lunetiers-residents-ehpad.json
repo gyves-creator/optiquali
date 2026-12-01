@@ -1,0 +1,38 @@
+{
+  "slug": "deploiement-tele-expertise-opticiens-lunetiers-residents-ehpad",
+  "titre": "Déploiement de la télé‑expertise par les opticiens‑lunetiers pour les résidents d’EHPAD",
+  "chapeau": "Une loi récente, accompagnée de son décret d’application, autorise les opticiens‑lunetiers à intervenir comme auxiliaires de santé. Cette mesure vise à faciliter l’accès à des lunettes adaptées aux résidents d’établissements d’hébergement pour personnes âgées dépendantes (EHPAD) grâce à la télé‑expertise.",
+  "corps": "## Loi et décret d’application favorisent le rôle d’auxiliaire de santé\nUne disposition législative, précisée par un décret, ouvre la voie aux opticiens‑lunetiers pour exercer le statut d’auxiliaire de santé. Cette reconnaissance officielle leur permet de participer à des démarches de télé‑expertise, c’est‑à‑dire d’échanger à distance des avis médicaux avec des ophtalmologistes ou d’autres spécialistes. Le cadre juridique impose aux professionnels de la lunetterie de respecter les règles de confidentialité et de traçabilité propres aux échanges de santé en ligne.\n\n## Télé‑expertise pour adapter les lunettes des résidents d’EHPAD\nDans les établissements d’hébergement pour personnes âgées dépendantes, l’accès à un examen de la vue complet peut être limité par la mobilité des résidents et la disponibilité des spécialistes. La télé‑expertise permet à un opticien‑lunetier présent sur site de réaliser les mesures de réfraction, puis de transmettre les données à un ophtalmologiste qui formule un avis à distance. Le professionnel de la lunetterie peut ainsi proposer, sur la base de cet avis, des verres correcteurs adaptés, réduisant les délais d’obtention de lunettes adéquates.\n\n## Contribution à la réduction des émissions de gaz à effet de serre\nLe recours à la télé‑expertise limite les déplacements physiques entre les EHPAD, les cabinets d’ophtalmologie et les laboratoires de fabrication de lunettes. Moins de trajets signifie une diminution de la consommation de carburant et, par conséquent, une réduction des émissions de CO₂. Cette dynamique s’inscrit dans une volonté plus large de la recherche clinique et des acteurs de la santé de réduire l’empreinte carbone du secteur.",
+  "mots_cles": [
+    "télé‑expertise",
+    "opticiens‑lunetiers",
+    "EHPAD",
+    "auxiliaire de santé",
+    "gaz à effet de serre"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-01T13:28:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Herbert_Wertheim_School_of_Optometry_and_Vision_Science.jpg/1280px-Herbert_Wertheim_School_of_Optometry_and_Vision_Science.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pillsmarch",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Herbert_Wertheim_School_of_Optometry_and_Vision_Science.jpg",
+    "legende": "Photo of the Herbert Wertheim School of Optometry and Vision Science at the University of California, Berkeley .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Herbert Wertheim School of Optometry and Vision Science.jpg"
+  },
+  "sources": [
+    {
+      "media": "Hospimedia",
+      "titre": "Les opticiens-lunetiers jouent la carte d'auxiliaire de santé pour déployer la télé-expertise",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONjA5R25ZX0dGZHFHelZLVkpGZmRPeXFfQWFKbkwtUi04VElfOUhzZ3VQd0ZJRU1IS05uQVhmRGkyaFp5bHBNODNQdEtlc0pZUFpNYTFoYUxSQXU2TUlzdGZ5LUMyN3JKR0RiX3RBRkNqT1RTcGNodjZDYzBTZWJXYVdlX0JXMEkzTWRMMWxXR0wxQTNHZ2RPSllxTm5DZDIteFFLUUJwUU1LbjBEUFRHWXBKTkZuSFJMSV9uNXl0azVnQnJPdEpmR2VQRzcwZ1N6aUlpRjV3cDRhMDZN?oc=5"
+    },
+    {
+      "media": "HOSPIMEDIA",
+      "titre": "Les opticiens-lunetiers jouent la carte d'auxiliaire de santé pour déployer la télé-expertise",
+      "url": "https://www.hospimedia.fr/actualite/articles/20261130-offre-medico-sociale-les-opticiens-lunetiers-jouent-la?ref=recommandation-actualites-edito"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

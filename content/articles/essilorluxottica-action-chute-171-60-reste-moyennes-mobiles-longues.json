@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-action-chute-171-60-reste-moyennes-mobiles-longues",
+  "titre": "EssilorLuxottica : l'action chute à 171,60 € et reste sous ses moyennes mobiles longues",
+  "chapeau": "L'action d'EssilorLuxottica a reculé de 0,87 % pour s'établir à 171,60 €, toujours en dessous de ses moyennes mobiles à 20 et 200 jours. Sur un an, la valeur a perdu 44,4 % malgré un rebond de plus de 6 % sur les trois derniers mois.",
+  "corps": "## Baisse à la mi‑journée, action à 171,60 €\nEssilorLuxottica a clôturé la séance parisienne en baisse de 0,87 %, à 171,60 €, alors que le CAC 40 affichait une hausse de 0,21 %. Le titre se situe toujours sous sa moyenne mobile à 20 jours (180,91 €), avec un écart de 5,15 %, et sous sa moyenne à 200 jours (176,05 €). En revanche, il reste au‑dessus de la moyenne à 50 jours, fixée à 166,34 €.\n\n## Performance sur la semaine et le trimestre\nSur la dernière semaine, l’action a perdu 1,72 %, après avoir enregistré une progression de plus de 6 % au cours des trois derniers mois. Cette dynamique contraste avec la forte décélération observée sur l’ensemble de l’année, où la perte s’élève à 44,41 %.\n\n## Résultats opérationnels du groupe au troisième trimestre\nLors de la publication des chiffres des neuf premiers mois 2026, le 20 octobre 2026, le groupe a mis en avant une hausse de 24 % de son portefeuille de solutions de gestion de la myopie. Les activités traditionnelles, regroupées sous les intitulés Eyecare et Medtech, ont progressé de plus de 6 %. Le segment Direct to Consumer a enregistré une croissance de 10,6 % au troisième trimestre, tandis que les ventes comparables en magasin ont augmenté de 6,8 %.\n\n## Indicateurs techniques\nSur le plan technique, le support (niveau plancher) est identifié à 150,50 €, et la résistance (niveau plafond) à 193,80 €. Les analystes sont invités à consulter leurs évaluations pour situer la valeur dans le contexte actuel.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "action",
+    "moyennes mobiles",
+    "performance",
+    "myopie"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-01T13:28:15+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Waldemar_Marsza%C5%82ek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ja Fryta from Strzegom",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Waldemar_Marsza%C5%82ek.jpg",
+    "legende": "OLYMPUS DIGITAL CAMERA",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Waldemar Marszałek.jpg"
+  },
+  "sources": [
+    {
+      "media": "Idéal Investisseur",
+      "titre": "L'action EssilorLuxottica recule de 46,5 % sur un an et reste sous sa MM50",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjVncEoydUxNZXlNcWdKSEg2YjJCRU1fS1ZaUGZXNXBBQ1hQM0l1RTdLRDI2a2dWbWQwOHhXZnBrVHU5UWlLY3c1X2VZdDJza3pfSk5hbWJfeFhSSk9acmtrRzV3SkNLWkkxQWpaaWlLcFliYUo5Wll5ZUkzTkwtQVpmajVqd2ZZblJoSHAyLXlvVkgzazRLRVp4d3BTNm5YQVlMaHZudXlaeTdBS3dXcXd0SVJHTDFKNXJaQTI3UjlZYTQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
