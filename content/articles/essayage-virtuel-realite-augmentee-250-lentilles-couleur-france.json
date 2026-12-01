@@ -1,0 +1,33 @@
+{
+  "slug": "essayage-virtuel-realite-augmentee-250-lentilles-couleur-france",
+  "titre": "Essayage virtuel en réalité augmentée de plus de 250 lentilles de couleur en France",
+  "chapeau": "Perfect Corp. et la boutique en ligne lens.me ont lancé une solution d’essai virtuel en réalité augmentée pour les lentilles de contact colorées. Cette technologie permet aux internautes de visualiser plus de 250 modèles directement sur la couleur naturelle de leurs yeux via smartphone ou ordinateur.",
+  "corps": "## Plus de 250 modèles de lentilles de couleur en réalité augmentée\nL’outil développé par Perfect Corp. propose une simulation en temps réel de plus de deux cent cinquante modèles de lentilles de couleur. L’utilisateur active la caméra de son appareil, le logiciel détecte les mouvements et superpose le motif numérique sur l’iris, offrant ainsi un rendu hyperréaliste. La couleur finale dépend de l’interaction entre la teinte de la lentille et la couleur naturelle de l’œil, ce qui permet de voir les variations possibles avant l’achat.\n\n## Un partenariat entre Perfect Corp. et lens.me\nLe 1er décembre 2026, Perfect Corp., spécialiste des solutions d’intelligence artificielle et de réalité augmentée pour le commerce, a officialisé son alliance stratégique avec lens.me, boutique en ligne spécialisée dans les lentilles de contact colorées. L’intégration de la technologie d’essai virtuel s’effectue sur l’ensemble du site e‑commerce de lens.me, rendant l’expérience disponible à tous les visiteurs du catalogue.\n\n## Gestion des prescriptions et contraintes sanitaires\nLes lentilles de contact sont classées comme dispositif médical et nécessitent une prescription adaptée à chaque porteur. Chaque couleur doit être décliné en plusieurs puissances optiques, et les lentilles toriques ajoutent les paramètres de cylindre et d’axe. Le recours à des échantillons physiques pose des problèmes sanitaires et logistiques, car les lentilles ne peuvent être réutilisées entre clients. Le modèle numérique unique par couleur élimine la nécessité de stocker des milliers de références physiques, tout en respectant les exigences de prescription.\n\n## Impact sur la navigation du site\nL’ajout de l’essai virtuel vise à prolonger le temps de visite des internautes et à faciliter la comparaison des modèles. En rendant le choix plus visuel et interactif, l’outil contribue à réduire le risque de déception après la réception du produit. La fonctionnalité est désormais active sur la plateforme de lens.me, accessible depuis tout appareil compatible caméra.",
+  "mots_cles": [
+    "lentilles de couleur",
+    "réalité augmentée",
+    "essayage virtuel",
+    "prescription",
+    "e‑commerce"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-12-01T19:10:52+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/NobodyKnowsWhatARedHeadMamaCanDo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Perfect Records",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:NobodyKnowsWhatARedHeadMamaCanDo.jpg",
+    "legende": "A record of Cliff Edwards (\"Ukelele Ike\"), Nobody Knows What A Red Head Mama Can Do , published by Perfect Records",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:NobodyKnowsWhatARedHeadMamaCanDo.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "Retail Tech : L'essayage virtuel de lentilles arrive en France",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzNBbnFvekx3WktubzJNVnZKQllIYzZ0cnZRWHM1NENCUk1qLU9RSHVOMUJmNVN6VlctdEhTRmZZZmtONFozRENBRGI2TlVwSHhhTlNLdEs5X1ZnTm0yd3lmYmxXWVNjeC1MMS1VTVBrdy01QnY2ZXR2bXFBMXBGTHZUMEdlQ3dTTTBVUUxYeWdyV0JJV0E1ZXJ3dU5uMkowSF9uVTB3VS1iSnU4VFhjQVVWSTFkUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
