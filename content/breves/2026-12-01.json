@@ -17,5 +17,23 @@
     "titres_sources": [
       "Conférence CLIO : Histoire de l’ophtalmologie"
     ]
+  },
+  {
+    "titre": "GN Store Nord céderait son activité de solutions auditives à Amplifon",
+    "texte": "Selon Zonebourse, GN Store Nord aurait finalisé la cession de sa branche de solutions auditives à Amplifon. La transaction serait évaluée à 18 milliards de couronnes danoises.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-01T07:55:36+00:00",
+    "titres_sources": [
+      "GN Store Nord finalise la cession de son activité de solutions auditives à Amplifon pour 18 milliards de couronnes danoises"
+    ]
+  },
+  {
+    "titre": "Le cabinet ophtalmologique de Meroux-Moval fermerait ses portes",
+    "texte": "D’après ici.fr, le cabinet ophtalmologique de Meroux-Moval aurait fermé brutalement. La fermeture serait toutefois temporaire, selon les informations disponibles.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-01T07:55:36+00:00",
+    "titres_sources": [
+      "Meroux-Moval : le cabinet ophtalmologique ferme brutalement, mais à priori temporairement"
+    ]
   }
 ]
