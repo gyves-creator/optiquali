@@ -35,5 +35,24 @@
     "titres_sources": [
       "Meroux-Moval : le cabinet ophtalmologique ferme brutalement, mais à priori temporairement"
     ]
+  },
+  {
+    "titre": "Ouverture de Sonance Audition à Milizac-Guipronvel",
+    "texte": "Marine Wilmot, audioprothésiste de 26 ans, ouvre la boutique Sonance Audition au 1 place de l’Iroise à Milizac-Guipronvel. Cette nouvelle enseigne propose des solutions auditives aux habitants du secteur.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-01T10:57:12+00:00",
+    "titres_sources": [
+      "L’audioprothésiste Marine Wilmot s’installe à Milizac-Guipronvel",
+      "L’audioprothésiste Marine Wilmot s’installe à Milizac-Guipronvel"
+    ]
+  },
+  {
+    "titre": "Italo-Algérien en Italie milite pour les malvoyants d'Algérie",
+    "texte": "Un Italo-Algérien résidant en Italie depuis 43 ans se mobiliserait pour améliorer l’accès aux aides visuelles en Algérie. Son action viserait à soutenir les personnes malvoyantes du pays.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-01T10:57:12+00:00",
+    "titres_sources": [
+      "En Italie depuis 43 ans, cet Italo-Algérien se mobilise pour les malvoyants en Algérie"
+    ]
   }
 ]

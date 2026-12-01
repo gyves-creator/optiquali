@@ -1,0 +1,33 @@
+{
+  "slug": "lunettes-connectees-sport-connect-polyvalence-sport-basse-vision",
+  "titre": "Lunettes connectées Sport Connect : polyvalence sport et basse vision",
+  "chapeau": "Sport Connect, start‑up narbonnaise, commercialise une nouvelle génération de lunettes connectées destinées aux sportifs, aux voyageurs et aux personnes malvoyantes. La gamme comprend neuf modèles à partir de 199 €, offrant vidéo mains‑libres, traduction instantanée et assistance à la mobilité.",
+  "corps": "## 9 modèles dès 199 €\nL’entreprise narbonnaise, fondée en juin 2025 par Alex Taillefer, 29 ans, et sa compagne Johanna, réunit aujourd’hui quinze salariés. Elle propose une gamme de neuf références de lunettes connectées, dont le prix débute à 199 euros. Chaque paire intègre une caméra de 13 à 20 millions de pixels avec un angle de vue de 117 degrés, permettant d’enregistrer des images exactement comme le perçoivent les yeux.\n\n## Fonctions multiples : vidéo, traduction, assistance basse vision\nCes lunettes permettent de filmer en vue subjective, de passer des appels téléphoniques, d’écouter de la musique et d’utiliser un GPS. Elles intègrent également une intelligence artificielle capable de retranscrire et de traduire des conversations dans plus de 100 langues, ainsi que d’enregistrer et de retranscrire des réunions. \"Ce que j’ai aimé, c’est de pouvoir filmer sans les mains.\" explique le dirigeant.\n\n## Collaboration avec opticiens et association de déficients visuels\nSport Connect a travaillé avec des opticiens et avec l’Association des déficients visuels de l’Aude, qui a testé les appareils. Les lunettes offrent une description de l’environnement immédiat, signalent les obstacles et lisent les panneaux, facilitant ainsi le déplacement des personnes ayant récemment perdu la vue. Un usager a indiqué que la description de son environnement lui permettait de se faire une image mentale de ce qui se trouve devant lui.\n\n## Ambition sur un marché en expansion\nL’entreprise vise à démocratiser ces dispositifs au‑delà du sport, en les positionnant comme un outil quotidien pour la cuisine, le piano, la prise de médicaments ou la navigation à vélo. La combinaison de fonctions multimédias et d’assistance à la basse vision constitue, selon les fondateurs, un atout majeur pour élargir le public cible.",
+  "mots_cles": [
+    "lunettes connectées",
+    "sport",
+    "basse vision",
+    "traduction",
+    "GPS"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-01T10:57:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eyeglasses_%28AM_71518-8%29.jpg/1280px-Eyeglasses_%28AM_71518-8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-8).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-8).jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Indépendant",
+      "titre": "Ces lunettes connectées conçues à Narbonne sont une petite révolution technologique pour les sportifs, les voyageurs, les déficients visuels…",
+      "url": "https://www.lindependant.fr/2026/12/01/ces-lunettes-connectees-concues-a-narbonne-sont-une-petite-revolution-technologique-pour-les-sportifs-les-voyageurs-les-deficients-visuels-13678842.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
