@@ -109,5 +109,25 @@
     "titres_sources": [
       "Perspectives de l’action EssilorLuxottica : la tendance baissière domine, les acheteurs restant en retrait"
     ]
+  },
+  {
+    "titre": "EssilorLuxottica finalise l'achat de Mazzucchelli",
+    "texte": "EssilorLuxottica a conclu l'acquisition du fabricant italien Mazzucchelli, spécialisé dans les matériaux destinés à la lunetterie. Cette opération renforce la chaîne d'approvisionnement du groupe en Europe.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-01T18:42:44+00:00",
+    "titres_sources": [
+      "EssilorLuxottica finalise l'acquisition de Mazzucchelli, un investissement clé dans les matériaux d’avenir pour la lunetterie",
+      "EssilorLuxottica finalise l'acquisition de Mazzucchelli, un investissement clé dans les matériaux d’avenir pour la lunetterie"
+    ]
+  },
+  {
+    "titre": "Implant Hydrus posé pour la première fois à Massy",
+    "texte": "L'hôpital privé Jacques Cartier de Massy aurait effectué la première implantation d'un dispositif Hydrus pour traiter le glaucome. Cette technique vise à améliorer le drainage du liquide intraoculaire et à ralentir la progression de la maladie.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-01T18:42:44+00:00",
+    "titres_sources": [
+      "« Un formidable travail collectif » : en Essonne, cet hôpital réussit une opération inédite pour soigner le glaucome",
+      "« Un formidable travail collectif » : en Essonne, cet hôpital réussit une opération inédite pour soigner le glaucome"
+    ]
   }
 ]
