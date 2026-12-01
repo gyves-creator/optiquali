@@ -1,0 +1,38 @@
+{
+  "slug": "depistage-auditif-gratuit-orleix-succes-dispositif-krys",
+  "titre": "Dépistage auditif gratuit à Orleix : succès du dispositif Krys",
+  "chapeau": "Le 6 novembre, la mairie d’Orleix a accueilli un dépistage auditif gratuit organisé par la chaîne Krys et son audioprothésiste, Eulalie. L’opération a attiré de nombreux habitants et a permis de sensibiliser le public aux premiers signes de perte d’audition.",
+  "corps": "## 6 novembre : dépistage gratuit à Orleix\nLe test, proposé dans la galerie marchande du Leclerc, a été validé par la municipalité et a réuni un nombre important de participants. L’audioprothésiste a réalisé un examen de compréhension de la parole en bruit afin d’identifier d’éventuelles difficultés auditives. Les personnes présentant des anomalies ont été orientées vers un bilan plus complet en cabine audiométrique ou vers un ORL.\n\n## Sensibilisation aux troubles auditifs\nL’événement a mis en avant des situations courantes comme « j’entends, mais je ne comprends pas », « j’entends moins bien lorsqu’il y a du bruit » ou l’augmentation du volume de la télévision. Ces indices, souvent négligés, peuvent annoncer une perte d’audition progressive. La presbyacousie, diminution liée au vieillissement de l’oreille interne, peut apparaître à tout âge et nécessite une prise en charge précoce pour optimiser l’appareillage.\n\n## L’offre permanente de Krys en audition\nDepuis novembre 2025, Krys développe son activité audition en plus de l’optique. Le dispositif « 100 % Santé » facilite l’accès aux aides auditives, et le bilan auditif reste gratuit toute l’année dans les magasins. La chaîne propose également des protections auditives sur mesure (bruit, sommeil, eau, musique, chasse), des contrôles et réglages illimités ainsi qu’une garantie de quatre ans sur les appareils.",
+  "mots_cles": [
+    "dépistage auditif",
+    "Orleix",
+    "Krys",
+    "presbyacousie",
+    "audition"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-01T07:41:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Av_de_l%27Europe_n%C2%B0103%2C_ZC_du_Coudoulet%2C_Orange_%28FR84%29_2022-05-07.jpg/1280px-Av_de_l%27Europe_n%C2%B0103%2C_ZC_du_Coudoulet%2C_Orange_%28FR84%29_2022-05-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JLZIMMERMANN",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Av_de_l%27Europe_n%C2%B0103,_ZC_du_Coudoulet,_Orange_(FR84)_2022-05-07.jpg",
+    "legende": "Opticien Krys, situé au 103 avenue de l'Europe, dans la Zone Commerciale du Coudoulet, Orange (Vaucluse) Photo prise le 7 mai 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Av de l'Europe n°103, ZC du Coudoulet, Orange (FR84) 2022-05-07.jpg"
+  },
+  "sources": [
+    {
+      "media": "ladepeche.fr",
+      "titre": "Orleix. Un dépistage auditif qui a trouvé son public",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1A0MzhjSUdzODFNQVNmbGhTTHE5dUoyQ3dnaEdIdmIxRmZhWHZvUmNuN2ktNUQ5Q0NfX1N5TXBhdVVlc0VQdGlrVjBiclVOdDdvcS1mSWN3b05jQUQzQkx0UnU1VTFGbnZSZFhsMHRLNEpmT0lZSmZOeTlfSllSVGZiTTI5WHBBMGtaU0JXRVhTLWZ5eEstNQ?oc=5"
+    },
+    {
+      "media": "La Dépêche",
+      "titre": "Orleix. Un dépistage auditif qui a trouvé son public",
+      "url": "https://www.ladepeche.fr/2026/12/01/un-depistage-auditif-qui-a-trouve-son-public-13679956.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

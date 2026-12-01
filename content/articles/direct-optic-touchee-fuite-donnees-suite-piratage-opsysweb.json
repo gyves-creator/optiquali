@@ -1,0 +1,38 @@
+{
+  "slug": "direct-optic-touchee-fuite-donnees-suite-piratage-opsysweb",
+  "titre": "Direct Optic touchée par une fuite de données suite au piratage d’OpsysWeb",
+  "chapeau": "Direct Optic a confirmé que des données personnelles et de commande de ses clients ont été extraites et diffusées après le piratage de la plateforme de commande de verres OpsysWeb, appartenant à EssilorLuxottica. L’incident, survenu fin octobre 2026, concerne les commandes passées entre mi‑août et fin octobre et ne résulte pas d’une faille dans les systèmes informatiques de l’enseigne.",
+  "corps": "## Piratage de la plateforme OpsysWeb du 29 au 31 octobre 2026\nUn tiers a accédé à OpsysWeb, l’outil utilisé par les opticiens pour commander des verres auprès d’EssilorLuxottica, en usurpant les identifiants d’un compte. L’intrusion s’est déroulée entre le 29 et le 31 octobre 2026, permettant la consultation de commandes enregistrées depuis la mi‑août jusqu’à la fin du mois d’octobre de la même année.\n\n## Données compromises et publication le 14 novembre 2026\nDirect Optic indique que les informations récupérées comprennent les noms, prénoms et les détails relatifs aux commandes de verres de ses clients. Les données ont été rendues publiques sur Internet le 14 novembre 2026.EssilorLuxottica a précisé que certaines catégories de données personnelles et médicales ne figuraient pas parmi les informations divulguées.\n\n## Responsabilité du fournisseur, pas des systèmes de Direct Optic\nDans une communication adressée aux personnes concernées, Direct Optic précise que la fuite provient du prestataire de verres EssilorLuxottica et non de ses propres infrastructures informatiques ni de celles de ses magasins. L’enseigne souligne que la faille se situe au niveau d’OpsysWeb, plateforme tierce, et non dans ses propres systèmes. Elle rappelle que les coordonnées téléphoniques et électroniques des clients ne seraient pas concernées, mais que les informations divulguées pourraient être exploitées pour des tentatives d’escroquerie ou d’usurpation d’identité.\n\nCette affaire illustre les risques encourus par les enseignes d’optique lorsque leurs fournisseurs de services numériques sont compromis, même si leurs propres réseaux restent intacts.",
+  "mots_cles": [
+    "fuite de données",
+    "Direct Optic",
+    "OpsysWeb",
+    "EssilorLuxottica",
+    "commande de verres"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-01T07:41:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/HK_TST_night_Lock_Road_Optical_88_shop_signs.JPG/1280px-HK_TST_night_Lock_Road_Optical_88_shop_signs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Conpezslisra",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_TST_night_Lock_Road_Optical_88_shop_signs.JPG",
+    "legende": "zh:尖沙咀 樂道",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK TST night Lock Road Optical 88 shop signs.JPG"
+  },
+  "sources": [
+    {
+      "media": "French Breaches",
+      "titre": "Direct Optic victime d'une fuite de données clients après le piratage de la plateforme OpsysWeb d'EssilorLuxottica",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFJmUEZYZkdPSVp1Zm5Za2RDODFzOGp3WVZPMFZpelpNUi0tNmtqYkhrRVZscGl3NUpHOXlRZE5UTEdEZ3IxQVVpVE9zQk00X2tmZnA2UXdlTGdEb2RPaGFFQVpNX0Y3eGpUVDV5RnMyZTgwNGI2QnVOZ1RFcUc3RzBqNnM0cU5aX3RsRkRuT3VQQWNJVF8xWXJ6a3hZcmh5NVh3aEF4WnIxOFFXd0VobmdmQ3NkU2M5?oc=5"
+    },
+    {
+      "media": "frenchbreaches",
+      "titre": "Direct Optic (via OpsysWeb)",
+      "url": "https://frenchbreaches.com/alertes/direct-optic-fuite-donnees-clients-opsysweb-essilorluxottica-mx3xvwik003qar6n361iw"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
