@@ -168,5 +168,23 @@
     "titres_sources": [
       "Rollme lance les lunettes connectées MaxView avec un appareil photo Sony de 20 MP et une fonction de traduction"
     ]
+  },
+  {
+    "titre": "RGPD : réforme conserve droit d’opposition des lunettes connectées",
+    "texte": "Le projet de réforme du RGPD prévoit que les utilisateurs de lunettes connectées conservent le droit d’opposition. Cette disposition vise à protéger la vie privée des porteurs.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-02T19:18:53+00:00",
+    "titres_sources": [
+      "Lunettes connectées : le projet de réforme du RGPD maintient le droit d’opposition"
+    ]
+  },
+  {
+    "titre": "Promedica Ophthalmology et Croix-Rouge mènent opérations cataracte",
+    "texte": "Promedica Ophthalmology et la Croix-Rouge ont mené des interventions chirurgicales pour la cataracte à but humanitaire. Ces opérations visent à restaurer la vision des patients dans les zones défavorisées.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-02T19:18:53+00:00",
+    "titres_sources": [
+      "Promedica Ophthalmology et la Croix-Rouge ont réalisé des opérations humanitaires de la cataracte."
+    ]
   }
 ]

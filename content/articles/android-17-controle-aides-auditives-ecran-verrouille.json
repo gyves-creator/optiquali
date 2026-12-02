@@ -1,0 +1,32 @@
+{
+  "slug": "android-17-controle-aides-auditives-ecran-verrouille",
+  "titre": "Android 17 : contrôle des aides auditives sur l’écran verrouillé",
+  "chapeau": "La mise à jour d’Android 17, déployée le 1er décembre, place les réglages de volume et l’état de batterie des aides auditives directement sur l’écran verrouillé. Cette nouveauté s’affiche dès que le téléphone reconnaît la prothèse et nécessite une association préalable dans les paramètres de l’appareil connecté.",
+  "corps": "## Commandes accessibles dès l’écran verrouillé\nDepuis le déploiement du correctif système du 1er décembre, les smartphones compatibles sous Android 17 affichent un raccourci dédié aux aides auditives dès l’écran de verrouillage. Le volume peut être ajusté et le niveau de batterie consulté sans déverrouiller le téléphone, ce qui simplifie les manipulations dans les environnements bruyants. Le widget apparaît uniquement lorsque l’appareil auditif est détecté, éliminant ainsi le passage par le panneau des réglages rapides habituel.\n\n## Conditions d’activation et compatibilité\nPour que le raccourci fonctionne, la paire d’aides auditives doit être correctement enregistrée dans la section « Appareils connectés » du smartphone. Lorsqu’il s’agit d’une configuration stéréo, il faut généralement finaliser la liaison du premier écouteur avant de valider le second afin d’éviter toute désynchronisation. Les modèles plus anciens ou spécifiques restent accessibles via le menu « Accessibilité », qui conserve un chemin dédié aux prothèses compatibles avec le protocole ASHA (Audio Streaming for Hearing Aids), norme développée par Google pour le streaming audio tout en préservant l’autonomie des appareils.\n\n## Extensions prévues et commandes vocales\nGoogle indique que la prise en charge vocale via l’assistant Gemini permettra de modifier ces réglages à distance, bien que la liste des langues et des appareils éligibles ne soit pas encore détaillée. Parallèlement, la société met en avant la technologie Auracast, intégrée à la norme Bluetooth LE Audio, destinée à diffuser le son vers plusieurs récepteurs dans les lieux publics équipés. Le déploiement du raccourci lock‑screen se poursuivra progressivement au cours des prochains mois, selon la prise en charge par les constructeurs de téléphones et d’aides auditives.",
+  "mots_cles": [
+    "Android 17",
+    "aides auditives",
+    "contrôle écran verrouillé",
+    "ASHA",
+    "Bluetooth LE Audio"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-02T19:18:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Linformatique.org",
+      "titre": "Android 17 rend les aides auditives réglables sur l’écran verrouillé",
+      "url": "https://www.linformatique.org/android-17-aides-auditives-verrouillage/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
