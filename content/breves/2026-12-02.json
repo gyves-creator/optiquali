@@ -55,5 +55,26 @@
       "Vidéo. Aveugle à 80 ans, Serge continue le karaté grâce à ses lunettes connectées",
       "Vidéo Aveugle à 80 ans, Serge continue le karaté grâce à ses lunettes connectées"
     ]
+  },
+  {
+    "titre": "Mercedes intègre les lunettes Meta dans ses voitures dès 2027",
+    "texte": "Mercedes-Benz prévoit d’intégrer les lunettes connectées de Meta dans ses véhicules dès le début de 2027. Elles pourront transmettre le GPS, les messages et les appels, mais leur usage au volant pourrait être interdit en France.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-02T11:02:44+00:00",
+    "titres_sources": [
+      "Mercedes et les lunettes connectées Meta au volant, est-ce bien raisonnable ?",
+      "Mercedes intègre les lunettes Meta dans ses voitures, mais les porter au volant sera peut-être illégal en France",
+      "Lunettes Meta : Mercedes-Benz les connecte à ses voitures dès 2027",
+      "Mercedes intègre les lunettes Meta dans ses voitures, mais les porter au volant sera peut-être illégal en France"
+    ]
+  },
+  {
+    "titre": "Nidek dévoile la meuleuse ME-1 pour les opticiens",
+    "texte": "Nidek a présenté la meuleuse ME-1, destinée aux laboratoires d’optique. Cet outil promet aux opticiens une liberté créative accrue dans la fabrication des verres.",
+    "rubrique": "profession",
+    "publie_le": "2026-12-02T11:02:44+00:00",
+    "titres_sources": [
+      "Nidek : la nouvelle meuleuse ME-1 \"offre aux opticiens une liberté créative accrue\""
+    ]
   }
 ]
