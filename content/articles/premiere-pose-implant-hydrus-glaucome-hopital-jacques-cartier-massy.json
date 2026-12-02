@@ -1,0 +1,33 @@
+{
+  "slug": "premiere-pose-implant-hydrus-glaucome-hopital-jacques-cartier-massy",
+  "titre": "Première pose d’un implant Hydrus pour le glaucome à l’hôpital Jacques Cartier de Massy",
+  "chapeau": "L’hôpital privé Jacques Cartier de Massy a réalisé la première implantation d’un dispositif Hydrus pour le traitement du glaucome. Cette chirurgie mini‑invasive, réalisée par l’équipe d’ophtalmologie, constitue une première régionale.",
+  "corps": "## Pose du premier implant Hydrus à Massy\nLe 1er décembre 2026, l’établissement privé du groupe Ramsay Santé, situé à Massy dans l’Essonne, a effectué chez un patient la pose d’un implant Hydrus. Il s’agit d’une première dans le département, réalisée par le service d’ophtalmologie après une préparation collective incluant chirurgiens, anesthésistes, infirmiers de bloc et équipes de stérilisation. L’hôpital a souligné sur ses réseaux sociaux « un formidable travail collectif ».\n\n## Implant Hydrus et mécanisme d’action\nL’implant Hydrus, classé parmi les dispositifs de chirurgie mini‑invasive du glaucome (MIGS), est introduit dans le canal de Schlemm, un conduit naturel d’évacuation de l’humeur aqueuse. En facilitant ce drainage, le dispositif contribue à abaisser durablement la pression intraoculaire, principal facteur de progression du glaucome, maladie chronique qui endommage le nerf optique et entraîne une perte progressive de la vision.\n\n## Déploiement de la technique MIGS à l’hôpital Jacques Cartier\nCette intervention s’inscrit dans le renforcement de l’activité ophtalmologique de l’hôpital, qui prend déjà en charge la cataracte, le ptérygion, les voies lacrymales et les strabismes. Le service bénéficie récemment d’un nouveau microscope opératoire haute précision, offrant une visibilité accrue lors des procédures. La mise en œuvre du dispositif Hydrus illustre la volonté de l’établissement d’élargir les options chirurgicales mini‑invasives pour les patients atteints de glaucome.\n\nEn cas de symptômes tels qu’une baisse de vision, une douleur oculaire ou un œil rouge, il est recommandé de consulter rapidement un ophtalmologiste. En situation d’urgence, notamment une perte brutale de la vue, il faut appeler le 15 ou le 112.",
+  "mots_cles": [
+    "glaucome",
+    "implant Hydrus",
+    "chirurgie mini‑invasive",
+    "MIGS",
+    "Massy"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-02T13:26:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Slit_lamp_ocular_examination.jpg/1280px-Slit_lamp_ocular_examination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "OKJaguar",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Slit_lamp_ocular_examination.jpg",
+    "legende": "In slit lamp examination, a beam (or \"slit\") of light whose height and width can be adjusted is shone onto the eye which is then inspected with a binocular microscope. When directed at an angle, the l",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Slit lamp ocular examination.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "« Un formidable travail collectif » : en Essonne, cet hôpital réussit une opération inédite pour soigner le glaucome",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMUYyOUFuT3NaOGM5YTVPWlZ3N0wwNnU3dHpPM3JBWWJRTXdMdzJoRWlvcHFqYy1kNTJ1akQxaDRGNEtLN3J0bTFfeDhaWDhIYW5lTllUOVdrWG9WUmhDXy0wRllmNl9aSWZVaV8wcjRWRU1lV3NwVzN5b3NNUzVTSTduRzgzNXVoMFVkYzRjVlU1M0x1OWVWc0FVMnU3Ujk4MTdrQURaYjZoSVRGZmJGVGtPVGRVeE1HMWdiX3pibGxoRlVyZWFmR3FCRkwweDRXZjl1XzJHMnhCbVRKcFVEdjA5enl5cmoyM0ZIakJFLUpyekM4Nkp5OQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

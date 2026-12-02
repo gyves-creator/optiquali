@@ -1,0 +1,33 @@
+{
+  "slug": "smart-lenses-pansements-nfc-presentes-dubai-future-week",
+  "titre": "Smart lenses et pansements NFC présentés à Dubai Future Week",
+  "chapeau": "Lors de la Dubai Future Week, deux jeunes entreprises ont exposé leurs solutions de santé connectée directement sur le corps. Xpanceo propose des lentilles intelligentes, tandis que Grapheal développe un pansement à base de graphène équipé de NFC.",
+  "corps": "## Lentilles connectées Xpanceo : un prototype complet d’ici 2027\nXpanceo, start‑up implantée à Dubaï, a présenté un concept de lentille capable d’afficher des informations, de se connecter à un smartphone et de mesurer des biomarqueurs dans les larmes, comme le glucose. La société a déjà réalisé plus de vingt‑huit prototypes fonctionnels couvrant la réalité augmentée, le biosensing et l’alimentation intégrée. Un modèle entièrement intégré, incluant affichage, connectivité, source d’énergie et suivi de santé, devrait être démontré en scène au premier semestre 2027. Le dispositif viserait les plus de 140 millions de porteurs mondiaux de lentilles correctrices ou cosmétiques, avec des usages envisagés tels que l’affichage mains‑libres, l’authentification biométrique pour les paiements ou le contrôle d’accès, et le suivi de paramètres sportifs (fréquence cardiaque, hydratation, fatigue). Xpanceo a atteint le statut de licorne en 2025 après une levée de fonds de 238 millions d’euros, valorisant l’entreprise à environ 1,29 milliard d’euros. La société prévoit de lancer la production à la fin 2027, un proof‑of‑concept B2B en 2028, puis de préparer les dossiers de conformité auprès de la FDA (Food and Drug Administration) et de la FCC (Federal Communications Commission) entre 2029 et 2030, face à des concurrents comme Mojo Vision, Sensimed ou Google/Verily.\n\n## Pansement NFC Grapheal : suivi continu des plaies diabétiques\nGrapheal, spin‑off deeptech née à Grenoble en 2019, a dévoilé un pansement intelligent intégrant des biosenseurs en graphène et une puce NFC (communication en champ proche). Le dispositif est destiné aux plaies diabétiques et aux soins post‑opératoires, où la cicatrisation peut dépasser six mois et mener à des complications graves, voire à l’amputation. Actuellement, les infirmiers changent les pansements tous les deux jours sans disposer d’informations en temps réel sur l’évolution d’une infection, ce qui entraîne parfois des ouvertures inutiles. Le pansement de Grapheal transmet, via NFC, les données de la plaie à un smartphone, permettant un suivi continu et une prise de décision plus précise. Vincent Bouchiat, co‑fondateur, résume l’objectif en déclarant « il faut aller un cran plus loin ».",
+  "mots_cles": [
+    "lentilles intelligentes",
+    "pansement NFC",
+    "santé connectée",
+    "biomarqueurs",
+    "graphène"
+  ],
+  "rubrique": "verres-lentilles",
+  "publie_le": "2026-12-02T13:25:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bausch_%26_Lomb_contact_lens_cooker_-_JM.56609_1-3_%283%29.jpg/1280px-Bausch_%26_Lomb_contact_lens_cooker_-_JM.56609_1-3_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jönköpings läns museum",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bausch_%26_Lomb_contact_lens_cooker_-_JM.56609_1-3_(3).jpg",
+    "legende": "Lens cooker, device for boiling contact lenses (lenses for direct use on the eye), manufactured by Bausch &amp; Lomb. The cooker comes with instructions and a storage bag. The device (aseptron) is ele",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bausch & Lomb contact lens cooker - JM.56609 1-3 (3).jpg"
+  },
+  "sources": [
+    {
+      "media": "Servicesmobiles.fr",
+      "titre": "Lentilles et pansements connectés, la tech vise le corps humain",
+      "url": "https://www.servicesmobiles.fr/lentilles-et-pansements-connectes-la-tech-vise-le-corps-humain-116644"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

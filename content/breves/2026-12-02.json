@@ -76,5 +76,23 @@
     "titres_sources": [
       "Nidek : la nouvelle meuleuse ME-1 \"offre aux opticiens une liberté créative accrue\""
     ]
+  },
+  {
+    "titre": "Fetico signerait un contrat avec Alain Afflelou, hausse de 9%",
+    "texte": "Selon Demócrata, Fetico conclurait un nouveau contrat avec le groupe Alain Afflelou, prévoyant une augmentation salariale de 9 %. Cette revalorisation toucherait les collaborateurs concernés, sans préciser d’autres modalités.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-02T13:26:11+00:00",
+    "titres_sources": [
+      "Fetico signe le nouveau contrat d’Alain Afflelou avec une hausse salariale de 9%"
+    ]
+  },
+  {
+    "titre": "CAC 40 dépasserait 8 200 points, Eramet et Quadient en baisse",
+    "texte": "Le Revenu indique que le CAC 40 franchirait les 8 200 points, progressant de 0,60 % à 8 265 points à l’ouverture. Eramet verrait son cours reculer malgré une hausse de capital de 500 M€, et Quadient baisser après la publication de ses résultats.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-02T13:26:11+00:00",
+    "titres_sources": [
+      "Ouverture Paris : le CAC 40 dépasse les 8.200 points, Eramet décroche"
+    ]
   }
 ]
