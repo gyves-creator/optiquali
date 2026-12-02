@@ -94,5 +94,23 @@
     "titres_sources": [
       "Ouverture Paris : le CAC 40 dépasse les 8.200 points, Eramet décroche"
     ]
+  },
+  {
+    "titre": "Noël 2026 : 5 gadgets audio et lunettes IA pour éviter la panne sèche",
+    "texte": "Il semblerait que cinq nouveautés mêlant audio et lunettes à intelligence artificielle soient proposées pour Noël 2026, afin d’éviter une panne de batterie sous le sapin. Elles visent les consommateurs recherchant des solutions technologiques pour les fêtes.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-02T13:38:55+00:00",
+    "titres_sources": [
+      "Noël 2026 : 5 pépites tech (audio et lunettes IA) pour éviter la panne sèche sous le sapin"
+    ]
+  },
+  {
+    "titre": "Financement cataracte : aucune aide aux cliniques privées",
+    "texte": "Il semblerait que, d’après TVA, les cliniques privées ne bénéficient d’aucun financement additionnel pour les chirurgies de la cataracte. Cette absence de soutien pourrait impacter leur capacité à augmenter le nombre d’interventions.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-02T13:38:55+00:00",
+    "titres_sources": [
+      "Chirurgies de la cataracte : pas de financement supplémentaire pour les cliniques privées - TVA"
+    ]
   }
 ]
