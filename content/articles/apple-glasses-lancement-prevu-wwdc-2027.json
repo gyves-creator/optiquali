@@ -1,0 +1,32 @@
+{
+  "slug": "apple-glasses-lancement-prevu-wwdc-2027",
+  "titre": "Apple Glasses : lancement prévu à la WWDC 2027",
+  "chapeau": "Apple envisagerait de présenter ses lunettes connectées lors de la WWDC 2027, malgré un retard logiciel qui rend incertaine la commercialisation avant la fin d'année. Les appareils devraient être fins, légers, proposer plusieurs coloris et intégrer caméras, visionOS allégé, puce dérivée de l'Apple Watch ainsi que les assistants Apple Intelligence et Siri.",
+  "corps": "## WWDC 2027, juin 2027 à l'Apple Park\nApple prépare la sortie de ses Apple Glasses lors de la Worldwide Developers Conference (WWDC) prévue en juin 2027 à l'Apple Park. Selon le journaliste Bloomberg Mark Gurman, la firme de Cupertino « Apple souhaitait dévoiler ses lunettes connectées lors de la WWDC 2027 ». Le développement du logiciel accuse cependant un retard, ce qui rend incertaine la présentation et la mise en marché avant la fin de l'année.\n\n## Caractéristiques techniques attendues\nLes Apple Glasses sont décrites comme très fines et légères, destinées à remplacer les lunettes de vue classiques pour un port prolongé. Apple prévoirait plusieurs coloris et montures afin de s'adapter aux goûts des utilisateurs. Comme les modèles Ray‑Ban Meta, les lunettes intégreraient des caméras accompagnées d’un voyant lumineux signalant l’enregistrement. Elles fonctionneraien​t sous une version allégée de visionOS, le système d’exploitation dédié aux appareils de réalité augmentée d’Apple, et seraient équipées d’une puce spéciale dérivée de celle de l’Apple Watch. Les assistants Apple Intelligence et Siri AI seraient également présents, offrant des interactions vocales et des fonctions d’intelligence artificielle.\n\n## Incertitudes autour du calendrier\nBien que la majeure partie du matériel soit « pratiquement finalisée », le retard du logiciel empêche de confirmer le respect des objectifs de lancement à la WWDC et de commercialisation avant la fin de l’année.",
+  "mots_cles": [
+    "Apple Glasses",
+    "WWDC 2027",
+    "lunettes connectées",
+    "visionOS",
+    "Apple Intelligence"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-03T13:32:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhon.fr",
+      "titre": "Les Apple Glasses bientôt là : voici les lunettes intelligentes attendues à la WWDC27",
+      "url": "https://www.iphon.fr/post/apple-glasses-bientot-la-voici-lunettes-intelligentes-attendues-wwdc27"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

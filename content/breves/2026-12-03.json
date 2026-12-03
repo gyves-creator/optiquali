@@ -54,5 +54,23 @@
     "titres_sources": [
       "L’Assemblée nationale vote la création d’un Ordre des audioprothésistes"
     ]
+  },
+  {
+    "titre": "Chirurgie de la cataracte gratuite à l'hôpital militaire 121",
+    "texte": "L'hôpital militaire 121, situé dans la région militaire 9 du Vietnam, proposerait une chirurgie de la cataracte gratuite aux patients remplissant les critères d'éligibilité. Cette mesure vise à améliorer l'accès aux soins ophtalmologiques.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-03T13:32:30+00:00",
+    "titres_sources": [
+      "Hôpital militaire 121 (Région militaire 9) : Chirurgie de la cataracte gratuite pour les personnes éligibles."
+    ]
+  },
+  {
+    "titre": "Krys Group alerte les candidats sur la santé visuelle",
+    "texte": "Krys Group, présent à Nanterre, inviterait les candidats à prendre en compte la santé visuelle dans leurs projets. L'initiative cherche à sensibiliser aux enjeux de la prévention oculaire.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-03T13:32:30+00:00",
+    "titres_sources": [
+      "Nanterre : Krys Group interpelle les candidats sur la santé visuelle"
+    ]
   }
 ]

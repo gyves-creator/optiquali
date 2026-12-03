@@ -1,0 +1,33 @@
+{
+  "slug": "creation-ordre-national-audioprothesistes-adoptee-premiere-lecture",
+  "titre": "Création d’un Ordre national des audioprothésistes adoptée en première lecture",
+  "chapeau": "Le 2 décembre 2026, l’Assemblée nationale a voté la création d’un Ordre des audioprothésistes avec 114 voix pour. Un amendement autorise, à titre expérimental, l’appareillage et le suivi des résidents d’EHPAD dans trois régions pendant quatre ans.",
+  "corps": "## Vote majoritaire à l’Assemblée nationale\nLe mercredi 2 décembre 2026, l’Assemblée nationale a adopté en première lecture le projet de loi présenté par le député François Gernigon, visant à instaurer un Ordre national des audioprothésistes. Le texte a recueilli 114 suffrages favorables contre 29 opposés après plus de deux heures de débats. La ministre déléguée chargée de l’autonomie et des personnes handicapées, Camille Galliard‑Minier, a soutenu le texte en déclarant que « le gouvernement est convaincu du bien-fondé de la proposition de loi ».\n\n## Objectifs de la régulation du secteur\nLe projet de loi répond à trois constats : une hausse du nombre de patients appareillés depuis la dernière réforme, la nécessité de contrôler les compétences professionnelles et la lutte contre les dérives commerciales et frauduleuses. En structurant la profession, l’Ordre devrait garantir la qualité du suivi auditif et sécuriser les pratiques.\n\n## Amendement pour les résidents d’EHPAD\nParallèlement, les députés ont adopté un amendement qui permet, à titre expérimental, l’appareillage et le suivi auditif des résidents d’établissements d’hébergement pour personnes âgées dépendantes (EHPAD) dans trois régions, pendant une période de quatre ans. Cette mesure vise à offrir un accès plus large aux solutions auditives pour une population souvent sous‑desservie.\n\n## Suite législative\nLe texte, désormais transmis au Sénat, devra être examiné avant la suspension des travaux sénatoriaux prévue fin février, à quelques semaines du second tour de l’élection présidentielle du 2 mai 2027. Le délai restreint pourrait compliquer la mise en place d’une commission mixte paritaire, faute de procédure accélérée.\n\nEn cas de perte auditive ou de gêne auditive persistante, il est recommandé de consulter un professionnel de santé, tel qu’un ORL, et d’appeler le 15 ou le 112 en cas d’urgence.",
+  "mots_cles": [
+    "Ordre audioprothésistes",
+    "Assemblée nationale",
+    "appareillage auditif",
+    "EHPAD",
+    "régulation santé"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-03T13:32:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sculpture_La_halte_dans_la_for%C3%AAt%2C_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec%2C_Quebec_ville.jpg/1280px-Sculpture_La_halte_dans_la_for%C3%AAt%2C_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec%2C_Quebec_ville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez ( Wilfredor )",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculpture_La_halte_dans_la_for%C3%AAt,_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec,_Quebec_ville.jpg",
+    "legende": "Front view of La Halte dans la forêt , a bronze group by Louis-Philippe Hébert, in front of the main entrance of the Parliament Building (Hôtel du Parlement), seat of the National Assembly of Quebec, ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sculpture La halte dans la forêt, Assemblée nationale du Québec, Quebec ville.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "L’Assemblée nationale vote la création d’un Ordre des audioprothésistes",
+      "url": "https://www.acuite.fr/actualites/profession/lassemblee-nationale-vote-la-creation-dun-ordre-a338982"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
