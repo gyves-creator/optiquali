@@ -1,0 +1,38 @@
+{
+  "slug": "usage-protheses-auditives-chez-71-ans-etats-unis-2021-2023",
+  "titre": "Usage des prothèses auditives chez les 71 ans et plus aux États‑Unis, 2021‑2023",
+  "chapeau": "Aux États‑Unis, la proportion de personnes âgées de 71 ans ou plus portant une prothèse auditive a progressé légèrement entre 2021 et 2023. Cette hausse est plus marquée chez les patients présentant une perte auditive modérée ou plus sévère.",
+  "corps": "Les chercheurs de la New York University Langone Health ont analysé les données du National Health and Aging Trends Study (NHATS) sur la période 2021‑2023. L’échantillon comprenait 3 716 adultes vivant en communauté, âgés de 71 ans ou plus, pour lesquels des mesures audiométriques complètes étaient disponibles. Les observations recensées s’élevaient à 1 913 en 2021, 2 978 en 2022 et 2 757 en 2023, ce qui représente approximativement 19,7 millions de seniors américains avec une perte auditive mesurée.\n\n## 29,6 % à 30,9 % d’usagers de prothèses auditives\nEn 2021, 29,6 % des participants déclaraient porter une prothèse auditive. Ce taux est passé à 30,9 % en 2023, soit une hausse relative de 4,4 %. Les variations d’une année à l’autre restent faibles, mais la tendance indique une progression continue de l’adoption des aides auditives chez les très âgés.\n\n## 48,9 % à 54,3 % chez les pertes modérées ou plus\nPour les personnes dont la perte auditive était qualifiée de modérée ou plus sévère, l’utilisation des prothèses a augmenté de 48,9 % en 2021 à 54,3 % en 2023. Cette évolution représente un changement relatif de 11,1 %, soulignant une adoption plus importante chez les patients présentant des déficiences auditives plus prononcées.\n\nCes résultats, publiés dans une lettre de recherche en ligne le 16 novembre dans les Annals of Internal Medicine, offrent une première estimation actualisée de l’usage des aides auditives chez les seniors américains. Les auteurs précisent que ces tendances restent à confirmer avec l’accumulation de nouvelles données, notamment parce que les pourcentages initiaux étaient modestes.",
+  "mots_cles": [
+    "prothèses auditives",
+    "seniors",
+    "États‑Unis",
+    "NHATS",
+    "adoption"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-03T19:17:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Risk_of_25_common_conditions_per_70_grams_per_day_higher_daily_intake_of_unprocessed_red_and_processed_meat.webp/1280px-Risk_of_25_common_conditions_per_70_grams_per_day_higher_daily_intake_of_unprocessed_red_and_processed_meat.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Authors of the study: Keren Papier, Georgina K. Fensom, Anika Knuppel, Paul N. Appleby, Tammy Y. N. Tong, Julie A. Schmi",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Risk_of_25_common_conditions_per_70_grams_per_day_higher_daily_intake_of_unprocessed_red_and_processed_meat.webp",
+    "legende": "\"Risk of 25 common conditions per 70 grams/day (g/d) higher daily intake of unprocessed red and processed meat. Stratified for sex, age group, and region and adjusted for age (underlying time variable",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Risk of 25 common conditions per 70 grams per day higher daily intake of unprocessed red and processed meat.webp"
+  },
+  "sources": [
+    {
+      "media": "Clinical Advisor",
+      "titre": "Hearing Aid Use in Older Adults Modestly Increased From 2021 to 2023",
+      "url": "https://www.clinicaladvisor.com/news/hearing-aid-use-in-older-adults-modestly-increased-from-2021-to-2023/"
+    },
+    {
+      "media": "Medical Xpress",
+      "titre": "2021 to 2023 saw modest increase in hearing aid use in seniors",
+      "url": "https://medicalxpress.com/news/2026-12-modest-aid-seniors.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
