@@ -1,0 +1,38 @@
+{
+  "slug": "test-auditif-premiere-etape-incontournable-avant-choix-aide-auditive",
+  "titre": "Le test auditif, première étape incontournable avant le choix d’une aide auditive aux États‑Unis",
+  "chapeau": "Aux États‑Unis, un examen auditif professionnel est présenté comme la première étape avant de choisir une aide auditive, selon un article HelloNation avec l’experte Allison Liberio. Le moment idéal pour envisager ces appareils serait dès que la perte auditive commence à impacter la vie quotidienne, notamment en cas de perte légère à modérée.",
+  "corps": "## Allison Liberio, Southlake, Texas, insiste sur le test auditif préalable\nAllison Liberio, audiologiste de la Family Hearing Practice à Southlake (Texas), explique que le test auditif constitue la base d’une prise en charge efficace. Commencer par une évaluation permet d’éviter des problèmes fréquents tels qu’un mauvais ajustement de l’appareil, des dépenses inutiles ou des besoins auditifs non comblés.\n\n## Le test auditif dure moins d’une heure et comprend plusieurs mesures\nL’examen, qualifié d’audiométrie, se déroule en moins d’une heure. Il débute par un entretien sur l’historique auditif et les difficultés d’écoute quotidiennes, suivi d’un contrôle physique de l’oreille pour éliminer d’éventuelles obstructions. La pure‑tone audiometry, cœur de l’évaluation, consiste à faire réagir le patient à des sons de différentes fréquences et intensités afin de tracer un audiogramme. Ce graphique indique le niveau d’audition le plus faible détecté pour chaque oreille. Une seconde étape, le test de compréhension de la parole, mesure la capacité à comprendre des mots en silence et en présence de bruit de fond, soulignant que deux personnes ayant des seuils similaires peuvent différer largement en compréhension.\n\n## Quand envisager des aides auditives\nUn autre article indique que le moment opportun pour se tourner vers des aides auditives est dès que la perte auditive commence à perturber les activités quotidiennes, surtout en cas de perte légère à modérée. Une utilisation précoce facilite l’adaptation du cerveau aux nouveaux signaux sonores, améliorant ainsi les bénéfices perçus.\n\n## Le rôle du test dans la détection médicale\nL’audiogramme permet également d’identifier des schémas de perte pouvant révéler des pathologies sous‑jacentes. Dans ces situations, le traitement médical doit précéder le choix d’une aide auditive, soulignant l’importance d’une évaluation complète avant toute prescription d’appareil.",
+  "mots_cles": [
+    "test auditif",
+    "aides auditives",
+    "audiogramme",
+    "perte auditive",
+    "Southlake"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-03T21:21:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Eyeglasses_and_case_%28AM_71510-5%29.jpg/1280px-Eyeglasses_and_case_%28AM_71510-5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_and_case_(AM_71510-5).jpg",
+    "legende": "\"steel rimmed spectacles and case, locality- New Zealand. Presented from The estate of his father The late Mr T R Harris.\" (col.card)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses and case (AM 71510-5).jpg"
+  },
+  "sources": [
+    {
+      "media": "PR Newswire",
+      "titre": "Hearing Expert Allison Liberio Explains Why a Hearing Test Comes First When Choosing Hearing Aids",
+      "url": "https://www.prnewswire.com/news-releases/hearing-expert-allison-liberio-explains-why-a-hearing-test-comes-first-when-choosing-hearing-aids-302957038.html"
+    },
+    {
+      "media": "East Idaho News on MSN",
+      "titre": "How do you know when it’s time to get hearing aids?",
+      "url": "https://www.msn.com/en-us/health/general/how-do-you-know-when-it-s-time-to-get-hearing-aids/ar-AA2iJmIW"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
