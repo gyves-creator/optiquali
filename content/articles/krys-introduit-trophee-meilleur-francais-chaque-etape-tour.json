@@ -1,0 +1,38 @@
+{
+  "slug": "krys-introduit-trophee-meilleur-francais-chaque-etape-tour",
+  "titre": "Krys introduit le trophée du meilleur Français à chaque étape du Tour",
+  "chapeau": "Krys ajoute un trophée quotidien au Tour de France et au Tour de France Femmes avec Zwift, décerné au premier coureur et à la première coureuse français de l'étape. Cette initiative marque un nouveau volet du partenariat de la marque avec l'événement depuis 2014.",
+  "corps": "## Un trophée quotidien pour le meilleur Français\nÀ l’issue de chaque étape du Tour de France et du Tour de France Femmes avec Zwift, le premier coureur français et la première coureuse française franchissent la ligne d’arrivée sous les applaudissements du public. Krys remet alors un trophée dédié, créé spécifiquement pour récompenser la performance nationale du jour. Le prix vient s’ajouter aux distinctions habituelles du peloton et vise à mettre en avant la diversité des profils français, qu’ils soient grimpeurs, sprinteurs, puncheurs ou rouleurs.\n\n## Krys poursuit son partenariat avec le Tour\nAprès douze années de parrainage du maillot blanc, la chaîne d’optique Krys s’associe à ce nouveau prix, ouvrant ainsi un nouveau chapitre de son engagement avec la Grande Boucle. Depuis 2014, Krys intervient régulièrement dans le cadre du Tour, utilisant l’événement pour ancrer sa présence sur le territoire et fédérer son réseau de magasins. Le passage du maillot blanc au trophée quotidien reflète une évolution de la stratégie de la marque, qui souhaite désormais valoriser les exploits individuels français à chaque étape.\n\n## Statistiques françaises 2026\nAu cours de l’édition 2026, trente coureurs et vingt‑cinq coureuses français ont animé les différentes étapes, attirant l’attention du public pendant plus de quatre semaines de course. Parmi les performances notables, le jeune Paul Seixas a terminé troisième d’une étape au Markstein, tandis que Cédrine Kerbaol s’est hissée deuxième à Tournon‑sur‑Rhône et sixième au classement général, devenant la première Française de l’épreuve. Ces résultats illustrent l’impact du trophée sur la visibilité des athlètes français tout au long de la compétition.",
+  "mots_cles": [
+    "Krys",
+    "Tour de France",
+    "trophée français",
+    "partenariat sportif",
+    "optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-03T10:58:53+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Krys_Barnes_Packers_%2851630470652%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "All-Pro Reels from District of Columbia, USA",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krys_Barnes_Packers_(51630470652)_(cropped).jpg",
+    "legende": "All-Pro Reels — Washington Football Team at Green Bay Packers from Lambeau Field, Green Bay, Wisconsin, October 24th, 2021 (All-Pro Reels Photography)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Krys Barnes Packers (51630470652) (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Tour de France Femmes",
+      "titre": "Trophée du meilleur Français de l'étape : un tricolore récompensé chaque jour par Krys",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlJVc3pPNGNybktVemNRUjllY2xGSDcwTTVoUWEyYnVpSHdhaDNvc3dOTHBKbWFyQmw1T2FpZl9lSS1ROGFzVldsVW9jUFBqVE1VQTJvVnhER1owRWFVMUtjaWxVcm9zQmJwSXZMcGFjSkxvaTRfNXFCY1JwbklKTWxJc0xJTDAyWGN4NGlYQzhjRjBYMVpISmJWaURBMzI1Vm16clREd0NXdm5wZ0VUZXcwMklqM2F3UEFTbXNYM0hwOW82NmU5Y0hpdWxpdw?oc=5"
+    },
+    {
+      "media": "Le Tour de France",
+      "titre": "Trophée du meilleur Français de l'étape : un tricolore récompensé chaque jour par Krys",
+      "url": "https://www.letour.fr/fr/actus/2027/trophee-du-meilleur-francais-de-letape-un-tricolore-recompense-chaque-jour-par-krys/1356785"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

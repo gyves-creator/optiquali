@@ -16,5 +16,25 @@
     "titres_sources": [
       "Solutions proposées pour contrôler la myopie progressive chez les élèves du primaire à Nghe An."
     ]
+  },
+  {
+    "titre": "Lunettes IA intégrées à l'habitacle chez Mercedes",
+    "texte": "Des lunettes équipées d'intelligence artificielle sont testées pour enrichir l'expérience à bord des véhicules Mercedes. Ces dispositifs visent à compléter les fonctions déjà offertes par les smartphones dans l'automobile.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-03T10:58:57+00:00",
+    "titres_sources": [
+      "Les lunettes connectées à intelligence artificielle s'intègrent dans l'expérience à bord des véhicules",
+      "Après les smartphones, Mercedes s'intéresse aux lunettes connectées pour enrichir l'expérience à bord"
+    ]
+  },
+  {
+    "titre": "EssilorLuxottica voit son cours baisser de près de 10 %",
+    "texte": "L'action d'EssilorLuxottica a perdu près de 10 % sur le dernier mois, selon les données de marché. La société teste actuellement le soutien de son cours, qui se situe dans la partie basse du CAC 40 après un accord de rachat.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-03T10:58:57+00:00",
+    "titres_sources": [
+      "L'action EssilorLuxottica perd près de 10 % sur un mois et teste son support",
+      "L'action EssilorLuxottica perd près de 10 % sur un mois et teste son support"
+    ]
   }
 ]
