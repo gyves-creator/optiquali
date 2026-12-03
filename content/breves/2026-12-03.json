@@ -91,5 +91,24 @@
     "titres_sources": [
       "Lancement d'une campagne médicale ophtalmologique dans le district d'Al-Zahra, à Al-Hodeïda, dimanche prochain"
     ]
+  },
+  {
+    "titre": "Xiaomi prépare le lancement de lunettes connectées IA",
+    "texte": "Selon Notebookcheck.fr, la marque chinoise envisage de commercialiser d'ici la fin du mois une seconde génération de lunettes connectées haut de gamme intégrant l'intelligence artificielle. Le produit, nommé Xiaomi 18, viendrait s'ajouter à d'autres nouveautés prévues.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-03T16:11:35+00:00",
+    "titres_sources": [
+      "Xiaomi annonce de nouvelles lunettes connectées dotées d’IA, dont le lancement est prévu plus tard ce mois-ci",
+      "Xiaomi annonce de nouvelles lunettes connectées dotées d’IA, dont le lancement est prévu plus tard ce mois-ci"
+    ]
+  },
+  {
+    "titre": "Raise Up crée une animation IA de Noël pour Optical Center",
+    "texte": "Packshotmag rapporte que l'agence Raise Up aurait développé une expérience de Noël basée sur l'intelligence artificielle pour la chaîne Optical Center. Cette mise en scène numérique vise à offrir aux clients une ambiance festive innovante.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-03T16:11:35+00:00",
+    "titres_sources": [
+      "Raise Up réinvente la magie de Noël en IA pour Optical Center"
+    ]
   }
 ]
