@@ -110,5 +110,24 @@
     "titres_sources": [
       "Raise Up réinvente la magie de Noël en IA pour Optical Center"
     ]
+  },
+  {
+    "titre": "Samsung et Google visent le marché des lunettes connectées",
+    "texte": "Selon RTBF, Samsung et Google envisagent de lancer des lunettes connectées, rejoignant ainsi Meta déjà présent sur ce segment. Cette entrée pourrait élargir l’offre de dispositifs portés pour la santé visuelle et les usages numériques.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-03T16:40:36+00:00",
+    "titres_sources": [
+      "Après Meta, c'est au tour de Samsung et Google de se lancer sur le marché des lunettes connectées"
+    ]
+  },
+  {
+    "titre": "Inscriptions ouvertes pour la cataracte par le ministère de la Santé",
+    "texte": "D’après Nessma TV, le ministère de la Santé a lancé la période d’inscription pour les patients atteints de cataracte. Cette démarche vise à organiser les prises en charge chirurgicales dans les prochains mois.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-03T16:40:36+00:00",
+    "titres_sources": [
+      "Ministère de la Santé : ouverture des inscriptions pour la cataracte",
+      "Ministère de la Santé : ouverture des inscriptions pour la cataracte"
+    ]
   }
 ]
