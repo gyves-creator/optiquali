@@ -72,5 +72,24 @@
     "titres_sources": [
       "Nanterre : Krys Group interpelle les candidats sur la santé visuelle"
     ]
+  },
+  {
+    "titre": "Glaucome non reconnu comme maladie chronique en Algérie",
+    "texte": "En Algérie, le glaucome, maladie pouvant entraîner la cécité, ne figure pas sur la liste des affections chroniques, selon El Watan. Le Dr Sihem Lazre aurait rappelé que la prévention, le dépistage précoce et l’accès aux soins restent essentiels.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-03T13:42:45+00:00",
+    "titres_sources": [
+      "Glaucome en Algérie : Une pathologie cécitante exclue de la liste des maladies chroniques",
+      "Glaucome en Algérie : Une pathologie cécitante exclue de la liste des maladies chroniques"
+    ]
+  },
+  {
+    "titre": "Campagne ophtalmologique prévue à Al‑Zahra, Al‑Hodeïda",
+    "texte": "Une campagne médicale d’ophtalmologie serait lancée dimanche prochain dans le district d’Al‑Zahra, à Al‑Hodeïda. L’information provient de وكالة سبأ.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-03T13:42:45+00:00",
+    "titres_sources": [
+      "Lancement d'une campagne médicale ophtalmologique dans le district d'Al-Zahra, à Al-Hodeïda, dimanche prochain"
+    ]
   }
 ]
