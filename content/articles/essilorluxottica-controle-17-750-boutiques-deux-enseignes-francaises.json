@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-controle-17-750-boutiques-deux-enseignes-francaises",
+  "titre": "EssilorLuxottica contrôle 17 750 boutiques et deux enseignes françaises",
+  "chapeau": "EssilorLuxottica possède l’ensemble de la chaîne, de la fabrication des verres à la vente au détail, avec 17 750 magasins dans le monde. Le groupe a déjà été sanctionné en France et soumis à une cession de 351 points de vente en Europe après l’autorisation de l’achat de GrandVision.",
+  "corps": "## 17 750 boutiques mondiales, 28,5 milliards d’euros de chiffre d’affaires\nEssilorLuxottica, résultat de la fusion entre le fabricant de verres Essilor et le constructeur de montures Luxottica, comptait à la fin de 2025 **17 750 magasins** répartis dans 150 pays, générant **28,5 milliards d’euros** de chiffre d’affaires et employant plus de **200 000 salariés**. Le groupe détient les marques de monture Ray‑Ban et Oakley ainsi que les verres Varilux et Crizal, et commercialise également des lunettes connectées en partenariat avec Meta.\n\n## 668 magasins Générale d'Optique et GrandOptical en France\nEn France, les filiales du groupe comprennent **Générale d’Optique**, fondée en 1993 avec **668 points de vente** (393 en propre, 275 en franchise), et **GrandOptical**, lancée à Paris en 1989. Ces enseignes offrent aux clients la possibilité d’essayer des montures Ray‑Ban ou Oakley et d’acheter des verres signés Essilor, tout en restant sous l’unique propriétaire du groupe.\n\n## Cession de 351 magasins suite à l’autorisation d’achat de GrandVision\nLe 23 mars 2021, la Commission européenne a autorisé, sous conditions, le rachat de GrandVision – maison mère de GrandOptical – qui comptait alors plus de 7 000 magasins dans plus de 40 pays. Les autorités ont exigé la cession de **351 magasins** situés en Belgique, aux Pays‑Bas et en Italie pour préserver la concurrence. La France n’était pas concernée par cette obligation.\n\nEssilorLuxottica a déjà fait l’objet de deux sanctions prononcées par l’Autorité de la concurrence française, décisions confirmées en appel et contestées en cassation. Les autorités françaises considèrent que la présence du groupe à chaque maillon de la chaîne peut constituer un abus de position dominante, notamment par d’éventuelles hausses de prix de gros ou un traitement préférentiel de ses propres points de vente.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "intégration verticale",
+    "boutiques",
+    "sanctions",
+    "acquisition"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-03T07:43:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid%2C_wayfarer.jpg/1280px-Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid%2C_wayfarer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ItzANormalFioko",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid,_wayfarer.jpg",
+    "legende": "Occhiali \"Meta\" Rayban x Meta generazione secondaria con le lenti Polaroid, chiamati \"wayfarer\" da Meta e Rayban, con la scritta \"Rayban P\" sulla lente di sinistra (pov della foto, quando indossi alla",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rayban x Meta glasses Generazione 2 con lenti Polaroid, wayfarer.jpg"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Ray-Ban, Oakley, verres Essilor, GrandOptical, Générale d'Optique : 1 seul groupe fabrique les lunettes et tient la boutique",
+      "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/ray-ban-oakley-essilor-grandoptical-generale-optique-un-seul-groupe-fabrique-lunettes-boutique"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

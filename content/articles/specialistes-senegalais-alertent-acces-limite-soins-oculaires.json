@@ -1,0 +1,33 @@
+{
+  "slug": "specialistes-senegalais-alertent-acces-limite-soins-oculaires",
+  "titre": "Spécialistes sénégalais alertent sur l’accès limité aux soins oculaires",
+  "chapeau": "Des experts dénoncent le manque de prise en charge des affections oculaires, facteur majeur de cécité au Sénégal. Un camp de chirurgie gratuite de la cataracte a été lancé pour répondre à la demande.",
+  "corps": "## Une prise en charge jugée insuffisante\nLe docteur Boubacar Sarr, ancien coordinateur du Programme national de lutte contre la cécité, rappelle que les maladies de l’œil restent en retrait des priorités sanitaires. Selon lui, cette situation alimente une prévalence élevée de la cécité dans le pays, même si les affections oculaires menacent rarement la vie.\n\n## Le vieillissement de la population augmente les besoins\nLe professeur Robert Ndiaye, ancien médecin militaire, souligne que la croissance démographique et le vieillissement accentuent la demande de soins ophtalmologiques. Il préconise de former et de recruter davantage de professionnels, ainsi que de renforcer les infrastructures et les équipements, afin de réduire notamment les cas de cécité liés à la cataracte.\n\n## Camp de chirurgie gratuite de la cataracte à Boutoute\nCes appels ont été formulés lors d’un camp de chirurgie gratuite de la cataracte organisé au centre de soins oculaires de Boutoute par l’Association des techniciens supérieurs en ophtalmologie du Sénégal. Ousmane Camara, administrateur de soins en ophtalmologie et président de l’association, indique qu’une centaine de patients ont été sélectionnés pour l’intervention. Les chirurgies sont réalisées avec la technique SICS (Small Incision Cataract Surgery) et la pose d’un implant intraoculaire, offrant ainsi un accès gratuit à la prise en charge de la cataracte.\n\n## Soutien institutionnel\nLa première dame, Absa Faye, ambassadrice du pôle Santé de la Fondation nationale Sénégal Solidaire, a participé à la remise de documents officiels aux autorités locales, soulignant l’engagement de l’État dans la lutte contre la cécité.",
+  "mots_cles": [
+    "cécité",
+    "cataracte",
+    "Sénégal",
+    "soins oculaires",
+    "chirurgie gratuite"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-03T07:44:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Senegal_River_2.jpg/1280px-Senegal_River_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Adjoajo",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Senegal_River_2.jpg",
+    "legende": "The river is between Senegal and Mauritania. #AfroCrowd",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Senegal River 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Seneweb",
+      "titre": "Santé oculaire : des spécialistes alertent sur les difficultés d’accès aux soins",
+      "url": "https://www.seneweb.com/fr/news/Sante/sante-oculaire-des-specialistes-alertent-sur-les-difficultes-dacces-aux-soins_n_999005232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
