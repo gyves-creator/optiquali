@@ -35,5 +35,25 @@
     "titres_sources": [
       "Comment Mercedes-Benz intègre les lunettes Meta AI capables de voir et d'entendre pour assister le conducteur"
     ]
+  },
+  {
+    "titre": "Lunettes connectées : interdiction à Westminster, appel UE",
+    "texte": "Londres a interdit l’usage des lunettes connectées dans le quartier de Westminster. La France et quatre autres États membres demandent la mise en place d’un cadre réglementaire européen.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-04T08:16:04+00:00",
+    "titres_sources": [
+      "Lunettes connectées : interdites d'usage à Westminster, la France et quatre pays poussent pour un cadre européen",
+      "Lunettes connectées : interdites d'usage à Westminster, la France et quatre pays poussent pour un cadre européen"
+    ]
+  },
+  {
+    "titre": "Arras : service d’ophtalmologie, pathologies traitées et délais",
+    "texte": "L’hôpital d’Arras a ouvert un service d’ophtalmologie détaillant les pathologies prises en charge et les délais d’attente. Le chirurgien Robin Francomme, 30 ans, formé à Amiens et Lille, a exercé à Boulogne‑sur‑Mer.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-04T08:16:04+00:00",
+    "titres_sources": [
+      "Pathologies traitées, délais : tout savoir sur le nouveau service d’ophtalmologie de l’hôpital d’Arras",
+      "Pathologies traitées, délais : tout savoir sur le nouveau service d’ophtalmologie de l’hôpital d’Arras"
+    ]
   }
 ]
