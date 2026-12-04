@@ -151,5 +151,25 @@
     "titres_sources": [
       "EssilorLuxottica : accord pour acquérir 65,12 % de Mazzucchelli, le spécialiste italien de l’acétate de cellulose"
     ]
+  },
+  {
+    "titre": "MyEntendre, l’app gratuite pour le suivi auditif",
+    "texte": "Le réseau Entendre propose MyEntendre, une application gratuite qui centralise le suivi de la santé auditive, les échanges avec l’audioprothésiste, les factures et des conseils d’utilisation. Disponible dès maintenant sur smartphone.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-04T12:52:53+00:00",
+    "titres_sources": [
+      "MyEntendre : le suivi de sa santé auditive à portée de main",
+      "MyEntendre : le suivi de sa santé auditive à portée de main"
+    ]
+  },
+  {
+    "titre": "Des chirurgiens chinois restaurent la vue de cataractés au Bénin",
+    "texte": "Des ophtalmologues chinois ont opéré des patients atteints de cataracte à Abomey, au Bénin, leur redonnant la vue. Les patients déclarent voir à nouveau le soleil et la nature après des années d’obscurité.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-04T12:52:53+00:00",
+    "titres_sources": [
+      "(Multimédia) Bénin : des patients atteints de cataracte retrouvent la vue grâce à des experts chinois (REPORTAGE)",
+      "Bénin : des patients atteints de cataracte retrouvent la vue grâce à des experts chinois (REPORTAGE)"
+    ]
   }
 ]
