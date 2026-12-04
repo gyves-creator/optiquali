@@ -1,0 +1,38 @@
+{
+  "slug": "ia-teleconsultation-medadom-deja-installe-chez-600-opticiens",
+  "titre": "IA et téléconsultation : Medadom déjà installé chez 600 opticiens",
+  "chapeau": "Medadom, plateforme de téléconsultation, travaille avec 600 points de vente d'optique. Une étude Ifop révèle que près de la moitié des Français ont déjà utilisé une IA pour une question de santé, surtout les moins de 35 ans.",
+  "corps": "## 600 opticiens équipés de la solution Medadom\nMedadom a intégré son outil d’intelligence artificielle dans les téléconsultations proposées dans les magasins d’optique. Le réseau compte aujourd’hui environ six cents opticiens, qui utilisent la plateforme pour orienter leurs clients vers des médecins à distance. Cette présence s’inscrit dans la stratégie de la société, qui vise à renforcer la chaîne de soins entre le point de vente et le professionnel de santé.\n\n## 48 % des Français ont déjà sollicité une IA pour la santé\nL’enquête Ifop, réalisée en ligne du 4 au 10 novembre 2026 auprès de 1 501 personnes représentatives, indique que 48 % des répondants ont déjà eu recours à un outil d’IA pour une question médicale. L’usage varie fortement avec l’âge : 80 % des 18‑24 ans et 75 % des moins de 35 ans déclarent l’avoir fait, contre seulement 22 % des plus de 65 ans. Parmi les usagers, 53 % consultent l’IA pour savoir s’il faut voir un médecin, 40 % avant un rendez‑vous, 24 % après, et 8 % à la place d’une consultation.\n\n## Copilot, l’assistant qui rédige les comptes‑rendus\nDévoilé en juillet 2025, l’outil Copilot transcrit les échanges entre le patient et le médecin, puis propose un compte‑rendu modifiable. Selon Medadom, 80 % des médecins de la plateforme utilisent Copilot et la moitié des rapports ne nécessitent aucune modification. L’entreprise met en avant une amélioration de la qualité du suivi plutôt qu’un gain de rapidité.\n\nLes opticiens partenaires peuvent proposer à leurs clients une première prise de contact numérique, collecter les symptômes via l’assistant vocal ou textuel, puis orienter le patient vers une téléconsultation. Cette chaîne de services peut enrichir l’offre du magasin, notamment dans les zones sous‑dotées où les téléconsultations sont exclues du calcul du plafond de 20 % de la convention médicale. Le modèle repose sur la responsabilité médicale du praticien, qui reste le seul à poser le diagnostic et à signer l’ordonnance.",
+  "mots_cles": [
+    "IA",
+    "téléconsultation",
+    "opticiens",
+    "Medadom",
+    "étude Ifop"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-04T14:40:03+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/1940-08-10_Irene_Samuels_Dellon_Optometry_license.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Justael2",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1940-08-10_Irene_Samuels_Dellon_Optometry_license.jpg",
+    "legende": "1940-08-10 Irene Samuels Dellon Optometry license",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:1940-08-10 Irene Samuels Dellon Optometry license.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "IA et téléconsultation : une étude Ifop pour Medadom, déjà présent chez 600 opticiens",
+      "url": "https://www.acuite.fr/actualites/sante-et-innovations/ia-et-teleconsultation-une-etude-ifop-pour-a339037"
+    },
+    {
+      "media": "Acuité",
+      "titre": "IA et téléconsultation : une étude Ifop pour Medadom, déjà présent chez 600 opticiens",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDROY2JWei0zMXZHSjVYNzBZUjZLY1MwQ0ptMkNxZXlFWTEza1pscHlETFRONVg0STVWRGtGczZfdDI2Y09sQm02bjZuLTlhTDJFczlhS2h2ZFFsaXVlSDRLdGpmY3RJZVlLVFhnMlRuWEJtVldXQWVVeldPc1NqRjF6eVBMR1pnWExvQUhWTzd1ZmRFa244anpUTDdPX0J3anMwbDhYWQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
