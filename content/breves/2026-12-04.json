@@ -133,5 +133,23 @@
     "titres_sources": [
       "Cet hôpital peut désormais poser un implant utile contre le glaucome"
     ]
+  },
+  {
+    "titre": "Ixana Wi‑R : nouvelle technologie sans fil pour les lunettes connectées",
+    "texte": "Planet Sans Fil a présenté la technologie Ixana Wi‑R, visant à prolonger l’autonomie des lunettes connectées grâce à une connexion sans fil. Cette innovation pourrait permettre aux utilisateurs de prolonger la durée d’usage entre les recharges.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-04T12:26:29+00:00",
+    "titres_sources": [
+      "Ixana Wi-R : une nouvelle technologie sans fil pour améliorer l'autonomie des lunettes connectées"
+    ]
+  },
+  {
+    "titre": "EssilorLuxottica prévoit d’acquérir 65,12 % de Mazzucchelli",
+    "texte": "EssilorLuxottica a signé un accord pour prendre le contrôle de 65,12 % du capital de Mazzucchelli, fabricant italien d’acétate de cellulose utilisé en lunetterie. Cette acquisition renforcerait la présence du groupe dans la filière des matériaux de monture.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-04T12:26:29+00:00",
+    "titres_sources": [
+      "EssilorLuxottica : accord pour acquérir 65,12 % de Mazzucchelli, le spécialiste italien de l’acétate de cellulose"
+    ]
   }
 ]
