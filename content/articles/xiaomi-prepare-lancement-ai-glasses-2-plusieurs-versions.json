@@ -1,0 +1,43 @@
+{
+  "slug": "xiaomi-prepare-lancement-ai-glasses-2-plusieurs-versions",
+  "titre": "Xiaomi prépare le lancement de ses AI Glasses 2 en plusieurs versions",
+  "chapeau": "Xiaomi a confirmé la présentation de ses nouvelles lunettes connectées IA, les AI Glasses 2, prévue pour la fin du mois. Le dispositif sera dévoilé en même temps que le smartphone Xiaomi 18 et se décline en trois modèles distincts.",
+  "corps": "Xiaomi a annoncé que la deuxième génération de ses lunettes connectées, les **AI Glasses 2**, sera présentée dans les prochains jours, en même temps que le smartphone Xiaomi 18. Le lancement intervient moins d’un an après la sortie des premières AI Glasses, qui avaient déjà suscité l’intérêt en se positionnant comme concurrentes des Ray‑Ban Meta Glasses.\n\n## Trois variantes pour la gamme Q95\n\nLes rumeurs venues de Chine indiquent que les AI Glasses 2 seront commercialisées sous trois déclinaisons. La version de base, nommée **Q95 Pro**, reprend le format des modèles précédents. Une seconde version, toujours appelée Q95 Pro mais dotée d’un verre électrochromique, proposerait quatre niveaux de teinte ajustables selon la luminosité ambiante. La version haut de gamme, désignée **Q95 Display**, intégrerait un petit écran et pourrait offrir un suivi oculaire, rappelant les fonctionnalités des Meta Ray‑Ban Display Glasses.\n\n## Positionnement et perspectives de marché\n\nLes premières AI Glasses, lancées à la mi‑2025, étaient les seules lunettes de la marque équipées d’une caméra et avaient été distribuées à l’international l’an passé, bien que la commercialisation ait été limitée au marché chinois.Le nouveau modèle se place donc en concurrence directe avec les Ray‑Ban Meta Glasses et les futures lunettes développées conjointement par Samsung et Google.\n\n## Teasing et attentes\n\nUn visuel de teasing diffusé par Xiaomi confirme l’arrivée imminente des nouvelles lunettes, sans préciser les caractéristiques techniques exactes. L’annonce s’inscrit dans une série de lancements prévus pour le mois, dont le smartphone Xiaomi 18, qui devrait accompagner les AI Glasses 2 dans la stratégie produit de l’entreprise.",
+  "mots_cles": [
+    "Xiaomi",
+    "lunettes connectées",
+    "AI Glasses 2",
+    "Q95",
+    "IA"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-04T06:25:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2023_Wkr%C4%99tak_elektryczny_Xiaomi.jpg/1280px-2023_Wkr%C4%99tak_elektryczny_Xiaomi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacek Halicki",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Wkr%C4%99tak_elektryczny_Xiaomi.jpg",
+    "legende": "Xiaomi electric screwdriver",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2023 Wkrętak elektryczny Xiaomi.jpg"
+  },
+  "sources": [
+    {
+      "media": "xiaomi-miui.gr",
+      "titre": "Xiaomi : De nouvelles lunettes intelligentes IA arrivent ce mois-ci",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVdmprYTZ6QnV6aEZZVDV1Zm5KdVg4WmNxNndMSWNEMFZkbFhhT0huSW45aV9uTHNmRnA5NG8zbHRxMlllemFpenRieWQ3SEg1ak1NMFVVRnpPMzJxWXdxZGstNmFIeFF3Q1FYZnMtaTJEb1U?oc=5"
+    },
+    {
+      "media": "Notebookcheck.fr",
+      "titre": "Xiaomi annonce de nouvelles lunettes connectées dotées d’IA, dont le lancement est prévu plus tard ce mois-ci",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRzZUZl9yVWFkQ1BNTXc2Q2RxRlVIdDJzT3NkaHAtb2o2WUp3ZnhER3ljaWpHM3ZISGlXZ3BwN0YyUGY2aS0tMVo2c0M5VDhsek5FNTZ5eExya0RKUmxOUEl1LWVMbVJJQnBEZHByQktmamVCY0JWX1JPQzVueHFJQ1lxbVlHalFHQ2pYbWU1bnFqLWZweTNKenpNNFNOakpINXVndERRbGlXekV2c2F1S015MGMzRDNtS1h4MUZOZkR3MXZRS0k0ODhUWERUVnFBNW5yMTExM0ZweXU5YkZfVXRac0lEZDR3?oc=5"
+    },
+    {
+      "media": "Notebookcheck",
+      "titre": "Xiaomi annonce de nouvelles lunettes connectées dotées d’IA, dont le lancement est prévu plus tard ce mois-ci",
+      "url": "https://www.notebookcheck.biz/Xiaomi-annonce-de-nouvelles-lunettes-connectees-dotees-d-IA-dont-le-lancement-est-prevu-plus-tard-ce-mois-ci.1467068.0.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
