@@ -73,5 +73,25 @@
     "titres_sources": [
       "Patients abandonnés : l'ophtalmologue granvillais victime de la liquidation judiciaire du groupe \"Se Soigner\""
     ]
+  },
+  {
+    "titre": "Pénurie de personnel : les opticiens restent difficiles à recruter",
+    "texte": "Le nombre d'opticiens augmente, mais les cabinets peinent à pourvoir leurs postes. Cette tension de recrutement pourrait freiner l'expansion du secteur.",
+    "rubrique": "profession",
+    "publie_le": "2026-12-04T09:53:53+00:00",
+    "titres_sources": [
+      "Malgré la hausse du nombre d'opticiens, les employeurs peinent toujours à recruter",
+      "Malgré la hausse du nombre d'opticiens, les employeurs peinent toujours à recruter"
+    ]
+  },
+  {
+    "titre": "EssilorLuxottica : lunettes connectées sous pression de vie privée UE",
+    "texte": "EssilorLuxottica voit croître les ventes de ses lunettes connectées, mais les exigences européennes en matière de protection des données freinent leur déploiement. Des procédures judiciaires, dont une affaire à Amsterdam, se multiplient en Europe.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-04T09:53:53+00:00",
+    "titres_sources": [
+      "EssilorLuxottica : l'essor des lunettes connectées se heurte aux exigences européennes de protection de la vie privée",
+      "EssilorLuxottica : l'essor des lunettes connectées se heurte aux exigences européennes de protection de la vie privée"
+    ]
   }
 ]
