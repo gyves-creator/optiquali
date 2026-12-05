@@ -34,5 +34,23 @@
     "titres_sources": [
       "Rots. Un 4e magasin Afflelou pour Sylvain Le Roy"
     ]
+  },
+  {
+    "titre": "Android 17 incompatible avec Ray‑Ban Meta, selon Tom’s Guide",
+    "texte": "Tom’s Guide indique que l'installation d'Android 17 sur les lunettes Ray‑Ban Meta pourrait entraîner des dysfonctionnements, et recommande de ne pas le faire. Les utilisateurs sont invités à rester sur la version actuelle du système.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-05T07:41:56+00:00",
+    "titres_sources": [
+      "N’installez pas Android 17 si vous possédez des Ray-Ban Meta"
+    ]
+  },
+  {
+    "titre": "Sérum cils aurait changé la couleur des yeux, selon Tribunal du Net",
+    "texte": "Tribunal du Net rapporte qu'un sérum populaire destiné aux cils aurait entraîné une modification permanente de la couleur des iris, passant du vert au brun. L'information reste non confirmée et suscite des interrogations sur la sécurité du produit.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-05T07:41:56+00:00",
+    "titres_sources": [
+      "Ses yeux verts sont devenus marron pour toujours : ce sérum pour les cils très populaire a changé la couleur de ses iris"
+    ]
   }
 ]
