@@ -88,5 +88,23 @@
     "titres_sources": [
       "ESSILOR faisons le point"
     ]
+  },
+  {
+    "titre": "Guide d’Éditions Tissot sur les lunettes connectées en entreprise",
+    "texte": "Éditions Tissot a publié un guide expliquant comment intégrer les lunettes connectées au sein des entreprises sans contrevenir à la législation du travail. Le document propose des mesures pratiques pour concilier usage technologique et respect des droits des salariés.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-05T09:39:31+00:00",
+    "titres_sources": [
+      "Comment gérer l’arrivée des lunettes connectées au travail sans enfreindre la loi ?"
+    ]
+  },
+  {
+    "titre": "Lunettes pour tous première du Top Enseigne 2027",
+    "texte": "L’Opticien Lunetier Magazine rapporte que l’enseigne Lunettes pour tous conserve la première place du classement Top Enseigne 2027. Ce positionnement confirme la préférence des consommateurs pour cette marque dans le secteur de l’optique.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-05T09:39:31+00:00",
+    "titres_sources": [
+      "Top Enseigne 2027 : Lunettes pour tous garde la première place"
+    ]
   }
 ]
