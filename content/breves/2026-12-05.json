@@ -70,5 +70,23 @@
     "titres_sources": [
       "EssilorLuxottica gagne 1,57%"
     ]
+  },
+  {
+    "titre": "Winkco propose le Ray‑Ban Meta Gen 2 Wayfarer à 286,75 €",
+    "texte": "Winkco indiquerait commercialiser le modèle Ray‑Ban Meta Gen 2 Wayfarer au prix de 286,75 €. Cette offre représenterait une option de lunettes connectées à ce tarif.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-05T09:16:49+00:00",
+    "titres_sources": [
+      "Ray-Ban Meta Gen 2 Wayfarer à 286,75 € : le bon plan"
+    ]
+  },
+  {
+    "titre": "Essilor : point d’étape selon ABC Bourse",
+    "texte": "ABC Bourse rapporterait qu’Essilor présenterait un point d’étape sur ses activités, sans fournir de détails supplémentaires. Cette mise à jour resterait donc limitée aux informations annoncées.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-05T09:16:49+00:00",
+    "titres_sources": [
+      "ESSILOR faisons le point"
+    ]
   }
 ]
