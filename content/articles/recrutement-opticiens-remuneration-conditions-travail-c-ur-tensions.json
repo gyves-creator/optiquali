@@ -1,0 +1,38 @@
+{
+  "slug": "recrutement-opticiens-remuneration-conditions-travail-c-ur-tensions",
+  "titre": "Recrutement des opticiens : rémunération et conditions de travail au cœur des tensions",
+  "chapeau": "Une enquête révèle que près d'un tiers des candidats opticiens jugent les offres d'emploi inadaptées à leurs attentes. La rémunération, les avantages et l'équilibre vie professionnelle‑personnelle apparaissent comme les principaux points de friction.",
+  "corps": "## 53 550 opticiens recensés en France\nLe nombre d’opticiens‑lunetiers en activité a atteint 53 550 au 1er janvier 2026, selon les données de la Drees. Cette hausse du effectif ne suffit pas à éliminer les difficultés rencontrées par les candidats à la recherche d’un poste correspondant à leurs exigences.\n\n## 41 % trouvent un poste sans difficulté, 35 % jugent l’offre inadaptée\nDans le sondage, 41,4 % des candidats déclarent ne rencontrer aucune difficulté pour dénicher un emploi qui leur convient. En revanche, 35,2 % estiment que les offres sont nombreuses mais rarement alignées avec leurs critères, tandis que 23,4 % finissent par accepter un poste en faisant des compromis importants sur le salaire, les horaires ou le trajet.\n\n## 47 % pointent la rémunération comme principal obstacle\nLorsque les candidats ont été invités à préciser leurs difficultés, 47,3 % ont indiqué que les propositions salariales et les avantages ne correspondaient pas à leurs attentes. L’équilibre entre vie professionnelle et vie personnelle arrive en deuxième position avec 16,8 % des réponses, les horaires, le travail le samedi et le manque de flexibilité étant cités. Le projet du magasin et le management sont mentionnés par 10,7 % des répondants, incluant le manque d’autonomie, la pression commerciale et l’ambiance de travail.\n\n## 25 % ne rencontrent aucune difficulté\nUne proportion de 25,2 % des personnes interrogées indique ne rencontrer aucune difficulté particulière pour trouver un poste qui leur convient, soulignant que les expériences varient fortement selon les établissements.\n\nCes résultats montrent un décalage entre la disponibilité d’offres d’emploi et les attentes des opticiens salariés, tant du côté des exigences salariales que des conditions de travail. Les magasins d’optique doivent ainsi concilier leurs besoins opérationnels avec les critères de recrutement exprimés par les candidats pour améliorer leur attractivité.",
+  "mots_cles": [
+    "recrutement opticien",
+    "rémunération",
+    "conditions de travail",
+    "marché de l'emploi",
+    "magasin d'optique"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-05T06:19:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ohio_State_Optometry_Clinic_and_Health_Sciences_Faculty_Office_Building.jpg/1280px-Ohio_State_Optometry_Clinic_and_Health_Sciences_Faculty_Office_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ChillyBlanket",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ohio_State_Optometry_Clinic_and_Health_Sciences_Faculty_Office_Building.jpg",
+    "legende": "The exterior of the Optometry Clinic and Health Sciences Faculty Office Building at Ohio State University in Columbus, Ohio.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ohio State Optometry Clinic and Health Sciences Faculty Office Building.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Recrutement : les opticiens candidats peinent à trouver un poste à la hauteur de leurs attentes",
+      "url": "https://www.acuite.fr/actualites/profession/metier/recrutement-les-opticiens-candidats-peinent-a339026"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Recrutement : les opticiens candidats peinent à trouver un poste à la hauteur de leurs attentes",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHIzNy1RSUczNVN6a1dCdW9SSlpTSUQ4T0tWU1d3X2JhMEpvaU5jMzdFX1Q1enVCY1FCUWtHS2VOcXM1SWUtc19IaE5rQy1qbVRqZ2F0VllkV2NQdGFSblEyaTNNR2ZXelJWbnlrX0VCcWZOZkh1SjhRSVJmNEpXa2tlR295SmRENjNoY002S1E2LUV1eHl6aUNTQTEyeG00U0xRbQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
