@@ -1,0 +1,32 @@
+{
+  "slug": "caravane-ophtalmologique-port-gentil-assure-suivi-post-cataracte",
+  "titre": "Caravane ophtalmologique à Port‑Gentil assure le suivi post‑cataracte",
+  "chapeau": "Après les interventions de cataracte réalisées en octobre, deux médecins de la caravane ophtalmologique sont revenus à Port‑Gentil pour des contrôles post‑opératoires. La visite, organisée par le CSAIG avec les ministères de la Santé et des Affaires sociales ainsi que la Fondation Roi Salman – Al Bassar International, vise à vérifier la récupération des patients.",
+  "corps": "## Contrôle post‑opératoire des patients opérés en octobre\nDeux médecins de la caravane ophtalmologique se sont rendus au Centre hospitalier régional de N’tchengue, à Port‑Gentil, pour examiner les personnes opérées de la cataracte lors de la campagne d’octobre 2026. Les consultations ont permis d’évaluer l’évolution de l’état oculaire, de détecter d’éventuelles complications et d’ajuster les recommandations médicales si nécessaire.\n\n## Partenariats et continuité des soins\nL’initiative a été lancée par le Conseil supérieur des affaires islamiques du Gabon (CSAIG) en partenariat avec les ministères de la Santé et des Affaires sociales, ainsi que la Fondation Roi Salman – Al Bassar International. Les organisateurs soulignent que la réussite d’une chirurgie ne suffit pas ; un suivi régulier est indispensable pour sécuriser les acquis de l’intervention et garantir une meilleure qualité de vie aux patients.\n\n## Importance du suivi dans le traitement de la cataracte\nLa cataracte, qui affecte la transparence du cristallin, constitue une cause majeure de perte de vision et d’autonomie. Un suivi post‑opératoire permet de confirmer la bonne cicatrisation, de prévenir les infections et d’assurer la stabilité de la vision. En cas de baisse de vision, de douleur oculaire ou de rougeur, il est recommandé de consulter un ophtalmologiste, voire de contacter les services d’urgence (15 ou 112) en cas de perte brutale de la vue.\n\nEn associant une campagne chirurgicale à des consultations de contrôle, la caravane ophtalmologique inscrit son action dans une approche globale de la santé visuelle. La présence des médecins au CHR de Port‑Gentil témoigne de l’engagement des partenaires à offrir une continuité de soins au-delà de l’acte chirurgical.",
+  "mots_cles": [
+    "cataracte",
+    "suivi postopératoire",
+    "Port‑Gentil",
+    "caravane ophtalmologique",
+    "santé visuelle"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-05T17:13:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/POG-From_The_Air.jpg/1280px-POG-From_The_Air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Brian Ecton /",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:POG-From_The_Air.jpg",
+    "legende": "Port-Gentil, Gabon as viewed from helicopter above town.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Gabonactu",
+      "titre": "Port-Gentil : la caravane ophtalmologique revient au chevet des patients opérés de la cataracte",
+      "url": "https://gabonactu.com/blog/2026/12/05/port-gentil-la-caravane-ophtalmologique-revient-au-chevet-des-patients-operes-de-la-cataracte/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
