@@ -1,0 +1,38 @@
+{
+  "slug": "alain-afflelou-ouvre-quatrieme-point-vente-rots",
+  "titre": "Alain Afflelou ouvre son quatrième point de vente à Rots",
+  "chapeau": "Depuis le 31 octobre, la galerie Carrefour de Rots accueille un nouveau magasin d’optique Alain Afflelou. Le point de vente, dirigé par le franchisé Sylvain Le Roy, propose une salle d’examen permettant la téléconsultation avec un ophtalmologue.",
+  "corps": "## Un nouveau magasin dans la galerie Carrefour de Rots\nLe 31 octobre, la galerie commerciale de Carrefour à Rots a vu l’ouverture d’un quatrième magasin de la chaîne d’optique Alain Afflelou. Le commerce, ouvert du lundi au samedi de 9 h 30 à 19 h 30, complète le réseau déjà présent dans la région.\n\n## Direction et implantation locale\nLe magasin est dirigé par Sylvain Le Roy, opticien franchisé déjà installé à Mondeville, à Côte de Nacre et dans le centre‑ville de Caen. Cette nouvelle implantation renforce la présence d’Alain Afflelou dans le Calvados, où la marque opère depuis plusieurs décennies dans le secteur de l’optique‑lunetterie.\n\n## Équipe et services proposés\nDeux opticiennes diplômées, Lucile Simon et Élise Harivel, assurent l’accueil et le conseil clientèle. Le point de vente dispose d’une salle d’examen de la vue équipée pour la téléconsultation avec un ophtalmologue. Le professionnel de santé peut piloter l’examen à distance et délivrer une ordonnance, le patient n’ayant qu’à prendre rendez‑vous. Sylvain Le Roy indique que la prise de rendez‑vous sera prochainement possible via la plateforme Doctolib.\n\n## Horaires d’ouverture\nLe magasin accueille les clients du lundi au samedi, de 9 h 30 à 19 h 30, et reste fermé le dimanche. Cette organisation horaire vise à répondre aux besoins des habitants de Rots et des communes avoisinantes.",
+  "mots_cles": [
+    "Alain Afflelou",
+    "Rots",
+    "optique",
+    "téléconsultation",
+    "magasin"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-05T13:32:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lyon_-_Destructions_du_quartier_Merci%C3%A8re_-_avril_1985_-_1_-_Rue_Ferrandi%C3%A8re%2C_vue_vers_l%27ouest.png/1280px-Lyon_-_Destructions_du_quartier_Merci%C3%A8re_-_avril_1985_-_1_-_Rue_Ferrandi%C3%A8re%2C_vue_vers_l%27ouest.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Antoine Gimenez",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_-_Destructions_du_quartier_Merci%C3%A8re_-_avril_1985_-_1_-_Rue_Ferrandi%C3%A8re,_vue_vers_l%27ouest.png",
+    "legende": "Lyon - Destructions du quartier Mercière - avril 1985. Rue Ferrandière, vue vers l'ouest - En face, l'hôtel d'Horace Cardon au 68, rue Mercière et début de la rue de la Monnaie.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon - Destructions du quartier Mercière - avril 1985 - 1 - Rue Ferrandière, vue vers l'ouest.png"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Rots. Un 4e magasin Afflelou pour Sylvain Le Roy",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRldWd29lVDdRRDJOa0hlOHFCQU9DcWw3Vkhlazl2aFdBLWtIZlNOQXJFMXVaU1RTcndUS25rQUhEaGNBSURJUkF3ck5uWHZTb21pQWZLUjRzOExvelVabGhXYllSYkx0b1BvZFp5RVRRLUgwTXNqbjM2dmYzSUpLSWNLZHVWclFmRVE2cE5Lc2tWQkdkYi1BbGdZZEpvVjJtTnlRWlp6bnBmb00?oc=5"
+    },
+    {
+      "media": "Caen Maville",
+      "titre": "Rots. Un 4e magasin Afflelou pour Sylvain Le Roy",
+      "url": "https://caen.maville.com/actu/actudet_-rots-un-4e-magasin-afflelou-pour-sylvain-le-roy_dep-7599141_actu.Htm"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

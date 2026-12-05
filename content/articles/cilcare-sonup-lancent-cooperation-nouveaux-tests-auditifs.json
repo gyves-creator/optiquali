@@ -1,0 +1,32 @@
+{
+  "slug": "cilcare-sonup-lancent-cooperation-nouveaux-tests-auditifs",
+  "titre": "Cilcare et Sonup lancent une coopération pour de nouveaux tests auditifs",
+  "chapeau": "Deux start‑up montpelliéraines, Cilcare et Sonup, annoncent une collaboration stratégique pour accélérer la recherche clinique en audiologie. Le partenariat vise à intégrer les outils numériques d’évaluation auditive de Sonup aux protocoles de Cilcare et à co‑développer de nouveaux tests adaptés aux besoins de la recherche sur la perte auditive et les acouphènes.",
+  "corps": "## Deux axes de coopération\nLes deux entreprises définissent deux volets principaux. Le premier consiste à placer les solutions numériques de Sonup directement dans les protocoles de recherche menés par Cilcare, selon les exigences de chaque étude. Le second axe porte sur la conception conjointe et la validation de nouveaux tests auditifs, spécialement pensés pour répondre aux exigences de la recherche clinique en neurotologie.\n\n## Surveillance à distance et médecine de précision\nLe dispositif prévoit un suivi à distance des patients, permettant de collecter et d’analyser rapidement les données auditives. Cette approche s’appuie sur la plateforme propriétaire Synapsound AI™ de Cilcare, qui traite les mesures cliniques en temps réel. Sonup apporte son expertise dans la création de protocoles d’évaluation avancés, incluant la compréhension de la parole dans le bruit et les capacités binaurales, tout en offrant la possibilité d’autonomie pour le patient.\n\n## Objectifs attendus\nL’alliance vise à enrichir la collecte de données, à croiser ces mesures avec d’autres biomarqueurs et à accélérer le développement de traitements contre la perte auditive et les acouphènes. En combinant le savoir‑faire international de Cilcare en recherche clinique et le savoir‑faire technologique de Sonup, les deux start‑up espèrent contribuer à la mise en place de la médecine de précision dans le domaine de l’audition.\n\nLes deux directions, issues du même écosystème d’innovation en santé à Montpellier, se déclarent enthousiastes quant à la synergie créée. Elles envisagent que les outils développés pourront être utilisés à distance, facilitant ainsi le suivi longitudinal des capacités auditives des patients et ouvrant la voie à de nouvelles méthodes d’évaluation pour les essais cliniques futurs.",
+  "mots_cles": [
+    "audiologie",
+    "perte auditive",
+    "acouphènes",
+    "tests auditifs",
+    "Montpellier"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-05T13:32:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Place_de_la_Com%C3%A9die_%282377437375%29.jpg/1280px-Place_de_la_Com%C3%A9die_%282377437375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wolfgang Staudt from Saarbruecken, Germany",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg",
+    "legende": "Take here a large view! Montpellier en francés y oficialmente, Montpelhièr en occitano, es una ciudad del sur de Francia, capital de la región de Languedoc-Rosellón y del departamento Hérault. Esta cr",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "A Montpellier, Cilcare et Sonup montent le son sur la recherche en audiologie",
+      "url": "https://actu.fr/occitanie/montpellier_34172/a-montpellier-cilcare-et-sonup-montent-le-son-sur-la-recherche-en-audiologie_65040648.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
