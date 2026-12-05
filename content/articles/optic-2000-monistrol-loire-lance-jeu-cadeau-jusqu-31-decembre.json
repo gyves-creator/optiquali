@@ -1,0 +1,33 @@
+{
+  "slug": "optic-2000-monistrol-loire-lance-jeu-cadeau-jusqu-31-decembre",
+  "titre": "Optic 2000 de Monistrol-sur-Loire lance un jeu cadeau jusqu'au 31 décembre",
+  "chapeau": "L’enseigne Optic 2000 de Monistrol-sur-Loire organise un tirage au sort jusqu’au 31 décembre pour tout achat d’une monture et de ses verres (hors 100 % santé). Le dispositif propose des lots variés, dont une paire de lunettes de soleil d’une valeur de 150 €, ainsi que des accessoires pour enfants.",
+  "corps": "## Jeu jusqu'au 31 décembre : une paire de lunettes de soleil à gagner\nL’opération, valable jusqu’au 31 décembre, s’applique à chaque client qui achète une monture et ses verres, à l’exclusion des produits labellisés 100 % santé. Chaque achat donne droit à un tirage au sort. Le premier lot consiste en une paire de lunettes de soleil au choix, d’une valeur maximale de 150 €, disponible directement en magasin. D’autres récompenses incluent des sacs, des casquettes, des trousses ou des chaînes, destinées à diversifier les plaisirs des gagnants.\n\n## Lunettes connectées présentées comme idées cadeaux\nDans le même temps, Optic 2000 met en avant des modèles de lunettes connectées comme suggestions de Noël. Parmi elles, la nouvelle génération de Ray‑Ban Meta, présentée avec un design épuré, un ajustement amélioré et six micros intégrés pour un son plus clair. La gamme Oakley Meta, quant à elle, associe la monture Oakley à l’assistant Meta AI, une caméra de 12 MP capable d’enregistrer en vidéo 3 K, et un système audio sans fil.\n\nLe dispositif prévoit également une participation des plus jeunes. Les enfants tirent au sort des cadeaux adaptés à leur âge, tels que des stylos, des graines à planter ou des bonbons. L’ensemble de l’opération vise à dynamiser les ventes de fin d’année tout en proposant des idées de présents pour les fêtes de fin d’année.",
+  "mots_cles": [
+    "Optic 2000",
+    "jeu cadeau",
+    "lunettes de soleil",
+    "lunettes connectées",
+    "Monistrol-sur-Loire"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-05T10:19:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tour_Auto_Optic_2000_Edition_2018_%281%29.jpg/1280px-Tour_Auto_Optic_2000_Edition_2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Auto_Optic_2000_Edition_2018_(1).jpg",
+    "legende": "Tour Auto Optic 2000 - Grand Palais",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Auto Optic 2000 Edition 2018 (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Commère 43",
+      "titre": "Monistrol-sur-Loire : des cadeaux à gagner tout le mois de décembre chez Optic 2000",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ3pIRGljYi1kMVF1bTZpTXp2NEFZb05pRlBHZDVPZGhYUzFDNmIzY0puNi1FcG5wMWc4ZTdwZEt0eUN3T0JpbTAzZW81ZDRGWTcxcGo0bW9iRlg4aTl6QXVlUnBiY09iZTRzOVRDMlRmUlB1blJEOEticWlKd3NFRmkyMk5pcmFpaklxWGNsSlNRMTZHeWxweExQUTJfcmozdXJuOEpWbmk5cmZBMWROajdQa0RObjZGYjJFRE5xVmdPZ2tLZUw4b3ZvamxkNTM4?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
