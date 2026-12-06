@@ -127,6 +127,16 @@ def carte(x, variante=""):
             f'<h3>{e(x["titre"])}</h3>{chapeau}{quand}</div></a></article>')
 
 
+def pub(nom):
+    """Bloc d'annonce AdSense manuel, seulement si son numéro d'emplacement est renseigné dans config.yaml."""
+    slot = str((SITE.get("adsense_emplacements") or {}).get(nom) or "").strip()
+    if not (SITE.get("adsense_client") and slot):
+        return ""
+    return (f'<div class="pub"><ins class="adsbygoogle" style="display:block" data-ad-client="{e(SITE["adsense_client"])}" '
+            f'data-ad-slot="{e(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>')
+
+
 def tete_pub():
     s = ""
     if SITE.get("adsense_client"):
@@ -516,7 +526,7 @@ def page_article(a, tous):
 <a class="etiquette" href="{lien_rub(rub)}">{e(nom_rub(rub))}</a>
 <h1>{e(a['titre'])}</h1><p class="chapeau">{e(a['chapeau'])}</p>
 <p class="meta">Par <a href="/a-propos">la rédaction</a>{responsable_html(a)} · publié le <time datetime="{a['publie_le']}">{date_longue(a['publie_le'])}</time></p></header>
-{figure_photo(a.get("photo"), a["titre"])}<div class="texte">{corps}</div>{sources}
+{figure_photo(a.get("photo"), a["titre"])}{pub("article_haut")}<div class="texte">{corps}</div>{pub("article_bas")}{sources}
 <aside class="mention-ia">{e(SITE["mention_ia"])}</aside></article>{bloc_newsletter("article")}{bloc_a_lire("À lire aussi", a_lire(a, tous))}"""
     img = image_de(a)
     head = (ld_article("NewsArticle", a["titre"], a["chapeau"], url, a["publie_le"], None, img, nom_rub(rub), responsable_de(a))

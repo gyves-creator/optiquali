@@ -197,3 +197,5 @@ figcaption a { text-decoration: underline; }
 .nl-mentions { flex-basis: 100%; font-size: 12.5px !important; color: #c5d8ec !important; }
 .nl-mentions a { color: #fff; text-decoration: underline; }
 @media (max-width: 900px) { .newsletter { grid-template-columns: 1fr; } }
+
+.pub{margin:1.5rem 0;min-height:100px;text-align:center}

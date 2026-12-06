@@ -13,6 +13,10 @@ site:
   afficher_sources: true
   # Compte AdSense (le même que libelille.fr, d'après l'ancien ads.txt). Laisse vide pour ne pas afficher de publicité.
   adsense_client: "ca-pub-2944434087067586"
+  # numéros d'« emplacements publicitaires » créés dans AdSense (Annonces → Par bloc d'annonces) ; vide = pas de bloc
+  adsense_emplacements:
+    article_haut: ""
+    article_bas: ""
   # Google Analytics 4 (facultatif) : identifiant du type G-XXXXXXX
   ga4: "G-WELRZ95KGY"
   contact: "contact@optiquali.fr"
