@@ -1,0 +1,33 @@
+{
+  "slug": "optic-2000-mobilise-cite-princes-telethon-2026",
+  "titre": "Optic 2000 mobilise la cité des princes pour le Téléthon 2026",
+  "chapeau": "Le 5 décembre 2026, l’équipe locale d’Optic 2000 a participé à la mobilisation générale du Téléthon dans la cité des princes. Julia et Bertrand Richard, engagés depuis six ans, ont coordonné les animations, dont le traditionnel tour de vélo du Vaucluse.",
+  "corps": "## Participation locale d’Optic 2000 le 5 décembre\nLe samedi 5 décembre 2026, l’équipe d’Optic 2000, représentée par Julia et Bertrand Richard, a rejoint la mobilisation générale du Téléthon dans la cité des princes. Leur présence s’inscrit dans un engagement de six ans aux côtés de l’événement caritatif, période pendant laquelle ils ont acquis une maîtrise complète de la logistique et développé de nombreuses animations.\n\n## Tour de vélo du Vaucluse, animation phare\nParmi les activités proposées, le traditionnel tour de vélo du Vaucluse a été organisé, comme chaque année, pour rassembler participants et soutiens autour de la collecte de fonds. Les Richard ont coordonné le parcours et les points de ravitaillement, assurant le bon déroulement de l’événement.\n\n## Un rôle logistique consolidé\nAu fil des éditions, l’équipe locale d’Optic 2000 a élargi son offre d’animations, intégrant jeux, stands d’information et espaces de rencontre. Cette évolution reflète une expérience accumulée, permettant de répondre aux besoins des bénévoles et des visiteurs tout en soutenant la recherche financée par le Téléthon.\n\n## Une présence continue dans la cité des princes\nL’implication d’Optic 2000 dans le Téléthon renforce la visibilité de l’enseigne au sein de la communauté locale. En mobilisant ses salariés et en offrant des activités ludiques, l’enseigne contribue à la dynamique de solidarité qui caractérise l’événement chaque année.",
+  "mots_cles": [
+    "Téléthon",
+    "Optic 2000",
+    "mobilisation",
+    "Vaucluse",
+    "animation"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-06T13:27:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tour_Auto_Optic_2000_Edition_2018_%2811%29.jpg/1280px-Tour_Auto_Optic_2000_Edition_2018_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Auto_Optic_2000_Edition_2018_(11).jpg",
+    "legende": "Tour Auto Optic 2000 - Grand Palais",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Auto Optic 2000 Edition 2018 (11).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Orange Mobilisation générale pour l’édition 2026 du Téléthon",
+      "url": "https://www.ledauphine.com/sante/2026/12/05/mobilisation-generale-pour-l-edition-2026-du-telethon"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
