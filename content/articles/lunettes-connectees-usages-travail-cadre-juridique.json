@@ -1,0 +1,42 @@
+{
+  "slug": "lunettes-connectees-usages-travail-cadre-juridique",
+  "titre": "Lunettes connectées : usages au travail et cadre juridique",
+  "chapeau": "Les lunettes connectées, équipées de micro et de caméra, suscitent un engouement croissant mais posent des questions de légalité en entreprise. Leur utilisation sans autorisation peut entraîner des sanctions pénales et disciplinaires.",
+  "corps": "## Fonctions et essor des lunettes connectées\nInventées il y a une quinzaine d’années, les lunettes connectées connaissent aujourd’hui une diffusion plus large. Elles offrent la lecture de musique, la prise d’appels, l’interaction avec des assistants vocaux et, dans certains modèles, des verres correcteurs. Le petit dispositif intégré dans la branche de la lunette peut contenir un microphone et une caméra, permettant d’enregistrer ou de filmer en continu.\n\n## Enregistrement et respect de la vie privée au bureau\nLe droit du travail encadre strictement la captation d’images et de sons sans consentement. Un salarié qui enregistre une réunion d’équipe avec ses lunettes, sans l’accord de l’employeur ou des collègues, s’expose à une sanction pouvant aller jusqu’au licenciement. De plus, la personne filmée à son insu peut porter plainte pour atteinte à la vie privée, ce qui expose le contrevenant à une amende pouvant atteindre 45 000 €, voire un an d’emprisonnement.\n\n## Obligations des employeurs et des salariés\nLes employeurs ont l’obligation de garantir la sécurité physique et mentale de leurs équipes, ce qui inclut la protection contre les intrusions technologiques non autorisées. La recommandation juridique consiste à préciser dans le règlement intérieur les modalités d’usage des lunettes connectées, afin d’éviter tout usage détourné. À l’inverse, les dirigeants ne sont pas autorisés à se servir de ces appareils pour surveiller leurs salariés sans information préalable.\n\n## Cadre légal applicable\nL’objet n’est pas prohibé par la loi, mais son usage devient illégal dès lors qu’il porte atteinte à la vie privée d’autrui ou qu’il contrevient aux règles internes de l’entreprise. Les sanctions prévues couvrent tant les aspects disciplinaires que pénaux, rappelant la nécessité d’une vigilance accrue dans le déploiement de ces technologies au sein des organisations.",
+  "mots_cles": [
+    "lunettes connectées",
+    "vie privée",
+    "législation",
+    "travail",
+    "enregistrement"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-06T10:14:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Google_Glass_Explorer_Edition.jpeg/1280px-Google_Glass_Explorer_Edition.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ted Eytan",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Glass_Explorer_Edition.jpeg",
+    "legende": "Google's augmented reality head mounted display as glass form",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "franceinfo",
+      "titre": "Peut-on jouer à James Bond, au travail, avec des lunettes connectées ?",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWEhjbVBxemlrZDJqXzUwMGRYQjFRODJ5dW40clo3Rk83OWpySEFzUko5a1BUaGVETWUzYUFvbG1NWnA2SUQyUHJSV0RhWlVSejJqQ2JkTnRQT2RpNFBXbllCb0NGQkg4NG11VkZkNW1hR21seW53VThnbmFJVnQ2TXNyZUVHWmRSczNoS0tIVDVndW5kaGJFY25NMVFXNWQ4LUd2aHRsQnVaLVpvMU5Sa2ZoX1FyWTh4ZG5IeDYyUnJHOVMzSi1HUGQ3ZTQ5M1N4?oc=5"
+    },
+    {
+      "media": "France Info",
+      "titre": "Peut-on jouer à James Bond, au travail, avec des lunettes connectées ?",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/peut-on-jouer-a-james-bond-au-travail-avec-des-lunettes-connectees_8272814.html"
+    },
+    {
+      "media": "Éditions Tissot",
+      "titre": "Comment gérer l’arrivée des lunettes connectées au travail sans enfreindre la loi ?",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUldGbjUxeW16dnZXTGhIcmt1R1Z3RWgwM1pnUlJWVzlvMGM2QWpEdlZFTndyczNuNXFPNVZaSGNIN2JnMmFtUlh3Q1VKSzd0TGVCelpOTXR1V3ZVWGk1d2RScXZfQmdwLXlVZDR5WTc2aXp4UDhXZlBmOXhfd3d0SWJuek9SWUZhRjNPTWVOSjhyRGZaSVF5cDNxOVkxTHY0cHhvNmF0Z3NrOE55RW1FSFpvWUxjbVJnWm1GdWNlWHFEWi0xSHZtVjhwYzNiLUFNODJ6eg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
