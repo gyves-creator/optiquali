@@ -1,0 +1,37 @@
+{
+  "slug": "recrutement-difficile-malgre-53-550-opticiens-france",
+  "titre": "Recrutement difficile malgré 53 550 opticiens en France",
+  "chapeau": "Le nombre d'opticiens‑lunetiers a augmenté de 4,6 % en un an pour atteindre 53 550, selon la Drees. Pourtant, plus de six opticiens sur dix déclarent rencontrer des obstacles majeurs pour embaucher du personnel qualifié.",
+  "corps": "## 53 550 opticiens recensés, +4,6 % en un an\nLa Drees indique que la profession compte 53 550 praticiens au 1er janvier 2026, soit une progression de 4,6 % par rapport à l’année précédente. Cette hausse du nombre de diplômés ne se traduit pas automatiquement en amélioration du recrutement au sein des magasins d’optique.\n\n## 62,6 % des employeurs confrontés à des difficultés\nUn sondage mené auprès de plus de 400 employeurs du secteur révèle que 44,1 % rencontrent toujours d’importantes difficultés, tandis que 18,5 % constatent une légère amélioration mais restent freinés par des obstacles. Au total, 62,6 % des répondants déclarent des problèmes de recrutement, contre 37,4 % qui n’en rencontrent pas de majeurs.\n\nLes freins principaux sont le manque de candidats qualifiés ou expérimentés (37,9 % des réponses), les attentes salariales jugées incompatibles avec la rentabilité des magasins (21,2 %), et un décalage entre les horaires proposés et les souhaits des candidats (11,6 %). Un petit pourcentage (2,2 %) signale un manque d’engagement et un turn‑over élevé. En revanche, 27,2 % des employeurs ne rencontrent aucune difficulté particulière.\n\nCes résultats montrent que la simple augmentation du nombre d’opticiens ne suffit pas à répondre aux besoins des boutiques. Les employeurs doivent désormais concilier exigences de qualification, exigences salariales et conditions de travail pour attirer les profils recherchés.",
+  "mots_cles": [
+    "recrutement optique",
+    "opticiens",
+    "Drees",
+    "salaire",
+    "qualification"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-06T06:18:00+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Beim_Optiker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Anonymous Unknown author (illegibly signed)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Beim_Optiker.jpg",
+    "legende": "Beim Optiker. Mischtechnik, undeutlich signiert. 31 x 25,5 cm",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Malgré la hausse du nombre d'opticiens, les employeurs peinent toujours à recruter",
+      "url": "https://www.acuite.fr/actualites/profession/metier/malgre-la-hausse-du-nombre-dopticiens-les-a339024"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Malgré la hausse du nombre d'opticiens, les employeurs peinent toujours à recruter",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd011Ni1HVndYWlk0WDBKVTB1aEpEcHQ1RDJvR0ZScGkxREJlbWdpZUE5c2h6aEU3UjF1akpJaF8zdnNjaGdMUTBOUWZ2c3g0MC1ON1ZFNnlYZHFURnItSlk4SzdObkhHX0xGdk1xcDlqLVpWdXV2VnN1ZkpRY084dEdPRjVCXzBqaVZ2eTlhRmdzMm1zdUk1MkVkOUVLMjN0UXc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

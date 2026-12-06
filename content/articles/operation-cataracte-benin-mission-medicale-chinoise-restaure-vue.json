@@ -1,0 +1,37 @@
+{
+  "slug": "operation-cataracte-benin-mission-medicale-chinoise-restaure-vue",
+  "titre": "Opération cataracte au Bénin : la mission médicale chinoise restaure la vue à Abomey",
+  "chapeau": "Une équipe d’ophtalmologues chinois a opéré gratuitement près de 300 patients atteints de cataracte dans le cadre du projet « Marche vers la lumière ». Les interventions, menées au Centre hospitalier départemental du Zou et des Collines, ont permis à plusieurs seniors de retrouver la vision.",
+  "corps": "## Environ 300 cataractes opérées à Abomey\nLe projet « Marche vers la lumière », lancé le 24 novembre 2026 à Abomey, prévoit d’opérer gratuitement une trentaine de patients chaque jour jusqu’au 8 décembre. L’objectif affiché est de traiter près de 300 Béninois atteints de cataracte au Centre hospitalier départemental du Zou et des Collines. L’équipe médicale provient de la région autonome du Hui, dans le Ningxia (nord‑ouest de la Chine), et travaille aux côtés de la 28e mission médicale chinoise au Bénin ainsi que d’ophtalmologues locaux.\n\n## Témoignages de bénéficiaires\nParmi les premiers opérés, Roger Wediwedi, commerçant de 68 ans, a déclaré avoir « vu la nature éclairée par le soleil » après l’intervention. Célestin Ayadji, retraité du BTP âgé de 65 ans, a souligné que la prise en charge gratuite était la seule option qui lui permettait de se faire soigner, le coût des chirurgies étant autrement prohibitif. Le directeur des soins du CHD du Zou et des Collines, Roméo Kossou, a rappelé que la prévalence des maladies oculaires reste très élevée dans les départements du Zou et des Collines, d’où l’engouement pour ces consultations gratuites.\n\n## Historique de la coopération sino‑béninoise\nSelon l’ambassadeur de Chine au Bénin, Zhang Wei, la première édition de « La marche vers la lumière », lancée en novembre 2023, avait déjà permis à 232 patients béninois de retrouver la vue. Dans le cadre de ce partenariat, deux médecins béninoises ont suivi une formation approfondie en ophtalmologie à Ningxia, avec l’objectif de renforcer les compétences locales à leur retour.\n\n## Déroulement de la journée opératoire\nVers 9 h 30, une dizaine de patients attendaient sur un banc devant le bloc opératoire, vêtus de blouses, de charlottes et de chaussures stérilisées. L’équipe chinoise, épaulée par les spécialistes béninois, procédait aux interventions selon les protocoles standards de la chirurgie de la cataracte, qui consiste à retirer le cristallin opacifié et à le remplacer par une lentille artificielle.",
+  "mots_cles": [
+    "cataracte",
+    "Bénin",
+    "coopération sino-béninoise",
+    "chirurgie oculaire",
+    "Marche vers la lumière"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-06T06:18:12+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Place_Goho_Abomey.jpg/1280px-Place_Goho_Abomey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rachad sanoussi",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Place_Goho_Abomey.jpg",
+    "legende": "Place Goho Abomey",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "新华网",
+      "titre": "(Multimédia) Bénin : des patients atteints de cataracte retrouvent la vue grâce à des experts chinois (REPORTAGE)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBVFRkVmcwdHJtZV9PRlY2QXYzcWF1X2dwTmtqYkJ4UVZNT1RaMEhLVURZM0htb0hVaU1YVFF2U1RWSC0wdVZndUVjTXFvWDVUNlNGZUtSNGFyTk1KNVJYX25fdHVwSVZUQkZTMGkzNWFYWkVNWENKRmdpcw?oc=5"
+    },
+    {
+      "media": "Xinhua - french.news.cn",
+      "titre": "Bénin : des patients atteints de cataracte retrouvent la vue grâce à des experts chinois (REPORTAGE)",
+      "url": "https://french.news.cn/20261204/bada5c701dbd4f8ba1d05acf8a6a0693/c.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
