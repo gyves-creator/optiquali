@@ -1,0 +1,33 @@
+{
+  "slug": "morez-vision-premiere-edition-salon-optique-36-stands",
+  "titre": "Morez Vision, première édition du salon d’optique avec 36 stands",
+  "chapeau": "Le 2 décembre, le lycée de Morez a accueilli la toute première édition du salon rebaptisé Morez Vision. L’événement a réuni 36 exposants et 32 professionnels de la lunetterie.",
+  "corps": "## Premier salon sous le nom Morez Vision\nLa rencontre a eu lieu le 2 décembre au sein du lycée de Morez, qui héberge chaque année un salon dédié à l’optique et à la lunetterie. Cette édition marque le changement de nom du rendez‑vous, désormais appelé Morez Vision, tout en conservant la même vocation de vitrine professionnelle.\n\n## 36 stands d’exposants\nAu total, 36 stands ont été installés, offrant aux visiteurs un panorama des dernières nouveautés en matière de montures, de verres et d’équipements de mesure. Les exposants, issus de divers secteurs de la chaîne d’approvisionnement, ont présenté leurs produits aux opticiens, aux étudiants et aux visiteurs curieux.\n\n## 32 lunetiers présents\nParmi les participants, 32 lunetiers ont animé des démonstrations et des échanges techniques. Leur présence a permis d’aborder les tendances de la lunetterie, les avancées en matière de traitements de verres et les exigences croissantes des consommateurs en matière de style et de confort.\n\n## Réaction de la direction du lycée\nLa proviseure du lycée, Christine Flamme, a exprimé sa satisfaction en soulignant la croissance du salon depuis sa création, il y a trente‑neuf ans. Elle a déclaré être fière de voir l’événement s’étendre et de contribuer à la dynamique locale de l’optique.\n\nLe succès de cette première édition sous le nouveau nom suggère que Morez Vision pourra devenir un point de référence annuel pour les acteurs du secteur, tout en renforçant les liens entre les établissements éducatifs et les entreprises spécialisées.",
+  "mots_cles": [
+    "salon d'optique",
+    "Morez Vision",
+    "lunetterie",
+    "exposants",
+    "lycée de Morez"
+  ],
+  "rubrique": "evenements",
+  "publie_le": "2026-12-06T17:11:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Morez%2C_les_rives_de_la_Bienne_et_le_lyc%C3%A9e_Victor-B%C3%A9rard.jpg/1280px-Morez%2C_les_rives_de_la_Bienne_et_le_lyc%C3%A9e_Victor-B%C3%A9rard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikipedro",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Morez,_les_rives_de_la_Bienne_et_le_lyc%C3%A9e_Victor-B%C3%A9rard.jpg",
+    "legende": "Les rives de la Bienne et le lycée Victor-Bérard de Morez.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Morez, les rives de la Bienne et le lycée Victor-Bérard.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Morez. Rebaptisé Morez Vision, le salon d’optique veut voir loin",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2lWSldhOFRucTdiY09KdVBvdHVuZWZvcDNRdVhzN0JCTlRuMnhxMi1YM1hycmF4SUtYdlVLaElMdkMxLVlCb2pueTFDRHBxZVcxUVF3NGJCTjhndTZpM1kyUENneGdBMVNDMlc2MnVBWDJPMDBtbzFGYUl2eExBLVlRb3VOeFEtR2NFS1BpbWhWUDFaVjZ4cGVzMVZEbEl0X18w?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
