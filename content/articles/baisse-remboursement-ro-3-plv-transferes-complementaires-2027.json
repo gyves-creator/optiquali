@@ -1,0 +1,38 @@
+{
+  "slug": "baisse-remboursement-ro-3-plv-transferes-complementaires-2027",
+  "titre": "Baisse du remboursement du RO : 3 % du PLV transférés aux complémentaires en 2027",
+  "chapeau": "À compter du 1er janvier 2027, la participation de l'assuré aux produits de la LPP augmentera, réduisant le taux de remboursement du régime obligatoire (RO) pour les montures et verres de classe A. Cette évolution devrait faire passer 3 % du prix limite de vente (PLV) du RO aux organismes complémentaires d'assurance maladie (Ocam).",
+  "corps": "## Participation de l'assuré rehaussée à 50‑60 % de la base de remboursement\nLe décret n° 2026‑810 du 21 août 2026 modifie la fourchette de participation de l'assuré pour les produits et prestations inscrits sur la LPP, la faisant passer de 40‑50 % à 50‑60 % de la base de remboursement. Cette mesure s'appliquera dès le 1er janvier 2027.\n\n## Taux de remboursement du régime obligatoire revu à la baisse\nLe projet d'avenant 53 au cahier des charges SESAM‑Vitale indique que, pour les montures et les verres de classe A, le taux de remboursement du RO passerait de 60 % à 50 % de la base de remboursement. La base de remboursement des équipements de classe A correspond à 30 % du prix limite de vente (PLV). En réduisant le taux de 60 % à 50 % de cette base, le RO couvrirait 3 % de moins du PLV.\n\n## Transfert de 3 % du PLV vers le régime complémentaire\nSi les tarifs restent inchangés et que la facturation s'effectue au PLV, la part supplémentaire de 3 % du PLV sera prise en charge par les organismes complémentaires d'assurance maladie (Ocam) dans le cadre des contrats responsables. Le taux de 50 % figure pour l’instant dans une version provisoire du document technique ; les arrêtés fixant les taux définitifs sont attendus le 15 décembre 2026. La confirmation de ce taux est donc conditionnée à la publication de ces arrêtés avant son entrée en vigueur.\n\n## Absence d'information pour les équipements de classe B\nL'avenant 53 ne précise pas le taux qui sera appliqué aux équipements de classe B.",
+  "mots_cles": [
+    "remboursement",
+    "régime obligatoire",
+    "prix limite de vente",
+    "optique",
+    "complémentaire"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-07T10:42:26+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Caisse_Nationale_de_S%C3%A9curit%C3%A9_Sociale_du_Togo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Baname LARE",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caisse_Nationale_de_S%C3%A9curit%C3%A9_Sociale_du_Togo.jpg",
+    "legende": "établissement droit privé du Togo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Caisse Nationale de Sécurité Sociale du Togo.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "100 % Santé : la baisse du remboursement du RO pourrait transférer 3 % du PLV aux Ocam dès 2027",
+      "url": "https://www.acuite.fr/actualites/profession/regime-complementaire/100-sante-la-baisse-du-remboursement-du-ro-a339092"
+    },
+    {
+      "media": "Acuité",
+      "titre": "100 % Santé : la baisse du remboursement du RO pourrait transférer 3 % du PLV aux Ocam dès 2027",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0lXbHM1WFZKNTRiSGhHVVo4a1ZVbFFJUjVmWGczN1V6V2Vtdks5WUlrZzNXRUU1WFc4TmFiWkd4TnJxNzJRM2N1Z2NtTWJzM3dmR2JaaFp6QTljckgyTHR2WXNFYkI2eWpCeDlrYkxQMkZtZ2c2WThNSUdjYWFHR3VVcWtmazhzOHB5QUswVUdIVVdadjZpdVIzQnBOV1RmRGtWNVFtbFMtdWVRZ2FxMHotc29GLWM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
