@@ -36,5 +36,24 @@
       "Krys poursuit son histoire avec le Tour de France et met à l’honneur les coureurs français",
       "Krys poursuit son histoire avec le Tour de France et met à l’honneur les coureurs français"
     ]
+  },
+  {
+    "titre": "EssilorLuxottica progresse de plus de 4 % en quatre séances",
+    "texte": "L’action du groupe optique‑lunetterie a gagné plus de 4 % sur quatre séances, soutenue par un redressement en milieu de matinée sur un marché parisien légèrement haussier après un net recul mensuel.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-07T12:45:25+00:00",
+    "titres_sources": [
+      "L'action EssilorLuxottica rebondit de plus de 4 % en quatre séances",
+      "L'action EssilorLuxottica rebondit de plus de 4 % en quatre séances"
+    ]
+  },
+  {
+    "titre": "Milan : indices calmes, Amplifon en hausse",
+    "texte": "Sur la Bourse de Milan, les indices affichent peu d’animation et des volumes restreints, le secteur des services publics recule tandis que les titres d’Amplifon progressent.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-07T12:45:25+00:00",
+    "titres_sources": [
+      "Bourse de Milan : indices peu animés, volumes limités, utilities en baisse, Amplifon en hausse"
+    ]
   }
 ]
