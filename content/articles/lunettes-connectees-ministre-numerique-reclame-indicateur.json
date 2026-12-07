@@ -1,0 +1,33 @@
+{
+  "slug": "lunettes-connectees-ministre-numerique-reclame-indicateur",
+  "titre": "Lunettes connectées : la ministre du Numérique réclame un indicateur d'enregistrement plus visible",
+  "chapeau": "Les lunettes équipées de caméras suscitent des inquiétudes sur la protection de la vie privée. La ministre du Numérique appelle à un dispositif d'alerte uniforme au niveau européen.",
+  "corps": "## Lumière indicatrice jugée insuffisante\nLes modèles récents de lunettes connectées intègrent un petit témoin lumineux censé signaler un enregistrement en cours. Selon la ministre du Numérique, ce signal « trop light » ne garantit pas une protection suffisante des personnes filmées à leur insu. Elle estime que l’actuel dispositif ne permet pas aux usagers de reconnaître aisément une captation d’image dans les transports ou dans la rue.\n\n## Vers un système d'alerte uniformisé\nLors d’une interview le 6 décembre, la ministre a indiqué que la France, l’Allemagne et l’Espagne soutiennent une harmonisation des règles au sein de l’Union européenne. Aucun dispositif précis n’a été présenté, mais l’idée d’un témoin lumineux plus visible, voire d’un signal sonore, a été évoquée. L’objectif affiché est de concilier l’innovation technologique avec le respect des droits individuels.\n\n## Pas d’interdiction, mais une vigilance accrue\nVanessa Matz, porte‑parole du gouvernement, a souligné l’utilité des lunettes connectées pour les personnes en situation de handicap et pour certains professionnels. Elle ne préconise pas d’interdire la commercialisation de ces appareils, mais insiste sur la nécessité de rendre les enregistrements plus transparents. Des plaintes ont déjà été déposées en Belgique et aux Pays‑Bas, témoignant d’une préoccupation croissante au niveau européen.\n\n## Déclarations de la ministre\n« C’est important que ça fonctionne, mais que ça fonctionne aussi dans la protection des personnes », a conclu la ministre, rappelant que la technologie doit s’accompagner de garanties claires pour les citoyens.",
+  "mots_cles": [
+    "lunettes connectées",
+    "vie privée",
+    "indicateur lumineux",
+    "norme européenne",
+    "protection des données"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-07T09:00:13+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/SAKURAKO_-_New_eyeglasses._%2835252774261%29.jpg/1280px-SAKURAKO_-_New_eyeglasses._%2835252774261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MIKI Yoshihito from Sapporo City, Hokkaido, Japan",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SAKURAKO_-_New_eyeglasses._(35252774261).jpg",
+    "legende": "My daughter. 視力が更に落ちてしまい、眼鏡の常用が必要になってしまった櫻子。度数アップのために買い直し。サイズも成長に合わせて少し大きくしました。 (櫻子、8歳8ヶ月)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:SAKURAKO - New eyeglasses. (35252774261).jpg"
+  },
+  "sources": [
+    {
+      "media": "RTL",
+      "titre": "Vous pourriez être filmé à votre insu dans de nombreux endroits : « La vie privée des gens n’est pas garantie totalement », affirme la ministre chargée du Numérique",
+      "url": "https://www.rtl.be/actu/belgique/societe/vous-pourriez-etre-filme-votre-insu-dans-de-nombreux-endroits-la-vie-privee-des/2026-12-07/article/809013"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
