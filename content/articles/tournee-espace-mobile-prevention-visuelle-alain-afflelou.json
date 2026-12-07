@@ -1,0 +1,38 @@
+{
+  "slug": "tournee-espace-mobile-prevention-visuelle-alain-afflelou",
+  "titre": "Tournée de l’espace mobile de prévention visuelle Alain Afflelou",
+  "chapeau": "Le groupe Afflelou et la Fondation Alain Afflelou ont conduit pendant six semaines un véhicule de prévention visuelle dans 14 villes de zones sous‑dotées. Au terme de 20 journées de dépistage, 125 téléconsultations ophtalmologiques ont été réalisées, accompagnées de 114 comptes‑rendus médicaux.",
+  "corps": "## 14 villes, 5 régions, 11 départements en zones sous‑dotées\nLancée à l’automne 2026, la première tournée a parcouru 14 municipalités réparties dans 11 départements où le nombre d’ophtalmologistes reste inférieur à 7 pour 100 000 habitants. Le circuit s’est déroulé dans les régions Grand Est, Auvergne‑Rhône‑Alpes, Centre‑Val de Loire, Nouvelle‑Aquitaine et Île‑de‑France, pendant six semaines.\n\n## 125 téléconsultations et 16 réorientations en présentiel\nSur 20 journées de dépistage, 23 opticiens bénévoles ont accueilli les usagers, effectué un examen de la vue à distance avec des appareils Nidek et transmis les données à un orthoptiste. Le diagnostic a été validé en temps réel via la plateforme Medadom, avec prise de rendez‑vous sur Doctolib. Au total, 125 téléconsultations ont abouti à 114 comptes‑rendus médicaux et à 16 renvois vers un ophtalmologiste en cabinet. Le véhicule, aménagé par le fabricant Gruau, a bénéficié du soutien de l’association Medico Lions Clubs de France.\n\n## Retours des usagers et perspectives\nParmi les 52 tests auditifs réalisés, les bénéficiaires ont qualifié l’initiative « innovante » et « agréable, rapide et claire », soulignant un « accès plus rapide aux soins visuels ». Le groupe Afflelou a indiqué que cette première expérience constitue un point de départ pour étendre le service aux territoires encore sous‑servis.",
+  "mots_cles": [
+    "prévention visuelle mobile",
+    "téléconsultation ophtalmologique",
+    "déserts médicaux",
+    "opticiens bénévoles",
+    "Alain Afflelou"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-07T14:38:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/20170811_109_yverdon.jpg/1280px-20170811_109_yverdon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean Housen",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20170811_109_yverdon.jpg",
+    "legende": "Vue d'Yverdon-les-Bains dans le canton de Vaud en Suisse.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:20170811 109 yverdon.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Bilan positif pour la première tournée de l’espace mobile de prévention visuelle Alain Afflelou",
+      "url": "https://www.acuite.fr/actualites/profession/bilan-positif-pour-la-premiere-tournee-de-lespace-a339101"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Bilan positif pour la première tournée de l’espace mobile de prévention visuelle Alain Afflelou",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNDFpSk1PcEp4SUk3QU54N1hpUFVEUlhlTkFHVGxOa1RTV2NYTlM1WVNwVW16aHRrTjNmZTgyay0tYldiakNYZGVmek5TT3B1MWZXMUE5ZkFWTUJzOFBQV0Z3V1BTZGRabzkzemtOYVRxSmMtSlFLYWVWeE54MHpKQjF2cF9nQTkyRXNIci1KaVZTcGR1WklraTJnenhOWmxualBN?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

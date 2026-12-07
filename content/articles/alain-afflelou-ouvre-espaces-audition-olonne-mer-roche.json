@@ -1,0 +1,33 @@
+{
+  "slug": "alain-afflelou-ouvre-espaces-audition-olonne-mer-roche",
+  "titre": "Alain Afflelou ouvre des espaces d’audition à Olonne-sur-Mer et La Roche",
+  "chapeau": "Le groupe Alain Afflelou a installé des salles d’audioprothèse dans ses boutiques d’Olonne-sur-Mer et de La Roche-sur-Yon. Ces espaces offrent des bilans auditifs gratuits, la vente d’appareils et de protections sur mesure, ainsi qu’un suivi conforme aux exigences réglementaires.",
+  "corps": "## Olonne-sur-Mer : un nouveau service d’audition\nLe magasin Alain Afflelou d’Olonne-sur-Mer, installé en face du centre E.Leclerc depuis 2014, a finalisé l’aménagement d’une salle dédiée à l’audioprothèse. L’espace, entièrement insonorisé, répond à des normes techniques strictes et est calibré tous les deux ans pour garantir la fiabilité des mesures. Les clients peuvent y réaliser des tests auditifs gratuits, sur rendez‑vous et sans limite d’âge, puis choisir un appareil auditif ou des protections auditives personnalisées. L’audioprothésiste Marion James, diplômée d’État, assure les examens et conseille les usagers. En cas de besoin d’un appareil, une prescription d’un ORL reste obligatoire.\n\n## La Roche-sur‑Yon : le même concept déployé\nDans la boutique de La Roche‑sur‑Yon, située place Napoléon depuis 1987, le même dispositif a été mis en place. La cabine d’examen, également insonorisée, suit les mêmes exigences de calibration. Les tests auditifs gratuits sont proposés sur rendez‑vous, et les clients peuvent acquérir des appareils auditifs, des protections sur mesure ou des casques antibruit. Marion James intervient également dans ce magasin, épaulée par des assistants audio et les équipes d’optique.\n\n## Cadre organisationnel et avantages financiers\nLes deux points de vente s’inscrivent dans le réseau géré par Sylvine Kohler et sa fille Marion, qui supervisent huit magasins d’optique en Vendée (quatre Alain Afflelou et quatre sous l’enseigne Kohler Opticiens). L’ensemble de leurs équipes compte 45 collaborateurs. Certains appareils sont éligibles au dispositif « 100 % Santé », permettant une prise en charge totale sans reste à charge pour le patient. L’enseigne propose également les piles pendant les quatre années de validité de l’appareil et offre une seconde paire pour un euro supplémentaire. En cas de perte ou de vol, un matériel de prêt peut être mis à disposition.",
+  "mots_cles": [
+    "audition",
+    "audioprothèse",
+    "Alain Afflelou",
+    "tests gratuits",
+    "Vendée"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-07T14:39:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A_Kuznetsov_-_Roland-Garros_2012-IMG_3623.jpg/1280px-A_Kuznetsov_-_Roland-Garros_2012-IMG_3623.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Poudou99",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Kuznetsov_-_Roland-Garros_2012-IMG_3623.jpg",
+    "legende": "Andrey Kuznetsov à Roland-Garros le 27 mai 2012, match contre Jo-Wilfried Tsonga. Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A Kuznetsov - Roland-Garros 2012-IMG 3623.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "À Olonne-sur-Mer, Alain Afflelou s'équipe d'un nouvel espace pour l'audition et complète son expertise",
+      "url": "https://actu.fr/publi-communique/a-olonne-sur-mer-alain-afflelou-s-equipe-d-un-nouvel-espace-pour-l-audition-et-complete-son-expertise_65139157.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
