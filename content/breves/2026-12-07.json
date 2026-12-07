@@ -55,5 +55,24 @@
     "titres_sources": [
       "Bourse de Milan : indices peu animés, volumes limités, utilities en baisse, Amplifon en hausse"
     ]
+  },
+  {
+    "titre": "Le gang Emperador réclame 80 M$ à Nestlé via le dark web",
+    "texte": "Le groupe Emperador aurait publié, le dimanche 6 décembre au soir, une demande de rançon de 80 millions de dollars adressée à Nestlé sur un site du dark web. Cette exigence suit des menaces similaires portées contre Afflelou et Holcim.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-07T14:09:59+00:00",
+    "titres_sources": [
+      "Après Afflelou et Holcim, le gang Emperador s'attaque à Nestlé et réclame 80 millions de dollars",
+      "Après Afflelou et Holcim, le gang Emperador s’attaque à Nestlé et réclame 80 millions de dollars"
+    ]
+  },
+  {
+    "titre": "Des places disponibles pour le DIU Réhabilitation de l’audition 2027",
+    "texte": "Il resterait encore quelques places disponibles pour le DIU Réhabilitation de l’audition, formation prévue pour 2027. Les candidats intéressés sont invités à contacter l’établissement afin de finaliser leur inscription.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-07T14:09:59+00:00",
+    "titres_sources": [
+      "DIU Réhabilitation de l’audition : encore quelques places pour 2027"
+    ]
   }
 ]
