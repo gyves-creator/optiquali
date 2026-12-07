@@ -1,0 +1,32 @@
+{
+  "slug": "kering-obtient-nouveau-score-triple-cdp-2026",
+  "titre": "Kering obtient à nouveau le score Triple A du CDP pour 2026",
+  "chapeau": "Paris, 7 décembre 2026 – Le groupe de luxe Kering, propriétaire de Kering Eyewear, a reçu pour la quatrième année consécutive le score Triple A du CDP. Cette distinction place l’entreprise parmi les 39 sociétés sur 22 100 évaluées à atteindre le plus haut niveau de transparence environnementale.",
+  "corps": "## Un score Triple A attribué pour la quatrième fois consécutive\nKering a annoncé, depuis son siège parisien, avoir obtenu le Triple A du CDP (Carbon Disclosure Project) pour l'année 2026. Sur les 22 100 entreprises évaluées, seules 39 ont atteint ce niveau, ce qui classe le groupe parmi les leaders mondiaux en matière de reporting et d'action climatique.\n\n## Le rôle du CDP dans l’évaluation environnementale\nLe CDP, anciennement Carbon Disclosure Project, est une organisation internationale qui collecte les données environnementales des entreprises et les compare selon des critères de transparence, de gouvernance et de performance carbone. Le score Triple A représente la note maximale, témoignant d’une politique robuste de réduction des émissions, de gestion des risques climatiques et de communication claire des résultats.\n\n## Déclaration de la direction de Kering\n« We are extremely proud to receive a Triple A score from CDP once again », a déclaré Marie‑Claire Daveu, responsable de la durabilité et des affaires institutionnelles de Kering. Elle a souligné l’engagement collectif des équipes durabilité du groupe et de ses maisons, qui, selon elle, « drive our sustainability ambitions forward ». Cette reconnaissance vient renforcer l’image du groupe comme acteur engagé dans la transition écologique.\n\nKering Eyewear, filiale du groupe, bénéficie de cette visibilité accrue en matière d’environnement. Les acteurs du marché de l’optique, qu’ils soient fabricants ou distributeurs, observent ces initiatives comme des repères de bonnes pratiques, sans que cela n’implique de changement réglementaire immédiat en France.",
+  "mots_cles": [
+    "Kering",
+    "CDP",
+    "Triple A",
+    "durabilité",
+    "luxe"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-07T06:43:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/H%C3%B4pital_Laennec%2C_Rue_de_S%C3%A8vres%2C_Paris.jpg/1280px-H%C3%B4pital_Laennec%2C_Rue_de_S%C3%A8vres%2C_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Donnie28",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Laennec,_Rue_de_S%C3%A8vres,_Paris.jpg",
+    "legende": "Hospital Laennec in the 7th arrondissement of Paris, Kering headquarters.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "Kering Again Awarded CDP ‘Triple A’ Score for Its Commitment to Environmental Leadership",
+      "url": "http://www.visionmonday.com/eyecare/article/kering-again-awarded-cdp-triple-a-score-for-its-commitment-to-environmental-leadership/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

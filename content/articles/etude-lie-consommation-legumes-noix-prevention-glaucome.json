@@ -1,0 +1,33 @@
+{
+  "slug": "etude-lie-consommation-legumes-noix-prevention-glaucome",
+  "titre": "Une étude lie consommation de légumes et noix à la prévention du glaucome",
+  "chapeau": "Une recherche récente indique que les habitudes alimentaires quotidiennes pourraient influencer le risque de glaucome. Les légumes et les noix apparaissent comme des facteurs potentiellement protecteurs pour la santé oculaire.",
+  "corps": "## Une étude met en avant les légumes et les noix\nUne investigation scientifique a récemment suggéré que les choix alimentaires du quotidien peuvent jouer un rôle dans la prévention du glaucome, maladie caractérisée par une augmentation de la pression intraoculaire pouvant entraîner une perte progressive de la vision. Selon les résultats, une alimentation riche en légumes et en noix serait associée à une diminution du risque de développer cette affection.\n\n## Le glaucome, une pathologie à surveiller\nLe glaucome représente l’une des principales causes de cécité irréversible dans le monde. Il se développe souvent silencieusement, sans douleur, et n’est généralement détecté qu’à un stade avancé lors d’un examen ophtalmologique. Le dépistage repose sur la mesure de la pression intraoculaire, l’examen du nerf optique et des champs visuels. En cas de symptômes tels qu’une baisse de la vision, une douleur oculaire ou une rougeur, il est recommandé de consulter rapidement un ophtalmologiste ou d’appeler les urgences (15 ou 112) en cas de perte brutale de la vue.\n\nSi les données suggèrent un lien entre la consommation de légumes, de noix et la réduction du risque de glaucome, il s’agit d’une observation issue d’une étude récente, sans précision sur la taille de l’échantillon, le lieu de réalisation ou la revue de publication. Aucun traitement ou protocole alimentaire n’est officiellement recommandé par les autorités sanitaires à ce stade. Les professionnels de la santé visuelle continuent de privilégier le dépistage précoce et le suivi régulier des patients à risque.\n\n## Vers une meilleure compréhension du rôle de l’alimentation\nCes premières indications ouvrent la voie à de nouvelles recherches visant à préciser les mécanismes par lesquels les nutriments contenus dans les légumes et les noix pourraient protéger le nerf optique. Les futures études devront confirmer ces observations et déterminer si des recommandations diététiques spécifiques pourront être intégrées aux stratégies de prévention du glaucome.",
+  "mots_cles": [
+    "glaucome",
+    "nutrition",
+    "légumes",
+    "noix",
+    "prévention"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-07T06:42:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Acute_Angle_Closure-glaucoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Jonathan Trobe, M.D.",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Acute_Angle_Closure-glaucoma.jpg",
+    "legende": "Photograph showing acute angle-closure glaucoma which is a sudden elevation in intraocular pressure that occurs when the iris blocks the eye's drainage channel—the trabecular meshwork.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Acute Angle Closure-glaucoma.jpg"
+  },
+  "sources": [
+    {
+      "media": "Epoch Times",
+      "titre": "Légumes et noix : un effet potentiel sur le risque de glaucome",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUFpbnZLWEpLV25nTGRNR3BpN0FlZ09VNk1vODY5dy1JR2RpcG1NZlc5aG1oLVpVQ2YzYk84bmRRaDc5ZmltSkFGVlNtUFpscW44V3J6ZndVLVVSa1J5RmM1blJpcEpnVkdxQWJFTjU1ZzlOcFV3Y2NEM0VhS0NJTUVqWXJDMExUYll3LTJ0aVZIQlRFTnZyNGdURDVfTjJT?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
