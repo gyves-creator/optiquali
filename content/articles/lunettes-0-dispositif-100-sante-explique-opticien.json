@@ -1,0 +1,38 @@
+{
+  "slug": "lunettes-0-dispositif-100-sante-explique-opticien",
+  "titre": "Lunettes à 0 € : le dispositif 100 % santé expliqué par un opticien",
+  "chapeau": "Le dispositif 100 % santé impose aux opticiens de proposer des lunettes sans reste à charge. Le cadre de ces offres repose sur une monture à 30 € et des verres aux caractéristiques standard.",
+  "corps": "Le dispositif 100 % santé, instauré en 2020, oblige les opticiens à proposer aux patients une solution « reste à charge zéro ». Dans le magasin de Christophe, opticien, les montures concernées sont limitées à une vingtaine de modèles en plastique ou en métal, toutes au prix fixe de 30 € imposé par l’État.\n\n## Montures à 30 €, garantie deux ans\n\nCes montures, fabriquées en acétate et équipées de ressorts au niveau des branches, sont présentées comme « tout à fait correctes » et bénéficient d’une garantie de deux ans. Elles ne portent aucune marque de créateur, ce qui explique le prix plafonné. Le client choisit parmi ces modèles sans dépasser le seuil de 30 €.\n\n## Verres inclus : incassables, durcis, antireflet\n\nLe dispositif couvre également les verres. Selon l’opticien, les verres fournis sont automatiquement incassables, durcis et antireflet. Les options de protection contre la lumière bleue ou les verres photochromiques ne sont pas incluses dans le forfait 100 % santé. Dans le cas présenté, une correction pour astigmatisme a donné un coût de 37,50 € par verre, soit un total de 105 € pour la paire, entièrement remboursé par la Sécurité sociale et la mutuelle.\n\n## Accès au forfait zéro reste à charge\n\nLe client bénéficie ainsi d’un devis de 105 € sans aucun reste à charge. L’offre repose sur le principe que la Sécurité sociale et la mutuelle prennent en charge la totalité du prix de la monture et des deux verres, à condition que le cadre et les verres respectent les critères du dispositif. Cette modalité permet aux patients, même avec une correction complexe, d’obtenir des lunettes sans frais directs.",
+  "mots_cles": [
+    "100% santé",
+    "lunettes zéro euro",
+    "opticien",
+    "monture 30 euros",
+    "verres antireflet"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-07T18:20:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Optometry_keeps_an_eye_on_Airmen_160427-F-IW330-022.jpg/1280px-Optometry_keeps_an_eye_on_Airmen_160427-F-IW330-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Airman 1st Class Destinee Dougherty",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Optometry_keeps_an_eye_on_Airmen_160427-F-IW330-022.jpg",
+    "legende": "U.S. Air Force Capt. Bryan Crosby, 20th Aerospace Medicine Squadron optometrist, examines the eyes of Staff Sgt. Elizabeth Tapley, 20th Component Maintenance Squadron aerospace propulsion craftsman, a",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optometry keeps an eye on Airmen 160427-F-IW330-022.jpg"
+  },
+  "sources": [
+    {
+      "media": "Allo Docteurs",
+      "titre": "Dispositif 100% santé : que valent vraiment les lunettes à 0€ ?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZFJ2a0JkMlQ3azhtY1VLTmFOM1hRRlJOTlNjQTlpSXRuLVdqeDM3X0N0WGlGQXpDNW1PSkFmZDZmenBTQ3Y4cjBYN2pWckx2RUxQZlpnME42djhTUXpiRE41b05uZ2U1dlRjaHBzdjRtQkxCM3RLd0tJcTloRERYbUVTQjB3RTZhaUlZX2xJcDJsRl9rVExqMTl3X3dscldaa0xsUVN1MlZkWmVE?oc=5"
+    },
+    {
+      "media": "AlloDocteurs",
+      "titre": "Dispositif 100% santé : que valent vraiment les lunettes à 0€ ?",
+      "url": "https://www.allodocteurs.fr/dispositif-100pourcent-sante-que-valent-vraiment-les-lunettes-a-0euro-47833.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
