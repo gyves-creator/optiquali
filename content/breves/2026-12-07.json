@@ -113,5 +113,23 @@
       "Belfort. À 23 ans, il ouvre son cabinet d’audioprothésiste indépendant",
       "Accueil Economie Économie À 23 ans, il ouvre son cabinet d’audioprothésiste indépendant"
     ]
+  },
+  {
+    "titre": "Le MIB dépasse la parité, Amplifon en tête",
+    "texte": "L’indice MIB se situe au-dessus du niveau de parité. Amplifon se démarque comme premier acteur du panier.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-07T16:29:03+00:00",
+    "titres_sources": [
+      "Le MIB au-dessus de la parité ; Amplifon prend la tête"
+    ]
+  },
+  {
+    "titre": "Nouvelles IA et capteurs dans les aides auditives",
+    "texte": "Des processeurs, puces et capteurs intelligents intégrés aux aides auditives permettent une écoute plus naturelle et personnalisée grâce à l’intelligence artificielle. Ces avancées visent à améliorer la perception sonore des utilisateurs.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-07T16:29:03+00:00",
+    "titres_sources": [
+      "Aides auditives : ces innovations qui révolutionnent notre façon d’entendre"
+    ]
   }
 ]
