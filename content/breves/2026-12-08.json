@@ -144,5 +144,23 @@
     "titres_sources": [
       "EasyAudio lance sa formation des Assistants en audioprothèse"
     ]
+  },
+  {
+    "titre": "Association dorzolamide/timolol sans conservateur pour glaucome",
+    "texte": "Pharma365 indique qu’une nouvelle combinaison de dorzolamide et timolol, commercialisée sous le nom d’Atimiac, serait disponible sans conservateur pour le traitement du glaucome. Cette formulation pourrait offrir une alternative aux gouttes contenant des agents de conservation.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-08T12:28:03+00:00",
+    "titres_sources": [
+      "Glaucome : Atimiac, une nouvelle association dorzolamide/timolol sans conservateur"
+    ]
+  },
+  {
+    "titre": "Remboursement des aides auditives à 50 % prévu en 2027",
+    "texte": "L’Ouïe Magazine rapporte que le taux de remboursement des aides auditives par l’assurance maladie obligatoire devrait atteindre 50 % dès 2027. Cette évolution pourrait alléger le coût pour les patients nécessitant un appareillage.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-08T12:28:03+00:00",
+    "titres_sources": [
+      "Le taux de remboursement AMO des aides auditives devrait passer à 50 % en 2027"
+    ]
   }
 ]
