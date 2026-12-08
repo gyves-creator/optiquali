@@ -52,5 +52,23 @@
     "titres_sources": [
       "EssilorLuxottica perd 0,17%"
     ]
+  },
+  {
+    "titre": "Nouvelle information sur le principal actionnaire d'EssilorLuxottica",
+    "texte": "Selon Bourse Direct, de nouveaux éléments concerneraient le principal actionnaire d'EssilorLuxottica. Cette évolution pourrait impacter la gouvernance de l'entreprise.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-08T08:12:54+00:00",
+    "titres_sources": [
+      "Du nouveau pour le principal actionnaire d'EssilorLuxottica"
+    ]
+  },
+  {
+    "titre": "Samsung lance sa première gamme de lunettes connectées Gemini",
+    "texte": "Le Mag Jeux High-Tech indique que Samsung lancerait le 10 décembre sa première collection de lunettes connectées, baptisée Gemini, avec des prix à partir de 395 $. Cette entrée renforcerait la présence du groupe sur le marché des objets connectés portables.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-08T08:12:54+00:00",
+    "titres_sources": [
+      "Lunettes connectées Samsung : lancement le 10 décembre avec Gemini dès 395 $"
+    ]
   }
 ]
