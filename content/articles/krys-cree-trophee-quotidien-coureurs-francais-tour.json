@@ -1,0 +1,38 @@
+{
+  "slug": "krys-cree-trophee-quotidien-coureurs-francais-tour",
+  "titre": "Krys crée un trophée quotidien pour les coureurs français du Tour",
+  "chapeau": "À partir de juillet 2027, l’enseigne d’optique Krys introduira un trophée quotidien pour le meilleur coureur et la meilleure coureuse français du Tour de France et du Tour de France Femmes. Le dispositif s’accompagne d’un bus mobile proposant des dépistages visuels et auditifs gratuits aux spectateurs des étapes.",
+  "corps": "## Un trophée quotidien dès juillet 2027\nKrys, acteur majeur de la distribution d’optique en France, a annoncé qu’il remettra chaque jour, à l’issue de chaque étape du Tour de France et du Tour de France Femmes, un trophée conçu avec la plateforme Zwift. Le prix distinguera le premier coureur français et la première coureuse française à franchir la ligne d’arrivée. Conçu autour du verre et des couleurs de la marque, le trophée symbolise le lien entre performance sportive et savoir‑faire industriel français.\n\n## Le Bus de la Vue et de l’Audition sur les villes étapes\nDans le cadre de son partenariat, Krys déploie le \"Bus de la Vue et de l’Audition\" sur les sites d’arrivée. Ce véhicule mobile offre des dépistages visuels et auditifs gratuits aux spectateurs, renforçant la présence de l’enseigne sur le terrain et son engagement dans les territoires traversés par la Grande Boucle.\n\n## Production française au cœur du projet\nDepuis 1998, Krys fabrique ses verres optiques sur le site de Bazainville, dans les Yvelines. L’usine produit près de deux millions de verres chaque année, sous la certification Origine France Garantie. Le nouveau trophée, imaginé autour du verre, met en avant ce patrimoine industriel. Amaury Dutreil, directeur général du groupe Krys, a souligné que ce nouveau volet du partenariat prolonge douze années de soutien au maillot blanc et inscrit la marque dans une nouvelle page de son histoire avec le Tour.",
+  "mots_cles": [
+    "Krys",
+    "Tour de France",
+    "trophée",
+    "verres optiques",
+    "bus de la vue"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-08T06:22:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Krys_Oc%C3%A9an_Race02.JPG/1280px-Krys_Oc%C3%A9an_Race02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lolita Marrec",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krys_Oc%C3%A9an_Race02.JPG",
+    "legende": "Krys Océan Race",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Krys Océan Race02.JPG"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Krys poursuit son histoire avec le Tour de France et met à l’honneur les coureurs français",
+      "url": "https://www.acuite.fr/actualites/profession/krys-poursuit-son-histoire-avec-le-tour-de-france-a339097"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Krys poursuit son histoire avec le Tour de France et met à l’honneur les coureurs français",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQVBEMHZDUS1TRlJHQURWWVl4N0U1ZnE1R2hSVDB4OWNiWlJ4UmdhRURvZUVtWFBldXhzN2k5bFhOTnNwOHpXM2owQVo3cncyTVBMOFpCQlU3dzFZMUNxSnNld2l0bDRmajd2bFJKSFJwZ3dSYy1wMVVQMHdMSlVVWHczZTZza3NjNjlmalAzQkcwQlo4d25pcGo0enlxY1RWNWxZ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
