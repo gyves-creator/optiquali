@@ -1,0 +1,33 @@
+{
+  "slug": "centre-cantalophta-ouvre-portes-raccourcit-delais-attente",
+  "titre": "Le centre Cantalophta ouvre ses portes et raccourcit les délais d’attente en ophtalmologie",
+  "chapeau": "Le centre Cantalophta, installé dans le Cantal depuis avril 2026, propose des équipements de pointe. Les patients y obtiennent un rendez‑vous en quelques jours, évitant ainsi les longs déplacements vers Clermont‑Ferrand ou d’autres villes.",
+  "corps": "## Centre Cantalophta ouvert en avril 2026\nLe nouveau pôle d’ophtalmologie du Cantal, baptisé Cantalophta, a démarré ses activités en avril 2026. Implanté dans la région, il met à disposition des appareils de dernière génération, répondant aux exigences techniques actuelles de la prise en charge visuelle. Ce dispositif permet aux professionnels de réaliser des examens complets, du diagnostic de la réfraction aux investigations plus spécialisées, sans recours à des structures extérieures.\n\n## Des rendez‑vous accessibles en quelques jours\nLe principal atout signalé par le centre est la rapidité d’obtention d’un créneau. Les patients peuvent être reçus dans un délai de quelques jours, contre plusieurs semaines lorsqu’ils doivent se déplacer vers les grands centres hospitaliers de Clermont‑Ferrand ou d’autres agglomérations. Cette organisation vise à réduire les temps d’attente, facteur souvent cité comme frein à la prise en charge précoce des troubles visuels.\n\n## Un impact sur la mobilité des patients cantalois\nEn limitant les déplacements, le Cantalophta allège les contraintes logistiques et financières des habitants du département. Les trajets vers des villes plus éloignées, parfois nécessaires pour accéder à un service ophtalmologique, sont ainsi remplacés par une prise en charge locale. Cette proximité facilite également le suivi régulier, indispensable dans le suivi de pathologies chroniques comme la cataracte ou le glaucome.\n\n## Rappel aux patients\nToute gêne visuelle, douleur oculaire ou perte soudaine de la vue doit être examinée rapidement par un ophtalmologiste. En cas d’urgence, il convient de contacter le 15 ou le 112. Le centre Cantalophta s’inscrit dans le réseau de soins, mais ne remplace pas les consultations spécialisées en cas de besoin urgent.",
+  "mots_cles": [
+    "ophtalmologie",
+    "Cantal",
+    "centre Cantalophta",
+    "rendez‑vous",
+    "équipements de pointe"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-08T14:37:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Retina_Group_slit_lamp_%28patient_side%29.jpg/1280px-Retina_Group_slit_lamp_%28patient_side%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ben Schumin",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retina_Group_slit_lamp_(patient_side).jpg",
+    "legende": "Slit lamp machine at the Rockville, Maryland office of the Retina Group of Washington. This is a view of the machine from the side that faces the patient.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Retina Group slit lamp (patient side).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Montagne",
+      "titre": "“On a des rendez-vous rapidement” : dans le Cantal, ce centre d’ophtalmologie soulage la vie des patients",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNXNXbWNkVU9BeGN5bkkzS1N4d2tSZ200LVFQbWNCbXA3TlpMXzhPQVNZUkR6ZjFnSmtXdVZtQ3R1NXZuZVhvOVRlUmpnMjA0YlFZSmJobkdoaTI1MGJxU3A4WndqOHFVams0UUFkNEdjTlp3RDdselB1NmlrNzFDR0xfTmd6ZDE0TGNYdUFlUW1EN3hVcE9ST1Z3dXJYc09MZy1BNTdoSV9FdG9aaWotTEdCMzY0dE1KbkxfUnNNYXhwUVJNWUttUnh6M2tiZ21rN1plWlh3QlJVUGNxVWdXVmZKejYzTl93b1dwaUtXRHJzRTA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

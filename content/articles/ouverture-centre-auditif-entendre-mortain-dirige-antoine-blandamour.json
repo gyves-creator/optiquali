@@ -1,0 +1,38 @@
+{
+  "slug": "ouverture-centre-auditif-entendre-mortain-dirige-antoine-blandamour",
+  "titre": "Ouverture du centre auditif Entendre à Mortain dirigé par Antoine Blandamour",
+  "chapeau": "Depuis le 1er décembre 2026, le nouveau centre auditif Entendre accueille les habitants du Mortainais. L’établissement est animé par Antoine Blandamour, audioprothésiste diplômé d’État depuis douze ans.",
+  "corps": "## Un nouveau point de service auditif à Mortain\nLe 1er décembre, le centre Entendre a ouvert ses portes dans la commune de Mortain, offrant aux résidents un accès local à des examens auditifs et à des solutions d’appareillage. Le dispositif s’inscrit dans la logique de proximité, permettant de réduire les déplacements vers les villes voisines.\n\n## Antoine Blandamour, un professionnel de retour dans sa ville natale\nOriginaire de Mortain‑Bocage, Antoine Blandamour exerce la profession d’audioprothésiste depuis douze ans. Après avoir installé deux centres à Flers et Granville, il lance son troisième établissement dans son lieu de naissance. Son statut d’audioprothésiste diplômé d’État garantit la conformité aux exigences de la réglementation française en matière d’appareillage auditif.\n\n## Une offre complète pour les besoins auditifs locaux\nEntendre propose des bilans auditifs, le conseil sur les aides auditives et le suivi de l’appareillage. Le centre s’adresse aux personnes présentant une perte auditive, qu’elle soit légère ou plus importante, et invite à consulter un médecin ORL pour tout diagnostic. En cas de perte brutale de la vue ou d’urgence auditive, les services d’urgence (15 ou 112) restent les interlocuteurs à contacter.\n\n## Un ancrage dans le tissu économique du Mortainais\nL’ouverture du troisième centre renforce l’offre de santé locale et crée des emplois dans le secteur de l’audition. Elle complète les services déjà présents à Flers et Granville, offrant ainsi une continuité de prise en charge pour les patients qui habitent ou travaillent dans la région.",
+  "mots_cles": [
+    "audition",
+    "centre auditif",
+    "Mortain",
+    "audioprothésiste",
+    "Entendre"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-08T14:36:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Oticon_hearing_aid_top_view.jpg/1280px-Oticon_hearing_aid_top_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bastique",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oticon_hearing_aid_top_view.jpg",
+    "legende": "Top view for behind-the-ear hearing aid",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Oticon hearing aid top view.jpg"
+  },
+  "sources": [
+    {
+      "media": "lamanchelibre.fr",
+      "titre": "Commerce. Un service auditif de proximité à Mortain",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakI4R1VPTlozY3RDUVNPU0NzZ05HMWtFUXQta1YzN1d2VkdTTE5TWTRwWWFzb21rdjlqOFQtSTNGR2VKSmwtTXFsTkY2dnVpd1QwWndqSDZqX2hoRTQ0X2pMeHFNbW5wTFhsUHRBU2ZlenJQNFZpaUFtLXlITmtMUDk3bS0wdmt0V0laYWUyZHZCaVpGSDZlWktwTUJqZw?oc=5"
+    },
+    {
+      "media": "La Manche Libre",
+      "titre": "Mortain. Un service auditif de proximité à Mortain",
+      "url": "https://www.lamanchelibre.fr/actualite-1250950-mortain-un-service-auditif-de-proximite-a-mortain"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
