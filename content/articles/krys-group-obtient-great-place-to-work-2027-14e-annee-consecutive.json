@@ -1,0 +1,43 @@
+{
+  "slug": "krys-group-obtient-great-place-to-work-2027-14e-annee-consecutive",
+  "titre": "Krys Group obtient Great Place to Work 2027, 14e année consécutive",
+  "chapeau": "Krys Group a reçu la certification Great Place to Work 2027, marquant son 14ᵉ succès d'affilée. L’enquête interne, à 75 % de participation, montre un Trust Index de 76 % et des scores élevés sur la satisfaction au travail.",
+  "corps": "Krys Group, coopérative de plus de 70 magasins, a reçu la certification Great Place to Work 2027, confirmant son 14ᵉ label consécutif. La certification repose sur les réponses d’une enquête annuelle réalisée auprès des salariés de la centrale.\n\n## 75 % de participation, 79 % jugent l’environnement « vraiment bon travailler »\n\nL’enquête a enregistré un taux de participation de 75 %. Parmi les répondants, 79 % affirment qu’il est « vraiment bon travailler » chez Krys, un résultat nettement supérieur à la moyenne nationale. Le Trust Index, indicateur global de confiance, s’établit à 76 %, soit une progression de 22 points sur les quinze dernières années.\n\n## Priorités managériales : hausse de trois points sur trois indicateurs\n\nLes priorités managériales affichent des progrès : la régularité de l’information, la prise en compte des suggestions et le respect des engagements ont chacun gagné trois points, atteignant respectivement 73 % des réponses positives. La perception d’un environnement psychologiquement sain progresse de quatre points, à 71 %. La fierté d’appartenance et la solidarité quotidienne se situent à 82 % et 80 % respectivement, renforcées par les célébrations du 60ᵉ anniversaire de la coopérative, évaluées à 81 %.\n\n## Nouvel accord GEPP et formation IA dès 2027\n\nEn 2027, Krys Group prévoit de mettre en œuvre un nouveau accord de Gestion des Emplois et des Parcours Professionnels dès le 1ᵉʳ janvier, incluant un pacte de co‑responsabilité. Les priorités de l’année comprennent la formation à l’intelligence artificielle pour l’ensemble des collaborateurs à partir de février, le déploiement d’actions de prévention santé (risques cardiovasculaires, santé mentale) et le parcours de formation « Impact » destiné aux managers.",
+  "mots_cles": [
+    "Krys Group",
+    "Great Place to Work",
+    "Trust Index",
+    "formation IA",
+    "climat social"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-08T11:23:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Belinda_rose_x_krys_fox_6000x4000.jpg/1280px-Belinda_rose_x_krys_fox_6000x4000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Krys Fox",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belinda_rose_x_krys_fox_6000x4000.jpg",
+    "legende": "belinda rose (band) captured in june, april 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Belinda rose x krys fox 6000x4000.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Great Place To Work : Krys Group obtient sa certification, pour la 14ᵉ fois consécutive",
+      "url": "https://www.acuite.fr/actualites/magasin/enseignes/great-place-work-krys-group-obtient-sa-a339132"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Great Place To Work : Krys Group obtient sa certification, pour la 14ᵉ fois consécutive",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWlCNXE4T1k1c1lZT2hkbll5ZUh5YllTT1AwT3dGUjVNQXVuN0p0czIzWG9SVEhLT3hBSnltQXE4b1ozeTNreHJHNkswZmZzSmpWMVRGUmYxWFRtbjFjc0o1SVpSUHpDVDZjZzBDZnFXZk1feVlsTS1ZN3ZNaFN2NTRFa04xY3hRZzM3bzZVLU84NjVEUGplSUE4RkZJdw?oc=5"
+    },
+    {
+      "media": "Audiologie Demain",
+      "titre": "Great Place to Work® 2027 : 14 ans de labellisation pour KRYS GROUP, la preuve par le collectif dans un climat économique exigeant",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVFdVd3pLYXhmVkZwdDd1Z0R1VGFYLXNjNVVvcjh1ekZaY2lNTVBnRVlpWjhzSE1yM0o4WVdXYS1YaWVEdDBQT0NlVlJKNGd3OHJEa2dxVDNfSFY0ZTBncGkyZFFGdE5yemFFeVd0aTRtcVBDR2lzOWdMQmZ2NnE3SDBrS08tWTM5TWU1UnQ1bGFPem9kclA5b0RfTmxxMGFRMmVELWl4ZmMwb0xSR2d5Yk84c0Nic2JPRC1qVG54QzVSV25qaWZWdFg5cm9DdGkwRXF6U0ZHZjREZGdvTFRWb2xCUVJLNmpMam1uMg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
