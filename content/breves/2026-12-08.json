@@ -70,5 +70,24 @@
     "titres_sources": [
       "Lunettes connectées Samsung : lancement le 10 décembre avec Gemini dès 395 $"
     ]
+  },
+  {
+    "titre": "Cantalophta : centre d’ophtalmologie au Cantal, rendez‑vous rapides",
+    "texte": "Le centre Cantalophta serait ouvert depuis avril 2026 dans le Cantal. Il proposerait des équipements de pointe et des rendez‑vous accessibles en quelques jours, limitant ainsi les déplacements vers Clermont‑Ferrand.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-08T09:38:19+00:00",
+    "titres_sources": [
+      "“On a des rendez-vous rapidement” : dans le Cantal, ce centre d’ophtalmologie soulage la vie des patients",
+      "“On a des rendez-vous rapidement” : dans le Cantal, ce centre d’ophtalmologie soulage la vie des patients"
+    ]
+  },
+  {
+    "titre": "Mortain : un service auditif de proximité serait lancé",
+    "texte": "Un service auditif de proximité serait mis en place à Mortain. Il offrirait aux habitants un accès facilité aux examens et aux appareils auditifs.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-08T09:38:19+00:00",
+    "titres_sources": [
+      "Commerce. Un service auditif de proximité à Mortain"
+    ]
   }
 ]
