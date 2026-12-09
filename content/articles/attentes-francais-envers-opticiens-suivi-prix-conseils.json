@@ -1,0 +1,38 @@
+{
+  "slug": "attentes-francais-envers-opticiens-suivi-prix-conseils",
+  "titre": "Les attentes des Français envers leurs opticiens : suivi, prix et conseils",
+  "chapeau": "Une enquête nationale menée auprès de plus de deux mille Français révèle que la satisfaction vis‑à‑vis des lunettes ne suffit pas à garantir la fidélité. Le service d’accompagnement, le suivi après‑vente et le rapport qualité‑prix sont les critères qui orientent le choix des consommateurs.",
+  "corps": "## Satisfaction des lunettes, mais fidélité limitée\nL’étude commandée par le Sidol et réalisée par OpinionWay auprès de 2 034 personnes de 18 ans et plus montre que 94 % des porteurs de lunettes se déclarent satisfaits de leurs verres, mais seulement 43 % évaluent leur fidélité à l’opticien entre 9 et 10 sur 10. Cette différence souligne que la satisfaction du produit ne se traduit pas automatiquement en fidélité client.\n\n## Le suivi après‑vente, un levier d’amélioration\nPlus de la moitié des porteurs (58 %) indiquent ne pas avoir reçu de proposition de suivi après leur achat. Parallèlement, 74 % des citations en faveur d’un achat en magasin concernent les services, les conseils et le suivi, ce qui place l’accompagnement au cœur de la relation opticien‑client.\n\n## Montures : prix, confort et origine française\nPour le choix d’une monture, le prix et le reste à charge sont prioritaires pour 57 % des répondants, suivis du confort (54 %) et du style (42 %). L’origine française est jugée importante par 75 % des Français, même si elle ne figure que parmi les critères principaux de 13 % d’entre eux. Par ailleurs, 69 % se disent prêts à acheter une monture remise en état, indiquant un potentiel pour la remise à neuf.\n\n## Lentilles de contact : l’accompagnement prime sur le prix\nSi 69 % des Français n’ont jamais porté de lentilles de contact, 92 % des utilisateurs quotidiens s’en déclarent satisfaits. Le facteur décisif pour l’achat en point de vente reste l’accompagnement : 74 % des citations évoquent les conseils personnalisés, l’aide à la pose, les essais et le suivi, contre seulement 11 % pour le prix. Au total, 73 % des porteurs achètent leurs lentilles en magasin.",
+  "mots_cles": [
+    "satisfaction",
+    "fidélité",
+    "suivi",
+    "montures",
+    "lentilles"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-09T11:58:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tour_Auto_Optic_2000_Edition_2018_%289%29.jpg/1280px-Tour_Auto_Optic_2000_Edition_2018_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Auto_Optic_2000_Edition_2018_(9).jpg",
+    "legende": "1964 Shelby Cobra Daytona at the 2018 Tour Auto Optic. 8 cylinders, 4.7 litre engine. Entered by Ellerbrock and Louisoder.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Auto Optic 2000 Edition 2018 (9).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Verres, montures, lentilles : ce que les Français attendent de leur opticien",
+      "url": "https://www.acuite.fr/actualites/profession/verres-montures-lentilles-ce-que-les-francais-a339187"
+    },
+    {
+      "media": "Acuité",
+      "titre": "Verres, montures, lentilles : ce que les Français attendent de leur opticien",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0c0S2xyeWRWdUY4TVR1UnZySFJqRGxrTlV4c0JVc2ZyTXdCNHdEdnpna3JGQjdoYkszNlkyS05odHlHWFBUNERUMkRlSS1IR1M3bHp5Y19NOUtaYkVIZTVLakU5dW1JVzNiWkY0ZWEzX0dlQTRXT1Z2c0pDRmlZYmJBREVMSkNTcXh3Q3NWNWM2b1VyUXBMLVdtNnVyUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
