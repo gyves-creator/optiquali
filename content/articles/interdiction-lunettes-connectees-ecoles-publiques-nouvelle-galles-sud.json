@@ -1,0 +1,38 @@
+{
+  "slug": "interdiction-lunettes-connectees-ecoles-publiques-nouvelle-galles-sud",
+  "titre": "Interdiction des lunettes connectées dans les écoles publiques de Nouvelle‑Galles du Sud dès 2027",
+  "chapeau": "À compter de la rentrée 2027, l’État de Nouvelle‑Galles du Sud prohibera les lunettes connectées dans toutes ses écoles publiques. La mesure vise à prévenir les risques de surveillance et de distraction en milieu scolaire.",
+  "corps": "## Interdiction officielle à la rentrée 2027\nLe gouvernement de l’État le plus peuplé d’Australie a annoncé que, dès le premier trimestre de l’année scolaire 2027, les lunettes connectées seront exclues des salles de classe et des activités scolaires des établissements publics. Cette décision a été communiquée le 9 décembre 2026 depuis Sydney.\n\n## Motifs de sécurité et de confidentialité\nLes autorités précisent que ces appareils, qui ressemblent à des montures ordinaires, intègrent des caméras et des micros capables d’enregistrer images et sons à l’insu de leur entourage. Elles les qualifient d’insidieux et évoquent un risque de surveillance cachée, de cyberharcèlement et d’humiliations en ligne. Le gouvernement estime également que ces gadgets favorisent les distractions pendant les cours, nuisant à la concentration des élèves et du personnel.\n\n## Dérogations pour besoins médicaux\nDes exceptions seront étudiées au cas‑par‑cas pour les élèves présentant des besoins médicaux ou liés à un handicap. Les associations d’éducation soulignent que certains élèves aveugles ou malvoyants utilisent ces lunettes comme aide quotidienne. Les autorités locales prévoient donc d’accorder des dérogations lorsque la technologie constitue un dispositif d’assistance.\n\nCette interdiction s’inscrit dans la continuité des restrictions déjà appliquées aux téléphones portables dans les écoles australiennes. D’autres États australiens, comme l’Australie‑Occidentale et Victoria, ont adopté des mesures similaires, Victoria prévoyant une interdiction dès le 27 janvier 2027. En Europe, la ville d’Oslo en Norvège a déjà instauré une règle identique dans ses établissements scolaires, reflétant une méfiance croissante envers la protection de la vie privée dans les environnements éducatifs.",
+  "mots_cles": [
+    "lunettes connectées",
+    "interdiction",
+    "Nouvelle‑Galles du Sud",
+    "écoles",
+    "vie privée"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-09T14:12:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Panorama_of_Bombo%2C_New_South_Wales.jpg/1280px-Panorama_of_Bombo%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Philip Terry Graham",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Bombo,_New_South_Wales.jpg",
+    "legende": "A panoramic of Bombo, New South Wales , taken from the trail leading to the Bombo Quarry during a completely clear, late summer morning. In the image, Bombo Beach, also known as Kiama Beach, is featur",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Panorama of Bombo, New South Wales.jpg"
+  },
+  "sources": [
+    {
+      "media": "realite-virtuelle.com",
+      "titre": "De Sydney à Oslo : les lunettes connectées de plus en plus chassées des salles de classe",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVBtTmxJVWtQQTVCWDByNVEtYlR5Tk9ueWxMSVdhTDdicHJNOV9TMS15WnZsQk1LUm9UTVpBbUNoR0xUYTl1dGE0QmxJVzRZU2sxX3ZOSlJDY3phekhIaWk0SThMUDJMaFNodk1YMEZJZU50cUtfZXBNLWxZVHBlTkN5R0hyU3BsU3Rrd3Q5QXVHZ1F3ZmZ2WkI5YkMtZmw2U2JEdVhOUFQ2Nmk3V0pUYzZ2VUFtYk9Venp2cGVB?oc=5"
+    },
+    {
+      "media": "Réalité-Virtuelle.com",
+      "titre": "De Sydney à Oslo : les lunettes connectées de plus en plus chassées des salles de classe",
+      "url": "https://www.realite-virtuelle.com/de-sydney-a-oslo-les-lunettes-connectees-de-plus-en-plus-chassees-des-salles-de-classe/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

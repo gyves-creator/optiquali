@@ -1,0 +1,43 @@
+{
+  "slug": "optic-2000-mobilise-magasins-telethon-2026",
+  "titre": "Optic 2000 mobilise ses magasins pour le Téléthon 2026",
+  "chapeau": "Optic 2000 a organisé un tournoi de futsal le 6 décembre à Grenoble, en partenariat avec le club des Lions, en présence de l’ancien footballeur David Hamed, pour soutenir le Téléthon. Le 5 décembre, le magasin Optic 2000 de Pontorson a rejoint l’AFM Téléthon afin de financer le développement de thérapies innovantes contre les maladies génétiques.",
+  "corps": "## Tournoi de futsal du 6 décembre à Grenoble\nLe dimanche 6 décembre, le gymnase Trintignant a accueilli un tournoi de futsal organisé conjointement par Optic 2000 et le club des Lions. L’événement, dédié au Téléthon, a rassemblé des joueurs amateurs et des personnalités sportives, dont l’ancien international David Hamed, présent pour encourager les participants. Le but affiché était de collecter des fonds et de sensibiliser le public à la cause soutenue par l’AFM Téléthon.\n\n## Action du magasin de Pontorson le 5 décembre\nLe samedi 5 décembre, le point de vente Optic 2000 de Pontorson a signé un partenariat avec l’AFM Téléthon. Cette collaboration vise à apporter un soutien financier au développement de thérapies innovantes, notamment pour les maladies génétiques. Le magasin a ainsi mobilisé ses équipes et ses clients autour d’une campagne de dons locale.\n\nCes deux actions illustrent l’engagement d’Optic 2000, chaîne française de distribution d’optique, dans le cadre du Téléthon. En organisant des événements sportifs et en soutenant financièrement la recherche, l’enseigne participe à la collecte de fonds destinée à l’Association Française contre les Myopathies (AFM). Le Téléthon, événement national annuel, mobilise de nombreuses entreprises et associations pour financer la recherche sur les maladies rares et génétiques.\n\n## Présence de personnalités sportives\nLa participation de David Hamed, ancien footballeur professionnel, a été mise en avant lors du tournoi de futsal. Son implication, aux côtés du club des Lions, a contribué à attirer l’attention du public et à renforcer la visibilité de l’opération de levée de fonds.",
+  "mots_cles": [
+    "Optic 2000",
+    "Téléthon",
+    "futsal",
+    "AFM",
+    "Pontorson"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-09T14:12:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Patrick_Peter_%28Peter_Auto%29_-_Tour_Auto_Optic_2000.jpg/1280px-Patrick_Peter_%28Peter_Auto%29_-_Tour_Auto_Optic_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patrick_Peter_(Peter_Auto)_-_Tour_Auto_Optic_2000.jpg",
+    "legende": "Tour Auto Optic 2000 (2018)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Patrick Peter (Peter Auto) - Tour Auto Optic 2000.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Orange Des personnalités au futsal du Téléthon Optic 2000",
+      "url": "https://www.ledauphine.com/sante/2026/12/08/des-personnalites-au-futsal-du-telethon-optic-2000"
+    },
+    {
+      "media": "maville.com",
+      "titre": "Pontorson. Cyclos, marcheurs et Optic 2000 unis pour le Téléthon",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYmN4MUpxWGhFRmJMbDcxSWZZaFFjTzF0Zlk0c1ZUVnJuMTF1c2tsb0djc2tRVl9TcXNVN2dqWldYQUJIS1dvNHkzYU56T2xDNFpmSFZvOTZ1TVVoSWRIMUJ6WTZOU2xjYWd1UERMRzZPZXF2d2dmd1N5WGFMTGppRDktQ0tuTk1ISmpQUnZDaXAzS0FxY2NNQnZUNVRpYWhXZnVwVUY1RVV6ZmF3Qm1XbHJWS3BnN3JwU2UwM2hpY2N0UQ?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Pontorson. Cyclos, marcheurs et Optic 2000 unis pour le Téléthon",
+      "url": "https://www.ouest-france.fr/normandie/pontorson-50170/pontorson-cyclos-marcheurs-et-optic-2000-unis-pour-le-telethon-bf88ca2f-fa2b-404a-91f0-b470d8c39cbd"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
