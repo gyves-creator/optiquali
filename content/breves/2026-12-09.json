@@ -36,5 +36,23 @@
     "titres_sources": [
       "Graphique des rendements saisonniers Essilorluxottica (ESL.HA)"
     ]
+  },
+  {
+    "titre": "Fuite de données concernant 921 clients abonnés aux lentilles",
+    "texte": "Il semblerait qu'une fuite aurait concerné 921 clients abonnés aux lentilles d'Alain Afflelou. Cette divulgation pourrait exposer leurs données personnelles.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-09T09:25:18+00:00",
+    "titres_sources": [
+      "Alain Afflelou : fuite revendiquée visant 921 clients abonnés aux lentilles"
+    ]
+  },
+  {
+    "titre": "Le gouvernement jurassien prêt à légiférer sur les lunettes connectées",
+    "texte": "Le gouvernement du Jura serait disposé à légiférer sur les lunettes connectées en l'absence d'une action fédérale. Cette éventuelle réglementation viserait à encadrer leur usage.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-09T09:25:18+00:00",
+    "titres_sources": [
+      "Le Gouvernement jurassien se dit prêt à légiférer sur l’utilisation des lunettes connectées si la Confédération ne le fait pas"
+    ]
   }
 ]
