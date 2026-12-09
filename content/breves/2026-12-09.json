@@ -147,5 +147,24 @@
     "titres_sources": [
       "Éclipse du 12 août : comme Donald Trump, ce que vous risquez vraiment en la regardant sans protection, selon un ophtalmologue"
     ]
+  },
+  {
+    "titre": "Meta dépose brevet pour intégrer voyant d’enregistrement dans lentille",
+    "texte": "Meta envisagerait d’intégrer le voyant d’enregistrement directement dans la lentille de la caméra de ses lunettes connectées. Cette solution viserait à empêcher les utilisateurs de masquer le signal lumineux.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-09T16:02:28+00:00",
+    "titres_sources": [
+      "Meta et ses lunettes IA : un brevet pour empêcher de cacher le voyant d'enregistrement",
+      "Meta et ses lunettes IA : un brevet pour empêcher de cacher le voyant d'enregistrement"
+    ]
+  },
+  {
+    "titre": "Le ministère interdit les lunettes intelligentes dans les écoles",
+    "texte": "Le ministère de l’Éducation aurait précisé que les lunettes intelligentes sont désormais prohibées dans les établissements scolaires. Cette mesure répondrait aux préoccupations relatives à la protection de la vie privée des élèves.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-09T16:02:28+00:00",
+    "titres_sources": [
+      "Enjeux de vie privée en milieu scolaire | Les lunettes intelligentes sont interdites dans les écoles, précise le ministère"
+    ]
   }
 ]
