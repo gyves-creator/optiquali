@@ -1,0 +1,38 @@
+{
+  "slug": "essilorluxottica-publie-capital-social-plafonnement-droits-vote-30",
+  "titre": "EssilorLuxottica publie son capital social et le plafonnement des droits de vote au 30 novembre 2026",
+  "chapeau": "Le groupe a présenté, conformément aux obligations légales, le nombre total de droits de vote et d’actions constituant son capital social. Un plafond de 31 % des droits de vote par actionnaire a été rappelé dans les statuts.",
+  "corps": "## Capital social détaillé au 30 novembre 2026\nEssilorLuxottica, acteur majeur de la conception, de la fabrication et de la distribution de verres ophtalmiques, de montures et de lunettes de soleil, a communiqué les données relatives à son capital social à la clôture du mois de novembre 2026. Cette publication répond aux exigences de l’article L.233‑8 II du Code de commerce ainsi qu’aux articles 221‑1 et 223‑16 du Règlement général de l’Autorité des marchés financiers (AMF). Le document officiel, disponible sur le site internet du groupe dans la section « Gouvernance », récapitule le nombre total de droits de vote et d’actions qui composent le capital de l’entreprise.\n\n## Plafonnement des droits de vote à 31 %\nLes statuts d’EssilorLuxottica prévoient un plafonnement des droits de vote à 31 % pour tout actionnaire, conformément à l’article 23 des statuts. Cette règle vise à limiter la concentration du pouvoir de décision au sein du capital et à garantir une gouvernance équilibrée. Le rappel de ce dispositif a été intégré dans la communication officielle du groupe, soulignant son engagement à respecter les dispositions statutaires en vigueur.\n\n## Cadre réglementaire et transparence\nLa publication du capital social s’inscrit dans une démarche de transparence requise pour les sociétés cotées. En France, les entreprises doivent mettre à disposition du public les informations relatives à la composition de leur capital, notamment le nombre d’actions et les droits de vote associés, afin de permettre aux investisseurs et aux autorités de contrôler la conformité aux règles de gouvernance. EssilorLuxottica a ainsi respecté les obligations légales et réglementaires en vigueur, en diffusant les données au plus tard le 30 novembre 2026.\n\n## Disponibilité des documents\nLes statuts détaillés, incluant la clause de plafonnement, sont accessibles en ligne sur le site d’EssilorLuxottica, sous la rubrique « Documentation » de la section « Gouvernance ». Cette mise à disposition facilite la consultation par les parties prenantes et renforce la visibilité des règles internes qui encadrent la répartition du pouvoir au sein du groupe.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "capital social",
+    "droits de vote",
+    "statuts",
+    "gouvernance"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-09T17:53:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_03.jpg/1280px-HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LAMANDYOAU POOAI",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_03.jpg",
+    "legende": "HK NP 北角 North Point 港運城 Island Place mall shop Optical 88 Store window display glasses in January 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK NP 北角 North Point 港運城 Island Place mall shop Optical 88 Store window display glasses January 2026 N13P 03.jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo Finance France",
+      "titre": "EssilorLuxottica: Nombre total de droits de vote et d’actions composant le capital social au 30 novembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVNzMVFDSnRqdFphUWg5cF81VU5rWUlSZXlCQWNJQ0NhNzNpUkdJbkhXbzBESndiVU1NeEhOUGxCNmpXLTlSa29ZQzNsa3F4bVRacl9FckFiY3QxeE4wUVN5V2RBRVEyQklZR2ZROHJDR0xVZW16Vmo4VDJtczZBM2FlR1c5Yk1lNm5wb1Bnd216bGVRLUNUal9Fclk?oc=5"
+    },
+    {
+      "media": "Le Devoir",
+      "titre": "EssilorLuxottica: Nombre total de droits de vote et d’actions composant le capital social au 30 novembre 2026",
+      "url": "https://www.ledevoir.com/communiques-de-presse/1031051/essilorluxottica-nombre-total-droits-vote-actions-composant-capital-social-30-novembre-2026"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
