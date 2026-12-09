@@ -194,5 +194,23 @@
     "titres_sources": [
       "Bérubé audioprothésistes : Une deuxième clinique à Saint-Georges"
     ]
+  },
+  {
+    "titre": "Le froid pourrait influencer le glaucome",
+    "texte": "Selon Pourquoi Docteur, le froid pourrait modifier la pression intraoculaire chez les patients glaucomateux. Cela pourrait influencer la progression de la maladie.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-09T19:30:37+00:00",
+    "titres_sources": [
+      "Glaucome : ce que le froid pourrait changer dans vos yeux"
+    ]
+  },
+  {
+    "titre": "Renouvellement gratuit des lunettes après un an",
+    "texte": "Be Magazine indique que l'Assurance Maladie autorise le renouvellement gratuit de lunettes de vue au bout d'un an. Cette prise en charge s'applique dès lors que la situation du patient le justifie.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-09T19:30:37+00:00",
+    "titres_sources": [
+      "Lunettes de vue : l'Assurance Maladie permet de les renouveler gratuitement après seulement un an dans ces situations"
+    ]
   }
 ]
