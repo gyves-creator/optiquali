@@ -1,0 +1,48 @@
+{
+  "slug": "audioprothesistes-pauline-bayon-nabil-nounouh-ouvrent-cabinets",
+  "titre": "Audioprothésistes Pauline Bayon et Nabil Nounouh ouvrent cabinets",
+  "chapeau": "Deux jeunes professionnels de l’audition ont lancé leur activité indépendante en 2026. Pauline Bayon s’installe à son compte à Valence, tandis que Nabil Nounouh ouvre Audition Bartholdi à Belfort.",
+  "corps": "## Pauline Bayon, audioprothésiste et engagée humanitaire\nNée à Valence, Pauline Bayon exerce comme audioprothésiste depuis 2015. À 32 ans, elle a créé son propre cabinet durant l’été 2026. En parallèle, elle co‑préside une association humanitaire et souligne l’importance de préserver l’équilibre du système de santé français.\n\n## Nabil Nounouh lance Audition Bartholdi à Belfort\nÀ 23 ans, Nabil Nounouh a ouvert son centre d’appareils auditifs, Audition Bartholdi, situé au 24 faubourg de Montbéliard à Belfort. Le 20 novembre dernier, il a inauguré ce lieu dédié aux tests auditifs et à l’ajustement d’appareils auditifs, marquant le début de sa carrière d’indépendant après plusieurs années dans de grandes entreprises du secteur.\n\nLes audioprothésistes sont des professionnels de santé spécialisés dans le dépistage de la perte auditive et le choix d’appareils auditifs adaptés. Leur intervention suit une prescription médicale d’un ORL, et ils assurent le suivi technique et l’accompagnement des patients. L’ouverture de nouveaux cabinets renforce la présence de ces spécialistes sur le territoire, offrant un accès plus direct aux services d’audition.\n\nCes deux initiatives illustrent la dynamique de jeunes entrepreneurs qui choisissent d’exercer en libéral, tout en restant engagés dans des projets sociétaux ou associatifs. Elles témoignent d’une volonté de contribuer à la prise en charge de l’audition en France, dans un contexte où la demande de solutions auditives continue de croître.",
+  "mots_cles": [
+    "audioprothésiste",
+    "cabinet",
+    "audition",
+    "Belfort",
+    "Valence"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-09T07:02:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hearing_aid_glasses.jpg/1280px-Hearing_aid_glasses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Museumjack",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hearing_aid_glasses.jpg",
+    "legende": "Glasses with attached hearing aid devices in the arms, on display at Thackray Museum of Medicine",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hearing aid glasses.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Audioprothésiste et humanitaire, elle voit que le système de santé français est « très précieux, mais paraît très fragile »",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLUF2LVUta2V5ck5QRFBZOGxEd19FUFdNVU5KNnJab1A0R19odVRkdVRhNmFyalNTbDdfRkY0MkxRZzRQT2JDRGdKZ19ZZDZfNVAxc3ZPN1VkMm1ONTdaTmpXcnZkOEhXTkdZbi1sTjFHNnpieGRBQ3B2TjdfWW1ZSDM3VE03eEx2Y2dnTGMyT0VjVGoyWU1ra2RlQ015UVdUdXdJUGRJSEhUY0JDMEMtSUw4ZEQ4RFN2SVk3QWU4YVZkRkVPSDVTTzFvV3ZhRXhEbVlfWlExZ0pZQnMxX2lKTW1xYVllSW9EQjhwOTJXSzJhYjB4U2xV?oc=5"
+    },
+    {
+      "media": "Le Progrès",
+      "titre": "Audioprothésiste, elle voit que le système de santé français est « très précieux, mais paraît très fragile »",
+      "url": "https://www.leprogres.fr/economie/2026/12/09/audioprothesiste-et-humanitaire-elle-voit-que-le-systeme-de-sante-francais-est-tres-precieux-mais-parait-tres-fragile"
+    },
+    {
+      "media": "Vosges Matin",
+      "titre": "Accueil Economie Économie Audioprothésiste et humanitaire, elle voit que le système de santé français est « très ...",
+      "url": "https://www.vosgesmatin.fr/economie/2026/12/09/audioprothesiste-et-humanitaire-elle-voit-que-le-systeme-de-sante-francais-est-tres-precieux-mais-parait-tres-fragile"
+    },
+    {
+      "media": "L'Est Républicain",
+      "titre": "Accueil Economie Économie À 23 ans, il ouvre son cabinet d’audioprothésiste indépendant",
+      "url": "https://www.estrepublicain.fr/economie/2026/12/07/a-23-ans-il-ouvre-son-cabinet-d-audioprothesiste-independant"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

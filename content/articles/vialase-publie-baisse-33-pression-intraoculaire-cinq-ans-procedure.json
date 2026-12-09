@@ -1,0 +1,38 @@
+{
+  "slug": "vialase-publie-baisse-33-pression-intraoculaire-cinq-ans-procedure",
+  "titre": "ViaLase publie une baisse de 33 % de la pression intraoculaire à cinq ans avec la procédure FLIGHT",
+  "chapeau": "ViaLase a présenté les résultats à cinq ans de son premier essai clinique humain de la procédure FLIGHT, une trabéculotomie laser sans incision pour le glaucome à angle ouvert. L’étude révèle une réduction moyenne de 33 % de la pression intraoculaire et aucun incident lié au dispositif.",
+  "corps": "## Réduction moyenne de 33 % de la pression intraoculaire à cinq ans\nViaLase, société de technologie médicale basée à Aliso Viejo en Californie, a annoncé le 9 décembre 2026 les données à cinq ans de son premier essai clinique chez l’homme portant sur la procédure FLIGHT. Cette étude, menée sur des patients atteints de glaucome à angle ouvert, montre une diminution moyenne de 33 % de la pression intraoculaire (PIO) par rapport aux valeurs de référence.\n\n## Aucun événement indésirable lié au dispositif signalé\nLe suivi à long terme n’a relevé aucun incident adverse directement attribuable au dispositif utilisé lors de la procédure. Le profil de sécurité jugé favorable complète les résultats de pression intraoculaire durable, renforçant la confiance des chercheurs dans la viabilité de la technique.\n\n## FLIGHT : trabéculotomie laser guidée par OCT\nLa procédure FLIGHT combine une imagerie par tomographie à cohérence optique (OCT) haute résolution avec un laser femtoseconde. Cette combinaison permet de créer des canaux précis à travers le réseau trabéculaire sans ouvrir chirurgicalement l’œil. L’objectif est d’améliorer l’écoulement de l’humeur aqueuse, de réduire la PIO et de le faire hors d’un bloc opératoire stérile, contrairement aux interventions chirurgicales classiques qui nécessitent une incision.\n\nLes chercheurs soulignent que la durabilité des traitements est cruciale dans la prise en charge du glaucome, maladie chronique pouvant entraîner une perte de vision irréversible. Les résultats à cinq ans s’appuient sur des données cliniques à deux ans déjà publiées, offrant ainsi une preuve supplémentaire d’une baisse soutenue de la PIO. Les équipes de ViaLase envisagent de poursuivre les investigations pour confirmer le potentiel de FLIGHT comme nouvelle catégorie de traitement du glaucome sans incision.",
+  "mots_cles": [
+    "glaucome",
+    "pression intraoculaire",
+    "laser femtoseconde",
+    "procédure FLIGHT",
+    "ViaLase"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-09T07:02:15+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Laser_Towards_Milky_Ways_Centre.jpg/1280px-Laser_Towards_Milky_Ways_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ESO/ Yuri Beletsky ( ybialets at eso.org )",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
+    "legende": "In mid-August 2010 ESO Photo Ambassador Yuri Beletsky snapped this photo at ESO’s Paranal Observatory, Chile. A group of astronomers were observing the centre of the Milky Way using the laser guide st",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Laser Towards Milky Ways Centre.jpg"
+  },
+  "sources": [
+    {
+      "media": "Business Wire",
+      "titre": "ViaLase annonce des résultats positifs à cinq ans issus du premier essai clinique chez l’homme de la nouvelle procédure FLIGHT pour le glaucome",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ManlWSldDUlVaMmRLNFFrbVF0Wkc3SGtrSFVGOEtFQTVrN1JVbS1pdjJMd1h4b1hxbm9fWW9KbEo0RDhrUktyWmxvWHNxVTRldGYycnlTbS1XQlo0bTFzNFFSWkpmbEU?oc=5"
+    },
+    {
+      "media": "Yahoo Finance",
+      "titre": "ViaLase annonce des résultats positifs à cinq ans issus du premier essai clinique chez l’homme de la nouvelle procédure FLIGHT pour le glaucome",
+      "url": "https://fr.finance.yahoo.com/actualites/vialase-annonce-r%C3%A9sultats-positifs-%C3%A0-002300220.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
