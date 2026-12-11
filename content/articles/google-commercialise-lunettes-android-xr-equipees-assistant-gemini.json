@@ -1,0 +1,47 @@
+{
+  "slug": "google-commercialise-lunettes-android-xr-equipees-assistant-gemini",
+  "titre": "Google commercialise les lunettes Android XR équipées de l’assistant Gemini",
+  "chapeau": "Google lance aux États-Unis ses premières lunettes connectées Android XR, proposées à 395 $. Elles intègrent le nouvel assistant vocal Gemini et une caméra de 12 Mpx, sans affichage intégré dans les verres.",
+  "corps": "Google a mis sur le marché ses premières lunettes connectées, baptisées Android XR, dès le 10 décembre 2026 aux États-Unis. Le dispositif, vendu à 395 dollars, est également disponible en Corée du Sud pour certaines éditions.\n\n## 395 $ pour des montures proches de lunettes classiques\nLes nouvelles montures ne comportent aucun écran dans les verres. Conçues pour être portées toute la journée, elles acceptent l’ajout de verres correcteurs ou solaires. Le design a été confié à Warby Parker et Gentle Monster, deux spécialistes de l’optique qui ont adapté la forme aux exigences du port quotidien.\n\n## Caméra 12 Mpx, assistants vocaux et traduction instantanée\nUn capteur ultra grand‑angle de 12 Mpx se trouve sur la partie frontale. Il capture photos, courtes vidéos et fournit un contexte visuel à l’assistant Gemini dès que l’utilisateur prononce la phrase d’activation. Gemini analyse la scène pour répondre à des questions sur l’environnement : résumer un panneau, recommander un livre, diagnostiquer une panne domestique ou consulter l’agenda. La fonction phare est la traduction en temps réel, capable de restituer plus de soixante‑dix langues via les haut‑parleurs intégrés aux branches. Les lunettes disposent de quatre micros à réduction de bruit et d’un système audio ouvert dans les branches pour les réponses vocales.\n\nLe matériel interne provient de Samsung, tandis que le logiciel repose sur Android XR et la bibliothèque Jetpack Projected, qui relaie notifications et médias depuis les téléphones Pixel ou Samsung Galaxy. Une compatibilité avec les iPhone 13 Pro et modèles ultérieurs, fonctionnant sous iOS 26.6 ou plus, est assurée via l’application compagnon Google Glasses.\n\nCes lunettes se distinguent des casques de réalité mixte plus encombrants et des prototypes à prismes coûteux par leur forme discrète et leur absence d’affichage intégré, offrant ainsi une expérience mains‑libres centrée sur l’audio et la vision contextuelle.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Android XR",
+    "Gemini",
+    "traduction temps réel",
+    "caméra 12 mégapixels"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-11T22:09:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Linformatique.org",
+      "titre": "Google lance ses lunettes connectées Android XR avec Gemini",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1o0cEdtWUhRVWsyNkZqRENDM3ZGdFczdi1Vd0dvYlBJNndJdmp6SW5iQ0xFUjhkMTlDNVRpOFlSc1lmWHBLT3FTZGdXSHg3dC00T3FMSFVqX1p4UHcxR2dfX2ZnU1V3eG5KNnZXTjFMRDhEMzA1WGhCRF9uc3U1YkpKajZlNGg1UUplUTR3?oc=5"
+    },
+    {
+      "media": "iPhonote",
+      "titre": "Lunettes Gemini : compatibles iPhone, mais sans tout",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnMDBScVRha1VGSlJyZGIyd2VhbVpqSU9HNFJuanUzNnFqTWxqMXMzMkR1NldLVV9Gc3NScjN3UloyMlVKdHV3SV9mTFJKYkhhemprV3lNakM0Wm80QmNDUGhERXZtMFV4TFVycVVNTVVING5k?oc=5"
+    },
+    {
+      "media": "NeoTeo",
+      "titre": "Lunettes connectées Google : les usages et limites de Gemini",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNldtWF9GaE03V2hSeDg5SFhHR1REdHphMlUteGdfQjlLalpneW9RMUxiVmZVSmtuNzdmaWlmVlM3UnI3dHo5dTZpSDNIcy04ak5YTkxPM2MxSmY3MHpIVE5pMmE2WjJiNHhIX2Y3Z2tzczVxZUwtY1MtMFdKNFViX2t0SVJmVFFsZWMxQg?oc=5"
+    },
+    {
+      "media": "Clubic.com",
+      "titre": "Google lance ses lunettes connectées avec Gemini aux États-Unis",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLW00TGpFSG5NNlV2MzdZQ2JTRk41WFFBQ01IZVBMbGVEUjl3UmMzd0lWUGdXSFV3ZjgyTm5FeGMzVUZYUDNNaGFqbjhleDRrT1RJUVVxTDR3emE0S2N6dk00WVB0TWRGV0E4QXlNN01ZOXU0d3ZET2Vnb2lLekZXY3hhTVN0YmFNMWpqdW5Rbmh0TWxVc0ZJSFZCdjM4Zjg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

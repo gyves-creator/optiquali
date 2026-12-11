@@ -1,0 +1,37 @@
+{
+  "slug": "alain-afflelou-revient-parcours-expansion-reseau-france",
+  "titre": "Alain Afflelou revient sur son parcours et l’expansion de son réseau en France",
+  "chapeau": "Dans une interview, Alain Afflelou raconte son ascension depuis son arrivée en France jusqu’à la création d’un réseau de magasins d’optique. Il précise qu’il n’avait jamais imaginé posséder autant de points de vente sur le territoire français.",
+  "corps": "## Première boutique près de Bordeaux\nAlain Afflelou, fondateur de la chaîne du même nom, évoque son premier commerce ouvert à proximité de Bordeaux, considéré par son père comme un porte‑bonheur. Cette ouverture, survenue dix ans après son arrivée en France, marque le point de départ d’une aventure commerciale qui s’est ensuite étendue à l’ensemble du pays.\n\n## Développement du réseau et diversification\nAprès s’être installé à Bordeaux, où il a construit ses repères, Afflelou a progressivement multiplié les points de vente, créant un véritable empire de la lunetterie. Son approche repose sur l’écoute des besoins des consommateurs et une volonté d’audace, comme il le rappelle dans son autobiographie \"L'enfant de l'autre rive\". En parallèle, il a exercé la présidence du club de football des Girondins de Bordeaux, témoignant d’une diversification de ses engagements. Les campagnes publicitaires de la marque, notamment avec des personnalités comme Sharon Stone, sont devenues emblématiques du paysage médiatique français.\n\n## Retour sur un parcours atypique\nNé en Algérie, il arrive en France en 1962. Après un premier passage par Marseille et Salon‑de‑Provence, il s’établit à Bordeaux, ville qui façonne son identité professionnelle. Son récit souligne que, malgré les difficultés initiales pour trouver un emploi, il a choisi l’entrepreneuriat comme voie d’émancipation. Aujourd’hui, le réseau Afflelou compte de nombreux magasins à travers le territoire, bien au‑delà de ce que l’entrepreneur aurait pu imaginer au départ.",
+  "mots_cles": [
+    "Alain Afflelou",
+    "optique",
+    "boutique",
+    "Bordeaux"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-11T22:09:22+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/A_Kuznetsov_-_Roland-Garros_2012-IMG_3581.jpg/1280px-A_Kuznetsov_-_Roland-Garros_2012-IMG_3581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Poudou99",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Kuznetsov_-_Roland-Garros_2012-IMG_3581.jpg",
+    "legende": "Andrey Kuznetsov à Roland-Garros le 27 mai 2012, match contre Jo-Wilfried Tsonga. Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A Kuznetsov - Roland-Garros 2012-IMG 3581.jpg"
+  },
+  "sources": [
+    {
+      "media": "ici.fr",
+      "titre": "Alain Afflelou : \"Je n'avais pas du tout l'idée d'avoir d'avoir des magasins en France\"",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUFhySlcxcWZoREZ3MnFzLS1xLUZFSmZnMEdxY0x0bmdBX0lfelJKV0VtRmVmYzdKX2xBbk8wbVVUcU56SlVyelNJNENNd3E1dW9qTlljNlhGWlVHeldCX0tCZ1ppZ1pVMkFpemc4ZV9fdWdLRmVUam01dHFKVEtZQXVUUDVSeFRVSEw1dE1BdHpEdTl3YzY4UWVMYkVMdU1QNFZOTFR4RUhMYnFKbG9ZcmgwZXdPTEYxZTJCUWZjMnBPdnJSM1NSSllqTmRtbzlwQ18yYllxNnExYkh2eEJuSm5vdnI?oc=5"
+    },
+    {
+      "media": "ici",
+      "titre": "Alain Afflelou : \"Je n'avais pas du tout l'idée d'avoir d'avoir des magasins en France\"",
+      "url": "https://www.ici.fr/emissions/y-a-pas-que-paris-dans-la-vie/alain-afflelou-je-n-avais-pas-du-tout-l-idee-d-avoir-d-avoir-des-magasins-en-france-9014790"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
