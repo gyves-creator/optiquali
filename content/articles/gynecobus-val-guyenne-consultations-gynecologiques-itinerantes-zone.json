@@ -1,0 +1,38 @@
+{
+  "slug": "gynecobus-val-guyenne-consultations-gynecologiques-itinerantes-zone",
+  "titre": "Le Gynécobus de la Val de Guyenne : consultations gynécologiques itinérantes en zone rurale",
+  "chapeau": "Un bus équipé d’un cabinet médical parcourt chaque mois plusieurs villages du Val de Guyenne pour proposer des examens gynécologiques. La CPTS locale et l’hôpital de Marmande‑Tonneins assurent le financement, le personnel et la prise en charge des patientes.",
+  "corps": "## Un dispositif mobile pour les femmes des territoires peu desservis\nLe Gynécobus, aménagé comme un camping‑car, se rend chaque mois à Miramont‑de‑Guyenne, Lauzun, Seyches et Allemans‑du‑Dropt. Douze créneaux de consultation sont proposés chaque jour, remplis rapidement dès l’annonce sur les pages Facebook des mairies et de la CPTS Val de Guyenne. Les patientes peuvent appeler l’hôpital de Marmande‑Tonneins au 05 53 20 32 20 pour obtenir un rendez‑vous, sans contrainte de résidence.\n\n## Des prestations complètes sur place\nLe véhicule dispose d’un siège électrique avec étriers, d’un échographe et du matériel nécessaire à la palpation des seins, aux frottis, aux prélèvements vaginaux et à la pose ou au contrôle d’un stérilet. Une sage‑femme de l’hôpital de Marmande‑Tonneins, parfois assistée d’un gynécologue, assure les consultations. En cas de besoin, la patiente est orientée vers un spécialiste de l’hôpital, qu’il s’agisse d’un gynécologue, d’un cardiologue ou d’un addictologue.\n\n## Organisation et suivi administratif\nLes dossiers des patientes sont accessibles en ligne depuis le bus, via une connexion sécurisée. Les secrétaires de l’hôpital renseignent les informations préalablement, libérant la sage‑femme de la charge administrative. Le projet est porté par la communauté professionnelle territoriale de santé (CPTS) Val de Guyenne, avec le soutien de l’hôpital et la conduite bénévole du véhicule par Carole Calzavara.\n\n## Financement limité dans le temps\nLe financement du Gynécobus, prêté par une CPTS voisine, est prévu pour trois ans à compter de septembre 2025. Les acteurs locaux, dont le gynécologue Nicolas Mazard, travaillent à assurer la pérennité du dispositif au-delà de cette période.",
+  "mots_cles": [
+    "bus médical",
+    "gynécologie itinérante",
+    "CPTS",
+    "consultations rurales",
+    "santé femmes"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-12T20:53:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/L%27Evesch%C3%A9_d%27Aire_-_trac%C3%A9_par_le_Sr._Pierre_De_Val..._-_btv1b5973005k.jpg/1280px-L%27Evesch%C3%A9_d%27Aire_-_trac%C3%A9_par_le_Sr._Pierre_De_Val..._-_btv1b5973005k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Duval, Pierre (1619-1683). Cartographe",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:L%27Evesch%C3%A9_d%27Aire_-_trac%C3%A9_par_le_Sr._Pierre_De_Val..._-_btv1b5973005k.jpg",
+    "legende": "Sujet : Cartouches (ornement) Diocèses Aire-sur-l'Adour, Diocèse d' Échelle(s) : Milliaria Gallica communia 1,5 [= 6,9 cm] Couverture : France – Nouvelle-Aquitaine – Landes Langue : français Éditeur :",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:L'Evesché d'Aire - tracé par le Sr. Pierre De Val... - btv1b5973005k.jpg"
+  },
+  "sources": [
+    {
+      "media": "femina.fr",
+      "titre": "Gynécologie, dermatologie, ophtalmologie… Ces bus médicaux qui viennent à la rencontre des patients",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbHZueWhYR2YzM0xtcmtRZFI4ZDZiUGIyd3dnN0RMVDYwTWdhbnVpM3pEd00zU0pVdW4yM3RKa19MeXlHclgwRGZQWktxRC1fZnJCMFFBTFI5WTVoQXdYOFUwUnRSVjlFb0wyWjRpc3ZfZFd4VXhsM0xCMDQteWlBMVdxZGhaWDhXREJWLVgzR2RQUTlna3RhcXdIaF80XzVZdjBOZE5wZktpdWhpdS0ybVBiZ0xkUk40Q0xBdjdkbkNHUEVvWVMyQ0QzM29abVNTMXc?oc=5"
+    },
+    {
+      "media": "Yahoo Life France",
+      "titre": "Gynécologie, dermatologie, ophtalmologie… Ces bus médicaux qui viennent à la rencontre des patients",
+      "url": "https://fr.style.yahoo.com/gyn%C3%A9cologie-dermatologie-ophtalmologie-bus-m%C3%A9dicaux-100010273.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
