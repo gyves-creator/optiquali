@@ -1,0 +1,36 @@
+{
+  "slug": "meta-prolonge-black-friday-quest-3s-lunettes-connectees-promo",
+  "titre": "Meta prolonge Black Friday : Quest 3S et lunettes connectées en promo",
+  "chapeau": "Meta étend aux États‑Unis ses offres Black Friday jusqu’au 27 décembre, le Quest 3S 128 Go affichant 297 $, tandis que certaines lunettes connectées bénéficient d’une remise pouvant atteindre 25 %. Une carte‑cadeau de 50 $ accompagne l’achat d’une paire de lunettes, et 130 000 unités sont destinées aux vétérans malvoyants.",
+  "corps": "## Quest 3S à 297 $ aux États‑Unis\nMeta propose le casque de réalité virtuelle Quest 3S 128 Go à 297 $, contre 350 $ habituellement, soit une économie de 53 $. La version 256 Go est vendue à 382 $, soit 68 $ de moins que le prix de référence de 450 $. Le dispositif conserve le même processeur que le Quest 3, le même catalogue de contenus, mais présente un écran moins net, des lentilles de Fresnel à zone de netteté plus restreinte et un boîtier plus épais. L’offre est valable chez Meta, ainsi que chez les revendeurs Amazon, Target, Walmart et Best Buy.\n\n## Lunettes connectées : réductions jusqu’à 25 %\nLes Ray‑Ban Meta de deuxième génération et les Oakley Meta HSTN profitent d’une remise de 25 % sur le prix US, tandis que d’autres modèles Meta et la gamme Oakley Meta Vanguard bénéficient d’une réduction de 15 %. Les promotions sont accessibles via la boutique en ligne de Meta, les magasins Meta Lab et des partenaires comme LensCrafters. Pour chaque paire de lunettes achetée, une carte‑cadeau de 50 $ est remise, sans toutefois diminuer le montant débité à la caisse.\n\n## Packs jeux et abonnements\nCertains packs restent disponibles jusqu’au 4 janvier 2027. Le pack GOLF+ ajoute le parcours TPC Sawgrass et 1 800 crédits en jeu, tandis que le pack Xbox, à 340 $, associe le Quest 3S 128 Go à une manette Xbox Nano, deux mois d’abonnement Xbox Game Pass Ultimate et deux mois de Meta Horizon+. En Europe et au Japon, le jeu Resident Evil 4 est inclus sans frais supplémentaires sur les achats éligibles de Quest 3 ou Quest 3S.\n\n## 130 000 lunettes pour les vétérans malvoyants\nMeta a annoncé la mise à disposition de 130 000 lunettes connectées destinées aux vétérans souffrant de déficiences visuelles.",
+  "mots_cles": [
+    "Meta",
+    "Quest 3S",
+    "lunettes connectées",
+    "promotions Black Friday"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-13T06:23:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "RealiteVirtuelle.com",
+      "titre": "Les promos du Black Friday font leur retour chez Meta : le Quest 3S et les lunettes connectées à prix réduit pour une durée limitée",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORUdTRUlLZmpOUkEwLTZsbjdfOENnM2hxR29Nb3g0dlduQjlyUmRtcS13VDJpYWRPM291a2d1VEdjaGNoazFxT3lyZFpiRm9Yb19TZ1R6dVZ0cUZvR2ZJSm1hNTdmbHNiZDlxUlpHaHVtMWpwejFmZTZwNkxUb0pNbVVlV1BCUVBuZFktNjFNemh0OTA3cGJfTFhRR0dZSFkwaW9Xc1ZpWmxlMXE3bWxhY1UxVDB3djJLaVZBdS11NVhBcmtyckNvT1FYbXdFS05Eamh5MkJfV0RwTzN2cWRIZ2FObHJlbUR4cXJPa0M2akQ?oc=5"
+    },
+    {
+      "media": "Génération NT",
+      "titre": "Meta offre 130 000 lunettes connectées aux vétérans malvoyants",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkd3X3gyQ3FXU1B0clNXelpXWm04dUNwS3hxTzd2SFVRTWl0a1M2cE1HMXE1Q2pISnNGd2ZXNVo4M2dUVUw3MnhCa2x4UTU1WjI5UXFCdmxGUWJxVmxPMnZtbkpMS01taGVrNzV2MlRSSWJSRHFoM0ZuWGNYdDRfVUpuM1pCZF9SeldTWnU2ZzJzVUpQaFE3OUN0UkNPaDTSAaQBQVVfeXFMTjRvc1M0TW9XVnh0c1hOdGxUb1FzUEJaTmNSbXRCdFdxOEtTNGdUWGhEcjN0RXZPQmotRm5pY0YzdHRFRzNoRWlVbEZnajRmZFA1azBPR3pUZWxFaGxKNzdPMXJnT0lGRHhXTm52M1RoNkJGdWdUX2FNeGxwbTF5eHFuSFNMMWhzTHBwa3RzaDRnTEx5UHlrRWQ0c2hRa216QnFDRGQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

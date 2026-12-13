@@ -36,5 +36,23 @@
     "titres_sources": [
       "Montpon-Ménestérol : un nouveau cabinet d’ophtalmologie et d’orthoptie s’installe à la maison de santé"
     ]
+  },
+  {
+    "titre": "Clinique strasbourgeoise envisage laser de dernière génération",
+    "texte": "Selon Actu.fr, une clinique de Strasbourg envisagerait d’installer un laser de dernière génération destiné à corriger myopie et astigmatisme. Cette technologie pourrait améliorer les possibilités de chirurgie réfractive locale.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-13T06:24:01+00:00",
+    "titres_sources": [
+      "Myopie, astigmatisme : à Strasbourg, cette clinique se dote d'un laser dernière génération pour corriger la vue"
+    ]
+  },
+  {
+    "titre": "Campagne maroco-émiratie à Nador : +500 opérations et 514 lunettes",
+    "texte": "D’après هبة بريس, une initiative conjointement maroco-émiratie à Nador fournirait plus de 500 opérations chirurgicales gratuites ainsi que 514 lunettes médicales aux personnes malvoyantes. Cette action viserait à restaurer la vision de nombreux bénéficiaires.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-13T06:24:01+00:00",
+    "titres_sources": [
+      "Nador : Plus de 500 opérations chirurgicales gratuites et 514 lunettes médicales lors d'une campagne maroco-émiratie qui redonne espoir aux malvoyants"
+    ]
   }
 ]

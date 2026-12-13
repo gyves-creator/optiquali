@@ -1,0 +1,38 @@
+{
+  "slug": "septuagenaire-lot-privee-transport-injections-dmla",
+  "titre": "Septuagénaire du Lot privée du transport pour ses injections DMLA",
+  "chapeau": "Depuis le 1er octobre 2026, la prise en charge du transport sanitaire de Jocelyne Laplume, 70 ans, a été suspendue. Elle doit désormais assumer le coût d’un trajet de 50 km vers Montauban, estimé à 150 € par mois, pour ses injections intravitréennes.",
+  "corps": "Jocelyne Laplume, résidente de Montcuq‑en‑Quercy‑Blanc dans le Lot, vit avec une dégénérescence maculaire liée à l’âge (DMLA), maladie chronique de la rétine qui affecte la vision centrale. Diagnostiquée il y a une dizaine d’années, elle suit un protocole d’injections intravitréennes mensuelles afin de stabiliser ou améliorer sa vue.\n\n## Transport sanitaire non pris en charge depuis le 1er octobre 2026\nLe 1er octobre 2026, un décret du 21 août 2026 a modifié la prise en charge des déplacements des patients atteints d’une affection longue durée (ALD) non exonérante. La DMLA de Mme Laplume entre dans cette catégorie, et l’Assurance maladie a cessé de financer ses trajets vers le centre de traitement de Montauban, situé à une cinquantaine de kilomètres de son domicile.\n\n## Coût mensuel du déplacement\nSelon le témoignage de la patiente, le trajet aller‑retour lui coûterait environ 150 € chaque mois. Cette dépense représente une charge financière importante pour la retraitée, qui ne conduit que pour de courts déplacements locaux et utilise le bus pour se rendre à Cahors.\n\n## Impact quotidien sur la patiente\nPrivée de transport gratuit, Mme Laplume décrit une aggravation de son quotidien. Elle a dû interrompre ses cours de mathématiques à domicile et évoque la difficulté de se rendre à son prochain rendez‑vous médical. Elle craint que la perte éventuelle de la vision de l’autre œil ne rende la situation encore plus critique.\n\nEn cas de perte de vision ou de douleur oculaire, il est recommandé de consulter un ophtalmologiste. En cas d’urgence visuelle brutale, le numéro d’appel d’urgence 15 ou le 112 doit être composé.",
+  "mots_cles": [
+    "DMLA",
+    "transport sanitaire",
+    "Assurance maladie",
+    "injections intravitréennes",
+    "Lot"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-13T06:23:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Retina_Group_slit_lamp_%28doctor_side%29.jpg/1280px-Retina_Group_slit_lamp_%28doctor_side%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ben Schumin",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retina_Group_slit_lamp_(doctor_side).jpg",
+    "legende": "Slit lamp machine at the Rockville, Maryland office of the Retina Group of Washington. This is a view of the machine from the side that faces the doctor.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Retina Group slit lamp (doctor side).jpg"
+  },
+  "sources": [
+    {
+      "media": "ladepeche.fr",
+      "titre": "\"Ça me met en colère\" : atteinte d'une maladie affectant sa vue, cette septuagénaire ne bénéficie plus du transport gratuit pour se rendre à ses examens",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcUxRaktJT2pIejg1QzB5c2U4WFM4blpHcm5uS1lMOS1tanRQVkZGUXVEcjN3UDY2SGVDRURBLWRNZjAtWUtDY0wzdV9sUXMwdzdudFl1ZkJLcUNZZ2h6d3MzeG9YbVZWTHRjbEJfcTBsblpraXlZcEROLXRpemF0TXV3dHdBcHBnR0pSa1ozYWFFdHR5TDdWR1ZaZFhXWDd3bkNSMElaZ1JkMk1zcFVMbG5hM2lOMHk4WDVfWnBDT1FRTTZyd2tUV1R4aF9HdkdsWFZGSzJKdS1ETVcyR0pFODdVSDhfdTJHM0N5UjhnU00tQjNIS19xUXNGRDFlZlBOaDlVVUhjUjBjSjV0XzZ3S1QtS1VuaVlfVlF1b3l0Y0k?oc=5"
+    },
+    {
+      "media": "La Dépêche",
+      "titre": "\"Ça me met en colère\" : atteinte d'une maladie affectant sa vue, cette septuagénaire ne bénéficie plus du transport gratuit pour se rendre à ses examens",
+      "url": "https://www.ladepeche.fr/2026/12/13/ca-me-met-en-colere-atteinte-dune-maladie-affectant-sa-vue-cette-septuagenaire-ne-beneficie-plus-du-transport-gratuit-pour-se-rendre-a-ses-examens-13696289.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
