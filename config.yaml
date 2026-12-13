@@ -30,7 +30,7 @@ site:
 
 publication:
   articles_par_jour: 6
-  max_par_passage: 2
+  max_par_passage: 4
   heure_debut: 7
   heure_fin: 21
   # Créneaux (heure de Paris → nombre d'articles cumulés à ajouter)
