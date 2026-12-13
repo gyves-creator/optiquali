@@ -17,5 +17,24 @@
     "titres_sources": [
       "La légende égyptienne Mido conseille à Hamza Abdelkarim, jeune talent du Barça, de partir en prêt"
     ]
+  },
+  {
+    "titre": "Cazères : lancement d'un service de téléophtalmologie",
+    "texte": "Un service de téléophtalmologie ouvrirait ses portes à Cazères, permettant aux patients d’accéder à des consultations ophtalmologiques à distance.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-13T05:53:34+00:00",
+    "titres_sources": [
+      "Cazères – Téléophtalmologie",
+      "Cazères : Un service de téléophtalmologie ouvre ses portes"
+    ]
+  },
+  {
+    "titre": "Montpon-Ménestérol : nouveau cabinet d’ophtalmologie et d’orthoptie",
+    "texte": "Un cabinet d’ophtalmologie et d’orthoptie s’installerait à la maison de santé de Montpon‑Ménestérol, offrant des soins visuels et orthoptistes aux habitants de la zone.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-13T05:53:34+00:00",
+    "titres_sources": [
+      "Montpon-Ménestérol : un nouveau cabinet d’ophtalmologie et d’orthoptie s’installe à la maison de santé"
+    ]
   }
 ]
