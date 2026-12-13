@@ -67,9 +67,14 @@ _META = re.compile(r"[^.!?\n]*(sources? consultées?|selon les (informations|sou
 _INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion)\b.*\n+", re.I | re.M)
 
 
+_PARTIE_BILAN = re.compile(r"\n*^## *(ce que (cela|ça) change|ce qu.il faut retenir|en résumé|en bref|conclusion|bilan|pour conclure|notre avis)\b[^\n]*\n(?:(?!^## ).*\n?)*\Z", re.I | re.M)
+
+
 def nettoyer_corps(corps):
-    """Retire les phrases qui parlent des sources et les intertitres creux."""
+    """Retire les phrases qui parlent des sources, la partie finale de bilan et les intertitres creux."""
+    corps = _PARTIE_BILAN.sub("", corps.strip() + "\n")
     corps = _META.sub("", corps)
+    corps = re.sub(r"\n+(Ces (mesures|conseils|réflexes|gestes|précautions)|En suivant ces|En adoptant ces|Ainsi,)[^\n]*\s*\Z", "", corps.strip())
     corps = _INTERTITRES_CREUX.sub("", corps)
     return re.sub(r"\n{3,}", "\n\n", corps).strip()
 

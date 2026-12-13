@@ -127,6 +127,15 @@ def main(journal=print):
                 journal(f"   ✗ pas assez d'informations sur ce sujet ({sources.matiere(ev)} caractères), ignoré")
                 liens_utilises.update(d["lien"] for d in ev["depeches"] if d["lien"])
                 return False
+            if not any(len(d.get("texte", "")) > 150 for d in ev["depeches"]):
+                # règle de la rédaction : jamais d'article écrit à partir d'un simple titre
+                journal("   ✗ aucun article source n'a pu être lu, sujet ignoré")
+                liens_utilises.update(d["lien"] for d in ev["depeches"] if d["lien"])
+                return False
+            # seules les dépêches dont l'article a été lu servent à la rédaction et sont citées en sources
+            tous_liens = [d["lien"] for d in ev["depeches"] if d["lien"]]
+            ev["depeches"] = [d for d in ev["depeches"] if len(d.get("texte", "")) > 150]
+            liens_utilises.update(tous_liens)
         try:
             art, modele = redaction.rediger(ev, rub, cfg, journal)
             echecs_ia[0] = 0
@@ -197,6 +206,8 @@ def main(journal=print):
                 for ev in sources.regrouper(sources.collecter(rub, cfg["publication"]["fenetre_heures"], journal)):
                     if not deja_traite(ev, recents, liens_utilises):
                         ev["priorite"] = ev["score"] + (rub["quota"] - deja) * 1.5 + (rub.get("priorite", 0) if deja == 0 else 0)
+                        if not any(d["lien"] and "news.google." not in d["lien"] for d in ev["depeches"]):
+                            ev["priorite"] -= 50   # liens Google seulement : souvent illisibles, essayés en dernier
                         candidats.append((ev, rub))
         candidats.sort(key=lambda c: c[0]["priorite"], reverse=True)
         nb_rubs = max(1, len({r["slug"] for _, r in candidats}))

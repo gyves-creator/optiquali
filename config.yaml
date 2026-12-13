@@ -98,6 +98,8 @@ rubriques:
       - Explique l'enjeu pour les magasins d'optique (activité, obligations, relation avec les patients).
       - N'avance aucun chiffre, taux ou montant qui ne figure pas dans les dépêches. Attribue chaque chiffre à sa source.
     flux:
+      - "https://www.bing.com/news/search?q=opticien%20profession&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticiens%20lunetiers&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=opticiens&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=%22100%25%20sant%C3%A9%22%20optique&format=rss&setlang=fr-FR&cc=FR"
       - https://www.acuite.fr/rss.xml
@@ -116,6 +118,7 @@ rubriques:
       - Ton neutre et factuel, sans promotion. Attribue chaque chiffre (« selon l'entreprise… »).
       - Situe l'entreprise (activité, taille) si c'est une connaissance bien établie.
     flux:
+      - "https://www.bing.com/news/search?q=enseigne%20optique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=EssilorLuxottica&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=Afflelou&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=Krys%20opticien&format=rss&setlang=fr-FR&cc=FR"
@@ -138,6 +141,8 @@ rubriques:
     flux:
       - "https://www.bing.com/news/search?q=verres%20progressifs&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=lentilles%20de%20contact&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=verres%20progressifs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lentilles%20de%20contact&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=myopie%20enfants%20lunettes&format=rss&setlang=fr-FR&cc=FR"
       - https://www.acuite.fr/rss.xml
       - https://news.google.com/rss/search?q=%22verres%20progressifs%22%20OR%20%22freinage%20de%20la%20myopie%22%20OR%20%22lentilles%20de%20contact%22%20when%3A3d&hl=fr&gl=FR&ceid=FR:fr
@@ -153,6 +158,8 @@ rubriques:
       - Aucune recommandation d'achat, aucun prix qui ne figure pas dans les dépêches.
       - Pour les lunettes connectées, mentionne les questions de vie privée si les dépêches les évoquent.
     flux:
+      - "https://www.bing.com/news/search?q=lunettes%20de%20vue%20nouvelle%20collection&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=monture%20lunettes%20marque&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=%22lunettes%20connect%C3%A9es%22&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=lunetier&format=rss&setlang=fr-FR&cc=FR"
       - https://www.acuite.fr/rss.xml
@@ -166,6 +173,8 @@ rubriques:
     exclure: 'cinéma|élection|sondage|point de vue|en vue de|vue sur la mer|bourse'
     consignes: *consignes_sante
     flux:
+      - "https://www.bing.com/news/search?q=myopie%20enfants&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=ophtalmologie%20innovation&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=ophtalmologie&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=cataracte&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=glaucome&format=rss&setlang=fr-FR&cc=FR"
@@ -182,6 +191,8 @@ rubriques:
     exclure: 'audition (du|de la|devant|au) (sénat|tribunal|commission|ministre|juge|parquet)|auditionné|commission d.enquête|garde à vue'
     consignes: *consignes_sante
     flux:
+      - "https://www.bing.com/news/search?q=audioproth%C3%A9siste&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=appareil%20auditif%20100%25%20sant%C3%A9&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=appareils%20auditifs&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=audioproth%C3%A9siste&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=acouph%C3%A8nes&format=rss&setlang=fr-FR&cc=FR"
@@ -196,6 +207,8 @@ rubriques:
     consignes: |
       Sujet salon ou événement. Règles : donne les dates, le lieu et les thèmes seulement s'ils figurent dans les dépêches.
     flux:
+      - "https://www.bing.com/news/search?q=salon%20Silmo&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=salon%20optique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=Silmo&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=salon%20optique%20lunetterie&format=rss&setlang=fr-FR&cc=FR"
       - https://www.acuite.fr/rss.xml
