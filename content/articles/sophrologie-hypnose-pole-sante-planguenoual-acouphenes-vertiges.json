@@ -1,0 +1,33 @@
+{
+  "slug": "sophrologie-hypnose-pole-sante-planguenoual-acouphenes-vertiges",
+  "titre": "Sophrologie et hypnose au pôle santé de Planguenoual pour les acouphènes et vertiges",
+  "chapeau": "Valérie Lidurin, praticienne en sophrologie et hypnose au pôle santé de Planguenoual, propose un accompagnement non médicamenteux aux personnes souffrant d’acouphènes, d’hyperacousie ou de vertiges. Cette prise en charge complète le suivi médical ou psychologique et est adaptée à chaque patient.",
+  "corps": "## Sophrologie et hypnose depuis 2018 à Planguenoual\nInstallée au pôle santé de Planguenoual depuis 2018, Valérie Lidurin intervient comme spécialiste de la gestion du stress. Diplômée sophrologue praticien en 2011, elle a poursuivi des formations en éducation thérapeutique du patient, hypnose orientée soin et thérapies relationnelles. Son rôle consiste à offrir un soutien émotionnel et physique en complément d’un suivi médical ou psychologique.\n\n## Accompagnement des troubles auditifs\nLes séances s’appuient sur des techniques de sophrologie et d’hypnose visant à réguler les sensations et les émotions. L’objectif est d’aider les patients à prendre conscience de leur système sensoriel, de leurs pensées et de leurs réactions émotionnelles. Chaque protocole est individualisé : deux personnes présentant le même symptôme ne recevront pas la même approche, le rythme et les outils étant ajustés à leurs besoins.\n\nLes acouphènes, perçus comme des sifflements, bourdonnements ou grésillements sans source extérieure, peuvent être liés à un stress, à une exposition sonore, à une perte auditive ou à une pathologie de l’oreille. L’hyperacousie rend quant à elle les bruits du quotidien intolérables. Lorsque les examens médicaux n’identifient pas de cause physique aux vertiges, une origine émotionnelle est souvent envisagée. En expliquant le fonctionnement de l’appareil auditif, la pratique aide le cerveau à filtrer les bruits parasites, permettant aux acouphènes de passer au second plan.\n\nLe public suivi est varié : musiciens, enseignants, travailleurs du bâtiment, etc. La prévention passe également par la sensibilisation aux niveaux sonores : une exposition à 80 dB, équivalente à une rue très fréquentée ou à un aspirateur, peut fragiliser l’oreille sur le long terme.\n\nValérie Lidurin insiste sur le respect de l’autonomie du patient et ne promet aucun miracle. Son accompagnement se veut un outil supplémentaire pour mieux gérer les symptômes, réduire la souffrance et améliorer la qualité de vie, toujours en liaison avec le suivi médical habituel.",
+  "mots_cles": [
+    "acouphènes",
+    "sophrologie",
+    "hypnose",
+    "gestion du stress",
+    "Planguenoual"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-13T10:23:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oticon_hearing_aids_and_recharger.jpg/1280px-Oticon_hearing_aids_and_recharger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bastique",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oticon_hearing_aids_and_recharger.jpg",
+    "legende": "Charger for behind-the-ear hearing aids, with one hearing aid in charger.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Oticon hearing aids and recharger.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Acouphènes, stress, vertiges : elle soulage les personnes en souffrance auditive en Côtes-d'Armor",
+      "url": "https://actu.fr/bretagne/planguenoual_22173/acouphenes-stress-vertiges-elle-soulage-les-personnes-en-souffrance-auditive-en-cotes-darmor_65156286.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
