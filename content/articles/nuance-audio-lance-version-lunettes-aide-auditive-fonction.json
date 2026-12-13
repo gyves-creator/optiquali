@@ -1,0 +1,33 @@
+{
+  "slug": "nuance-audio-lance-version-lunettes-aide-auditive-fonction",
+  "titre": "Nuance Audio lance la version Plus de ses lunettes d’aide auditive sans fonction d’enregistrement",
+  "chapeau": "EssilorLuxottica présente la nouvelle génération de lunettes Nuance Audio, destinées aux pertes auditives légères à modérées. Le dispositif, certifié médical, se veut une réponse aux inquiétudes liées à la vie privée dans le secteur des lunettes connectées.",
+  "corps": "## Version Plus avec autonomie et commandes renforcées\nEssilorLuxottica, groupe mondial de l’optique, commercialise sous la marque Nuance Audio des montures équipées de microphones directionnels et de haut‑parleurs intégrés aux branches. La version Plus, récemment annoncée, propose une batterie de plus grande capacité, une technologie auditive optimisée et des commandes plus intuitives directement sur la monture. Le dispositif reste classé comme dispositif médical destiné à accompagner les personnes présentant une perte auditive légère à modérée.\n\n## Absence de caméra et de fonction d’enregistrement\nContrairement à d’autres lunettes connectées, les modèles Nuance Audio ne comportent ni caméra ni capacité d’enregistrement audio ou vidéo. Les microphones captent la voix de l’interlocuteur pour la restituer via les haut‑parleurs, mais aucune donnée sonore n’est stockée ou traitée. Cette conception vise à éliminer les principales critiques relatives à la protection de la vie privée, notamment les craintes soulevées par des enregistrements clandestins et des interdictions envisagées au Royaume‑Uni et en Australie.\n\n## Position du fabricant dans le débat sur les lunettes connectées\nLe directeur général de la marque, Stefano Genco, souligne que l’innovation responsable repose sur des choix techniques limitant les usages invasifs. Il indique que la croissance du marché des lunettes connectées peut familiariser le public avec les technologies portables, tout en insistant sur le fait que les fonctions d’enregistrement doivent être désactivées ou absentes pour garantir la confiance des utilisateurs.\n\n## Test et réception du produit\nLa première génération de Nuance Audio a fait l’objet d’un test par le média TechRadar plus tôt dans l’année, confirmant le principe de microphones directionnels et de haut‑parleurs intégrés. La version Plus poursuit cette logique en offrant une autonomie accrue et des commandes simplifiées, renforçant ainsi l’offre d’alternatives discrètes aux aides auditives classiques.",
+  "mots_cles": [
+    "lunettes connectées",
+    "aide auditive",
+    "EssilorLuxottica",
+    "vie privée",
+    "technologie portable"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-13T17:23:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_02.jpg/1280px-HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LAMANDYOAU POOAI",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_02.jpg",
+    "legende": "HK NP 北角 North Point 港運城 Island Place mall shop Optical 88 Store window display glasses in January 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK NP 北角 North Point 港運城 Island Place mall shop Optical 88 Store window display glasses January 2026 N13P 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Fredzone",
+      "titre": "Lunettes connectées : Nuance Audio défend une innovation « responsable » face à la controverse",
+      "url": "https://www.fredzone.org/lunettes-connectees-nuance-audio-defend-une-innovation-responsable-face-a-la-controverse/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
