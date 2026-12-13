@@ -1,0 +1,32 @@
+{
+  "slug": "google-intelligent-eyewear-lance-10-dec-2026-usa",
+  "titre": "Google Intelligent Eyewear lancé le 10 déc. 2026 aux USA",
+  "chapeau": "Les nouvelles lunettes intelligentes de Google sont commercialisées aux États‑Unis depuis le 10 décembre 2026. Elles associent l’assistant Gemini, une caméra 12 MP et des haut‑parleurs ouverts.",
+  "corps": "## Prix de 395 $ à 449 $ selon la monture\nLe dispositif est proposé à partir de 395 $ pour les modèles Warby Parker et de 449 $ pour ceux de Gentle Monster. Plusieurs formes, couleurs et options de verres correcteurs sont disponibles via les boutiques en ligne et physiques des partenaires.\n\n## Caméra 12 MP et vidéo de 90 s\nChaque paire intègre une caméra de 12 méga‑pixels capable d’enregistrer jusqu’à 90 secondes de vidéo en mode portrait. Le système de capture peut être configuré depuis l’application Glasses, qui gère également les autorisations d’accès au microphone et à la caméra.\n\nLes lunettes fonctionnent grâce à une connexion Bluetooth active avec un smartphone compatible. Les téléphones Android de Google et Samsung, ainsi que les iPhone 13 et ultérieurs disposant d’au moins 6 Go de RAM et d’iOS 26.6 ou plus, sont pris en charge. Un compte Google valide, l’âge minimum de 18 ans et une inscription aux États‑Unis ou en Corée du Sud sont requis.\n\nLes commandes se font par gestes capacitifs le long de la monture : tapoter pour répondre ou terminer un appel, maintenir pour activer Gemini, glisser deux doigts pour régler le volume. L’assistant vocal se réveille avec « Hey Gemini » ou, sur certains appareils, « Hey Google ». Les haut‑parleurs ouverts diffusent le son sans couvrir les oreilles, ce qui permet d’entendre les réponses de Gemini même en milieu bruyant, bien que des fuites sonores soient perceptibles à volume élevé.\n\nChaque dispositif est fourni avec un boîtier de charge, dont une version en cuir est disponible pour les modèles Warby Parker. L’application Glasses, disponible sur l’App Store et Google Play, guide l’utilisateur lors du jumelage, affiche l’état de la batterie et permet de personnaliser les gestes et les réglages audio.",
+  "mots_cles": [
+    "lunettes intelligentes",
+    "Google",
+    "Gemini",
+    "prix",
+    "caméra"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-13T13:23:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Geeky Gadgets",
+      "titre": "Google Intelligent Eyewear Hands-on Shows How Controls",
+      "url": "https://www.geeky-gadgets.com/google-intelligent-eyewear-hands-on/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
