@@ -1,0 +1,32 @@
+{
+  "slug": "airpods-pro-fonction-aide-auditive-disponible-140-pays-france",
+  "titre": "AirPods Pro : fonction d’aide auditive disponible dans 140 pays, pas en France",
+  "chapeau": "Apple propose une fonction d’aide auditive sur les AirPods Pro dans la plupart du monde, mais elle reste bloquée en France. Les utilisateurs français n’ont accès qu’au test auditif et à la protection contre les bruits forts.",
+  "corps": "Apple a activé la fonction d’aide auditive sur les AirPods Pro dans 140 pays et régions, dont l’Allemagne, l’Italie et le Royaume‑Uni. Cette fonction amplifie les sons en se basant sur le résultat d’un test auditif intégré et cible les adultes de 18 ans et plus présentant une perte auditive légère à modérée.\n\n## Fonction d’aide auditive disponible dans 140 pays\nDans les territoires où la fonction est autorisée, elle s’ajoute aux deux autres services de santé auditive proposés par Apple : le test auditif et la protection contre les bruits forts. Le test, lancé depuis l’iPhone associé, fournit un premier repère mais ne constitue pas un diagnostic médical. La protection limite le volume reçu sans amplifier le son.\n\n## En France, seules le test auditif et la protection sont activés\nSur le territoire français, la fonction d’aide auditive n’est pas disponible. Les AirPods Pro vendus en France offrent donc le test auditif et la protection contre les bruits forts, mais pas l’amplification personnalisée. Le prix du modèle AirPods Pro 3 reste de 249 €, identique à celui pratiqué à l’étranger, sans la fonctionnalité la plus recherchée par les malentendants.\n\n## Le recours à l’audioprothésiste reste obligatoire\nEn France, la correction de l’audition est réservée aux audioprothésistes diplômés d’État, sur prescription médicale, conformément au code de la santé publique. Aucun dispositif d’aide auditive n’est vendu librement en magasin. Le parcours de prise en charge est remboursé, pouvant parfois descendre à zéro euro selon la mutuelle responsable.\n\nApple indique que les fonctions de test auditif et d’aide auditive sont des services de santé réglementés nécessitant une autorisation préalable dans chaque pays. Le test a reçu cette autorisation en France, tandis que l’aide auditive ne l’a pas encore obtenue.",
+  "mots_cles": [
+    "AirPods Pro",
+    "aide auditive",
+    "test auditif",
+    "audioprothésiste",
+    "France"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-14T07:23:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Apple vend des AirPods Pro qui corrigent l'audition dans plus de 100 pays, la France n'a autorisé que le test auditif",
+      "url": "https://www.jechange.fr/telecom/mobile/news/airpods-pro-aide-auditive-100-pays-france-test-auditif-seulement"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
