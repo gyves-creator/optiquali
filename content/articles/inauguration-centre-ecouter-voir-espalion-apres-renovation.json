@@ -1,0 +1,33 @@
+{
+  "slug": "inauguration-centre-ecouter-voir-espalion-apres-renovation",
+  "titre": "Inauguration du centre « Écouter Voir » à Espalion après rénovation",
+  "chapeau": "Le centre d’optique et d’audition « Écouter Voir » d’Espalion a ouvert ses portes après des travaux de modernisation. L’aménagement, réalisé par des artisans locaux, reprend les couleurs et l’identité de l’enseigne mutualiste gérée par Altriane.",
+  "corps": "Le 14 décembre 2026, le nouveau magasin « Écouter Voir » a été officiellement inauguré à Espalion, dans la zone artisanale de La Bouysse. La cérémonie a réuni les partenaires de la rénovation, les responsables du réseau Altriane et l’équipe du magasin.\n\n## Modernisation des locaux et identité visuelle\nLes travaux ont permis de transformer l’espace en un environnement lumineux, aux teintes douces, avec une présentation épurée des produits. Cette refonte vise à refléter l’image de l’enseigne mutualiste, tout en offrant un cadre plus clair et chaleureux pour l’accueil et le conseil.\n\n## Présence historique et engagement mutualiste\nL’activité optique mutualiste à Espalion débute en 2003 avec l’ouverture d’un premier magasin par l’Udsma au 48 boulevard Joseph‑Poulenc. En 2016, le centre a déménagé dans des locaux plus spacieux, intégrant également un service d’audition. Aujourd’hui, le centre, géré par Altriane‑Mutualité française Aveyron, continue d’accueillir « mutualistes ou non mutualistes », selon le président Claude Mouly, qui souligne la volonté de proposer des équipements de qualité dans des conditions justes.\n\n## Réactions des responsables locaux\nMathieu Vigroux, opticien directeur, a rappelé que l’écoute, le conseil et l’accompagnement restent au cœur du métier. Le maire d’Espalion, Éric Picard, a salué la modernisation du magasin et a rappelé que le territoire compte plus d’une entreprise pour cinq habitants, insistant sur l’importance d’une population résidente pour le dynamisme économique local.\n\nLe centre « Écouter Voir » poursuit ainsi son évolution, en renouvelant son accueil tout en restant fidèle à son ancrage mutualiste, avec des horaires d’ouverture du mardi au samedi et un numéro de téléphone dédié.",
+  "mots_cles": [
+    "optique",
+    "audition",
+    "mutualité",
+    "rénovation",
+    "Espalion"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-14T22:58:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_04.jpg/1280px-HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LAMANDYOAU POOAI",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E6%B8%AF%E9%81%8B%E5%9F%8E_Island_Place_mall_shop_Optical_88_Store_window_display_glasses_January_2026_N13P_04.jpg",
+    "legende": "HK NP 北角 North Point 港運城 Island Place mall shop Optical 88 Store window display glasses in January 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK NP 北角 North Point 港運城 Island Place mall shop Optical 88 Store window display glasses January 2026 N13P 04.jpg"
+  },
+  "sources": [
+    {
+      "media": "Centre Presse Aveyron",
+      "titre": "Espalion. \"Écouter Voir\" inaugure ses nouveaux espaces",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/14/ecouter-voir-inaugure-ses-nouveaux-espaces-13703249.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
