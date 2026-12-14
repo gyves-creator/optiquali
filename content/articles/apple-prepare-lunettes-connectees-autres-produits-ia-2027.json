@@ -1,0 +1,32 @@
+{
+  "slug": "apple-prepare-lunettes-connectees-autres-produits-ia-2027",
+  "titre": "Apple prépare des lunettes connectées et d'autres produits IA pour 2027",
+  "chapeau": "Apple annoncerait une gamme de nouveaux appareils intégrant l'intelligence artificielle pour 2027, dont des lunettes connectées et des AirPods équipés de caméras. La firme prévoit également des refontes majeures de ses montres et de ses tablettes, avec notamment un iPad Air à écran OLED.",
+  "corps": "## Lunettes connectées attendues à la WWDC 2027\nApple aurait prévu de présenter ses premières lunettes connectées dès la WWDC de juin 2027. Selon les informations, ces lunettes seraient conçues pour interagir étroitement avec le regard de l'utilisateur, offrant ainsi des fonctions de réalité augmentée. Leur lancement s'inscrirait dans une stratégie globale de produits centrés sur l'intelligence artificielle.\n\n## AirPods dotés de caméras et capteurs\nLe même programme inclurait des AirPods munis de capteurs photo, capables de transmettre à l'IA des informations visuelles de l'environnement. Cette évolution viserait à enrichir les interactions vocales et à améliorer la détection contextuelle. La présence de caméras soulève naturellement des questions de confidentialité, la marque devant convaincre les utilisateurs de la sécurité de ces dispositifs.\n\n## Refondes des Apple Watch et iPad Air OLED\nApple envisagerait également de repenser complètement les trois gammes d'Apple Watch – Series, Ultra et SE – pour 2027, avec des changements de design et de fonctionnalités. Parallèlement, un iPad Air passerait à la technologie OLED, offrant une qualité d'écran supérieure pour la lecture, le dessin ou le visionnage de contenus. Les nouveaux iPad, dont un iPad Pro renouvelé, seraient lancés au premier semestre de l'année.\n\n## HomeView robotisé et boîtier de sécurité domestique\nDans le domaine de la maison connectée, Apple préparerait un HomeView robotisé, capable de déplacer un écran auparavant fixe, ainsi qu'un boîtier combinant sécurité et capteurs. Ces appareils viseraient à renforcer le rôle d'Apple dans la surveillance et la protection du foyer, tout en nécessitant une confiance totale de la part des utilisateurs.",
+  "mots_cles": [
+    "lunettes connectées",
+    "AirPods caméras",
+    "Apple Watch 2027",
+    "iPad Air OLED",
+    "HomeView robotisé"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-14T06:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "iPhoneSoft",
+      "titre": "Apple 2027 : lunettes connectées, AirPods caméras, HomeView robotisé, Apple Watch et iPad OLED",
+      "url": "https://iphonesoft.fr/2026/12/13/apple-2027-lunettes-connectees-airpods-cameras-homeview-robotise-apple-watch-ipad-oled"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

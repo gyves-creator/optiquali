@@ -1,0 +1,33 @@
+{
+  "slug": "fyihealth-lance-programme-see-it-own-it-3-725-salaries",
+  "titre": "FYIhealth lance le programme « See It Own It » pour 3 725 salariés",
+  "chapeau": "Le groupe FYihealth, filiale du fonds d'investissement KKR et exploitant la chaîne FYidoctors ainsi que les marques Visique, Solis Optics et BonLook, a présenté un nouveau dispositif d'actionnariat salarié au Canada. Le plan « See It Own It » attribue une participation au capital à 3 725 membres du personnel, parmi lesquels les optométristes et les employés à plein temps.",
+  "corps": "## 3 725 salariés deviennent actionnaires\nLe dispositif, nommé « See It Own It », concerne 3 725 collaborateurs admissibles, incluant les optométristes à temps plein et à temps partiel ainsi que les employés à plein temps des points de vente. Chaque participant se voit attribuer des parts de la société, leur permettant de partager la valeur créée par leurs activités quotidiennes.\n\n## Un groupe soutenu par KKR\nFYihealth fait partie du portefeuille de KKR, un important fonds d'investissement privé. Le groupe gère la chaîne d'optique FYidoctors et les enseignes de vente au détail Visique, Solis Optics et BonLook, présentes principalement en Amérique du Nord. Selon le communiqué, ce programme s'inscrit dans une dynamique plus large au sein de FYihealth et au-delà, visant à offrir aux salariés la possibilité de participer à la création de valeur.\n\n## Objectifs du programme\nL'initiative vise à renforcer l'engagement des équipes en alignant leurs intérêts financiers avec ceux de l'entreprise. En donnant aux optométristes et aux employés la qualité d'actionnaires, le groupe espère favoriser une culture d'appartenance et de responsabilité.\n\n## Déploiement au Canada\nLe plan a été annoncé depuis Calgary, en Alberta, et s'applique aux équipes basées au Canada.",
+  "mots_cles": [
+    "programme d’actionnariat",
+    "FYIhealth",
+    "optométrie",
+    "Canada",
+    "employés"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-14T06:24:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eyeglasses_and_case_%28AM_71513-13%29.jpg/1280px-Eyeglasses_and_case_%28AM_71513-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_and_case_(AM_71513-13).jpg",
+    "legende": "\"spectacles and case, locality- New Zealand. Presented from The estate of his father The late Mr T R Harris.\" (col.card)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses and case (AM 71513-13).jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "FYihealth Group Launches Broad-Based Ownership Program for Full-Time Canadian and U.S. Employees",
+      "url": "http://www.visionmonday.com/eyecare/article/fyihealth-group-launches-broad-based-ownership-program-for-full-time-canadian-and-us-employees/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
