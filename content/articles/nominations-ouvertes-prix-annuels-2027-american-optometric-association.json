@@ -1,0 +1,33 @@
+{
+  "slug": "nominations-ouvertes-prix-annuels-2027-american-optometric-association",
+  "titre": "Nominations ouvertes pour les prix annuels 2027 de l'American Optometric Association",
+  "chapeau": "Aux États‑Unis, l'American Optometric Association (AOA) lance les candidatures pour ses prix annuels 2027. Les lauréats seront honorés lors de l'Optometry's Meeting qui se tiendra à Boston du 16 au 19 juin 2027.",
+  "corps": "## Ouverture des candidatures jusqu'au 5 mars 2027\nL'American Optometric Association, organisation professionnelle américaine des optométristes, a annoncé que les inscriptions sont désormais possibles pour les prix annuels de 2027. Les dossiers doivent être soumis avant le vendredi 5 mars 2027. La procédure s’adresse aux docteurs en optométrie, aux membres du personnel para‑optométrique, aux étudiants, ainsi qu’aux affiliés et partenaires qui, selon l’AOA, contribuent par leur leadership, leur dévouement et leurs actions à l’avancement de la profession et à l’amélioration de la santé visuelle au niveau national.\n\n## Cérémonie prévue lors de l'Optometry's Meeting à Boston\nLes récipiendaires seront mis à l’honneur pendant l'Optometry's Meeting, le principal rassemblement professionnel de l'optométrie aux États‑Unis. L’événement se déroulera du 16 au 19 juin 2027 dans la ville de Boston. Au cours de ces quatre jours, les lauréats recevront leurs distinctions devant leurs pairs, dans le cadre d’une série de conférences et d’ateliers dédiés aux pratiques cliniques, à la recherche et à l’innovation en matière de soins oculaires.\n\n## Public visé et portée du dispositif\nLe dispositif de récompense vise à reconnaître l’ensemble des acteurs qui participent à la prise en charge de la vision, depuis les praticiens jusqu’aux équipes de soutien et aux organisations partenaires. En soulignant les contributions individuelles et collectives, l’AOA cherche à encourager le partage de bonnes pratiques et à renforcer la visibilité des initiatives qui ont un impact durable sur les patients et les communautés à travers le pays.\n\nLes inscriptions sont accessibles en ligne via le site officiel de l'AOA, où les candidats peuvent détailler leurs réalisations et fournir les références requises. Les critères de sélection restent centrés sur l’excellence professionnelle, l’engagement communautaire et l’innovation dans le domaine de la santé visuelle.",
+  "mots_cles": [
+    "American Optometric Association",
+    "prix 2027",
+    "optométrie",
+    "Boston",
+    "Optometry's Meeting"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-14T06:53:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Guantanamo_captive%27s_optometry_clinic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "DoD",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Guantanamo_captive%27s_optometry_clinic.jpg",
+    "legende": "Guantanamo captive's optometry clinic.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Guantanamo captive's optometry clinic.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "Nominations Open for 2027 AOA Annual Awards, Winners to Be Recognized at Optometry’s Meeting in Boston",
+      "url": "http://www.visionmonday.com/eyecare/article/nominations-open-for-2027-aoa-annual-awards-winners-to-be-recognized-at-optometrys-meeting-in-boston/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
