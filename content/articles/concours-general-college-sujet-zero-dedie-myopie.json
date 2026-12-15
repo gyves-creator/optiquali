@@ -1,0 +1,32 @@
+{
+  "slug": "concours-general-college-sujet-zero-dedie-myopie",
+  "titre": "Concours général du collège : un sujet zéro dédié à la myopie",
+  "chapeau": "Le concours général du collège intégrera, pour la première fois, un sujet zéro consacré à la myopie. L’épreuve interdisciplinaire, prévue le 2 février 2027, durera deux heures trente et comportera 22 questions basées sur onze documents scientifiques.",
+  "corps": "## 22 questions réparties sur trois disciplines\nLe sujet zéro, d’une durée de deux heures trente, se compose de treize pages de consignes. Il comporte vingt‑deux questions réparties en trois parties indépendantes, chaque discipline (mathématiques, sciences de la vie et de la Terre – SVT, physique‑chimie) représentant un tiers du total des points. Les élèves doivent d’abord expliquer le fonctionnement de l’œil et les mécanismes d’accommodation, puis identifier les causes de la myopie à partir de données échographiques et statistiques. Enfin, ils analysent les facteurs génétiques et environnementaux qui influencent le développement de ce trouble de la réfraction.\n\n## Atropine, traitement étudié\nLa dernière partie du sujet porte sur l’atropine, une substance utilisée pour ralentir la progression de la myopie chez les enfants et les adolescents. Les candidats doivent examiner les études disponibles, interpréter les résultats présentés dans les documents fournis et répondre à des questions d’ordre scientifique et méthodologique.\n\nLe ministère de l’Éducation nationale indique que chaque collège peut inscrire jusqu’à 10 % de son effectif total d’élèves inscrits au Diplôme National du Brevet (DNB), toutes épreuves confondues. Les épreuves nationales se tiendront le mardi 2 février 2027, avant les vacances d’hiver de la zone C, sur une seule demi‑journée, sans session de remplacement prévue.\n\nCette mise en place témoigne d’une volonté d’aborder la santé visuelle dès le secondaire, en mobilisant les connaissances scientifiques des élèves autour d’un problème de santé publique largement étudié. La myopie, trouble de la vision de loin, touche un nombre croissant de jeunes et suscite l’intérêt des chercheurs, des professionnels de l’optique et des autorités sanitaires.\n\nLes documents d’accompagnement, au nombre de onze, proviennent de publications scientifiques récentes et offrent aux participants un aperçu des données actuelles sur la prévalence, les facteurs de risque et les stratégies de prise en charge de la myopie.",
+  "mots_cles": [
+    "myopie",
+    "concours général",
+    "éducation",
+    "ophtalmologie",
+    "interdisciplinarité"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-15T06:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/M%C3%A9daille_Napol%C3%A9on_III_empereur%2C_Lyc%C3%A9e_imp%C3%A9rial_Louis-le-Grand_%281863%29_Graveur_Armand_Auguste_Caqu%C3%A9_%281793-1881%29_%281%29.JPG/1280px-M%C3%A9daille_Napol%C3%A9on_III_empereur%2C_Lyc%C3%A9e_imp%C3%A9rial_Louis-le-Grand_%281863%29_Graveur_Armand_Auguste_Caqu%C3%A9_%281793-1881%29_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Selvejp",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9daille_Napol%C3%A9on_III_empereur,_Lyc%C3%A9e_imp%C3%A9rial_Louis-le-Grand_(1863)_Graveur_Armand_Auguste_Caqu%C3%A9_(1793-1881)_(1).JPG",
+    "legende": "medal Emperor Napoleon III Imperial Lycée Louis-le-Grand (spelled Louis Legrand) http://fr.wikipedia.org/wiki/Lycée_Louis-le-Grand General Competition 1862 Second letters, Greek theme, 4th accessit Aw",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Café pédagogique",
+      "titre": "Concours général du collège : un sujet zéro consacré à la myopie",
+      "url": "https://www.cafepedagogique.net/2026/12/15/concours-general-du-college-un-sujet-zero-consacre-a-la-myopie/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

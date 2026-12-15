@@ -1,0 +1,33 @@
+{
+  "slug": "even-g2-lunettes-connectees-integrees-007-first-light",
+  "titre": "Even G2, les lunettes connectées intégrées à 007 First Light",
+  "chapeau": "La mise à jour 1.4.0 du jeu 007 First Light introduit les lunettes Even G2 comme gadget de la division Q. Elles offrent, en jeu, un mode ECHO qui cartographie l’environnement et révèle les points faibles des ennemis.",
+  "corps": "## Mise à jour 1.4.0 et intégration des Even G2\nLe 10 décembre 2026, IO Interactive a publié la version 1.4.0, baptisée *You Only Live Once*, de son titre *007 First Light*. Cette mise à jour gratuite introduit les lunettes connectées Even G2, développées par Even Realities, dans l’univers virtuel de James Bond. Le partenariat entre le studio de jeu, la société de lunettes et Amazon MGM Studios avait été annoncé précédemment, promettant d’insérer un objet connecté réel dans le scénario du jeune agent.\n\n## Fonctions du mode ECHO dans le jeu\nLe gadget principal, nommé ECHO (Environmental Cartography and Haptic Overlay), crée une cartographie en temps réel du décor, à la manière d’un sonar. Il permet à Bond de repérer les ennemis à travers la fumée, les obstacles ou les murs, et d’afficher les trajectoires prévues des patrouilles. En combat, les lunettes indiquent les zones vulnérables des protections corporelles et des ennemis robotiques, transformant chaque tir sur ces points en coup critique. Cette capacité ne s’applique pas aux affrontements contre les boss, afin de préserver l’équilibre du jeu. Chaque charge d’ECHO dure une minute et puise dans les ressources électriques des gadgets. Les lunettes ne sont disponibles qu’après la première partie, dans le chariot de gadgets du mode New Game Plus.\n\n## Commercialisation hors du jeu\nEn dehors du contexte ludique, les Even G2 sont des lunettes à écran intégré, destinées à afficher notifications, traductions, navigation ou notes dans le champ de vision. Elles sont proposées à partir de 699 € sur la boutique officielle, les verres correcteurs étant vendus séparément. Will Wang, fondateur et PDG d’Even Realities, décrit la technologie comme « discrète, intelligente et prête à intervenir ».",
+  "mots_cles": [
+    "lunettes connectées",
+    "Even G2",
+    "007 First Light",
+    "mise à jour 1.4.0",
+    "mode ECHO"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-15T06:23:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Spitzkoppe_Rock_Arch_Panorama_with_even_sky.jpg/1280px-Spitzkoppe_Rock_Arch_Panorama_with_even_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel Kraft",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spitzkoppe_Rock_Arch_Panorama_with_even_sky.jpg",
+    "legende": "The \"Rock Arch\" formation and Spitzkoppe mountain in the background.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Spitzkoppe Rock Arch Panorama with even sky.jpg"
+  },
+  "sources": [
+    {
+      "media": "lecafedugeek",
+      "titre": "Des lunettes connectées pour James Bond ? Les Even G2 arrivent dans 007 First Light avec la mise à jour 1.4.0",
+      "url": "https://lecafedugeek.fr/even-g2-007-first-light-gadget-echo/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
