@@ -1,0 +1,32 @@
+{
+  "slug": "opticien-francais-cree-clip-video-entierement-genere-ia",
+  "titre": "Un opticien français crée un clip vidéo entièrement généré par IA",
+  "chapeau": "Frédéric Lauwers, opticien de profession, a publié un clip vidéo réalisé exclusivement avec l'intelligence artificielle. Il exploite l'IA depuis la fin 2022, tant pour son activité professionnelle que pour des besoins personnels, et a concrétisé ce projet en novembre dernier.",
+  "corps": "## Clip vidéo généré intégralement par intelligence artificielle\nFrédéric Lauwers a présenté un court-métrage dont chaque image, chaque séquence et chaque bande‑son ont été produits par des outils d’intelligence artificielle. Le projet, lancé en novembre, repose sur des algorithmes capables de créer du contenu visuel à partir de consignes textuelles, sans intervention humaine directe sur le plan créatif. Le résultat est disponible sur le site web et l’application mobile du média qui a relayé l’information.\n\n## Usage quotidien de l'IA depuis la fin 2022\nL’opticien a commencé à expérimenter les capacités de ChatGPT à la fin de l’année 2022. Au départ, il l’a employé pour des tâches simples, puis il a progressivement confié à l’outil des missions plus complexes, comme la rédaction de documents administratifs ou la recherche d’idées de recettes à partir des ingrédients disponibles dans son réfrigérateur. Cette pratique s’est étendue à sa vie personnelle, où il recourt quotidiennement à l’IA pour gagner du temps et enrichir son travail.\n\nL’expérience de Lauwers illustre comment un professionnel de la lunetterie peut intégrer les nouvelles technologies d’IA dans son quotidien. En plus de faciliter la gestion administrative, l’outil a permis de réaliser un projet artistique inédit, démontrant la portée créative que ces systèmes peuvent offrir aux métiers de la vue. Le clip, entièrement issu d’une chaîne de génération automatisée, constitue une première dans le secteur de l’optique, où l’usage de l’IA reste encore marginal.\n\nLe projet de Lauwers est accessible en ligne, offrant aux opticiens, aux étudiants en optique et aux curieux la possibilité de découvrir concrètement les possibilités offertes par l’intelligence artificielle dans un contexte professionnel et artistique.",
+  "mots_cles": [
+    "intelligence artificielle",
+    "opticien",
+    "clip vidéo",
+    "ChatGPT"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-15T20:23:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HK_Mong_Kok_night_Soy_Street_shop_Optical_88_Roxy_Oct-2012.JPG/1280px-HK_Mong_Kok_night_Soy_Street_shop_Optical_88_Roxy_Oct-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ekratoem",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Soy_Street_shop_Optical_88_Roxy_Oct-2012.JPG",
+    "legende": "zh:旺角 豉油街 , Soy Street, Mong Kok, Kowloon, Hong Kong",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK Mong Kok night Soy Street shop Optical 88 Roxy Oct-2012.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Accueil Culture - Loisirs Musique « Prompter va devenir un art » : un opticien a réalisé un clip en s’aidant de ...",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/15/prompter-va-devenir-un-art-un-opticien-a-realise-un-clip-en-s-aidant-de-l-intelligence-artificielle"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
