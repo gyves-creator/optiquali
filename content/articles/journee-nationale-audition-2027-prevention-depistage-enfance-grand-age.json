@@ -1,0 +1,33 @@
+{
+  "slug": "journee-nationale-audition-2027-prevention-depistage-enfance-grand-age",
+  "titre": "Journée nationale de l’audition 2027 : prévention et dépistage de l’enfance au grand âge",
+  "chapeau": "Le 11 mars, l’Association nationale de l’audition organise la 30e édition de la Journée nationale de l’audition. L’événement s’adresse à tous les âges, du petit enfant au senior, pour faire de la santé auditive une priorité de santé publique.",
+  "corps": "## 30e édition : le 11 mars, une démarche intergénérationnelle\nLe jeudi 11 mars 2027, l’Association nationale de l’audition (ANA) lance la 30e Journée nationale de l’audition. Après une édition 2026 centrée sur le grand âge, l’ANA élargit le cadre pour inclure l’enfance, l’adolescence et les adultes. Elle rappelle que les troubles auditifs apparaissent bien avant la vieillesse : les acouphènes, par exemple, surviennent en moyenne autour de 41 ans. Le nouveau volet vise à sensibiliser dès le plus jeune âge aux risques liés au bruit et aux infections de l’oreille.\n\n## 4 millions de seniors déclarent des difficultés de compréhension\nLe baromètre présenté par l’ANA en mars indique que près de quatre millions de personnes de 65 ans et plus éprouvent des difficultés à comprendre la parole dans les environnements bruyants, sans avoir encore engagé de prise en charge. Ce chiffre souligne l’ampleur du problème chez les personnes âgées, qui restent au cœur de la préoccupation de l’ANA malgré l’élargissement de la cible.\n\n## Trois priorités pour une politique de prévention\nL’ANA invite les pouvoirs publics, les professionnel·les de santé, les collectivités, les entreprises et les associations à se mobiliser autour de trois axes : prévenir en informant sur les risques auditifs à tout âge, repérer en favorisant l’identification précoce et l’orientation, et accompagner les malentendant·es vers les solutions existantes. « Quel décideur public aura le courage de dépasser notre approche traditionnellement curative de l’audition », interroge l’association. Dans le cadre de cette édition, des dépistages gratuits seront organisés dans toute la France, coïncidant avec le premier jour du Congrès des audioprothésistes.",
+  "mots_cles": [
+    "audition",
+    "prévention",
+    "dépistage",
+    "seniors",
+    "acouphènes"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-16T16:53:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Hearing_aid_application.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "PashkaRomamovich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hearing_aid_application.jpg",
+    "legende": "Hearing aid application",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hearing aid application.jpg"
+  },
+  "sources": [
+    {
+      "media": "ouiemagazine",
+      "titre": "La Journée nationale de l’audition s’étend à tous les âges",
+      "url": "https://www.ouiemagazine.net/2026/12/16/journee-nationale-audition-2027-tous-les-ages/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
