@@ -1,0 +1,32 @@
+{
+  "slug": "chu-dijon-presente-trois-innovations-chirurgie",
+  "titre": "CHU Dijon présente trois innovations pour la chirurgie de l’œil",
+  "chapeau": "Le 16 décembre 2026, le service d’ophtalmologie du CHU Dijon‑Bourgogne a dévoilé trois nouveautés technologiques. Elles visent à améliorer l’ergonomie du chirurgien, la précision des interventions et le confort des patients cataractés.",
+  "corps": "## Microscope 3D et écran géant\nLe bloc opératoire est désormais équipé d’un microscope tridimensionnel dont l’image est projetée sur un écran de grande taille. Des lunettes spéciales permettent au chirurgien de visualiser la scène opératoire en relief, avec la possibilité d’ajuster le contraste pour mieux distinguer les structures microscopiques. Cette configuration réduit la nécessité de pencher la tête pendant de longues périodes, améliore la perception des reliefs et constitue un support pédagogique apprécié des étudiants qui peuvent suivre l’intervention en temps réel.\n\n## OCT peropératoire intégrée\nUne tomographie par cohérence optique (OCT) a été ajoutée au dispositif opératoire. Elle fournit, en temps réel, des coupes transversales des différentes couches de la rétine pendant la chirurgie. Cette visualisation supplémentaire aide le chirurgien à confirmer la localisation précise des tissus à traiter, renforçant ainsi la sécurité et la qualité des actes chirurgicaux.\n\n## Parcours accéléré pour la cataracte\nUn protocole « arc stérile » a été mis en place pour des patients sélectionnés, autonomes et capables de se déplacer seuls. Avant l’intervention, ils ne sont pas complètement déshabillés et ne subissent pas de surveillance continue de la pression artérielle ni de perfusion. Le processus opératoire reste identique, mais l’absence de ces dispositifs de monitoring réduit le stress perçu et permet une sortie de l’hôpital plus rapide après la chirurgie de la cataracte.\n\nCes trois avancées s’inscrivent dans la dynamique du CHU Dijon‑Bourgogne, classé quatrième au niveau national pour la chirurgie de la rétine, quinzième pour le glaucome et dix‑neuvième pour la cornée, selon un classement publié en 2026.",
+  "mots_cles": [
+    "chirurgie ophtalmologique",
+    "microscope 3D",
+    "OCT",
+    "cataracte",
+    "CHU Dijon"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-16T17:23:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Centre_hospitalier_universitaire_Dijon-Bourgogne.jpg/1280px-Centre_hospitalier_universitaire_Dijon-Bourgogne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nicolas Richoffer",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_hospitalier_universitaire_Dijon-Bourgogne.jpg",
+    "legende": "La façade sud du Centre hospitalier universitaire Dijon-Bourgogne en septembre 2017.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Bien Public",
+      "titre": "Dijon Chirurgie de l’œil : trois petites révolutions présentées au CHU",
+      "url": "https://www.bienpublic.com/economie/2026/12/16/chirurgie-de-l-oeil-trois-petites-revolutions-presentees-au-chu"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
