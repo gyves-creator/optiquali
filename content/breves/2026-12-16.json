@@ -48,5 +48,27 @@
     "titres_sources": [
       "Peut-on interdire les lunettes connectées au travail ? La réponse claire du ministère du Travail"
     ]
+  },
+  {
+    "titre": "Cataracte : chirurgie sans bloc au CHU de Dijon",
+    "texte": "Le CHU de Dijon testerait une technique permettant d’opérer la cataracte sans perfusion ni salle d’opération traditionnelle. Les patients ne passeraient que deux à trois heures à l’hôpital.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-16T19:23:34+00:00",
+    "titres_sources": [
+      "Actu Dijon - Cataracte : au CHU de Dijon, cette innovation permet d'être opéré sans passer par le bloc traditionnel",
+      "Cataracte : au CHU de Dijon, cette innovation permet d'être opéré sans passer par le bloc traditionnel",
+      "Cataracte : au CHU de Dijon, cette innovation permet d'être opéré sans passer par le bloc traditionnel",
+      "Cataracte : au CHU de Dijon, cette innovation permet d'être opéré sans passer par le bloc traditionnel"
+    ]
+  },
+  {
+    "titre": "Snap Specs : iFixit estime la réparation quasi impossible",
+    "texte": "iFixit aurait démonté les lunettes connectées Snap Specs et conclu que leur conception, avec colle tenace, vis atypiques et verres très fragiles, rendrait toute réparation très difficile. Une panne pourrait ainsi entraîner le remplacement complet du dispositif.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-16T19:23:34+00:00",
+    "titres_sources": [
+      "Démontage des lunettes Snap Specs : iFixit juge la réparation quasi impossible",
+      "Démontage des lunettes Snap Specs : iFixit juge la réparation quasi impossible"
+    ]
   }
 ]
