@@ -1,0 +1,38 @@
+{
+  "slug": "essilorluxottica-cree-comite-scientifique-audiologie-italie",
+  "titre": "EssilorLuxottica crée un comité scientifique d’audiologie en Italie",
+  "chapeau": "À Milan, le groupe EssilorLuxottica a annoncé la mise en place de son premier comité scientifique dédié à l’audiologie en Italie. L’instance regroupera des spécialistes en ORL, audiologie et phoniatrie pour orienter la stratégie de recherche de l’entreprise.",
+  "corps": "## Un groupe de spécialistes réunis à Milan\nEssilorLuxottica, acteur majeur du secteur de l’optique et de la lunetterie, a officialisé la création d’un comité scientifique d’audiologie basé en Italie. La structure, annoncée depuis Milan, rassemblera des experts reconnus dans les domaines de l’otorhinolaryngologie (ORL), de l’audiologie et de la phoniatrie, disciplines qui étudient respectivement les voies respiratoires supérieures, l’audition et les troubles de la voix.\n\n## Objectifs de la démarche\nLe comité a pour mission de contribuer à l’élaboration de la stratégie scientifique d’EssilorLuxottica dans le champ de l’audition. Selon le groupe, les échanges permanents avec la communauté médicale et scientifique permettront de mieux cerner les besoins variés des personnes souffrant de perte auditive. Cette compréhension approfondie doit soutenir une vision à long terme, centrée sur l’amélioration de l’expérience des usagers.\n\n## Un cadre de recherche renforcé\nEn plus de favoriser le dialogue avec les praticiens, le comité devra orienter les activités de recherche menées par l’entreprise. Le recours à des spécialistes issus de plusieurs spécialités vise à enrichir les projets de développement, notamment en matière de dispositifs auditifs et de solutions combinées vision‑audition.\n\nL’initiative marque la première fois qu’EssilorLuxottica institue un organe scientifique dédié à l’audiologie hors de son cœur de métier traditionnel. Elle s’inscrit dans une tendance plus large d’élargissement des compétences des acteurs de la santé visuelle vers l’audition, sans indication d’un changement réglementaire spécifique en France.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "audiologie",
+    "Italie",
+    "comité scientifique",
+    "ORL"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-16T06:24:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bausch_%26_Lomb_contact_lens_cooker_-_JM.56609_1-3_%282%29.jpg/1280px-Bausch_%26_Lomb_contact_lens_cooker_-_JM.56609_1-3_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jönköpings läns museum",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bausch_%26_Lomb_contact_lens_cooker_-_JM.56609_1-3_(2).jpg",
+    "legende": "Lens cooker, device for boiling contact lenses (lenses for direct use on the eye), manufactured by Bausch &amp; Lomb. The cooker comes with instructions and a storage bag. The device (aseptron) is ele",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bausch & Lomb contact lens cooker - JM.56609 1-3 (2).jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "EssilorLuxottica Establishes Its First Scientific Advisory Committee for Audiology in Italy",
+      "url": "http://www.visionmonday.com/eyecare/article/essilorluxottica-establishes-its-first-scientific-advisory-committee-for-audiology-in-italy/"
+    },
+    {
+      "media": "TECHNOLOGY",
+      "titre": "EssilorLuxottica Establishes Its First Scientific Advisory Committee for Audiology in Italy",
+      "url": "http://www.visionmonday.com/eyecare/article/essilorluxottica-establishes-its-first-scientific-advisory-committee-for-audiology-in-italy/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

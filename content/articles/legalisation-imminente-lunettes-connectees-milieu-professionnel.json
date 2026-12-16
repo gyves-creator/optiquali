@@ -1,0 +1,33 @@
+{
+  "slug": "legalisation-imminente-lunettes-connectees-milieu-professionnel",
+  "titre": "Légalisation imminente des lunettes connectées en milieu professionnel",
+  "chapeau": "Les lunettes connectées, vendues à plusieurs centaines de milliers d'exemplaires chaque année en France, se répandent dans les entreprises, les commerces et les administrations. Le vide juridique qui encadre leur usage au travail est en cours de réduction, selon le cabinet Sekri Valentin Zerrouk.",
+  "corps": "## Vente massive de lunettes connectées en France\nLes ventes de lunettes connectées atteignent plusieurs centaines de milliers d'unités par an sur le territoire français. Ce produit, qui combine des fonctions d'affichage et de communication, suscite un intérêt croissant tant chez les particuliers que chez les professionnels.\n\n## Usage élargi dans les organisations\nDes salariés portent ces dispositifs dans des contextes variés : bureaux, points de vente, services administratifs accueillant du public. L’avocate Emilie Meridjen, associée en droit social au sein du cabinet Sekri Valentin Zerrouk, souligne que l’utilisation n’est plus isolée. Elle précise que la présence de ces appareils dans les lieux de travail crée de nouvelles problématiques opérationnelles pour les employeurs.\n\n## Un vide juridique qui se résorbe\nActuellement, aucune réglementation spécifique ne régit le port de lunettes connectées en entreprise. Selon Meridjen, ce vide juridique ne pourra pas perdurer longtemps. Le cabinet mène une étude prospective, dirigée par Emilie Meridjen et Anne Dumas‑L’Hoir, associée en contentieux des affaires, afin d’anticiper les évolutions législatives et de proposer des solutions aux employeurs.\n\nLe travail du cabinet vise à identifier les enjeux liés à la protection des données, à la sécurité au travail et aux obligations de l’employeur. Bien que les détails de la future législation ne soient pas encore publiés, les entreprises sont invitées à suivre de près les développements afin d’ajuster leurs politiques internes.",
+  "mots_cles": [
+    "lunettes connectées",
+    "droit du travail",
+    "entreprise",
+    "vendues",
+    "réglementation"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-16T06:23:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Black_Spectacles_in_carrying_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Danny Robinson",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Spectacles_in_carrying_case.jpg",
+    "legende": "Black Spectacles with a lanyard in a yellow charging case.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Black Spectacles in carrying case.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro",
+      "titre": "«Le vide juridique ne va pas pouvoir perdurer très longtemps» : les lunettes connectées, une vraie préoccupation pour les employeurs",
+      "url": "https://www.lefigaro.fr/decideurs/management/le-vide-juridique-ne-va-pas-pouvoir-perdurer-tres-longtemps-les-lunettes-connectees-une-vraie-preoccupation-pour-les-employeurs-20261215"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
