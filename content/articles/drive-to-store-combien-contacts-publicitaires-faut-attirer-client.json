@@ -1,0 +1,33 @@
+{
+  "slug": "drive-to-store-combien-contacts-publicitaires-faut-attirer-client",
+  "titre": "Drive-to-store : combien de contacts publicitaires faut‑il pour attirer un client en optique",
+  "chapeau": "L’étude d’Okube, troisième édition du baromètre drive‑to‑store, analyse l’ensemble de l’année 2025. Elle indique le nombre de points de contact nécessaires pour générer une visite en magasin dans le secteur de l’optique et de l’audioprothèse, ainsi que les formats les plus efficaces.",
+  "corps": "## 1 450 M de contacts et 54 535 campagnes en optique‑audioprothèse\nL’analyse d’Okube porte sur environ 1 450 millions de points de contact publicitaires et 54 535 campagnes menées pendant l’année 2025 dans le domaine de l’optique et de l’audioprothèse. Sur l’ensemble du marché, près de 20 milliards d’interactions (affichages, vues, clics, envois de SMS ou d’e‑mails) ont conduit à près de 18 millions de visites en magasin. Le rapport montre que la précision du ciblage compte davantage que la simple diffusion massive.\n\n## Formats les plus performants\nSix leviers ont gagné en efficacité par rapport à l’édition précédente, nécessitant moins de contacts pour obtenir une visite : les Native Ads (publicités intégrées au contenu d’un site), l’e‑mail, la télévision segmentée, la télévision connectée (streaming), le SMS et Snapchat. En revanche, six canaux ont perdu en efficacité et demandent davantage de contacts : la télévision linéaire classique, l’audio digital, la vidéo en ligne, les bannières display traditionnelles, le catalogue en ligne et l’affichage extérieur classique. Les formats d’affichage extérieur numérique, les publicités sur Meta et les annonces dans les applications mobiles restent globalement stables.\n\n## Rythme d’exposition optimal\nL’étude souligne que la répétition excessive d’une même publicité augmente le coût sans améliorer proportionnellement les résultats. Le meilleur équilibre se situe généralement autour de trois à cinq expositions par personne, même si certaines campagnes télévisées conservent un effet plus durable. Ainsi, pour un opticien ou un audioprothésiste qui souhaite attirer du trafic local, privilégier les formats proches du point de vente ou fortement ciblés permet d’obtenir une visite avec nettement moins de contacts que les supports à large diffusion.\n\nLes acteurs du secteur sont encouragés à combiner les formats qui renforcent la notoriété locale (Native Ads, SMS, Snapchat) avec ceux qui déclenchent directement la venue en magasin (e‑mail, télévision segmentée). Cette association vise à optimiser le nombre de contacts tout en limitant le risque de saturation du public.",
+  "mots_cles": [
+    "optique",
+    "drive-to-store",
+    "publicité ciblée",
+    "points de contact",
+    "formats publicitaires"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-16T15:53:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Optician_shop_and_hobby_shop_in_T%C3%A1pi%C3%B3szele.jpg/1280px-Optician_shop_and_hobby_shop_in_T%C3%A1pi%C3%B3szele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Андрей Романенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optician_shop_and_hobby_shop_in_T%C3%A1pi%C3%B3szele.jpg",
+    "legende": "Optician shop and hobby shop in Tápiószele",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optician shop and hobby shop in Tápiószele.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Faire venir des clients en magasin : combien de points de contact publicitaires sont nécessaires pour générer une visite",
+      "url": "https://www.acuite.fr/actualites/magasin/faire-venir-des-clients-en-magasin-combien-de-a339447"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
