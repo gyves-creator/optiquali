@@ -1,0 +1,32 @@
+{
+  "slug": "cataracte-chu-dijon-reduit-sejour-2-3-heures-grace-arc-sterile",
+  "titre": "Cataracte : le CHU de Dijon réduit le séjour à 2‑3 heures grâce à l’« Arc Stérile »",
+  "chapeau": "Le service d’ophtalmologie du CHU de Dijon utilise depuis 2024 une salle d’opération à flux d’air stérile pour opérer la cataracte sans bloc traditionnel. Le parcours, réservé aux patients autonomes, raccourcit le temps d’hospitalisation à deux‑trois heures, 857 personnes déjà traitées fin novembre 2026.",
+  "corps": "## Une salle d’opération à flux d’air stérile\nInstallé au niveau –2 de l’hôpital François‑Mitterrand, l’« Arc Stérile » fonctionne grâce à un flux horizontal d’air stérile qui protège la zone opératoire. Le centre hospitalier affirme que ce dispositif garantit les mêmes exigences de qualité et de sécurité qu’une salle d’opération classique. Il fait partie de trois équipements innovants acquis par le service d’ophtalmologie du CHU de Dijon pour améliorer la prise en charge des patients, les conditions de travail des chirurgiens et la formation des futurs médecins.\n\n## Parcours patient raccourci\nPour les adultes autonomes, sans antécédents cardiovasculaires ni anxiété majeure, la cataracte simple peut être opérée sans perfusion, sans surveillance continue de la tension ou du pouls, et avec une anesthésie locale sous gouttes et gel, sans sédation. Le patient ne doit pas se déshabiller entièrement. Le séjour à l’hôpital se limite à deux à trois heures, contre une demi‑journée dans le parcours ambulatoire classique. À la fin de novembre 2026, 857 patients avaient déjà bénéficié de ce mode de prise en charge.\n\n## Témoignage d’une patiente\n« Tout de suite, je me suis sentie en sécurité. » relate Isabelle Bouin, 80 ans, qui a subi son premier œil le 21 septembre 2026 dans l’Arc Stérile, puis le second le 19 octobre dans un bloc opératoire traditionnel. Elle décrit la différence comme « j’étais affolée vraiment, j’étais un peu paniquée ». Ces retours illustrent le contraste perçu entre les deux environnements.\n\n## Position du CHU dans la région\nLe CHU de Dijon Bourgogne est le seul établissement du quart nord‑est de la France à disposer de cet équipement. Environ un quart à un tiers des interventions de cataracte du service sont réalisées dans la salle « Arc Stérile », selon les données communiquées.",
+  "mots_cles": [
+    "cataracte",
+    "Arc Stérile",
+    "CHU Dijon",
+    "chirurgie ambulatoire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-17T06:23:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Centre_hospitalier_universitaire_Dijon-Bourgogne.jpg/1280px-Centre_hospitalier_universitaire_Dijon-Bourgogne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nicolas Richoffer",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_hospitalier_universitaire_Dijon-Bourgogne.jpg",
+    "legende": "La façade sud du Centre hospitalier universitaire Dijon-Bourgogne en septembre 2017.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre hospitalier universitaire Dijon-Bourgogne.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Cataracte : au CHU de Dijon, cette innovation permet d'être opéré sans passer par le bloc traditionnel",
+      "url": "https://actu.fr/bourgogne-franche-comte/dijon_21231/cataracte-au-chu-de-dijon-cette-innovation-permet-d-etre-opere-sans-passer-par-le-bloc-traditionnel_65188808.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

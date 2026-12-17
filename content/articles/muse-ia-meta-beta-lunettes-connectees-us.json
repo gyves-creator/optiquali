@@ -1,0 +1,32 @@
+{
+  "slug": "muse-ia-meta-beta-lunettes-connectees-us",
+  "titre": "Muse, IA de Meta, en bêta sur les lunettes connectées US",
+  "chapeau": "Meta a lancé ce mardi 16 décembre 2026 une version bêta de son agent d’intelligence artificielle, Muse, sur plusieurs modèles de lunettes connectées. Le service, réservé aux utilisateurs américains, permet d’interagir par la voix sans passer par le smartphone.",
+  "corps": "## Compatibilité avec les modèles Meta et marques partenaires\nLa première vague de déploiement concerne les lunettes Meta Glasses – Adventurer, Nova, Fury, Kylie et Capri – ainsi que les Ray‑Ban Meta de deuxième et troisième générations, les Ray‑Ban Meta Audio et les modèles Oakley Meta HSTN et Vanguard. Les Ray‑Ban Display ne sont pas inclus dans cette version initiale et pourraient être ajoutés plus tard.\n\n## Activation et spécificités de Muse\nPour activer Muse, l’utilisateur ouvre l’application Meta AI sur son smartphone, qui propose de basculer vers le nouvel assistant. Un seul assistant peut fonctionner à la fois ; il faut donc choisir entre Muse et Meta AI dans les réglages. Muse se distingue par un mot de réveil personnalisable, la possibilité de nommer l’assistant et la conservation de l’historique des conversations entre les différents appareils du même compte. Cette continuité facilite la reprise d’une tâche commencée sur le téléphone et poursuivie depuis les lunettes. L’agent exploite la caméra et le microphone intégrés pour traiter les demandes en arrière‑plan et répondre une fois le traitement terminé.\n\n## Fonctionnalités limitées et modèle économique\nLa version bêta ne prend pas encore en charge plusieurs services disponibles sur Meta AI, notamment les intégrations musicales, les appels et la messagerie (Instagram, Messenger, WhatsApp), ainsi que les applications sportives ou de reconnaissance comme Strava, Shazam, Live AI, l’autocapture et la navigation. Les utilisateurs qui ont besoin de ces fonctions doivent rester sur Meta AI. L’utilisation de Muse s’inscrit dans le même quota hebdomadaire gratuit que l’application Meta AI ; au‑delà, un abonnement ou l’achat de jetons supplémentaires est requis. Le lancement suscite également des remarques sur la discrétion des lunettes et la protection de la vie privée, du fait que l’assistant exploite en permanence les capteurs de l’appareil.",
+  "mots_cles": [
+    "lunettes connectées",
+    "intelligence artificielle",
+    "Meta",
+    "Muse",
+    "vie privée"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-17T06:23:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Fredzone",
+      "titre": "Muse débarque sur les lunettes connectées de Meta aux États-Unis",
+      "url": "https://www.fredzone.org/muse-debarque-sur-les-lunettes-connectees-de-meta-aux-etats-unis/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
