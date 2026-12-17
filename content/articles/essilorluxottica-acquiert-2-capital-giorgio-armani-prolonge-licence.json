@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-acquiert-2-capital-giorgio-armani-prolonge-licence",
+  "titre": "EssilorLuxottica acquiert 2 % du capital de Giorgio Armani et prolonge la licence jusqu’en 2042",
+  "chapeau": "Milan, 16 decembre 2026 – La Fondazione Giorgio Armani a annoncé la cession de 15 % du capital de la société Giorgio Armani S.p.A., dont un lot de 2 % attribué à EssilorLuxottica. Cette opération s’accompagne du renouvellement du contrat de licence optique jusqu’en 2042.",
+  "corps": "## 2 % du capital attribué à EssilorLuxottica\nLa Fondazione Giorgio Armani, créée en 2016 pour garantir la pérennité de la maison, a transféré à EssilorLuxottica une participation de deux pour cent dans Giorgio Armani S.p.A. Le montant de la transaction n’a pas été communiqué. Cette prise de participation s’inscrit dans la stratégie d’EssilorLuxottica, leader mondial de l’optique, qui renforce son portefeuille de marques de luxe.\n\n## Vente globale de 15 % du capital\nEn parallèle, la fondation cède un dix pour cent du capital à L’Oréal, groupe cosmétique, tandis que les héritiers d’Armani acquièrent les trois pour cent restants. L’ensemble de la cession répond aux volontés exprimées dans le testament de Giorgio Armani, rendu public après son décès, le 4 septembre 2025, à l’âge de 91 ans.\n\n## Licence d’optique prolongée jusqu’en 2042\nLe même communiqué indique que l’accord de licence couvrant les collections de lunettes et de lunettes de soleil Armani a été étendu jusqu’en 2042. Cette prolongation assure la continuité de la production et de la distribution des produits optiques sous la marque Armani, en partenariat avec EssilorLuxottica, qui assure la fabrication et la commercialisation.\n\nEssilorLuxottica regroupe plusieurs marques de lunettes haut de gamme et détient déjà des licences pour d’autres créateurs. L’acquisition d’une part du capital d’Armani renforce son influence dans le segment du luxe, où la demande pour des montures design reste soutenue. Le rôle de la Fondazione Giorgio Armani demeure celui de propriétaire effectif, détenant la pleine propriété du capital avant la cession.\n\nCette opération marque une étape importante dans la réorganisation du capital d’Armani après le décès de son fondateur, tout en consolidant la présence d’EssilorLuxottica sur le marché de l’optique de prestige.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "Giorgio Armani",
+    "licence optique",
+    "investissement",
+    "Fondazione Giorgio Armani"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-17T12:23:45+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Spectacles_and_eyeglasses-_their_forms%2C_mounting_and_proper_adjustment_1923_%285th_edition%29_Fig._13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Phillips, R. J. (Richard Jones)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Spectacles_and_eyeglasses-_their_forms,_mounting_and_proper_adjustment_1923_(5th_edition)_Fig._13.jpg",
+    "legende": "Spectacles and eyeglasses- their forms, mounting and proper adjustment 1923 (5th edition). Fig 13.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Spectacles and eyeglasses- their forms, mounting and proper adjustment 1923 (5th edition) Fig. 13.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "EssilorLuxottica to Take Two Percent Stake in Giorgio Armani, Extends Licensing Agreement to 2042",
+      "url": "http://www.visionmonday.com/eyecare/article/essilorluxottica-to-take-two-percent-stake-in-giorgio-armani-extends-licensing-agreement-to-2042/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
