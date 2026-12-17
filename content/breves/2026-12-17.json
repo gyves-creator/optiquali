@@ -32,5 +32,24 @@
       "LetinAR Letinus vise des lunettes connectées à affichage couleur de 50 grammes ou moins",
       "LetinAR Letinus vise des lunettes connectées à affichage couleur de 50 grammes ou moins"
     ]
+  },
+  {
+    "titre": "Lyleoo prépare une offre de télé‑cardiologie préventive",
+    "texte": "Lyleoo, startup basée à Vallauris, envisagerait de proposer une télé‑cardiologie préventive après le succès de sa télé‑ophtalmologie, qui compterait 400 000 utilisateurs. Cette nouvelle offre, déjà testée dans des centrales nucléaires, viserait la prévention cardiovasculaire.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-17T08:53:34+00:00",
+    "titres_sources": [
+      "Santé : après la télé-ophtalmologie, Lyleoo (Vallauris) lance une offre de télé-cardiologie préventive",
+      "Santé : après la télé-ophtalmologie, Lyleoo (Vallauris) lance une offre de télé-cardiologie préventive"
+    ]
+  },
+  {
+    "titre": "Meta développe un deepfake pour appels WhatsApp",
+    "texte": "Meta aurait mis au point une technologie capable de créer un avatar deepfake sur WhatsApp, remplaçant l’utilisateur lors d’un appel vidéo. Cette fonction, présentée comme un « hologramme », ne serait activable qu’après accord de l’utilisateur.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-17T08:53:34+00:00",
+    "titres_sources": [
+      "Meta a trouvé le moyen de vous remplacer par un deepfake sur WhatsApp"
+    ]
   }
 ]
