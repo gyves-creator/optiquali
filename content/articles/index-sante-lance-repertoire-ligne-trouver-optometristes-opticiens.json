@@ -1,0 +1,32 @@
+{
+  "slug": "index-sante-lance-repertoire-ligne-trouver-optometristes-opticiens",
+  "titre": "Index Santé lance un répertoire en ligne pour trouver optométristes et opticiens au Québec",
+  "chapeau": "Le site Index Santé propose un annuaire gratuit permettant de localiser facilement optométristes et opticiens sur le territoire québécois. Une carte interactive et un moteur de recherche par ville ou région facilitent l’accès aux services de santé visuelle.",
+  "corps": "Le répertoire en ligne d’Index Santé recense des milliers de prestataires d’optique au Québec, qu’ils exercent dans le secteur public, privé ou communautaire. En quelques clics, les usagers peuvent identifier le professionnel le plus proche grâce à une carte interactive, puis accéder aux coordonnées et aux informations de contact.\n\n## Recherche par ville ou région\n\nLe moteur de recherche du site accepte les requêtes au niveau de la ville ou de la région, ce qui simplifie la démarche pour les patients cherchant un examen de la vue, la prescription ou l’ajustement de lunettes et de lentilles de contact. L’annuaire indique également les services complémentaires disponibles, comme les conseils en santé visuelle et les publications utiles aux familles.\n\n## Accès gratuit et respect de la vie privée\n\nL’utilisation du répertoire est entièrement gratuite et ne requiert aucune inscription. Index Santé précise que les informations présentées ne constituent pas un diagnostic et ne remplacent pas l’avis d’un professionnel de santé. Le site ne collecte aucune donnée personnelle des visiteurs ; seuls des cookies sont employés pour mesurer le trafic et afficher certaines publicités, conformément à sa politique de confidentialité.\n\nPour les opticiens et les optométristes, la présence dans cet annuaire augmente la visibilité auprès d’une clientèle potentielle qui utilise le service pour identifier rapidement un professionnel près de chez elle. Le répertoire, en regroupant les acteurs du secteur, crée un point de contact numérique qui peut orienter les patients vers les magasins d’optique offrant les prestations d’examen, de prescription et d’ajustement de lunettes ou de lentilles de contact.\n\nLe répertoire Index Santé se positionne ainsi comme un outil de mise en relation entre le public et les spécialistes de la vision, tout en respectant les exigences de confidentialité et en restant gratuit pour les usagers.",
+  "mots_cles": [
+    "optométriste",
+    "opticien",
+    "annuaire santé",
+    "Québec",
+    "carte interactive"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-18T14:53:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Geraet_beim_Optiker.jpg/1280px-Geraet_beim_Optiker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Navy photo by Photographer's Mate 3rd Class Christian Weibull.",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Geraet_beim_Optiker.jpg",
+    "legende": "Atlantic Ocean (Mar. 05, 2004) – Hospital Corpsman Brian Long, of Sellersville, Pa., attempts to read a standard eye chart from twenty feet with the help of an Optical Refractor aboard the aircraft ca",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Optométristes, opticiens",
+      "url": "https://www.indexsante.ca/optometristes-opticiens/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
