@@ -1,0 +1,33 @@
+{
+  "slug": "mafo-the-conference-prepare-25e-edition-milan",
+  "titre": "MAFO – The Conference prépare sa 25e édition à Milan",
+  "chapeau": "L’édition 25 de MAFO – The Conference se tiendra le 5 février 2027 à Fiera Milano Rho, en Italie. L’événement, qui précède traditionnellement le salon MIDO, est dédié à la fabrication et aux nouvelles technologies du secteur optique.",
+  "corps": "## 5 février 2027 – Fiera Milano Rho\nLe salon se déroulera le 5 février 2027 dans le parc des expositions de Fiera Milano Rho, situé à la périphérie de Milan. Cette localisation accueille chaque année de nombreux événements industriels, dont le célèbre MIDO, le plus grand salon mondial de l’optique.\n\n## Un rendez‑vous dédié à la fabrication et aux technologies\nMAFO – The Conference, qui en est à sa 25e édition, se concentre sur les processus de production, les innovations matérielles et les solutions numériques appliquées aux lunettes, aux lentilles et aux équipements associés. Le programme prévoit des présentations de fabricants, des démonstrations de nouvelles machines et des tables rondes sur les tendances technologiques.\n\nLe fait de placer la conférence la veille du MIDO permet aux participants de profiter d’un programme complet, du point de vue de la chaîne de valeur, avant de rejoindre le salon commercial dédié aux produits finis. Les exposants et les visiteurs peuvent ainsi optimiser leurs déplacements et leurs échanges professionnels.\n\nCette 25e édition marque un jalon pour l’organisateur, qui souligne la continuité de l’événement depuis sa création. Aucun changement de format n’a été annoncé ; la conférence reste une journée intensive axée sur le secteur de la fabrication optique.\n\nLes inscriptions sont ouvertes aux entreprises du domaine, aux fournisseurs de matières premières, aux développeurs de logiciels de conception et aux acteurs de la chaîne logistique. Les organisateurs invitent les professionnels à planifier leur participation dès que possible afin de garantir leur présence lors de cet événement clé du calendrier industriel.",
+  "mots_cles": [
+    "MAFO",
+    "conférence",
+    "Milan",
+    "fabrication",
+    "technologies"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-18T15:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/US_Navy_090625-F-7522G-002_Airman_1st_Class_Shaquonique_Jones_sorts_through_glasses_for_an_optometry_patient_during_a_Continuing_Promise_2009_medical_community_service_project.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Air Force photo by Senior Airman Jessica Snow",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:US_Navy_090625-F-7522G-002_Airman_1st_Class_Shaquonique_Jones_sorts_through_glasses_for_an_optometry_patient_during_a_Continuing_Promise_2009_medical_community_service_project.jpg",
+    "legende": "LA UNION, El Salvador (June 25, 2009) Airman 1st Class Shaquonique Jones, an optometry technician assigned to the Military Sealift Command hospital ship USNS Comfort (T-AH 20), sorts through glasses f",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:US Navy 090625-F-7522G-002 Airman 1st Class Shaquonique Jones sorts through glasses for an optometry patient during a Continuing Promise 2009 medical community service project.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "MAFO – The Conference Announces 25th Edition in Milan",
+      "url": "http://www.visionmonday.com/business/article/mafo-the-conference-announces-25th-edition-in-milan/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
