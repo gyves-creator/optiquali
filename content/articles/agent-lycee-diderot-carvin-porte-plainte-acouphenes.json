@@ -1,0 +1,33 @@
+{
+  "slug": "agent-lycee-diderot-carvin-porte-plainte-acouphenes",
+  "titre": "Agent du lycée Diderot (Carvin) porte plainte pour acouphènes",
+  "chapeau": "Un agent d'entretien du lycée Diderot à Carvin a déposé une plainte pour acouphènes après les tirs de mortier qui ont contraint l’établissement à évacuer. Le même fait a conduit à l’interpellation d’un lycéen de 16 ans, qui nie toute responsabilité et comparaît devant le tribunal pour enfants de Béthune.",
+  "corps": "## Tirs de mortier et évacuation du lycée\nLundi matin, aux environs de 8 h, des mortiers ont été tirés sur le lycée Diderot de Carvin. Les projectiles ont endommagé partiellement les murs et l’escalier, entraînant l’évacuation immédiate des élèves et du personnel. L’incident a interrompu le déroulement du bac blanc prévu en milieu de matinée.\n\n## Enquête et arrestation du lycéen\nLes forces de l’ordre ont rapidement recueilli des témoignages, une vidéo et des messages qui pointaient vers un élève de 16 ans. Une perquisition au domicile du jeune homme a permis de retrouver un jogging taché de rose, couleur du mortier, ainsi que des enregistrements audio où il annonçait son intention de « passer à l’acte » pour perturber l’examen. Son téléphone contenait également des messages de la veille évoquant ce projet. Le suspect a déjà été entendu pour des faits similaires du 5 octobre, lorsqu’il avait été interpellé avec deux mortiers. Il a été placé en garde à vue puis présenté devant le tribunal pour enfants de Béthune.\n\n## Déclaration d’acouphènes par un agent d’entretien\nParallèlement, un agent d’entretien du lycée a déclaré souffrir d’acouphènes depuis l’explosion des mortiers et a déposé une plainte officielle. Les acouphènes, désignés médicalement comme des perceptions sonores sans source externe, constituent un symptôme fréquent après une exposition à des bruits intenses. En cas de persistance ou d’aggravation, il est recommandé de consulter un ophtalmologiste ou un médecin ORL.\n\n## Plainte de l’établissement scolaire\nL’établissement a également porté plainte contre le jeune auteur présumé. Les investigations se poursuivent afin de déterminer les responsabilités exactes et d’évaluer les dommages matériels subis par le lycée.",
+  "mots_cles": [
+    "acouphènes",
+    "mortier",
+    "lycée Diderot",
+    "Carvin",
+    "enquête"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-18T19:53:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Porn_actors_audition_room_by_David_Shankbone.jpg/1280px-Porn_actors_audition_room_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "David Shankbone",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Porn_actors_audition_room_by_David_Shankbone.jpg",
+    "legende": "The audition studio for aspiring adult film actors at Lucas Entertainment 's offices in New York City .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Porn actors audition room by David Shankbone.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Voix du Nord",
+      "titre": "Tirs de mortier au lycée Diderot à Carvin : un agent technique qui souffre d’acouphènes a déposé plainte",
+      "url": "https://www.lavoixdunord.fr/1765175/article/2026-12-18/tirs-de-mortier-au-lycee-diderot-carvin-un-agent-technique-qui-souffre-d"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
