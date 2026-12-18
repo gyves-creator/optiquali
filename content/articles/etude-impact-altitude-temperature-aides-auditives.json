@@ -1,0 +1,33 @@
+{
+  "slug": "etude-impact-altitude-temperature-aides-auditives",
+  "titre": "Étude sur l’impact de l’altitude et de la température sur les aides auditives",
+  "chapeau": "Une nouvelle recherche examine comment l’altitude et la température influencent les performances des aides auditives. L’Organisation mondiale de la santé indique que seulement 15 % des personnes susceptibles d’en bénéficier les utilisent réellement.",
+  "corps": "## Altitude et température étudiées\nUne équipe de chercheurs a lancé une étude visant à mesurer l’effet de l’altitude et de la température sur le fonctionnement des aides auditives. Le protocole prévoit des tests en milieux variés, du niveau de la mer aux zones de haute montagne, ainsi que dans des conditions froides et chaudes. L’objectif est de déterminer si ces paramètres environnementaux modifient la qualité du son, la durée de vie de la batterie ou la fiabilité des capteurs intégrés.\n\n## Utilisation limitée des aides auditives\nLa perte auditive touche des centaines de millions de personnes à l’échelle mondiale. Les aides auditives permettent d’améliorer la communication et la qualité de vie, mais elles restent sous‑exploitées. Selon l’Organisation mondiale de la santé (OMS), environ 15 % seulement des individus qui pourraient en bénéficier les portent effectivement. Cette sous‑utilisation résulte de plusieurs facteurs, dont le coût, la stigmatisation et le manque d’information sur les performances des appareils dans différents environnements.\n\nL’étude intervient alors que les fabricants d’aides auditives cherchent à optimiser leurs produits pour des usages variés, y compris les activités de plein air et les climats extrêmes. En évaluant l’impact de l’altitude et de la température, les chercheurs espèrent fournir des données utiles aux concepteurs, aux professionnels de l’audition et aux futurs utilisateurs. Les résultats, qui seront publiés après la phase de collecte, permettront d’éclairer les choix technologiques et les recommandations d’usage.\n\nSi les tests confirment que les performances varient selon les conditions environnementales, les informations issues de l’étude pourraient guider les patients dans le choix d’un modèle adapté à leurs habitudes de vie. Elles pourraient également soutenir les campagnes de sensibilisation menées par les organisations de santé, afin d’encourager davantage de personnes concernées à envisager une aide auditive adaptée à leurs besoins.",
+  "mots_cles": [
+    "aides auditives",
+    "perte auditive",
+    "altitude",
+    "température",
+    "OMS"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-18T15:53:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Yann Forget",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg",
+    "legende": "World Health Organisation headquarters, Geneva, north and west sides.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:World Health Organisation headquarters, Geneva, north and west sides 2007.jpg"
+  },
+  "sources": [
+    {
+      "media": "News-Medical.Net",
+      "titre": "Study explores how altitude and temperature influence hearing aid performance",
+      "url": "https://www.news-medical.net/news/20261217/Study-explores-how-altitude-and-temperature-influence-hearing-aid-performance.aspx"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
