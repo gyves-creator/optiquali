@@ -1,0 +1,33 @@
+{
+  "slug": "ecouter-voir-lance-lunettes-pere-noel-illustrer-expertise-optique",
+  "titre": "Écouter Voir lance « Les lunettes du Père Noël » pour illustrer son expertise optique",
+  "chapeau": "Le 17 décembre 2026, la chaîne d’opticiens Écouter Voir, en partenariat avec l’agence Havas Paris, a dévoilé une campagne humoristique intitulée « Les lunettes du Père Noël ». Le film montre un bilan visuel du célèbre personnage et propose une paire de lunettes adaptée à ses exigences de vol et de météo.",
+  "corps": "## Une campagne humoristique autour du Père Noël\nLa nouvelle opération publicitaire met en scène le Père Noël, qui porte depuis 1 750 ans les mêmes petites lunettes rondes en métal. Le spot souligne, avec ironie, les contraintes de son périple : vitesse de 104 000 km/h, centaines de milliers de cheminées à franchir et conditions climatiques difficiles. Le diagnostic visuel fictif réalisé par les opticiens d’Écouter Voir sert de fil conducteur pour présenter les améliorations possibles.\n\n## Des lunettes techniques présentées dans le spot\nLe film propose une monture plus couvrante, des verres à haute précision et un traitement antisalissures, le tout pensé pour résister aux exigences du vol du Père Noël. La réalisation s’appuie sur Vermeer, une solution d’intelligence artificielle générative développée par Prose on Pixels pour le groupe Havas. La voix off, enregistrée par une comédienne, accompagne les images d’une durée d’une minute, complétées par trois formats courts de 15 à 20 secondes.\n\n## Diffusion et objectifs de communication\nLa campagne a été diffusée à partir du 17 décembre sur les réseaux sociaux Facebook, Instagram et LinkedIn, en organique et en sponsorisé. Elle s’inscrit dans la continuité du message « Pour que la vue et l’audition profitent à tous » lancé début d’année par la marque. « Avec cette campagne, nous jouons sur le décalage et l’humour », a déclaré Jordan Molina, directeur de création chez Havas Paris. Le dispositif vise à mettre en avant le savoir‑faire des opticiens d’Écouter Voir en montrant comment un diagnostic, même imaginaire, conduit à une solution personnalisée.",
+  "mots_cles": [
+    "lunettes",
+    "campagne",
+    "opticiens",
+    "Père Noël",
+    "vision"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-18T10:53:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Eyeglasses_%28AM_71518-1%29.jpg/1280px-Eyeglasses_%28AM_71518-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-1).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-1).jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Écouter Voir équipe le Père Noël de nouvelles lunettes avec Havas Paris",
+      "url": "https://www.acuite.fr/actualites/magasin/marketing/ecouter-voir-equipe-le-pere-noel-de-nouvelles-a339543"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
