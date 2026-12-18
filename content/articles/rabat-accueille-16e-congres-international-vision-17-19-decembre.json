@@ -1,0 +1,31 @@
+{
+  "slug": "rabat-accueille-16e-congres-international-vision-17-19-decembre",
+  "titre": "Rabat accueille le 16e Congrès international de la vision, 17-19 décembre",
+  "chapeau": "Du 17 au 19 décembre, Rabat accueille le 16e Congrès international de la vision sous le haut patronage du roi Mohammed VI. L’événement, porté par la Fondation RESO, met en avant les dernières avancées diagnostiques et thérapeutiques ainsi que la prévention des maladies oculaires.",
+  "corps": "Le congrès, placé sous le thème « Updates in Ophthalmology », réunit des spécialistes marocains et étrangers autour de nouvelles approches en ophtalmologie. Le programme privilégie la formation pratique : ateliers spécialisés, séances de chirurgie retransmises en direct et deux interventions majeures assurées par la Dr Zakia El Arabi, experte des pathologies rétiniennes, et le Pr Fatiha Benchrifa, spécialiste en ophtalmopédiatrie.\n\n## Programme pratique et interventions marocaines\nLes organisateurs insistent sur la prévention comme priorité de santé publique. Le président de la Fondation RESO, le Pr Mouhcine El Bakkali, propose d’instaurer un examen ophtalmologique obligatoire avant l’entrée à l’école et d’améliorer la prise en charge des enfants issus de familles modestes. Les spécialistes recommandent un premier contrôle visuel autour de trois ans et demi à quatre ans, suivi d’un second contrôle avant le primaire, afin de corriger précocement les troubles de la réfraction et d’éviter des séquelles durables.\n\n## Rétinopathie diabétique : appel au suivi régulier\nParmi les enjeux abordés, la rétinopathie diabétique figure en première ligne. Cette complication du diabète peut entraîner une perte irréversible de la vision lorsqu’elle est diagnostiquée tardivement. Les intervenants soulignent la nécessité d’un suivi ophtalmologique régulier pour les patients diabétiques. En cas de baisse de la vision, de douleur ou d’œil rouge, il est recommandé de consulter un ophtalmologiste ; en situation d’urgence, composer le 15 ou le 112.\n\n## Prévention scolaire et dépistage\nDans le cadre de la Semaine de la vision, de la science et de la solidarité, le congrès s’accompagne d’une campagne de dépistage destinée à 1 000 élèves des écoles publiques. La clôture de la semaine sera marquée par une course cycliste organisée avec la Fédération Royale Marocaine de Cyclisme, mêlant sport, santé visuelle et prévention des addictions en milieu scolaire.",
+  "mots_cles": [
+    "ophtalmologie",
+    "prévention visuelle",
+    "rétinopathie diabétique",
+    "dépistage scolaire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-18T06:25:21+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rabat_Tour_Hassan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Remi Jouan",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rabat_Tour_Hassan.jpg",
+    "legende": "Tour Hassan à Rabat",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Infomédiaire",
+      "titre": "Santé visuelle : Rabat réunit les experts internationaux de l’ophtalmologie",
+      "url": "https://www.infomediaire.net/rabat-congres-international-vision-ophtalmologie-2026/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

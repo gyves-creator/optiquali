@@ -1,0 +1,33 @@
+{
+  "slug": "operations-financieres-essilorluxottica-lisi-maurel-prom-argan",
+  "titre": "Opérations financières : EssilorLuxottica, LISI, Maurel & Prom, Argan",
+  "chapeau": "Les marchés européens ont accueilli plusieurs annonces majeures, dont un crédit relais de 500 M€ pour Argan et la cession partielle du capital Giorgio Armani à EssilorLuxottica. LISI a finalisé l’achat de Mecaflash, tandis que Maurel & Prom a conclu l’acquisition d’actifs pétroliers en Amérique du Sud.",
+  "corps": "## 500 M€ de crédit relais pour Argan\nLa foncière spécialisée dans les plateformes logistiques Argan a obtenu un financement à court terme d’un montant de cinq cents millions d’euros auprès de la banque américaine JPMorgan. Ce dispositif, qualifié de crédit relais, vient renforcer la trésorerie de l’entreprise pour soutenir ses projets de développement.\n\n## EssilorLuxottica reçoit 2 % du capital Giorgio Armani\nDans le cadre du testament du créateur de la maison de couture italienne, la Fondazione Giorgio Armani a annoncé la cession de 15 % du capital du groupe, répartis entre L’Oréal (10 %) et EssilorLuxottica (2 %). Les modalités financières n’ont pas été communiquées. Cette opération renforce la présence d’EssilorLuxottica dans le secteur du luxe, en complément de son activité principale de conception et de distribution de lunettes.\n\n## LISI acquiert le groupe Mecaflash\nLe fabricant de composants pour l’aéronautique et l’automobile LISI a finalisé l’achat de Mecaflash, une société française spécialisée dans les éléments mécaniques de fixation pour l’aéronautique. Mecaflash emploie 90 salariés et prévoit un chiffre d’affaires d’environ douze millions d’euros pour l’exercice en cours. Cette acquisition vise à élargir le portefeuille de produits de LISI dans le secteur aéronautique.\n\n## Maurel & Prom achète des actifs pétroliers en Amérique du Sud\nLe producteur d’hydrocarbures Maurel & Prom a conclu le rachat d’un portefeuille d’actifs pétroliers situés en Colombie et en Équateur, provenant du groupe canadien Gran Tierra Energy. La transaction, annoncée en août, était évaluée à 1,33 milliard de dollars, soit environ 1,15 milliard d’euros. Cette acquisition consolide la présence de Maurel & Prom sur le marché sud‑américain.\n\n## Wendel nie toute cession de titres de Bureau Veritas\nLa société d’investissement Wendel a formellement démenti les rumeurs selon lesquelles elle envisagerait de vendre des actions du groupe de certification et de contrôle de la qualité Bureau Veritas. Aucun changement de participation n’a été annoncé.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "LISI",
+    "Maurel & Prom",
+    "Argan",
+    "marché optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-18T06:25:15+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Boa_Vista_opticien_Heksenwiel_DSCF1360.JPG/1280px-Boa_Vista_opticien_Heksenwiel_DSCF1360.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G.Lanting",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boa_Vista_opticien_Heksenwiel_DSCF1360.JPG",
+    "legende": "Boa Vista opticien in winkelcentrum Heksenwiel tegenover Primera",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Boa Vista opticien Heksenwiel DSCF1360.JPG"
+  },
+  "sources": [
+    {
+      "media": "ABC Bourse",
+      "titre": "Les actions à suivre jeudi: L'Oréal, EssilorLuxottica, Bureau Veritas, Wendel, Lisi, Argan",
+      "url": "https://www.abcbourse.com/marches/les-actions-a-suivre-jeudi-l-oreal-essilorluxottica-bureau-veritas-wendel-l_707797"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
