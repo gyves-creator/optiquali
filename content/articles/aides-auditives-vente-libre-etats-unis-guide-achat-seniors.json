@@ -1,0 +1,33 @@
+{
+  "slug": "aides-auditives-vente-libre-etats-unis-guide-achat-seniors",
+  "titre": "Aides auditives en vente libre aux États-Unis : guide d’achat pour les seniors",
+  "chapeau": "Aux États-Unis, les aides auditives en vente libre (OTC) sont disponibles depuis 2022 et offrent une alternative moins chère aux appareils sur ordonnance. Elles s’adressent aux adultes présentant une perte auditive légère à modérée et peuvent être acquises sans prescription médicale.",
+  "corps": "## Coût des appareils traditionnels et des solutions OTC\nLes aides auditives réglées par un professionnel coûtent généralement entre 1 500 $ et 4 000 $ par paire, selon la technologie et les services inclus. En comparaison, les dispositifs en vente libre se situent entre quelques centaines de dollars et environ 2 000 $ la paire, ce qui les rend financièrement plus accessibles pour de nombreux seniors.\n\n## Modes de fonctionnement et types disponibles\nLes aides auditives OTC se déclinent en deux catégories principales. Les modèles auto‑ajustables utilisent une application mobile pour calibrer le niveau d’amplification en fonction de la réponse de l’utilisateur à des sons tests ; ils doivent être autorisés par la FDA (Food and Drug Administration). Les modèles pré‑régulés offrent des réglages prédéfinis adaptés à différents environnements sonores, avec une utilisation plus simple mais moins de personnalisation.\n\n## Étapes préalables à l’achat\nDes tests auditifs gratuits en ligne ou via des applications comme Mimi Hearing Test ou hearWHO permettent d’obtenir une estimation de la capacité auditive, mais ils ne remplacent pas un examen professionnel. En cas de détérioration soudaine de l’audition, de douleur auriculaire, d’écoulement, de vertiges ou d’une perte marquée d’un côté, il faut consulter rapidement un médecin ou un audiologiste.\n\n## Points à vérifier avant l’acquisition\nIl est recommandé de choisir un appareil offrant une période de retour d’au moins 30 jours, sans frais additionnels, ainsi qu’une garantie d’un à deux ans, pratique courante sur le marché. Certains fabricants proposent un accompagnement par des spécialistes de l’audition via téléphone, visioconférence ou chat, tandis que d’autres se limitent à des instructions de base. Les audiologistes locaux peuvent également intervenir pour des évaluations ou des réglages séparés de la vente d’appareils.\n\n## Adaptation et utilisation\nL’adaptation aux aides auditives peut prendre plusieurs semaines avant que le son ne paraisse naturel. Il convient de privilégier un modèle facile à ajuster et confortable dans les situations où l’aide est la plus nécessaire, comme les restaurants ou les réunions de groupe.",
+  "mots_cles": [
+    "aides auditives OTC",
+    "états-unis",
+    "coût",
+    "auto‑ajustable",
+    "audiologiste"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-19T15:53:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Eyeglasses_and_case_%28AM_71512-10%29.jpg/1280px-Eyeglasses_and_case_%28AM_71512-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_and_case_(AM_71512-10).jpg",
+    "legende": "Spectacles in case gold and tortoiseshell rimed spectacles with gold wire arms; one arm has been welded to repair; hinged metal case with leather cover, leather on lid no longer in place and rusted; i",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses and case (AM 71512-10).jpg"
+  },
+  "sources": [
+    {
+      "media": "The Intelligencer",
+      "titre": "Listen Up! Tips for Buying OTC Hearing Aids",
+      "url": "https://www.theintelligencer.net/life/columns/2026/12/listen-up-tips-for-buying-otc-hearing-aids/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
