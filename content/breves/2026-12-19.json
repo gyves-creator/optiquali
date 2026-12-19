@@ -39,5 +39,25 @@
     "titres_sources": [
       "Le Burundi et la Chine lancent une campagne conjointe de chirurgie de la cataracte"
     ]
+  },
+  {
+    "titre": "Muse disponible sur les lunettes connectées de Meta aux USA",
+    "texte": "L'agent conversationnel Muse est intégré aux lunettes connectées de Meta, avec un lancement pilote aux États-Unis. Cette fonctionnalité assure la continuité des échanges entre appareils, bien que son déploiement reste limité hors de ces marchés.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-19T06:53:39+00:00",
+    "titres_sources": [
+      "Muse s'installe sur les lunettes connectées de Meta",
+      "Muse s'installe sur les lunettes connectées de Meta",
+      "Muse sur les lunettes connectées : Meta régale les États-Unis et oublie la France !"
+    ]
+  },
+  {
+    "titre": "FDA autorise l’étude clinique du SING IMT aux USA",
+    "texte": "Samsara Vision a reçu l'approbation de la FDA pour mener une étude clinique aux États-Unis du dispositif SING IMT chez des patients. Cette étape ouvre la voie à l'évaluation médicale du produit sur le marché américain.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-19T06:53:39+00:00",
+    "titres_sources": [
+      "Samsara Vision obtient l’autorisation de l’Administration américaine des denrées alimentaires et des médicaments (FDA) pour une étude clinique du SING IMT chez des ..."
+    ]
   }
 ]
