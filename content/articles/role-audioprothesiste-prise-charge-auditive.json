@@ -1,0 +1,31 @@
+{
+  "slug": "role-audioprothesiste-prise-charge-auditive",
+  "titre": "Le rôle de l’audioprothésiste dans la prise en charge auditive",
+  "chapeau": "L’audioprothésiste assure la vente, la pose, l’ajustement et le suivi des prothèses auditives. L’accès à ces appareils passe par une prescription d’un professionnel de santé tel qu’un ORL, un orthophoniste, un audiologiste ou un médecin de famille.",
+  "corps": "## Référence médicale obligatoire\nPour obtenir une aide auditive, le patient doit d’abord présenter une référence médicale. Cette prescription, délivrée par un oto‑rhinolaryngologiste (ORL), un orthophoniste, un audiologiste ou un médecin de famille, justifie la nécessité d’une prothèse auditive. Une fois le document en main, le patient peut prendre rendez‑vous chez un audioprothésiste.\n\n## Étapes de la prise en charge\nLors du premier entretien, l’audioprothésiste interroge le patient sur les difficultés rencontrées et réalise un examen complet du système auditif. Après cette évaluation, il propose plusieurs modèles d’appareils adaptés à la perte auditive et à la morphologie de l’oreille. L’appareil est ensuite programmé, ajusté et installé. Un suivi régulier assure le bon fonctionnement et le confort, incluant le nettoyage et les éventuels remplacements.\n\n## Situations fréquentes d’appel\nLes patients consultent un audioprothésiste pour divers troubles : perte auditive partielle ou totale, surdité professionnelle liée à l’exposition à des bruits intenses, surdité subite affectant généralement une oreille, maladie de Ménière avec vertiges et acouphènes, otite moyenne ou externe, vertiges récurrents, misophonie (intolérance aux bruits) et dysphasie chez l’enfant. Dans chaque cas, l’appareil est choisi pour répondre aux besoins spécifiques du patient.\n\n## Trouver un professionnel\nLe répertoire santé du Québec, Index Santé, recense des audioprothésistes sur l’ensemble du territoire. Ce service en ligne permet de localiser rapidement un professionnel, qu’il exerce dans le secteur public, privé ou communautaire.",
+  "mots_cles": [
+    "audioprothésiste",
+    "prothèse auditive",
+    "référence médicale",
+    "perte auditive"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-19T06:23:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg/1280px-Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Audioprothésiste",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg",
+    "legende": "audioprothésiste Paris 16",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Le rôle de l'audioprothésiste",
+      "url": "https://www.indexsante.ca/chroniques/621/role-audioprothesiste.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

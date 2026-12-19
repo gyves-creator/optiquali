@@ -1,0 +1,32 @@
+{
+  "slug": "ouverture-cabinet-ophtalmologie-ales-habitants-gard",
+  "titre": "Ouverture d’un cabinet d’ophtalmologie à Alès pour les habitants du Gard",
+  "chapeau": "La SELAS Ophtalmologie Carnot – Institut Gard Vision a inauguré un site secondaire au 212 route de Brouzet-lès-Quissac, à Alès. Ce nouveau centre propose consultations, bilans visuels et examens complémentaires aux résidents des cantons voisins.",
+  "corps": "## Un nouveau site d’ophtalmologie à Alès\nLa SELAS Ophtalmologie Carnot – Institut Gard Vision a ouvert un site secondaire au 212, route de Brouzet‑lès‑Quissac, à Alès. Cette implantation répond à une demande locale d’accès aux soins ophtalmologiques, alors que les patients de la commune et des cantons limitrophes devaient auparavant parcourir de longues distances pour consulter un ophtalmologiste.\n\n## Des services complets au cœur du territoire\nLe centre propose des consultations d’ophtalmologie, des bilans visuels et des examens complémentaires réalisés en collaboration avec des orthoptistes. Une salle propre, conforme aux normes ISO, est disponible pour les gestes nécessitant un environnement stérile. Lorsque la prise en charge requiert une intervention chirurgicale, les ophtalmologistes du cabinet effectuent l’opération dans le bloc opératoire d’un établissement de santé partenaire, assurant ainsi la continuité du suivi.\n\n## Un parcours de soins sans rupture\nDu premier rendez‑vous jusqu’au suivi post‑opératoire, le patient est accompagné par la même équipe médicale. Cette continuité permet de démarrer le parcours de soins près de son domicile et de le poursuivre sans changement de praticien, même en cas de chirurgie. Le dispositif s’inscrit dans la dynamique de revitalisation des zones rurales, classées par France Ruralités, en offrant un accès local aux soins ophtalmologiques.\n\n## Une réponse aux besoins de la population locale\nEn réduisant les déplacements nécessaires pour accéder à un spécialiste, le nouveau site vise à améliorer la prise en charge visuelle des habitants du Gard. Le cabinet s’appuie sur une organisation intégrée, combinant consultations, examens et suivi opératoire, afin de garantir une prise en charge globale et cohérente.",
+  "mots_cles": [
+    "ophtalmologie",
+    "Alès",
+    "soins locaux",
+    "SELAS",
+    "orthoptistes"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-19T06:23:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Centre_al%C3%A8s.JPG/1280px-Centre_al%C3%A8s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vpe",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_al%C3%A8s.JPG",
+    "legende": "le centre ville d'Alès (Gard, France) et pont sur le Gardon.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "Un cabinet d’ophtalmologie a ouvert ses portes",
+      "url": "https://www.midilibre.fr/2026/12/19/un-cabinet-dophtalmologie-a-ouvert-ses-portes-13711359.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
