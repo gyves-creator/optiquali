@@ -63,11 +63,16 @@ breves:
 
 ia:
   fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
-                  # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Gemini n'est plus gratuit (gardé en dernier).
+                  # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Ordre voulu : Groq 120b, Gemini (payant), puis Groq qwen et 20b.
     - nom: groq
       url: "https://api.groq.com/openai/v1/chat/completions"
       cle_env: GROQ_API_KEY
       modele: "openai/gpt-oss-120b"
+    - nom: gemini
+      natif: true
+      cle_env: GEMINI_API_KEY
+      modele: "gemini-3.8-flash"
+      delai: 90
     - nom: groq-qwen
       url: "https://api.groq.com/openai/v1/chat/completions"
       cle_env: GROQ_API_KEY
@@ -76,11 +81,6 @@ ia:
       url: "https://api.groq.com/openai/v1/chat/completions"
       cle_env: GROQ_API_KEY
       modele: "openai/gpt-oss-20b"
-    - nom: gemini
-      natif: true
-      cle_env: GEMINI_API_KEY
-      modele: "gemini-3.8-flash"
-      delai: 90
 
 # Règles communes (ancre réutilisée par les rubriques santé)
 _consignes_sante: &consignes_sante |
