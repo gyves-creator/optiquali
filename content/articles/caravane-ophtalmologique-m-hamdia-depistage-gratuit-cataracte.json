@@ -1,0 +1,32 @@
+{
+  "slug": "caravane-ophtalmologique-m-hamdia-depistage-gratuit-cataracte",
+  "titre": "Caravane ophtalmologique à M’hamdia : dépistage gratuit de la cataracte",
+  "chapeau": "Ce samedi, la Direction régionale de la santé de Ben Arous a installé une caravane médicale spécialisée en ophtalmologie au centre intermédiaire de M’hamdia. En partenariat avec l’association One Day One Dream, des médecins et agents paramédicaux ont réalisé des examens gratuits pour détecter la cataracte chez les personnes âgées et les familles à faibles revenus.",
+  "corps": "## Dépistage gratuit de la cataracte à M’hamdia\nLa caravane, installée au centre intermédiaire de M’hamdia, a permis à de nombreux habitants de bénéficier d’une consultation ophtalmologique sans frais. Les équipes, composées de médecins et d’agents paramédicaux, ont évalué la présence de cataracte, trouble oculaire caractérisé par l’opacification du cristallin et responsable d’une perte progressive de la vision, surtout chez les personnes âgées. Les patients présentant des signes de cataracte ont reçu un diagnostic précis et des conseils adaptés.\n\n## Chirurgies gratuites et nouvelle caravane à Mornag\nLe directeur régional de la santé, Farhat Zahmoul, a indiqué que certains des cas détectés bénéficieront d’une intervention chirurgicale gratuite pour enlever la cataracte. Cette prise en charge s’inscrit dans le cadre de la troisième journée nationale de la santé oculaire, prévue le 29 mai 2027. Il a également annoncé qu’une deuxième caravane médicale, dédiée à l’examen de la cataracte pour les personnes à faible revenu, se tiendra le 26 décembre au centre intermédiaire de Mornag.\n\nLes cataractes sont l’une des principales causes de déficience visuelle dans le monde. Leur traitement chirurgical, consistant à remplacer le cristallin opacifié par une lentille artificielle, reste la méthode la plus efficace pour restaurer la vision. En l’absence de symptômes, il est recommandé de consulter un ophtalmologiste pour un examen de routine, notamment en cas de baisse de la vision, de douleur oculaire ou d’œil rouge. En cas de perte brutale de la vue, il faut appeler les services d’urgence (15 ou 112).",
+  "mots_cles": [
+    "cataracte",
+    "caravane médicale",
+    "dépistage gratuit",
+    "chirurgie oculaire"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-20T06:23:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dante_Gabriel_Rossetti_-_The_Day_Dream_-_Google_Art_Project.jpg/1280px-Dante_Gabriel_Rossetti_-_The_Day_Dream_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dante Gabriel Rossetti",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_The_Day_Dream_-_Google_Art_Project.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Dante Gabriel Rossetti - The Day Dream - Google Art Project.jpg"
+  },
+  "sources": [
+    {
+      "media": "Directinfo",
+      "titre": "Ben Arous : Caravane médicale spécialisée en ophtalmologie à M’hamdia",
+      "url": "https://directinfo.webmanagercenter.com/2026/12/19/ben-arous-caravane-medicale-specialisee-en-ophtalmologie-a-mhamdia/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
