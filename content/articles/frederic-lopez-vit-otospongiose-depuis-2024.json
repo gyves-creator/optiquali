@@ -1,0 +1,32 @@
+{
+  "slug": "frederic-lopez-vit-otospongiose-depuis-2024",
+  "titre": "Frédéric Lopez vit avec une otospongiose depuis 2024",
+  "chapeau": "L'animateur de France 2 révèle souffrir d'une maladie rare de l'oreille moyenne qui a altéré la moitié de son audition. Il s'appuie sur une aide auditive pour poursuivre son métier de présentateur.",
+  "corps": "Frédéric Lopez, 59 ans, a dévoilé lors de la promotion de son téléfilm *Après la fin*, diffusé le 16 décembre sur France 2, qu'il ne dispose plus que de 50 % de ses capacités auditives. L'animateur d'*Un dimanche à la campagne* vit avec une otospongiose, une pathologie évolutive qui affecte l'oreille moyenne.\n\n## Une maladie rare et mécanique\n\nCette affection, qui toucherait entre 0,1 % et 0,3 % de la population, est distincte de la presbyacousie liée au vieillissement. Elle résulte de la figuration progressive de l'étrier, un petit os de l'oreille moyenne, ce qui bloque la transmission des sons et provoque une surdité de transmission. Souvent sur un terrain familial, cette maladie altère le mécanisme mécanique de l'audition. Frédéric Lopez a évoqué cette pathologie pour la première fois dans les colonnes de *Nice-Matin* en 2024.\n\n## Présence d'acouphènes permanents\n\nLes conséquences sur l'oreille de l'animateur sont significatives : celle de droite est devenue presque sourde après une opération réalisée en 2019 qui n'a pas donné les résultats escomptés, tandis que l'oreille gauche ne fonctionne plus qu'à moitié. Il décrit des acouphènes permanents, comparables au bruit continu d'un aspirateur. Ce fond sonore entraîne une fatigue liée à l'effort de décodage, rendant les conversations en groupe ou dans le bruit particulièrement éprouvantes.\n\nPour continuer à exercer son métier, qui requiert une écoute constante, Frédéric Lopez utilise une aide auditive. Il souligne que des millions de personnes en France vivent avec ce type d'appareil et refuse de se laisser définir par sa maladie, préférant mettre en avant son adaptation quotidienne au trouble.",
+  "mots_cles": [
+    "Frédéric Lopez",
+    "otospongiose",
+    "audition",
+    "France 2",
+    "acouphènes"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-20T16:23:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fr%C3%A9d%C3%A9ric_Lopez_-_Monte-Carlo_Television_Festival.jpg/1280px-Fr%C3%A9d%C3%A9ric_Lopez_-_Monte-Carlo_Television_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Frantogian",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9ric_Lopez_-_Monte-Carlo_Television_Festival.jpg",
+    "legende": "Frédéric Lopez at the 2012 Monte-Carlo Television Festival.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "NextPlz",
+      "titre": "\"J’ai 50% de mes capacités\" : Frédéric Lopez raconte son quotidien avec un trouble particulièrement rare",
+      "url": "https://www.nextplz.fr/people/604415-jai-50-de-mes-capacites-frederic-lopez-raconte-son-quotidien-avec-un-trouble-particulierement-rare"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}
