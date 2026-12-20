@@ -1,0 +1,33 @@
+{
+  "slug": "izipizi-lance-lunettes-lecture-oversize-40",
+  "titre": "Izipizi lance des lunettes de lecture oversize à 40 €",
+  "chapeau": "Izipizi a présenté un nouveau modèle de lunettes de lecture au style vintage des années 70, proposé à 40 € en ligne. La monture carrée, oversize mais légère, est accompagnée d’un essayage virtuel et d’une pochette en feutre.",
+  "corps": "Izipizi a mis en vente le 19 décembre 2026 une nouvelle paire de lunettes de lecture, affichée au prix de 40 €. Le dispositif s’adresse aux porteurs qui souhaitent disposer d’une solution de lecture à la fois fonctionnelle et esthétique.\n\n## Monture carrée oversize inspirée des années 70\nLe modèle se caractérise par une forme carrée aux lignes douces, rappelant les tendances des années 70. Malgré son format oversize, la monture reste fine et légère, ce qui limite la sensation de poids sur le visage. Le design vise à offrir un contraste entre la présence visuelle de la lunette et la subtilité de ses contours, permettant de la porter aussi bien avec un pull en maille que sous un blazer.\n\n## Essayage virtuel et accessoires inclus\nIzipizi propose un outil d’essai virtuel sur son site, donnant aux clients la possibilité d’obtenir un aperçu du rendu avant la commande. Chaque paire est livrée avec une pochette en feutre, conçue pour protéger les lunettes dans le sac ou la trousse. Le format de la monture, compatible avec différents styles vestimentaires, se prête à des associations variées, du jean brut à la chemise blanche en passant par un foulard imprimé.\n\nLe lancement s’inscrit dans une dynamique où les lunettes de lecture, traditionnellement rangées après usage, sont présentées comme un accessoire de mode quotidien. Izipizi mise ainsi sur un positionnement à la fois pratique et stylisé, sans mentionner de partenariat ou de campagne promotionnelle supplémentaire.",
+  "mots_cles": [
+    "Izipizi",
+    "lunettes de lecture",
+    "monture oversize",
+    "style vintage",
+    "essayage virtuel"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-20T06:53:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Spectacles_circular_video_format.png/1280px-The_Spectacles_circular_video_format.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Populationecology",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Spectacles_circular_video_format.png",
+    "legende": "The Spectacles circular video format",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:The Spectacles circular video format.png"
+  },
+  "sources": [
+    {
+      "media": "20 Minutes",
+      "titre": "Dernière nouveauté chez Izipizi : Ces lunettes de lecture font un carton au vu de leur prix",
+      "url": "https://www.20minutes.fr/guide-achat/guide-soin-corps/4270686-20261220-derniere-nouveaute-chez-izipizi-lunettes-lecture-font-carton-vu-prix"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
