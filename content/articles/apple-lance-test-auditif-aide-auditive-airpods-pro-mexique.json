@@ -1,0 +1,32 @@
+{
+  "slug": "apple-lance-test-auditif-aide-auditive-airpods-pro-mexique",
+  "titre": "Apple lance le test auditif et l'aide auditive sur AirPods Pro au Mexique",
+  "chapeau": "Apple a déployé au Mexique les fonctions de test auditif et d'aide auditive sur les AirPods Pro 2 et Pro 3. Les nouvelles options permettent aux adultes de mesurer leur audition à domicile et d’ajuster l’amplification des sons environnants via leurs écouteurs.",
+  "corps": "## Test auditif intégré aux AirPods Pro\nApple a annoncé le 14 décembre le lancement au Mexique d’un test auditif accessible directement depuis les AirPods Pro 2 et Pro 3. Le test, réservé aux personnes de 18 ans et plus, se déroule sur un iPhone ou un iPad compatible. À la fin de la séquence, l’utilisateur peut toucher « Show Details » pour consulter son audiogramme, un graphique qui indique la sensibilité de chaque oreille selon les fréquences. Le résultat est enregistré dans l’application Santé, ce qui permet de le consulter ultérieurement ou de le partager avec un professionnel de l’audition.\n\n## Aide auditive personnalisée\nLe profil obtenu lors du test ou un audiogramme fourni par un professionnel peut être utilisé pour activer la fonction d’aide auditive. Celle‑ci amplifie les sons environnants en mode Transparence, tout en offrant des réglages fins dans le menu « Hearing Assistance → Adjustments ». L’utilisateur peut ainsi ajuster le niveau d’amplification, le ton et l’équilibre gauche‑droite. Une option supplémentaire, « Media Assist », applique le même profil d’amplification aux musiques, vidéos et appels.\n\n## Conditions techniques\nPour profiter de ces services, l’appareil iOS ou iPadOS doit être équipé de la version 27 ou supérieure, et les AirPods Pro doivent disposer du dernier micrologiciel. Les deux fonctions sont exclusivement destinées aux adultes et ne nécessitent aucune création de compte supplémentaire. Apple indique que les données du test restent stockées dans l’application Santé, conformément à sa politique de confidentialité.\n\nLes AirPods Pro 2 et Pro 3 offrent donc, au Mexique, une solution numérique d’évaluation et d’amélioration de l’audition, intégrée à l’écosystème iOS sans recours à un appareil externe.",
+  "mots_cles": [
+    "AirPods Pro",
+    "test auditif",
+    "aide auditive",
+    "Mexique",
+    "iOS 27"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-20T14:23:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel L. Lu (user:dllu)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+    "legende": "Aerial view of Apple Park , the corporate headquarters of Apple Inc. , located in Cupertino , California . The roof is covered in solar panels with an output of 17 MW p , making it one of the biggest ",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "The Mac Observer",
+      "titre": "Apple Brings AirPods Pro Hearing Test and Hearing Aid to Mexico",
+      "url": "https://www.macobserver.com/news/apple-brings-airpods-pro-hearing-test-and-hearing-aid-to-mexico/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
