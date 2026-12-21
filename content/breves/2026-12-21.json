@@ -26,5 +26,24 @@
       "Quels sont les risques liés à une mauvaise utilisation des lentilles de contact?",
       "Quels sont les risques liés à une mauvaise utilisation des lentilles de contact?"
     ]
+  },
+  {
+    "titre": "Scandale de ventes forcées d’appareils auditifs chez les seniors",
+    "texte": "Le professeur Boris Hansel signale un phénomène de ventes imposées d’appareils auditifs chez les personnes âgées. Il recommande d’exiger une prescription adaptée, de refuser le démarchage et de vérifier les besoins réels.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-21T09:23:55+00:00",
+    "titres_sources": [
+      "Appareils auditifs : le Pr Boris Hansel alerte sur un scandale de ventes forcées chez les seniors",
+      "Appareils auditifs : le Pr Boris Hansel alerte sur un scandale de ventes forcées chez les seniors"
+    ]
+  },
+  {
+    "titre": "Le CHU de Dijon recrute des sportifs de plus de 35 ans pour étude oculaire",
+    "texte": "Le centre hospitalier universitaire de Dijon sollicite des hommes de plus de trente‑cinq ans pratiquant régulièrement une activité physique pour participer à une recherche sur l’impact de l’effort sur la santé oculaire. Aucun autre critère n’est indiqué.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-21T09:23:55+00:00",
+    "titres_sources": [
+      "Recherche médicale : le CHU de Dijon a besoin de vous et lance un appel aux volontaires"
+    ]
   }
 ]
