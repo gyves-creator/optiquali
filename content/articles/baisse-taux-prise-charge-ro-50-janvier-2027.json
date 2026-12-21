@@ -1,0 +1,33 @@
+{
+  "slug": "baisse-taux-prise-charge-ro-50-janvier-2027",
+  "titre": "Baisse du taux de prise en charge du RO à 50 % dès janvier 2027",
+  "chapeau": "Le régime obligatoire de l'Assurance maladie passe de 60 % à 50 % de prise en charge pour les équipements optiques à compter du 1er janvier 2027. Les magasins doivent afficher le nouveau taux, réémettre un second devis et anticiper des saisies en double dès la première semaine de l'année.",
+  "corps": "## Passage du taux de 60 % à 50 % le 1 janvier 2027\nLe nouvel arrêté publié le 19 décembre fixe le taux de remboursement du régime obligatoire à 50 % pour les lunettes, lentilles et appareils de la catégorie A. Cette réduction s’applique dès la date de délivrance du produit, même si le devis initial a été validé en 2026. Ainsi, un équipement vendu en décembre mais livré après le 1er janvier doit être réévalué au nouveau taux.\n\n## Affichage obligatoire et second devis\nL’Assurance maladie impose aux opticiens d’afficher le nouveau pourcentage dans leurs points de vente. En outre, chaque client qui reçoit son équipement à partir du 1er janvier devra signer un second devis conforme au taux de 50 %. Le devis normalisé doit être édité, signé et transmis avant la facturation pour éviter le rejet de la télétransmission.\n\n## Mise à jour des logiciels et contraintes de trésorerie\nLes éditeurs de logiciels, les complémentaires santé et les réseaux de soins disposent d’un délai très court pour intégrer les nouvelles tables de prise en charge. Le risque de blocage des remboursements ou de refus de tiers‑payant apparaît dès les premiers jours de janvier si les systèmes ne sont pas à jour. Les opticiens sont également confrontés à des saisies en double ou différées, ce qui peut retarder les règlements et mettre sous pression la trésorerie du magasin.\n\n## Livraison anticipée comme solution immédiate\nDans la mesure du possible, livrer et facturer les équipements avant le 31 décembre 2026 reste la stratégie la plus sûre pour éviter la double manipulation et les retards de paiement. Cette recommandation figure dans le message diffusé aux professionnels par le canal Ameli‑Pro, qui précise que la période des fêtes réduit fortement la fenêtre de mise en conformité.",
+  "mots_cles": [
+    "régime obligatoire",
+    "optique",
+    "devis",
+    "prise en charge",
+    "Assurance maladie"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-21T10:23:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fundus_examination_2.jpg/1280px-Fundus_examination_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ajeeshkumar4u",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fundus_examination_2.jpg",
+    "legende": "Fundus examination using Remidio non mydriatic fundus camera",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Fundus examination 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Baisse du RO en 2027 : l'Assurance maladie vous impose un affichage en magasin et un second devis en janvier",
+      "url": "https://www.acuite.fr/actualites/profession/baisse-du-ro-en-2027-lassurance-maladie-vous-a339620"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
