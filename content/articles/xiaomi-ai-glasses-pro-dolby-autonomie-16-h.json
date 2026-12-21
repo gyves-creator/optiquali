@@ -1,0 +1,33 @@
+{
+  "slug": "xiaomi-ai-glasses-pro-dolby-autonomie-16-h",
+  "titre": "Xiaomi AI Glasses Pro : son Dolby et autonomie de 16 h",
+  "chapeau": "Xiaomi a présenté les nouvelles AI Glasses Pro, équipées de haut‑parleurs open‑ear, de la technologie Dolby Audio et d’un système à cinq microphones. Le fabricant indique une autonomie maximale de 16 heures grâce à une batterie de 350 mAh.",
+  "corps": "Xiaomi a dévoilé les dernières améliorations de ses lunettes connectées AI Glasses Pro. Le dispositif conserve la forme à oreille ouverte, mais intègre de nouveaux haut‑parleurs en forme de goutte d’eau, censés offrir un volume environ 40 % supérieur à la génération précédente.\n\n## Son amélioré avec Dolby Audio et cinq microphones\n\nLes AI Glasses Pro bénéficient désormais de la compatibilité Dolby Audio, qui vise à renforcer les basses et à créer une impression de profondeur spatiale lors de l’écoute de musique ou de contenus multimédias. Pour les appels, un système de cinq microphones a été ajouté, incluant une réduction du bruit du vent et une technologie de réduction des fuites sonores inversées, afin d’améliorer la clarté des communications en extérieur.\n\n## Autonomie de 16 heures grâce à une batterie de 350 mAh\n\nLe modèle est alimenté par une batterie Xiaomi Jinshajiang de 350 mAh. Selon le fabricant, cette capacité permet une utilisation totale pouvant atteindre 16 heures, soit une hausse notable par rapport à la version antérieure. L’objectif affiché est de réduire la fréquence des recharges et de rendre les lunettes plus pratiques au quotidien.\n\nCes évolutions portent sur trois axes principaux : le système audio repensé, l’ajout du Dolby Audio et du groupe de microphones, ainsi que l’augmentation de l’autonomie. Elles visent à renforcer les fonctions de divertissement et de communication des AI Glasses Pro tout en conservant la conception à oreille ouverte, qui laisse l’utilisateur conscient de son environnement.",
+  "mots_cles": [
+    "Xiaomi",
+    "lunettes connectées",
+    "Dolby Audio",
+    "autonomie",
+    "microphones"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-21T06:23:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Xiaomi_Store_Portugal.jpg/1280px-Xiaomi_Store_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Justin Sijbolts",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_Store_Portugal.jpg",
+    "legende": "A Xiaomi Store in Loulé, Portugal taken in 2022.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Xiaomi Store Portugal.jpg"
+  },
+  "sources": [
+    {
+      "media": "fr.xiaomi-miui",
+      "titre": "Lunettes connectées Xiaomi AI Glasses Pro : un son amélioré et jusqu’à 16 heures d’autonomie.",
+      "url": "https://fr.xiaomi-miui.gr/xiaomi-ai-glasses-pro-audio-battery/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

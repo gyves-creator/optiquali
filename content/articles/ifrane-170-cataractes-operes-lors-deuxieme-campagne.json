@@ -1,0 +1,33 @@
+{
+  "slug": "ifrane-170-cataractes-operes-lors-deuxieme-campagne",
+  "titre": "Ifrane : 170 cataractes opérés lors de la deuxième campagne",
+  "chapeau": "La Fondation Mohammed V pour la Solidarité a réalisé 170 interventions de chirurgie de la cataracte à Ifrane. Il s’agit de la seconde étape d’un programme lancé en mai 2025 qui a déjà touché plusieurs provinces marocaines.",
+  "corps": "## 170 interventions de cataracte à Ifrane\nLa campagne médicale organisée par la Fondation Mohammed V pour la Solidarité a permis d’effectuer une cent soixante‑dix‑ième opération de la cataracte dans la province d’Ifrane. Les patients concernés ont bénéficié d’une prise en charge complète, de la consultation préopératoire à la chirurgie et au suivi post‑opératoire. Cette action s’inscrit dans le cadre d’une initiative de santé publique visant à réduire la prévalence de la cataracte, principale cause de déficience visuelle évitable chez les personnes âgées.\n\n## Plus de 7 600 bénéficiaires depuis le lancement du programme\nLe dispositif, initié en mai 2025, a déjà permis à plus de 7 600 habitants de plusieurs provinces marocaines d’accéder à des soins oculaires. La première vague, menée dans les provinces de Zagora, Taza et Safi, avait abouti à plus de 400 opérations de la cataracte. La deuxième étape, aujourd’hui à Ifrane, poursuit cet effort en ciblant les populations locales qui n’avaient pas encore pu être prises en charge.\n\n## Cadre et objectifs de la campagne\nLe programme de la Fondation Mohammed V pour la Solidarité s’appuie sur la coopération entre les autorités sanitaires locales, des équipes de chirurgiens ophtalmologistes et des bénévoles. L’objectif affiché est d’offrir des interventions gratuites ou fortement subventionnées afin de lever les obstacles financiers qui freinent l’accès à la chirurgie de la cataracte. Les bénéficiaires sont invités à consulter un ophtalmologiste pour confirmer le diagnostic et planifier l’intervention.\n\nLes autorités sanitaires rappellent que toute perte de vision soudaine doit conduire à appeler les services d’urgence (15 ou 112) et que les patients présentant des symptômes persistants doivent consulter un ophtalmologiste pour un examen complet.",
+  "mots_cles": [
+    "cataracte",
+    "chirurgie oculaire",
+    "Ifrane",
+    "Fondation Mohammed V",
+    "santé publique"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-21T06:23:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ophthalmology_waiting_hall_Hospital_Cameroon_12.jpg/1280px-Ophthalmology_waiting_hall_Hospital_Cameroon_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Happi Raphael",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmology_waiting_hall_Hospital_Cameroon_12.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmology waiting hall Hospital Cameroon 12.jpg"
+  },
+  "sources": [
+    {
+      "media": "Medi1 News",
+      "titre": "Ifrane : 170 personnes bénéficient d’une campagne de chirurgie de la cataracte",
+      "url": "https://www.medi1news.com/fr/article/420305.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
