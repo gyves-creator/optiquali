@@ -1,0 +1,32 @@
+{
+  "slug": "baisse-taux-remboursement-optique-50-2027-nouvelles-obligations",
+  "titre": "Baisse du taux de remboursement optique à 50 % dès 2027, nouvelles obligations pour les magasins",
+  "chapeau": "Un arrêté du 19 décembre 2026 fixe le remboursement de l'optique à 50 % à compter du 1er janvier 2027. Les opticiens doivent afficher une notice et faire signer les clients, une contrainte qui coïncide avec la fin d'année commerciale.",
+  "corps": "## Le taux de remboursement en optique passe de 60 % à 50 %\nL’arrêté publié au Journal officiel le 19 décembre réduit le taux de remboursement de l’assurance maladie pour les produits d’optique de 60 % à 50 % à partir du 1er janvier 2027. Cette modification s’applique à toutes les ventes réalisées en magasin ou en centre spécialisé.\n\n## Obligations d’affichage et de signature pour les opticiens\nConformément à l’arrêté, les points de vente doivent dès ce lundi afficher une notice explicative du nouveau taux et faire signer les clients sur un second document. Cette mesure vise à informer clairement les patients avant l’achat, mais elle impose une charge administrative supplémentaire aux équipes, alors que la période des fêtes approche.\n\n## Impacts sur les aides auditives et la pharmacie\nLe même texte législatif prévoit une réduction du remboursement des médicaments à service médical rendu (SMR) modéré, passant de 30 % à 15 %, et de ceux à SMR faible, de 15 % à 5 %. Aucun dispositif de compensation n’est prévu pour les contrats responsables, et les patients en affection de longue durée (ALD) voient également certains médicaments à SMR faible sortir du 100 % de prise en charge. La Mutualité française estime le transfert global de charges à 1,5‑1,7 milliard d’euros en 2027, un contexte qui pèse davantage sur les aides auditives que sur l’optique.\n\nLes deux dernières semaines de l’année 2026 s’annoncent ainsi plus complexes pour les opticiens, qui doivent concilier la mise en conformité administrative avec la demande accrue de clients souhaitant profiter de leur 13e mois de salaire pour des achats de lunettes ou de lentilles.",
+  "mots_cles": [
+    "remboursement optique",
+    "arrêté 2027",
+    "affichage notice opticien",
+    "taux de remboursement",
+    "aides auditives"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-21T15:53:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Beim_Optiker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Anonymous Unknown author (illegibly signed)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Beim_Optiker.jpg",
+    "legende": "Beim Optiker. Mischtechnik, undeutlich signiert. 31 x 25,5 cm",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Remboursements 2027 : ce qui bouge hors optique et audio, du dentaire à la pharmacie",
+      "url": "https://www.acuite.fr/actualites/profession/remboursements-2027-ce-qui-bouge-hors-optique-et-a339629"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
