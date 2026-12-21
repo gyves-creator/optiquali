@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-annonce-rachat-actions-propres-16-18-decembre-2026",
+  "titre": "EssilorLuxottica annonce un rachat d'actions propres du 16 au 18 décembre 2026",
+  "chapeau": "EssilorLuxottica a confirmé avoir racheté ses propres actions entre le 16 et le 18 décembre 2026, suite à une autorisation donnée par son assemblée générale le 28 avril 2026. Cette opération s'inscrit dans le cadre de la politique de gestion du capital du groupe, leader mondial de l'optique et de la lunetterie.",
+  "corps": "EssilorLuxottica, le groupe franco‑italien spécialisé dans la conception, la fabrication et la distribution de verres ophtalmiques, de montures et de lunettes de soleil, a publié une déclaration officielle concernant des transactions sur actions propres. La société indique que, du 16 décembre au 18 décembre 2026 inclus, elle a procédé à des achats d’actions de son propre capital.\n\n## Rachat d'actions du 16 au 18 décembre 2026\nDurant ces trois jours, le groupe a exécuté les opérations de rachat prévues, conformément aux modalités approuvées en interne. Aucun détail supplémentaire sur le nombre d’actions ou le montant total de l’opération n’a été communiqué dans la déclaration.\n\n## Autorisation de l'Assemblée Générale du 28 avril 2026\nL’ensemble de ces achats repose sur une autorisation délivrée par l’Assemblée Générale des actionnaires le 28 avril 2026. Cette résolution a donné à la direction la latitude de réaliser des transactions sur actions propres, dans le respect des règles de gouvernance et des exigences de transparence imposées aux sociétés cotées.\n\nEssilorLuxottica emploie plus de 150 000 personnes à travers le monde et figure parmi les plus grands acteurs du secteur de l’optique. Sa stratégie de gestion du capital inclut régulièrement des programmes de rachat d’actions, visant à ajuster la structure financière, à soutenir le cours de l’action et à créer de la valeur pour les actionnaires. La récente opération s’inscrit donc dans la continuité de cette politique, sans indication d’impact immédiat sur le cours de l’action ou sur les résultats financiers du groupe.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "rachat d'actions",
+    "gestion du capital",
+    "optique",
+    "marché financier"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-21T17:23:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ray-Ban_Stories.jpg/1280px-Ray-Ban_Stories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "cavebear42",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Stories.jpg",
+    "legende": "Ray-Ban Stories smart glasses sitting on a table.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ray-Ban Stories.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Devoir",
+      "titre": "EssilorLuxottica: Déclaration de transactions sur actions propres",
+      "url": "https://www.ledevoir.com/communiques-de-presse/1034039/essilorluxottica-declaration-transactions-actions-propres"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
