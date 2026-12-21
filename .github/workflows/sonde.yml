@@ -14,11 +14,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Mesurer
+        shell: bash {0}
         run: |
           fin=$(( $(date +%s) + 60 * ${{ github.event.inputs.minutes || 6 }} ))
           pages="/ /le-fil /actualite /conseils /style.css"
           while [ $(date +%s) -lt $fin ]; do
             for p in $pages; do
+              : > /tmp/c
               r=$(curl -s -o /tmp/c -w "%{http_code} %{time_total}" --max-time 20 "https://www.optiquali.fr$p?nc=$RANDOM" || echo "000 20")
               t=$(echo $r | cut -d' ' -f2); c=$(echo $r | cut -d' ' -f1); taille=$(wc -c </tmp/c)
               echo "$(TZ=Europe/Paris date +%H:%M:%S) $c ${t}s $taille $p" >> mesures.txt
