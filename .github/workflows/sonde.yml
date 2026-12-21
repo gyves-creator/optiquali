@@ -1,0 +1,30 @@
+name: Sonde de disponibilité
+
+# Interroge le site toutes les 3 secondes pendant quelques minutes et note les erreurs et les lenteurs. Lancement à la main.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Durée en minutes"
+        default: "6"
+
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Mesurer
+        run: |
+          fin=$(( $(date +%s) + 60 * ${{ github.event.inputs.minutes || 6 }} ))
+          pages="/ /le-fil /actualite /conseils /style.css"
+          while [ $(date +%s) -lt $fin ]; do
+            for p in $pages; do
+              r=$(curl -s -o /tmp/c -w "%{http_code} %{time_total}" --max-time 20 "https://www.optiquali.fr$p?nc=$RANDOM" || echo "000 20")
+              t=$(echo $r | cut -d' ' -f2); c=$(echo $r | cut -d' ' -f1); taille=$(wc -c </tmp/c)
+              echo "$(TZ=Europe/Paris date +%H:%M:%S) $c ${t}s $taille $p" >> mesures.txt
+              sleep 0.6
+            done
+          done
+          echo "== Erreurs ou lenteurs (> 2 s) :"; awk '$2!="200" || $3+0>2' mesures.txt || true
+          echo "== Total : $(wc -l < mesures.txt) requêtes"; awk '{gsub("s","",$3); s+=$3; if($3>m)m=$3} END{printf "moyenne %.2f s, max %.2f s\n", s/NR, m}' mesures.txt
+          awk '$2!="200"{print $2}' mesures.txt | sort | uniq -c
