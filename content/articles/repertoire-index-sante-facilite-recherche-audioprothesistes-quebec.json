@@ -1,0 +1,32 @@
+{
+  "slug": "repertoire-index-sante-facilite-recherche-audioprothesistes-quebec",
+  "titre": "Le répertoire Index Santé facilite la recherche d’audioprothésistes au Québec",
+  "chapeau": "Index Santé propose un annuaire gratuit qui recense des milliers de services de santé, dont les audioprothésistes, sur l’ensemble du territoire québécois. Cette plateforme permet aux usagers de localiser rapidement un professionnel capable d’ajuster ou de vérifier l’efficacité d’une prothèse auditive.",
+  "corps": "## Un annuaire dédié aux professionnels de l’audition\nLe site Index Santé réunit, à ce jour, plusieurs milliers de prestations de santé réparties entre les secteurs public, privé et communautaire. Parmi les catégories proposées, les audioprothésistes sont mis en avant pour répondre aux besoins de correction de la fonction auditive. L’annuaire se veut accessible à tous, sans frais d’inscription, et offre un moteur de recherche géolocalisé pour identifier le professionnel le plus proche.\n\n## Rôle de l’audioprothésiste\nUn audioprothésiste est un professionnel de santé spécialisé dans l’évaluation et la prise en charge des troubles de l’audition. Il propose des solutions techniques, notamment les prothèses auditives, et assure le suivi de leur efficacité. En cas de perte d’audition, il réalise les tests nécessaires, conseille le choix de l’appareil et procède aux réglages personnalisés.\n\n## Fonctionnement du service en ligne\nL’accès au répertoire se fait via le site Index Santé, où les utilisateurs peuvent saisir leur localisation et le type de service recherché. Le moteur affiche alors une liste d’audioprothésistes disponibles, accompagnée des coordonnées et, le cas échéant, des informations complémentaires sur les services offerts. Le site précise que les données présentées ne remplacent pas un avis médical et ne constituent pas un diagnostic.\n\n## Protection des données et utilisation des cookies\nIndex Santé indique ne collecter aucune information personnelle lors de la recherche. Seuls des cookies sont employés pour mesurer le trafic du site et diffuser certaines publicités, conformément à la politique de confidentialité affichée. Les visiteurs sont invités à consulter cette politique pour connaître les modalités de traitement des données.",
+  "mots_cles": [
+    "audioprothésiste",
+    "Index Santé",
+    "répertoire santé",
+    "Québec",
+    "prothèses auditives"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-21T13:23:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg/1280px-Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Audioprothésiste",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg",
+    "legende": "audioprothésiste Paris 16",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Trouver un audioprothésiste avec le répertoire Index Santé",
+      "url": "https://www.indexsante.ca/chroniques/400/trouver-un-audioprothesiste.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
