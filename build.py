@@ -108,8 +108,16 @@ def image_de(x):
     return x.get("photo_url") or x.get("image")
 
 
+def vignette(src):
+    """Petite image des cartes : version 500 px de la photo Wikimedia (au lieu de 1280 px), bien plus légère.
+    Seules les vignettes Wikimedia déjà réduites (/thumb/.../1280px-) sont touchées ; tout le reste est gardé tel quel."""
+    if src and "wikimedia.org/" in src and "/thumb/" in src and "/1280px-" in src:
+        return src.replace("/1280px-", "/500px-", 1)
+    return src
+
+
 def visuel(x):
-    src = image_de(x)
+    src = vignette(image_de(x))
     if src:
         return f'<div class="visuel"><img src="{e(src)}" alt="" loading="lazy" decoding="async"></div>'
     return f'<div class="visuel visuel-vide"><span>{e(nom_rub(x["rubrique"]))}</span></div>'

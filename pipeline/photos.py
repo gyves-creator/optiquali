@@ -47,7 +47,12 @@ def _licence_libre(nom):
     return any(k in n for k in ("cc by", "cc-by", "cc0", "public domain", "domaine public", "pd"))
 
 
+# Noms de fichiers interdits (ex. « Porn actors audition room » proposé pour un article sur l'audition)
+IMAGES_INTERDITES = re.compile(r"\bporn(o|ography|star|stars|actors?|actress(es)?)?\b|\bsex(y|ual|uality)?\b|\bnude|\bnudity|naked|\bnu(e|es)? int[ée]gra|erotic|érotique|lingerie|fetish|f[ée]tichis|bdsm|topless|playboy|strip.?tease|stripper|\bescorts?\b|brothel|bordel|prostitu|\bnackt|\berotik|hentai|onlyfans")
+
 def _infos_fichier(titre_fichier):
+    if IMAGES_INTERDITES.search(str(titre_fichier).lower().replace("_", " ")):
+        return None   # jamais de photo à caractère sexuel ou déplacée, même si un mot du nom correspond au sujet
     data = _get(
         COMMONS,
         {
