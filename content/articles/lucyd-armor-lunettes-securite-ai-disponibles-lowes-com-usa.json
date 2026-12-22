@@ -1,0 +1,32 @@
+{
+  "slug": "lucyd-armor-lunettes-securite-ai-disponibles-lowes-com-usa",
+  "titre": "Lucyd Armor : lunettes de sécurité AI disponibles sur Lowes.com (USA)",
+  "chapeau": "Innovative Eyewear, fabricant américain de lunettes connectées, propose sa gamme Lucyd Armor sur le site Lowes.com. Ces lunettes de sécurité intègrent intelligence artificielle, Bluetooth et fonction talkie-walkie, tout en étant certifiées pour un usage professionnel.",
+  "corps": "Innovative Eyewear, société cotée au NASDAQ sous le symbole LUCY, a annoncé la mise en ligne de sa ligne Lucyd Armor sur la plateforme de commerce électronique de Lowe’s, l’un des plus grands distributeurs de bricolage aux États‑Unis. Le modèle combine un cadre compatible avec la correction optique et des fonctionnalités numériques destinées aux travailleurs et aux bricoleurs.\n\n## Disponibilité sur Lowes.com\nLa commercialisation débute immédiatement sur Lowes.com, où les lunettes sont présentées comme une évolution de la lunetterie de protection traditionnelle. Elles offrent une connectivité mains‑libres via Bluetooth, l’accès à des assistants intelligents tels que ChatGPT, Claude, Gemini ou Grok, ainsi qu’une fonction talkie‑walkie intégrée. Le site indique que les modèles sont proposés en plusieurs tailles de monture et options de verres afin de répondre aux besoins des marchés de l’optique, du sport et de la sécurité.\n\n## Certification de sécurité ANSI Z87.2+\nLucyd Armor possède la certification américaine ANSI Z87.2+, qui garantit une résistance aux impacts élevés et une protection adaptée aux environnements de travail. La même conformité est reconnue au Canada, en Europe ainsi qu’en Australie‑Nouvelle‑Zélande, ce qui élargit la portée du produit au-delà du marché nord‑américain.\n\n## Fonctionnalités intelligentes et ergonomie\nOutre la conformité aux normes de sécurité, les lunettes intègrent des capteurs audio et un système de commande vocale permettant de rester connecté tout en gardant les mains libres. La conception ergonomique vise à réduire la fatigue lors d’une utilisation prolongée, que ce soit pour des tâches de construction, de jardinage ou d’activités de loisir. Le fabricant rappelle que les lunettes sont « prescription‑ready », c’est‑à‑dire compatibles avec des verres correcteurs selon les besoins de chaque utilisateur.\n\nInnovative Eyewear invite les professionnels et les particuliers intéressés à consulter le site officiel www.lucyd.co pour découvrir l’ensemble de la collection et les options disponibles.",
+  "mots_cles": [
+    "lunettes intelligentes",
+    "sécurité",
+    "Lowes.com",
+    "Innovative Eyewear"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-22T13:24:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Eyeglasses_%28AM_71518-2%29.jpg/1280px-Eyeglasses_%28AM_71518-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-2).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-2).jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo Finance",
+      "titre": "Innovative Eyewear's Lucyd Armor AI Smart Safety Glasses Now Available on Lowes.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/innovative-eyewears-lucyd-armor-ai-130000854.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

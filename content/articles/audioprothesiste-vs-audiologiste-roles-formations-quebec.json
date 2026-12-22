@@ -1,0 +1,33 @@
+{
+  "slug": "audioprothesiste-vs-audiologiste-roles-formations-quebec",
+  "titre": "Audioprothésiste vs audiologiste : rôles et formations au Québec",
+  "chapeau": "Au Québec, l’audioprothésiste et l’audiologiste interviennent tous deux dans la prise en charge de l’appareillage auditif, mais leurs missions et leurs qualifications diffèrent. Cette distinction est encadrée par deux ordres professionnels distincts.",
+  "corps": "L’audioprothésiste exerce une profession régulée par l’Ordre des audioprothésistes du Québec. Son champ d’action porte sur la vérification acoustique, visuelle et mécanique des prothèses auditives, ainsi que sur leur réparation. Il réalise des évaluations en champ libre, des audiométries, propose des corrections auditives et fabrique des bouchons de protection contre le bruit ou de baignade. Des analyses in‑situ et des vérifications informatisées font également partie de son offre. La plupart des audioprothésistes travaillent dans des cliniques d’orthophonie et d’audiologie ou dans des centres privés, mais ils peuvent intervenir à domicile ou en institution. Leur formation se situe au niveau collégial.\n\n## Audioprothésiste : missions et cadre professionnel\n\nL’audiologiste, quant à lui, est une profession à titre réservé. Il doit être inscrit à l’Ordre des orthophonistes et audiologistes du Québec pour exercer les activités réservées. Son rôle s’étend de l’évaluation à la prévention et au traitement des troubles de l’audition, incluant la surdité, les acouphènes et les désordres vestibulaires comme les vertiges. Il s’intéresse également aux effets néfastes du bruit sur la santé auditive. Les audiologistes sont majoritairement présents dans les établissements de santé – hôpitaux, centres de réadaptation, établissements d’hébergement et de soins de longue durée, services de santé publique – ainsi que dans la recherche universitaire et la pratique privée. Leur formation repose sur un cursus universitaire.\n\n## Audiologiste : compétences et secteur d’activité\n\nCes deux professions peuvent se compléter, notamment lorsqu’il s’agit d’attribuer une prothèse auditive. Le recours à l’un ou l’autre dépend du type de prise en charge recherchée : l’audioprothésiste se concentre sur les aspects techniques de l’appareil, tandis que l’audiologiste intervient sur le diagnostic, la rééducation et la prévention des pathologies auditives. En cas de doute sur son audition, il est recommandé de consulter un médecin ORL, qui pourra orienter vers le professionnel approprié.\n\nEn résumé, la distinction repose sur le niveau de formation (collégial vs universitaire), le cadre d’exercice (ordres différents) et la nature des prestations (technique d’appareillage vs évaluation et prise en charge clinique).",
+  "mots_cles": [
+    "audioprothésiste",
+    "audiologiste",
+    "Québec",
+    "santé auditive",
+    "formation"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-22T13:23:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hearingg_aids.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "James Musallam",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hearingg_aids.png",
+    "legende": "Behind The Ear Nearly Invisible Hearing Aids OTC",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hearingg aids.png"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Différences entre un audioprothésiste et un audiologiste",
+      "url": "https://www.indexsante.ca/chroniques/582/differences-entre-audioprothesiste-et-audiologiste.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
