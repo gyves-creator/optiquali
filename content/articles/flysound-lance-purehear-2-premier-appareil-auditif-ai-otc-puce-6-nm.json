@@ -1,0 +1,33 @@
+{
+  "slug": "flysound-lance-purehear-2-premier-appareil-auditif-ai-otc-puce-6-nm",
+  "titre": "Flysound lance PureHear 2, premier appareil auditif AI OTC avec puce 6 nm",
+  "chapeau": "Aux États‑Unis, Flysound a présenté le PureHear 2, un appareil auditif en vente libre doté d’une puce AI de 6 nm. Le dispositif promet une amélioration de 75,7 % de l’intelligibilité de la parole grâce à son algorithme VocPure™ 2.0.",
+  "corps": "## PureHear 2 : puce 6 nm et 500 milliards d’opérations par seconde\nLe nouveau modèle de la gamme PureHear utilise une puce de 6 nm, remplaçant la génération précédente à 12 nm. Selon les données internes de Flysound, le processeur réalise plus de 500 milliards d’opérations chaque seconde, ce qui en fait le premier appareil auditif en vente libre (OTC, over‑the‑counter) à associer cette taille de puce à une telle capacité de calcul.\n\n## Améliorations mesurées de l’intelligibilité et de la clarté\nLes essais en laboratoire indiquent une hausse de 75,7 % de l’intelligibilité de la parole, 44,3 % de la clarté et 37,9 % de la qualité sonore par rapport à la génération antérieure. L’algorithme VocPure™ 2.0, basé sur un réseau neuronal récurrent convolutif, analyse les caractéristiques temps‑fréquence du son pour séparer la parole du bruit ambiant et réduire les retours acoustiques avant qu’ils ne surviennent.\n\n## Fonctionnalités Auracast et microphone distant intégré\nPureHear 2 intègre le standard Auracast, permettant la réception directe d’audios diffusés par des émetteurs compatibles ou des systèmes publics équipés. Dans les salles de théâtre, les aéroports ou les conférences, l’utilisateur peut écouter le son diffusé sans appareil supplémentaire. Le boîtier de charge comprend également un microphone sans fil ; placé près d’un interlocuteur ou d’une source audio, il capte le son et le transmet aux aides auditives, limitant l’impact de la distance sur la compréhension.\n\nLe dispositif conserve la forme receiver‑in‑canal (RIC), offre une autonomie prolongée et un design extérieur revisité. Flysound prévoit de dévoiler officiellement PureHear 2 au salon CES 2027.",
+  "mots_cles": [
+    "audition",
+    "OTC",
+    "IA",
+    "puce 6 nm",
+    "Auracast"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-22T13:53:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Optometry_Building.jpg/1280px-Optometry_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Osenilateefahadebola",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Optometry_Building.jpg",
+    "legende": "Department of Optometry and Vision Science, University of Ilorin.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optometry Building.jpg"
+  },
+  "sources": [
+    {
+      "media": "Markets Insider",
+      "titre": "Flysound Introduces PureHear 2, the World's First OTC AI Hearing Aid with a 6nm Chip and Over 500 Billion Operations per Second",
+      "url": "https://markets.businessinsider.com/release/329743/flysound-introduces-purehear-2-the-worlds-first-otc-ai-hearing-aid-with-a-6nm-chip-and-over-500-billion-operations-per-second-mzo7vd"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
