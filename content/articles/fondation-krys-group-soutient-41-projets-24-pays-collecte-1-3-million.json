@@ -1,0 +1,33 @@
+{
+  "slug": "fondation-krys-group-soutient-41-projets-24-pays-collecte-1-3-million",
+  "titre": "Fondation Krys Group soutient 41 projets dans 24 pays et collecte 1,3 million de lunettes en 2026",
+  "chapeau": "En 2026, la Fondation Krys Group a financé 41 projets dans 24 pays, permettant le dépistage ou l’équipement de plus de 50 000 personnes. Le même exercice a vu la collecte de 1,3 million de paires de lunettes usagées en magasin.",
+  "corps": "## 41 projets soutenus dans 24 pays\nLe 17 décembre, la Fondation Krys Group a présenté son bilan annuel à Nanterre. Au total, 41 initiatives ont reçu un appui financier ou matériel, touchant 24 nations. Les actions ont permis de dépister ou d’équiper plus de 50 000 personnes en matière de santé visuelle et auditive, grâce à des campagnes scolaires, des caravanes médicales et le Bus de la Vue et de l’Audition, notamment présent sur le Tour de France.\n\n## 1,3 million de paires de lunettes collectées\nEn France, les magasins de la chaîne ont récupéré 1,3 million de lunettes usagées au cours de l’année. Ces montures sont ensuite redistribuées aux associations partenaires ou recyclées. La Fondation intervient également dans le reconditionnement d’appareils auditifs, renforçant ainsi l’accès aux équipements pour les populations défavorisées.\n\n## Arrêté du 19 décembre 2026 : remboursement à 50 %\nUn arrêté publié le 19 décembre 2026 a abaissé le taux de remboursement de base de l’assurance maladie de 60 % à 50 % à compter du 1er janvier 2027. Cette mesure concerne les dispositifs optiques et les aides auditives. Les opticiens doivent afficher la notice d’information dès le lundi suivant la publication et faire signer une seconde notice aux clients.\n\nMembre d’Impact Tank depuis 2025, la Fondation travaille à un référentiel d’évaluation de l’impact sociétal. Pour 2027, elle prévoit de poursuivre les dépistages en milieu scolaire, de renforcer les compétences et équipements des structures locales, et de développer de nouveaux parcours de proximité afin d’améliorer l’accès aux soins visuels et auditifs.",
+  "mots_cles": [
+    "Fondation Krys",
+    "dépistage visuel",
+    "remboursement optique",
+    "lunettes recyclées",
+    "santé auditive"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-22T10:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Selection_of_stylish_eyeglasses_displayed_in_organized_trays_for_customers_in_an_optical_store_during_daylight_hours.jpg/1280px-Selection_of_stylish_eyeglasses_displayed_in_organized_trays_for_customers_in_an_optical_store_during_daylight_hours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selection_of_stylish_eyeglasses_displayed_in_organized_trays_for_customers_in_an_optical_store_during_daylight_hours.jpg",
+    "legende": "Various pairs of eyeglasses are neatly arranged in trays, showcasing different styles and colors. Customers browse through the collection for their preferred choice in an optical store.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Selection of stylish eyeglasses displayed in organized trays for customers in an optical store during daylight hours.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "La Fondation Krys Group a soutenu 41 projets dans 24 pays en 2026",
+      "url": "https://www.acuite.fr/actualites/profession/la-fondation-krys-group-soutenu-41-projets-dans-a339656"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
