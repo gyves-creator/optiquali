@@ -1,0 +1,32 @@
+{
+  "slug": "samsung-prepare-lunettes-android-xr-affichage-integre-lancement-prevu",
+  "titre": "Samsung prépare des lunettes Android XR avec affichage intégré, lancement prévu en 2027",
+  "chapeau": "Samsung travaille sur une nouvelle génération de lunettes connectées capables d’afficher des informations directement devant les yeux. Le dispositif, identifié SM‑O500 et nommé Haean, devrait être commercialisé en octobre 2027.",
+  "corps": "Après avoir lancé en décembre une première monture audio sans écran aux côtés de Warby Parker et Gentle Monster, le groupe sud‑coréen développe une version plus complète. Cette nouvelle lunette, codée SM‑O500 et surnommée Haean, intègrera un écran et fonctionnera sous Android XR, le système d’exploitation de Google dédié à la réalité étendue. Elle pourra afficher des traductions en temps réel et des itinéraires sans recourir à un smartphone.\n\n## Lancement commercial prévu pour octobre 2027\nLe calendrier officiel indique un déploiement au cours du mois d’octobre 2027. Cette échéance reflète les difficultés liées à l’intégration d’un affichage miniature dans une monture optique classique. Le projet a débuté en mars 2025, avec des références dans le code de l’interface One UI 9.\n\n## Affichage OLEDoS 0,62 pouce présenté à l'AWE\nSamsung a exposé lors du salon Augmented World Expo un écran RGB OLEDoS de 0,62 pouce, optimisé pour la lisibilité en extérieur. Une version plus grande de 1,3 pouce a atteint une luminosité de 40 000 nits, démontrant la capacité technique du groupe. Le dispositif final devra choisir entre une technologie OLEDoS (OLED sur silicium) ou LEDoS (LED sur silicium).\n\n## Monoculaire ou binoculaire : le dilemme d’affichage\nLe design pourra adopter un affichage monoculaire, placé sur la lentille droite, ou une projection binoculaire couvrant les deux yeux. Le choix monoculaire allégerait le poids, éliminerait le phénomène de parallaxe et réduirait les coûts de production. En revanche, une solution binoculaire offrirait une immersion plus riche pour les interfaces de réalité étendue, au prix d’une batterie plus importante.\n\n## Positionnement sur le marché des lunettes connectées\nLe nouveau modèle se situera entre les lunettes audio d’entrée de gamme et les casques mixtes plus onéreux comme le Galaxy XR. Au premier semestre 2026, les expéditions de montures intégrant de l’intelligence artificielle ont progressé de 263 %, avec Meta dominant le secteur à 84 % de parts de marché. Près de 96 % des livraisons actuelles restent des accessoires sans dalle visuelle.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Samsung",
+    "Android XR",
+    "affichage intégré"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-22T06:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Eyeglasses_%28AM_71518-3%29.jpg/1280px-Eyeglasses_%28AM_71518-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-3).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-3).jpg"
+  },
+  "sources": [
+    {
+      "media": "Génération NT",
+      "titre": "Samsung prépare aussi des lunettes Android XR avec écran, la véritable révolution à venir ?",
+      "url": "https://www.generation-nt.com/actualites/samsung-lunettes-android-xr-ecran-2086488"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

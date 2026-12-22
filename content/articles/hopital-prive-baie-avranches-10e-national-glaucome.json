@@ -1,0 +1,33 @@
+{
+  "slug": "hopital-prive-baie-avranches-10e-national-glaucome",
+  "titre": "Hôpital Privé de la Baie d'Avranches 10e national pour le glaucome",
+  "chapeau": "L’établissement privé d’Avranches figure parmi les dix premiers centres français pour la prise en charge du glaucome, selon le palmarès 2026‑2027 du magazine Le Point. Cette place reflète le volume d’activité et l’expertise de son service d’ophtalmologie.",
+  "corps": "## Classement national 10e pour la prise en charge du glaucome\nL’Hôpital Privé de la Baie, situé à Avranches, a été classé dixième au niveau national dans le palmarès 2026‑2027 publié par Le Point. Le classement concerne la prise en charge du glaucome parmi les 94 cliniques évaluées. Cette performance place l’établissement parmi les structures les mieux notées en France pour cette pathologie.\n\n## Plus de 7 000 patients pris en charge chaque année\nLe service d’ophtalmologie de l’hôpital traite plus de sept mille patients par an. Il assure l’ensemble du parcours, de la consultation spécialisée à la chirurgie, en adaptant les protocoles aux besoins de chaque cas. Le volume d’activité témoigne d’une capacité d’accueil importante dans la région d’Avranches et de ses environs.\n\n## Une équipe de dix chirurgiens spécialisés\nDix chirurgiens composent l’équipe ophtalmologique, avec une expertise reconnue en chirurgie de la rétine et du glaucome. Cette spécialisation permet d’intervenir sur des formes avancées de la maladie, d’ajuster les traitements médicamenteux et de proposer des interventions chirurgicales ciblées. Le suivi personnalisé, indiqué pour les patients atteints de glaucome, repose sur ces compétences.\n\n## Le glaucome, une maladie chronique nécessitant un suivi régulier\nLe glaucome est une neuropathie optique progressive qui peut entraîner une perte irréversible de la vision si elle n’est pas contrôlée. Les patients doivent consulter régulièrement un ophtalmologiste pour surveiller la pression intraoculaire et adapter le traitement. En cas de détérioration rapide de la vision, il convient de contacter les services d’urgence médicale.\n\nLe classement de l’Hôpital Privé de la Baie souligne la capacité d’une structure privée à offrir une prise en charge complète et de qualité pour le glaucome, répondant aux exigences de suivi et de traitement de cette maladie chronique.",
+  "mots_cles": [
+    "glaucome",
+    "hôpital privé",
+    "Avranches",
+    "ophtalmologie",
+    "classement"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-22T06:23:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Human_eye_with_large_pupil.jpg/1280px-Human_eye_with_large_pupil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rapidreflex",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Human_eye_with_large_pupil.jpg",
+    "legende": "Right eye of a human adult male, with natural pupils larger than average, and pronounced eyelashes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Human eye with large pupil.jpg"
+  },
+  "sources": [
+    {
+      "media": "Tendance Ouest",
+      "titre": "Avranches. L'Hôpital Privé classé 10e au niveau national pour la prise en charge du glaucome",
+      "url": "https://www.tendanceouest.com/actualite-445205-avranches-l-hopital-prive-classe-10e-au-niveau-national-pour-la-prise-en-charge-du-glaucome"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
