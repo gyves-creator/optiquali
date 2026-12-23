@@ -76,5 +76,25 @@
     "titres_sources": [
       "Les lunettes connectées font face à une contestation croissante au nom de la protection de la vie privée dans le monde"
     ]
+  },
+  {
+    "titre": "Meta pourrait voir ses lunettes connectées interdites aux Pays‑Bas",
+    "texte": "Des groupes de défense du numérique contestent la commercialisation des lunettes intelligentes de Meta aux Pays‑Bas, invoquant des risques pour la vie privée. Meta attend jeudi la décision autorisant ou non la poursuite des ventes dans le pays.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-23T15:53:40+00:00",
+    "titres_sources": [
+      "Lunettes Meta : vie privée mise à l'épreuve par des tests",
+      "Les lunettes connectées de Meta pourraient être interdites aux Pays-Bas après la polémique sur la vie privée"
+    ]
+  },
+  {
+    "titre": "Dépistage gratuit de la cataracte à La Soukra le 23 janvier",
+    "texte": "La maison des jeunes de La Soukra organisera le 23 janvier 2027 un dépistage de la cataracte de 9 h à 13 h, suivi d’une évaluation pour d’éventuelles chirurgies gratuites. L’initiative vise à identifier les patients nécessitant une intervention ophtalmologique.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-23T15:53:40+00:00",
+    "titres_sources": [
+      "La Soukra : dépistage de la cataracte le 23 janvier en vue d’opérations gratuites",
+      "La Soukra : dépistage de la cataracte le 23 janvier en vue d’opérations gratuites"
+    ]
   }
 ]
