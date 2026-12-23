@@ -1,0 +1,32 @@
+{
+  "slug": "cadeaux-high-tech-noel-chargeur-45-w-lunettes-audio-micros-moins-350",
+  "titre": "Cadeaux high‑tech de Noël : chargeur 45 W, lunettes audio et micros à moins de 350 €",
+  "chapeau": "À l'approche des fêtes, quatre produits technologiques sont proposés comme idées de cadeaux. Les prix varient d'une trentaine d'euros pour le chargeur à environ 350 € pour les lunettes audio connectées.",
+  "corps": "## Chargeur 45 W à 30 €\nUn petit chargeur de 45 W, équipé d’un écran affichant la puissance délivrée, est présenté comme un cadeau pratique. Il permet de vérifier la charge d’un smartphone et de tester d’anciens appareils. Le modèle de base coûte une trentaine d’euros, tandis qu’une version plus puissante, capable d’alimenter jusqu’à quatre appareils simultanément, se situe autour de 70 €.\n\n## Lunettes audio connectées à 350 €\nLe deuxième produit mis en avant est une paire de lunettes connectées sans caméra, mais dotées de haut‑parleurs intégrés dans les branches. Elles offrent la lecture de musique, la prise d’appels téléphoniques et l’interaction avec une intelligence artificielle. Adaptables à la correction visuelle, elles sont proposées dans différents styles et sont estimées à environ 350 €. Aucun dispositif de capture d’image n’est intégré, ce qui limite les questions de vie privée évoquées.\n\n## Micros pour enregistrements à 50 €\nUn micro portable, destiné à améliorer la qualité sonore des vidéos, des projets scolaires ou des réunions en télétravail, complète la sélection. Il se connecte directement au téléphone et réduit les nuisances dues au vent ou au bruit ambiant. Le prix indiqué est d’une cinquantaine d’euros, avec un pack complet autour de 100 €.\n\n## Casque de réalité mixte pour budgets plus élevés\nEnfin, pour les acheteurs disposant d’un budget plus important, un casque de réalité mixte est suggéré. Il permet de superposer des éléments virtuels sur le monde réel, offrant ainsi la possibilité de travailler dans un environnement virtuel sans installer de multiples écrans physiques.",
+  "mots_cles": [
+    "lunettes connectées",
+    "chargeur 45 W",
+    "microphones",
+    "cadeaux Noël",
+    "high‑tech"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-23T06:23:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/P%C3%A8re-Lachaise_-_Division_41_-_Nicolet_02.jpg/1280px-P%C3%A8re-Lachaise_-_Division_41_-_Nicolet_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pierre-Yves Beaudouin",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_Division_41_-_Nicolet_02.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "\"Il y en a pour tous les budgets\" : chargeur, lunettes connectées, micros…, voici quatre idées de cadeaux de Noël high-tech",
+      "url": "https://www.tf1info.fr/high-tech/cadeaux-de-noel-chargeur-lunettes-connectees-micros-il-y-en-a-pour-tous-les-budgets-voici-quatre-idees-high-tech-2484075.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "implant-retinien-prima-premiere-utilisation-clinique-royaume-uni",
+  "titre": "Implant rétinien Prima, première utilisation clinique au Royaume-Uni",
+  "chapeau": "Le dispositif Prima, destiné aux patients atteints de DMLA sèche avancée, bénéficie du marquage CE et est désormais implanté hors protocole de recherche au Royaume-Uni. Les premiers résultats européens montrent une amélioration de l’acuité visuelle chez la majorité des participants.",
+  "corps": "## 81 % d’amélioration de l’acuité visuelle\nL’étude européenne a porté sur 38 patients souffrant d’atrophie géographique liée à la DMLA sèche. Sur les 32 patients ayant terminé le suivi à 12 mois, 26 ont présenté une amélioration cliniquement significative de leur acuité, soit 81 %. Parmi ceux qui avaient perdu la vision centrale, 84 % ont pu à nouveau lire des lettres, des chiffres et des mots.\n\n## Implant Prima : micro‑puce et lunettes connectées\nLe système associe une micropuce sans fil de 2 × 2 mm, implantée sous la rétine, à des lunettes équipées d’un module de traitement d’image. Les lunettes captent le champ visuel, le transforment en signaux infrarouges, puis la puce les convertit en impulsions électriques qui stimulent les cellules rétiniennes encore fonctionnelles. Le nerf optique transmet ces signaux au cerveau, offrant une perception visuelle artificielle suffisante pour des activités comme la lecture.\n\nMoorfields Private, service privé rattaché à Moorfields Eye Hospital (NHS Foundation Trust), a réalisé les premières implantations hors protocole de recherche au Royaume-Uni. Le chirurgien vitréorétinien Mahi Muqit, qui a participé à l’essai clinique, assure les interventions. L’accès reste pour l’instant limité au secteur privé, aucune décision n’ayant encore été prise quant à une prise en charge par le NHS. En France, le dispositif n’est pas encore déployé en routine et n’est pas remboursé.\n\nUne patiente suivie à Moorfields a déclaré, un an après l’intervention, pouvoir lire des ordonnances, résoudre des mots croisés et identifier les ingrédients lors de la cuisine, illustrant les bénéfices fonctionnels du système.",
+  "mots_cles": [
+    "DMLA sèche",
+    "implant Prima",
+    "Moorfields Eye Hospital",
+    "vision artificielle"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-23T06:23:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Finsbury_moorfields_eye_hospital_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Tarquin Binary",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Finsbury_moorfields_eye_hospital_1.jpg",
+    "legende": "Moorfields Eye Hospital, City Road, Islington. 28 January 2006. Photographer: Fin Fahey",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Finsbury moorfields eye hospital 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "DMLA sèche : l’implant Prima arrive en pratique clinique après son marquage CE",
+      "url": "https://www.acuite.fr/actualites/profession/dmla-seche-limplant-prima-arrive-en-pratique-a339668"
+    },
+    {
+      "media": "Acuité",
+      "titre": "DMLA sèche : le Royaume-Uni propose désormais l’implant rétinien Prima en pratique clinique, une première",
+      "url": "https://www.acuite.fr/actualites/profession/dmla-seche-le-royaume-uni-propose-desormais-l-a339668"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
