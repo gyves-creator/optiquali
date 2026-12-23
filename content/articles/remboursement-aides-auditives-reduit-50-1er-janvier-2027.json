@@ -1,0 +1,32 @@
+{
+  "slug": "remboursement-aides-auditives-reduit-50-1er-janvier-2027",
+  "titre": "Remboursement des aides auditives réduit à 50 % dès le 1er janvier 2027",
+  "chapeau": "À compter du 1 janvier 2027, l’Assurance maladie baisse le taux de prise en charge des aides auditives de 60 % à 50 %. La diminution affecte surtout les patients sans complémentaire santé et les jeunes ou personnes aveugles.",
+  "corps": "## Remboursement à 50 % pour les appareils auditifs\nL’arrêté publié au Journal officiel le 19 décembre fixe le nouveau taux de remboursement à la moitié du prix des aides auditives, tant pour la classe I que pour la classe II. L’Assurance maladie verse ainsi 40 € de moins par oreille pour un adulte, et 140 € de moins pour les moins de 20 ans ou les personnes atteintes de cécité. Le calcul se base sur une base de remboursement de 400 € par oreille ; le montant de la base ne change pas, seul le pourcentage appliqué diminue.\n\n## Coût supplémentaire pour les patients et les complémentaires\nLorsque les deux oreilles sont équipées, la perte atteint 80 € chez l’adulte et 280 € chez les jeunes ou les aveugles. Sans complémentaire santé, le patient supporte intégralement cette différence, ce qui représente une hausse de 80 € pour une paire d’appareils chez un adulte et de 280 € pour les catégories mentionnées. Pour les assurés disposant d’une complémentaire (OCAM), le montant supplémentaire est transféré à l’organisme, ce qui pourrait se répercuter sur les cotisations de 2027.\n\n## Effet limité sur le secteur de l’optique\nEn optique, la base de remboursement reste très faible. Ainsi, pour un équipement de classe A vendu 95 €, le transfert vers la complémentaire ne représente que 3 % du prix, soit 2,85 €. En classe B, aucune variation ne touche le client. Cette différence de poids explique pourquoi la mesure pèse beaucoup plus lourd sur l’audioprothèse que sur la lunetterie.\n\n## Date de facturation déterminante\nLe taux applicable dépend de la date de délivrance, c’est‑à‑dire de facturation. Un appareil facturé à partir du 1 janvier 2027 sera remboursé à 50 % même si le devis a été signé en décembre. Les professionnels doivent donc vérifier la date de livraison pour éviter des surprises de facturation, notamment pour les patients en période d’essai ou ceux n’ayant pas de complémentaire ou ayant choisi la classe II.",
+  "mots_cles": [
+    "audioprothèse",
+    "remboursement",
+    "Assurance maladie",
+    "complémentaire santé",
+    "optique"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-23T10:53:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lettre_assurance_maladie.png/1280px-Lettre_assurance_maladie.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Doudoulolita",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lettre_assurance_maladie.png",
+    "legende": "enveloppe assurance maladie (France), détourée",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Acuité - Actualités",
+      "titre": "Baisse du remboursement en audioprothèse : jusqu’à 280 € transférés aux complémentaires ou aux patients dès le 1er janvier 2027",
+      "url": "https://www.acuite.fr/actualites/profession/baisse-du-remboursement-en-audioprothese-jusqua-a339624"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
