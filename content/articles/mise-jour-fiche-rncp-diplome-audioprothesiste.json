@@ -1,0 +1,33 @@
+{
+  "slug": "mise-jour-fiche-rncp-diplome-audioprothesiste",
+  "titre": "Mise à jour de la fiche RNCP du diplôme d’audioprothésiste",
+  "chapeau": "La fiche RNCP du diplôme d’audioprothésiste a été actualisée mi‑décembre, condition indispensable au financement des formations. Cette révision introduit des exigences en matière de numérique, d’écologie, d’inclusion et de santé‑sécurité au travail.",
+  "corps": "## RNCP actualisée pour garantir le financement\nLe Conseil National de l'Audioprothèse (CNA) et le Conseil des centres de formation des universités françaises en audioprothèse (CCFUA) ont publié une nouvelle version de la fiche RNCP du diplôme d’audioprothésiste. Cette mise à jour intervient avant l’échéance prévue à la fin de 2026. Sans fiche RNCP, les établissements peuvent encore délivrer le diplôme, mais les formations ne sont plus éligibles aux financements publics.\n\n## Nouvelles exigences : numérique, écologie et inclusion\nParmi les compétences ajoutées, le professionnel doit désormais maîtriser les outils socles sécurisés du numérique en santé, tels que Mon Espace Santé, le Dossier Médical Partagé et MSSanté, et assurer la cybersécurité des bases de données associées. Sur le plan environnemental, il est requis d’élaborer les embouts en privilégiant l’écoconception : réduction des solvants, choix de résines ou silicones à moindre impact, et mise en place d’un tri sélectif conforme aux filières DASRI, au recyclage des piles zinc‑air, des accumulateurs lithium‑ion et des DEEE. En matière d’inclusion, la fiche insiste sur une communication adaptée (supports visuels, communication augmentée) pour les personnes en situation de handicap complexe ou de polypathologie, ainsi que sur le consentement éclairé.\n\nLa version révisée de la fiche RNCP restera en vigueur jusqu’à la fin décembre 2031. Le CNA indique être « prêt à engager les travaux » en vue d’une éventuelle réingénierie du secteur, même si celle‑ci n’est pas encore réalisée. Cette actualisation offre aux centres de formation l’opportunité d’intégrer progressivement les évolutions du métier tout en maintenant l’accès aux financements.",
+  "mots_cles": [
+    "RNCP",
+    "audioprothèse",
+    "transition écologique",
+    "numérique santé",
+    "inclusion"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-23T13:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hearing_aid_variety.jpg/1280px-Hearing_aid_variety.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vilma Liella",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hearing_aid_variety.jpg",
+    "legende": "A variety of hearing aids",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hearing aid variety.jpg"
+  },
+  "sources": [
+    {
+      "media": "Audiologie Demain",
+      "titre": "À défaut de réingénierie, la formation d'audioprothésiste s'actualise à la marge",
+      "url": "https://audiologie-demain.com/a-defaut-de-reingenierie-la-formation-d-audioprothesiste-s-actualise-a-la-marge"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
