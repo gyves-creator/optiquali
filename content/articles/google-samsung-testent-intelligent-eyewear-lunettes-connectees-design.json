@@ -1,0 +1,32 @@
+{
+  "slug": "google-samsung-testent-intelligent-eyewear-lunettes-connectees-design",
+  "titre": "Google et Samsung testent les Intelligent Eyewear, des lunettes connectées au design hybride",
+  "chapeau": "Aux États‑Unis, Google et Samsung ont présenté leurs Intelligent Eyewear, des lunettes intelligentes associant matériel Android XR et IA Gemini. L’essai d’un mois révèle des fonctions de capture, de lecture audio et de réponses vocales, ainsi des mesures de confidentialité renforcées.",
+  "corps": "## Deux modèles de montures testés\nL’auteur a porté pendant un mois deux paires d’Intelligent Eyewear : une à monture carrée signée Warby Parker, marque américaine connue pour la vente directe, et une à monture arrondie de Gentle Monster, label sud‑coréen réputé pour ses designs avant‑gardistes. Les deux versions conservent le même ensemble de composants électroniques, logés le long des branches.\n\n## Caméra, micro et bouton d’arrêt physique\nChaque lunette intègre un capteur photo de 12 mégapixels placé dans le coin supérieur, ainsi que des haut‑parleurs « open‑ear ». Un interrupteur physique permet de désactiver simultanément microphones et caméras. En cas d’obstruction du capteur, le dispositif signale l’impossibilité de capturer du contenu, bien que le déclenchement puisse parfois se produire de façon aléatoire.\n\n## Interaction et ergonomie\nLes commandes se font par gestes tactiles : le volume s’ajuste en glissant deux doigts vers l’avant, contrairement aux gestes du modèle concurrent Meta Ray‑Ban. Le poids total s’élève à 40 grammes, ce qui engendre une pression auditive après trois à quatre heures d’usage et peut provoquer des vertiges chez les porteurs non habitués. Le porteur note que l’adaptation aux corrections de vue est nécessaire.\n\n## Fonctionnalités logicielles et IA Gemini\nLe système d’exploitation repose sur Android XR, offrant la capture de contenu multimédia et la lecture audio. L’intelligence artificielle Gemini, développée par Google, répond aux questions de l’utilisateur, constituant le « cœur » de l’expérience vocale. Selon le test, ces lunettes se démarquent des Meta Ray‑Ban par une meilleure prise en compte de la sécurité et de la confidentialité, tout en restant ludiques à l’usage.\n\n## Cadre de lancement et partenaires\nGoogle et Samsung assurent le développement du matériel et du logiciel, tandis que Warby Parker et Gentle Monster fournissent les montures. Cette coopération illustre le modèle « laissez‑faire les experts », où chaque acteur se concentre sur son domaine de compétence.",
+  "mots_cles": [
+    "lunettes intelligentes",
+    "Google",
+    "Samsung",
+    "intelligence artificielle",
+    "confidentialité"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-23T10:24:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Mashable",
+      "titre": "I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face.",
+      "url": "https://mashable.com/tech/google-intelligent-eyewear-review-smart-glasses-warby-parker-gentle-monster"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
