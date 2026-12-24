@@ -1,0 +1,32 @@
+{
+  "slug": "meta-confronte-recours-juridiques-lunettes-connectees-europe",
+  "titre": "Meta confronté à des recours juridiques pour ses lunettes connectées en Europe",
+  "chapeau": "Le tribunal d'Amsterdam doit statuer ce jeudi sur deux recours visant à interdire la vente des lunettes Ray‑Ban Meta aux Pays‑Bas. En Belgique, la chaîne Hans Anders a déjà suspendu la commercialisation de ces modèles.",
+  "corps": "Meta, en partenariat avec Ray‑Ban, commercialise depuis 2025 plus de sept millions de lunettes connectées, selon le rapport annuel d’EssilorLuxottica, le fabricant. Le géant du numérique prévoit d’élargir la gamme à plus d’une centaine de déclinaisons d’ici la fin de l’année, incluant un assistant IA baptisé Muse qui fonctionnerait sans smartphone.\n\n## Tribunal d'Amsterdam examine les recours\nCe jeudi, le tribunal d'Amsterdam rendra sa décision concernant deux recours déposés par trois associations néerlandaises. Elles invoquent les risques liés à la caméra intégrée aux lunettes, rappelant que des femmes auraient été filmées à leur insu lors d’événements publics et que les vidéos auraient circulé sur Telegram. Une association, Offlimits, signale que \"Des victimes de ces lunettes contactent déjà notre ligne d'assistance\". Les requérants demandent le retrait du marché néerlandais et la modification des appareils déjà vendus afin d’empêcher l’enregistrement sans consentement. Meta réplique que le nombre de signalements reste faible et que de nombreuses victimes ne savent pas avoir été filmées.\n\n## Suspension de la vente en Belgique\nEn parallèle, la chaîne d’optique Hans Anders a suspendu la vente des Ray‑Ban connectées dans ses magasins belges et néerlandais dès le mois d’octobre, avant même la décision du tribunal. La ministre fédérale du Numérique, Vanessa Matz, a indiqué qu’une plainte avait été déposée en Belgique. Elle a souligné que le respect de la vie privée ne pouvait pas dépendre d’un simple indicateur lumineux sur la monture, sans toutefois appeler à une interdiction totale. Selon elle, ces lunettes peuvent néanmoins offrir une aide aux personnes malvoyantes dans leurs déplacements.\n\nLe jugement rendu à Amsterdam ne concernera que les Pays‑Bas. Les deux pays restent donc dans des trajectoires différentes quant à la régulation de ces dispositifs connectés.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Meta",
+    "Ray‑Ban",
+    "vie privée",
+    "tribunal"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-24T10:23:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "La Libre",
+      "titre": "Meta joue ce jeudi une partie de l'avenir de ses lunettes connectées en Europe",
+      "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/24/meta-joue-ce-jeudi-une-partie-de-lavenir-de-ses-lunettes-connectees-en-europe-P2UOPGR5KZEWLI5YJ4OSL22HD4/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
