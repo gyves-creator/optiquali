@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-signe-accord-acquisition-vision-new-look",
+  "titre": "EssilorLuxottica signe un accord d’acquisition de Vision New Look",
+  "chapeau": "EssilorLuxottica a signé un accord pour acquérir le groupe Vision New Look, acteur majeur de la santé visuelle et du commerce de lunettes de luxe en Amérique du Nord. Le groupe, présent dans près de 500 magasins sous plusieurs enseignes, affichait un chiffre d’affaires consolidé d’environ 380 M€ en 2025.",
+  "corps": "EssilorLuxottica a annoncé, le 24 décembre 2026, la signature d’un accord visant à racheter le Groupe Vision New Look. L’annonce a été faite simultanément depuis Paris et Montréal, soulignant la volonté du groupe français d’étendre son empreinte en Amérique du Nord.\n\n## Environ 500 points de vente sous multiples enseignes\nLe groupe Vision New Look exploite près de cinq cents magasins répartis aux États‑Unis et au Canada. Ces points de vente portent des marques reconnues telles que New Look Eyewear, The Vision Clinic, Vogue Optical, Edward Beiner, Greiche & Scaff, Morgenthal Frederics, IRIS The Visual Group et Robert Marc NYC. Le modèle omnicanal du groupe combine services de santé visuelle et lunettes de luxe, offrant ainsi une expérience intégrée aux consommateurs.\n\n## Chiffre d’affaires consolidé de 380 M€ en 2025\nPour l’exercice 2025, le Groupe Vision New Look a déclaré un chiffre d’affaires consolidé d’environ 380 millions d’euros. Cette performance financière devrait être prise en compte dans les résultats d’EssilorLuxottica une fois la transaction finalisée.\n\n## Origines et évolution du groupe\nLa société New Look, fondée en 1986 à Québec, a donné naissance au groupe Vision New Look créé en 2015 à Montréal. Depuis, l’entreprise s’est imposée comme l’un des détaillants les plus respectés du secteur optique en Amérique du Nord, grâce à une réputation d’excellence dans les soins et le service client. L’acquisition prévue s’inscrit dans la continuité de la présence de longue date d’EssilorLuxottica dans la région, visant à renforcer son engagement en matière de santé visuelle et à développer un modèle de distribution moderne.\n\nEssilorLuxottica, leader mondial de la lunetterie et des verres correcteurs, voit dans cette opération une opportunité de combiner son expertise mondiale avec la notoriété locale du groupe Vision New Look, afin d’élargir l’accès à des solutions de santé visuelle de haute gamme.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "Vision New Look",
+    "acquisition",
+    "optique",
+    "marché nord-américain"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-24T06:23:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/A_wide_range_of_eyeglasses_in_different_shapes.jpg/1280px-A_wide_range_of_eyeglasses_in_different_shapes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_wide_range_of_eyeglasses_in_different_shapes.jpg",
+    "legende": "A wide range of eyeglasses in different shapes and colors are showcased on a sleek display rack in an optical store. The setting is brightly lit, highlighting the diverse options.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A wide range of eyeglasses in different shapes.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Devoir",
+      "titre": "EssilorLuxottica signe un accord en vue d’acquérir le Groupe Vision New Look en Amérique du Nord",
+      "url": "https://www.ledevoir.com/communiques-de-presse/1034795/essilorluxottica-signe-accord-vue-acquerir-groupe-vision-new-look-amerique-nord"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

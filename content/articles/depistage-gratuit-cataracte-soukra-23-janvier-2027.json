@@ -1,0 +1,32 @@
+{
+  "slug": "depistage-gratuit-cataracte-soukra-23-janvier-2027",
+  "titre": "Dépistage gratuit de la cataracte à La Soukra le 23 janvier 2027",
+  "chapeau": "La maison des jeunes de La Soukra accueillera, le 23 janvier 2027, une journée de dépistage de la cataracte. Les personnes éligibles pourront ainsi être sélectionnées pour des interventions chirurgicales gratuites prévues en mai.",
+  "corps": "## Journée de dépistage le 23 janvier 2027\nLe samedi 23 janvier, de 9 h à 13 h, la maison des jeunes de La Soukra, dans le gouvernorat de l’Ariana, ouvrira ses portes pour un dépistage spécialisé de la cataracte. L’opération est organisée par la direction régionale de la santé de l’Ariana en partenariat avec la circonscription sanitaire de La Soukra. Les candidats doivent s’inscrire auprès de leur circonscription sanitaire. Un ophtalmologue procédera à l’examen afin de déterminer la nécessité d’une chirurgie.\n\n## Critères d’éligibilité\nLe ministère de la Santé cible en priorité les titulaires d’une carte de soins gratuits ou à tarif réduit ainsi que les personnes de plus de 60 ans. La sélection finale des bénéficiaires sera établie à partir des résultats du dépistage.\n\n## Chirurgies gratuites le 29 mai 2027\nLes patients retenus pourront bénéficier d’une opération de la cataracte le samedi 29 mai 2027, à l’occasion de la troisième Journée nationale de chirurgie de la cataracte. Cette initiative vise à réduire la prévalence de la cécité liée à la cataracte, qui reste la principale cause de perte de vision dans le monde.\n\n## Rappel aux patients\nEn cas de baisse soudaine de la vision, de douleur oculaire ou de rougeur, il est recommandé de consulter rapidement un ophtalmologiste. En situation d’urgence, le numéro d’appel d’urgence (15 ou 112) doit être composé immédiatement.",
+  "mots_cles": [
+    "cataracte",
+    "dépistage",
+    "chirurgie gratuite",
+    "Tunisie",
+    "La Soukra"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-24T06:24:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/LaSoukra1Tunisia.JPG/1280px-LaSoukra1Tunisia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Citizen59",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LaSoukra1Tunisia.JPG",
+    "legende": "La Soukra, Cité Choutrana and Bou Jaafar, Tunis",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Tunisie Numérique",
+      "titre": "La Soukra : dépistage de la cataracte le 23 janvier en vue d’opérations gratuites",
+      "url": "https://www.tunisienumerique.com/soukra-depistage-cataracte-operations-gratuites/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
