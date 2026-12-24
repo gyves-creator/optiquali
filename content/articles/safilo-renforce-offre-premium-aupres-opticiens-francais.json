@@ -1,0 +1,33 @@
+{
+  "slug": "safilo-renforce-offre-premium-aupres-opticiens-francais",
+  "titre": "Safilo renforce son offre premium auprès des opticiens français",
+  "chapeau": "Le groupe italien Safilo considère la France comme un marché prioritaire et intensifie ses actions commerciales. Il mise sur le segment premium contemporain en proposant aux opticiens indépendants formation, outils de merchandising et plateforme de commande en ligne.",
+  "corps": "Safilo France, implantée à Padoue, emploie près de 90 salariés selon les responsables du marché français. La direction locale comprend Romain Frézeau (directeur général), Caroline Le Gal (directrice marketing et communication pour l’Europe du Nord) et Pedro Rubio Hidalgo (directeur commercial pour la France, le Benelux, la péninsule Ibérique et la Grèce). \n\n## Treize marques, dont Boss, Marc Jacobs et Carrera, en tête\n\nLe portefeuille français regroupe environ treize marques, avec Boss, Marc Jacobs et Carrera comme références les plus vendues. D’autres griffes jugées prioritaires sont Eyewear by David Beckham, Tommy Hilfiger et Isabel Marant. Chaque commercial se charge généralement d’une ou deux marques, assurant un suivi ciblé auprès des points de vente.\n\n## 70 % d’optique, 30 % de solaires, services dédiés aux opticiens\n\nSelon l’équipe française, les ventes se répartissent à 70 % sur le segment optique et à 30 % sur les solaires, sans précision sur la base de calcul. Safilo oriente sa stratégie vers les opticiens indépendants, qu’ils soient affiliés à des enseignes, des coopératives ou des centrales d’achat. L’objectif affiché est d’ouvrir de nouveaux comptes, d’élargir le nombre de marques présentes dans chaque magasin et d’accompagner les opticiens dans la commercialisation des collections.\n\n## Plateforme You&Safilo, formations et soutien marketing\n\nPour faciliter la relation commerciale, Safilo a déployé la plateforme You&Safilo, permettant la commande en ligne et la gestion du service après‑vente. Les équipes proposent également des formations en magasin portant sur les produits, leur technicité et les marques concernées. En complément, Safilo fournit des outils de merchandising et finance des campagnes médias ainsi que des actions sur les réseaux sociaux afin d’accroître la visibilité des collections auprès des clients.",
+  "mots_cles": [
+    "Safilo",
+    "opticiens indépendants",
+    "marques premium",
+    "formation professionnelle",
+    "plateforme de commande"
+  ],
+  "rubrique": "profession",
+  "publie_le": "2026-12-24T17:53:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8_Naha_Omoromachi_Shintoshin_%E6%96%B0%E9%83%BD%E5%BF%83_Naha_Main_Place_%E5%95%86%E5%A0%B4_Shopping_Mall_shop_OWNDays_Optical_Store_January_2025_R12S_01.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Naha Mama Pavilionz",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8_Naha_Omoromachi_Shintoshin_%E6%96%B0%E9%83%BD%E5%BF%83_Naha_Main_Place_%E5%95%86%E5%A0%B4_Shopping_Mall_shop_OWNDays_Optical_Store_January_2025_R12S_01.jpg",
+    "legende": "JP 日本 Japan 沖繩 OKINAWA 那霸 Naha Omoromachi Shintoshin 新都心 Naha Main Place 商場 Shopping Mall shop OWNDays Optical Store in January 2025",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:JP 日本 Japan 沖繩 OKINAWA 那霸 Naha Omoromachi Shintoshin 新都心 Naha Main Place 商場 Shopping Mall shop OWNDays Optical Store January 2025 R12S 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "FashionUnited",
+      "titre": "Safilo : quelle stratégie commerciale sur le marché français ?",
+      "url": "https://fashionunited.be/fr/actualite/business/safilo-quelle-strategie-commerciale-sur-le-marche-francais/2026122337163"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
