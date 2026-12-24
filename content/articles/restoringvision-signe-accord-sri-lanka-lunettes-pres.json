@@ -1,0 +1,33 @@
+{
+  "slug": "restoringvision-signe-accord-sri-lanka-lunettes-pres",
+  "titre": "RestoringVision signe accord avec Sri Lanka pour lunettes de près",
+  "chapeau": "Le ministère de la Santé du Sri Lanka a conclu un partenariat avec RestoringVision, organisme non lucratif mondial. L’objectif est d’étendre la distribution de lunettes de près via le réseau de soins primaires du pays.",
+  "corps": "## Accord signé avec le ministère de la Santé\nRestoringVision a officialisé un accord avec le ministère de la Santé du Sri Lanka. Cette convention vise à introduire les lunettes de près dans le cadre des services de santé de première ligne, afin de faciliter l’accès aux solutions de correction pour la presbytie.\n\n## Intégration dans les soins primaires\nLe dispositif prévoit que les professionnels de santé travaillant dans les centres de soins primaires puissent proposer des lunettes de près aux patients présentant des difficultés de vision de près. Cette démarche s’inscrit dans une stratégie plus large d’inclusion de la prise en charge de la presbytie, trouble lié à l’âge qui réduit la capacité à voir de près, au sein des programmes de santé publique.\n\n## Rôle de RestoringVision\nRestoringVision, association internationale dédiée à l’équité d’accès aux services visuels, met à disposition son expertise et ses ressources pour soutenir la mise en œuvre du projet. L’organisation travaille notamment à la formation du personnel local et à l’approvisionnement en lunettes adaptées aux besoins de la population.\n\nEn intégrant les lunettes de près aux soins de première ligne, le partenariat ambitionne de réduire le nombre de personnes non corrigées affectées par la presbytie. Le modèle pourrait servir de référence pour d’autres pays cherchant à renforcer l’accès aux soins visuels de base.",
+  "mots_cles": [
+    "presbyopie",
+    "lunettes de près",
+    "Sri Lanka",
+    "RestoringVision",
+    "soins primaires"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-24T17:23:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ophthalmology_lamp.jpg/1280px-Ophthalmology_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fatimah Bello",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmology_lamp.jpg",
+    "legende": "Slit lamp",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmology lamp.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "RestoringVision Forms New Partnership With Sri Lanka to Bolster Access to Near-Vision Care",
+      "url": "http://www.visionmonday.com/business/international-news/article/restoringvision-forms-new-partnership-with-sri-lanka-to-bolster-access-to-near-vision-care-1/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
