@@ -1,0 +1,33 @@
+{
+  "slug": "acuitis-ouvre-premiere-boutique-optique-audition-avignon",
+  "titre": "Acuitis ouvre sa première boutique d'optique‑audition à Avignon",
+  "chapeau": "Le 5 décembre, la franchise Acuitis a inauguré un magasin au 4 rue de la République, ancien local Pimkie. L’établissement propose lunettes de vue, de soleil et appareils auditifs, sous la direction de l'opticien‑audioprothésiste Odelin Mancel.",
+  "corps": "## Première boutique Acuitis dans le Vaucluse\nAcuitis, chaîne née à Genève en 2010, a installé sa première agence dans le Vaucluse, après une implantation à Pertuis. Le magasin, situé au cœur d’Avignon, occupe l’ancien local du magasin de prêt‑à‑porter Pimkie, fermé en octobre 2024. Après un chantier de rénovation, les portes ont accueilli les premiers clients le vendredi 5 décembre.\n\n## Un professionnel local à la tête du projet\nLe responsable du point de vente est Odelin Mancel, originaire de Malaucène, diplômé en optique et audioprothèse. Il a choisi d’ouvrir son commerce dans le Vaucluse, profitant du soutien de la franchise qui se développe rapidement depuis sa création. Sous sa direction, la boutique propose une gamme complète d’appareils auditifs et de lunettes, incluant des montures signées par le créateur Frédéric Beausoleil, partiellement fabriquées dans l’usine de la marque à Nantes.\n\n## Offre et horaires\nLes produits sont présentés à des prix dits « doux », visant une clientèle locale recherchant des solutions abordables. Le magasin ouvre du lundi au samedi, de 9 h 30 à 19 h, et se situe au 4 rue de la République, dans le centre‑ville d’Avignon. La présence d’une enseigne combinant optique et audition répond à une demande croissante de services mutualisés dans la région.\n\nLe remplacement du magasin Pimkie par Acuitis intervient après une courte occupation du local par la chaîne Only. Le nouveau commerce participe à la revitalisation du quartier commerçant de la rue de la République, offrant aux habitants un accès direct à des prestations d’audiologie et d’optique sans devoir se déplacer hors du centre‑ville.",
+  "mots_cles": [
+    "Acuitis",
+    "optique",
+    "audition",
+    "Avignon",
+    "Vaucluse"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-24T13:23:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Acuitis_Coney_Street_York_Aug25.jpg/1280px-Acuitis_Coney_Street_York_Aug25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Malcolmxl5",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Acuitis_Coney_Street_York_Aug25.jpg",
+    "legende": "Acuitis, Coney Street, York",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Acuitis Coney Street York Aug25.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Avignon Rue de la République : Acuitis, une nouvelle enseigne à la place de Pimkie",
+      "url": "https://www.ledauphine.com/economie/2026/12/24/rue-de-la-republique-acuitis-a-la-place-de-pimkie"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
