@@ -85,5 +85,26 @@
     "titres_sources": [
       "La Société canadienne d'ophtalmologie souligne les nouveaux traitements possibles pour les maladies oculaires pendant le Mois de la sensibilisation à la DMLA"
     ]
+  },
+  {
+    "titre": "Le dépistage auditif, un réflexe à adopter selon la presse",
+    "texte": "Ouest‑France et La Dépêche soulignent que la majorité des personnes négligent le contrôle de leur audition, alors qu’une perte auditive peut survenir silencieusement et entraîner des conséquences graves. Ils incitent à intégrer le dépistage auditif dans les bilans de santé réguliers.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-24T14:23:41+00:00",
+    "titres_sources": [
+      "Audition : le bon réflexe, c'est le dépistage",
+      "Audition : le bon réflexe, c'est le dépistage",
+      "Audition : le bon réflexe, c'est le dépistage"
+    ]
+  },
+  {
+    "titre": "Tribunal néerlandais ordonne à Meta la suspension de ses lunettes connectées",
+    "texte": "Selon Reuters et plusieurs médias néerlandais, un tribunal des Pays‑Bas a exigé que Meta cesse immédiatement la commercialisation de ses lunettes connectées, affectant également le partenariat avec EssilorLuxottica. Cette décision bloque la vente de ces appareils en Europe jusqu’à nouvel ordre.",
+    "rubrique": "marche",
+    "publie_le": "2026-12-24T14:23:41+00:00",
+    "titres_sources": [
+      "Mauvaise nouvelle pour Meta et EssilorLuxottica",
+      "Mauvaise nouvelle pour Meta et EssilorLuxottica"
+    ]
   }
 ]
