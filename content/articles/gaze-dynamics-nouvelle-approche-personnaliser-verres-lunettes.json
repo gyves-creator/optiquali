@@ -1,0 +1,31 @@
+{
+  "slug": "gaze-dynamics-nouvelle-approche-personnaliser-verres-lunettes",
+  "titre": "Gaze dynamics : une nouvelle approche pour personnaliser les verres de lunettes",
+  "chapeau": "Aux États‑Unis, des chercheurs développent une technologie qui intègre les mouvements oculaires et la posture de la tête dans la conception des verres. Cette méthode, dite « gaze dynamics », vise à améliorer la netteté et à diminuer la fatigue visuelle, selon les spécialistes.",
+  "corps": "## Des mesures de la dynamique oculaire au service du design de verres\nÀ Newark, dans le New Jersey, une équipe travaille sur une technologie qui associe la physique du verre à l’analyse du comportement visuel. Elle consigne la façon dont chaque porteur incline la tête, la rapidité avec laquelle le regard passe du proche à l’intermédiaire puis au loin, ainsi que la vitesse de ces déplacements. Ces paramètres, appelés dynamique du regard, sont ensuite intégrés dans les calculs de conception des verres de prescription.\n\n## Une précision accrue pour la correction visuelle\nEn prenant en compte les mouvements réels du regard, les concepteurs peuvent ajuster la courbure et la distribution des puissances du verre avec un degré de finesse supplémentaire. Les experts indiquent que cette personnalisation pourrait se traduire par une amélioration de l’acuité visuelle, c’est‑à‑dire la capacité à distinguer les détails, et par une réduction de la fatigue oculaire lors d’activités prolongées.\n\n## Vers des lunettes plus confortables\nLe principe repose sur l’idée que la qualité de la vision ne dépend pas seulement de la correction statique (distance focale) mais aussi de la façon dont l’œil se déplace dans l’espace. En adaptant les verres aux habitudes de mouvement de chaque individu, la technologie pourrait offrir un confort visuel supérieur, notamment pour les porteurs qui alternent fréquemment entre différentes distances de travail.\n\nBien que les premiers retours des spécialistes soient positifs, la technologie reste en phase de recherche et de validation. Les prochaines étapes consisteront à tester les prototypes auprès d’un plus grand nombre d’utilisateurs afin de confirmer les bénéfices annoncés sur la netteté et la fatigue oculaire.\n\nCette approche, encore peu répandue, ouvre la voie à une nouvelle génération de verres de prescription où le comportement visuel devient un critère de conception majeur.",
+  "mots_cles": [
+    "gaze dynamics",
+    "verres personnalisés",
+    "fatigue oculaire",
+    "acuité visuelle"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-25T13:53:53+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Newark_aerial_looking_northwest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Payton Chung",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Newark_aerial_looking_northwest.jpg",
+    "legende": "Aerial view of Newark looking northwest",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "TECHNOLOGY",
+      "titre": "Gaze Dynamics: Using Visual Behavior to Personalize Spectacle Lenses",
+      "url": "http://www.visionmonday.com/scene-and-heard/todays-read/article/gaze-dynamics-using-visual-behavior-to-personalize-spectacle-lenses/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
