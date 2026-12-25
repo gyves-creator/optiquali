@@ -1,0 +1,33 @@
+{
+  "slug": "tribunal-neerlandais-suspend-commercialisation-lunettes-connectees",
+  "titre": "Tribunal néerlandais suspend la commercialisation des lunettes connectées de Meta",
+  "chapeau": "Un tribunal des Pays-Bas a ordonné la suspension immédiate de la vente des lunettes connectées de Meta dans le pays. La décision, motivée par des inquiétudes liées à la protection de la vie privée, pourrait influencer la régulation européenne du secteur.",
+  "corps": "## Suspension de la vente aux Pays‑Bas\nUn tribunal néerlandais a imposé à Meta, géant américain de la technologie, l’arrêt de la commercialisation de ses lunettes connectées sur le territoire néerlandais. La mesure, décrite comme l’une des restrictions les plus sévères au monde pour ce type de produit, repose sur le fait que les appareils intègrent des caméras jugées comme une menace inacceptable pour la vie privée.\n\n## Réaction de Meta et appel prévu\nUn porte‑parole de Meta a déclaré que les produits « les produits sont conformes à la législation sur la protection de la vie privée ». L’entreprise conteste la décision et envisage de faire appel. Selon les informations relayées, la contestation porte sur la conformité juridique des lunettes, qui seraient, selon Meta, respectueuses du cadre législatif en vigueur.\n\nMeta collabore avec EssilorLuxottica, le groupe franco‑italien spécialisé dans la conception, la fabrication et la distribution de montures et de verres. Cette association place le fabricant d’appareils optiques parmi les acteurs directement concernés par l’interdiction néerlandaise, même si la décision ne s’applique qu’à ce seul pays. EssilorLuxottica, présent dans plus de 150 pays, reste un partenaire clé pour la mise sur le marché des lunettes connectées de Meta.\n\nBien que la décision soit limitée aux Pays‑Bas, elle pourrait inciter les autorités européennes à renforcer leurs exigences en matière de protection de la vie privée pour les dispositifs équipés de caméras. Les observateurs notent que le jugement pourrait servir de référence pour d’autres juridictions examinant les risques associés aux technologies de réalité augmentée et aux appareils portables capables d’enregistrer des images.",
+  "mots_cles": [
+    "Meta",
+    "EssilorLuxottica",
+    "lunettes connectées",
+    "vie privée",
+    "tribunal néerlandais"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-25T06:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/March%C3%A9_couvert_de_Nancy_%28enseigne%29.jpg/1280px-March%C3%A9_couvert_de_Nancy_%28enseigne%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexandre Prévot from Nancy, France",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_couvert_de_Nancy_(enseigne).jpg",
+    "legende": "Marché couvert de Nancy La Grande Halle de 2 100 m² a été refaite en 2006. La structure métallique est d'origine. Caractéristiques Ville : Nancy (54000) Quartier : Charles III - Centre ville Adresse: ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marché couvert de Nancy (enseigne).jpg"
+  },
+  "sources": [
+    {
+      "media": "Fortuneo Bourse",
+      "titre": "Mauvaise nouvelle pour Meta et EssilorLuxottica",
+      "url": "https://bourse.fortuneo.fr/actualites/mauvaise-nouvelle-pour-meta-et-essilorluxottica-7769222"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

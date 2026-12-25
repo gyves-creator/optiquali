@@ -1,0 +1,33 @@
+{
+  "slug": "glaucome-evolution-formes-role-pression-oculaire",
+  "titre": "Glaucome : évolution, formes et rôle de la pression oculaire",
+  "chapeau": "Le glaucome est une maladie dégénérative du nerf optique qui, sans traitement, conduit à une perte totale de la vision. Selon le type, les symptômes apparaissent tardivement ou de façon soudaine, soulignant l’importance d’un dépistage précoce.",
+  "corps": "Le glaucome affecte le nerf optique, responsable de la transmission des images au cerveau. En l’absence de prise en charge, la maladie progresse lentement jusqu’à une perte complète du champ visuel.\n\n## Glaucome à angle ouvert : perte progressive de la vision périphérique\nCe type, le plus fréquent, se développe insidieusement. Les patients ne ressentent généralement aucune douleur et ne remarquent pas de signes visibles. La diminution du champ visuel périphérique passe souvent inaperçue jusqu’à ce que la vision soit sévèrement altérée. Un diagnostic précoce repose sur la mesure du champ visuel et de la pression intraoculaire.\n\n## Glaucome à angle fermé : urgence médicale\nLorsque l’angle entre l’iris et la cornée se referme, la pression intraoculaire augmente brutalement. Les symptômes incluent une douleur oculaire intense, une vision floue, des halos autour des lumières, des nausées, des vomissements et une rougeur de l’œil. Cette forme constitue une urgence médicale qui nécessite une prise en charge immédiate.\n\n## Pression intraoculaire et humeur aqueuse\nLe liquide appelé humeur aqueuse circule dans la cavité orbitale et s’écoule normalement via un conduit. Un blocage de cet écoulement entraîne une élévation de la pression intraoculaire, facteur déclenchant le glaucome. Une pression élevée n’entraîne pas systématiquement la maladie, mais elle augmente le risque, notamment chez les personnes âgées où l’accumulation du liquide est plus fréquente. La génétique peut également jouer un rôle, notamment dans les formes congénitales.\n\nEn présence de symptômes inhabituels ou d’une modification du champ visuel, il est recommandé de consulter un ophtalmologiste. En cas de perte brutale de la vue, appeler le 15 ou le 112.",
+  "mots_cles": [
+    "glaucome",
+    "nerf optique",
+    "pression intraoculaire",
+    "angle ouvert",
+    "angle fermé"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-25T06:24:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Human_eye%2C_nasal_lateral_view.jpg/1280px-Human_eye%2C_nasal_lateral_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rapidreflex",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Human_eye,_nasal_lateral_view.jpg",
+    "legende": "Nasal-side lateral view of an Asian male human eye, showing long eyelashes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Human eye, nasal lateral view.jpg"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Le glaucome : causes, symptômes, types, traitements et prévention",
+      "url": "https://www.indexsante.ca/chroniques/211/le-glaucome.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
