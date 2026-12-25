@@ -1,0 +1,32 @@
+{
+  "slug": "offres-black-friday-2026-panorama-lunettes-connectees",
+  "titre": "Offres Black Friday 2026 : panorama des lunettes connectées",
+  "chapeau": "Les promotions du Black Friday 2026 ont réduit l'écart de prix entre les deux grandes familles de lunettes connectées. L’article passe en revue les modèles présentés et leurs fonctions distinctes.",
+  "corps": "## Modèles avec caméra et assistant vocal\nLes lunettes Ray‑Ban Meta Gen 2, Oakley Meta HSTN et Rokid AI Glasses Style sont équipées d’une caméra intégrée et d’un assistant vocal. Elles permettent d’enregistrer des vidéos à la première personne, d’écouter du son et d’interagir par la voix, mais n’affichent aucune image dans le champ de vision. Elles ne sont donc pas destinées à projeter des sous‑titres ou d’autres contenus visuels, même si certaines offrent une fonction de traduction.\n\n## Modèles affichant un écran virtuel\nLes RayNeo Air 4 Pro, XREAL One Pro et VITURE Luma Ultra fonctionnent comme un moniteur porté sur le nez. Ils projettent le contenu d’une source compatible – console portable, ordinateur ou certains smartphones – directement devant les yeux. Cette configuration permet de regarder un film ou de consulter une application sans mobiliser une tablette, mais les lunettes ne remplacent pas l’appareil source ni les contrôles associés.\n\n## Boîtier tiers : INAIR Pod\nL’INAIR Pod constitue une troisième catégorie. Il s’agit d’un boîtier qui exécute des applications Android compatibles et transmet l’image à certaines lunettes. Ce dispositif n’est pas une monture, mais il offre la possibilité de libérer le téléphone ou l’ordinateur comme source, voire de travailler avec plusieurs fenêtres simultanément.\n\n## Conditions de promotion et considérations d’achat\nLes remises présentées sont exprimées en dollars américains et correspondent à des offres promotionnelles du Black Friday, sans refléter les prix actuels ni les équivalents en euros. En France, le coût réel d’un modèle inclut les éventuels adaptateurs vidéo, les verres correcteurs, les frais de livraison, les taxes et les conditions de retour, qui peuvent modifier l’économie réalisée. La forme du connecteur, tel qu’un port USB‑C, ne garantit pas la sortie vidéo ; il faut vérifier la fiche technique de chaque référence avant d’effectuer un achat.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Black Friday 2026",
+    "Ray‑Ban Meta",
+    "affichage tête haute",
+    "caméra intégrée"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-25T10:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ray-Ban_Stories.jpg/1280px-Ray-Ban_Stories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "cavebear42",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Stories.jpg",
+    "legende": "Ray-Ban Stories smart glasses sitting on a table.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Teknologik.fr",
+      "titre": "Lunettes connectées : les 6 meilleures offres en avant-première du Black Friday",
+      "url": "https://teknologik.fr/image-et-son/lunettes-connectees-les-6-meilleures-offres-en-avant-premiere-du-black-friday/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
