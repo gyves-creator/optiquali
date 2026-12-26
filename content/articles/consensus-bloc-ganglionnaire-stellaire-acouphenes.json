@@ -1,0 +1,33 @@
+{
+  "slug": "consensus-bloc-ganglionnaire-stellaire-acouphenes",
+  "titre": "Consensus sur le bloc ganglionnaire stellaire pour les acouphènes",
+  "chapeau": "Un groupe d'experts ENT et d'anesthésistes a publié un consensus détaillant l'usage du bloc ganglionnaire stellaire dans les acouphènes subjectifs associés à une hyperactivité sympathique. Le document précise critères de sélection, protocole d’injection et suivi, ainsi que le rôle du traitement complémentaire.",
+  "corps": "## 740 millions d'adultes concernés par les acouphènes\nLe consensus rappelle que les acouphènes subjectifs touchent environ 740 millions d'adultes dans le monde, dont plus de 120 millions déclarent une gêne importante. Ces symptômes s'accompagnent fréquemment de troubles du sommeil, de détresse émotionnelle et d'un déséquilibre autonome, l'activité excessive du système sympathique étant souvent mise en avant.\n\n## Protocole recommandé pour le bloc ganglionnaire stellaire\nLe groupe de travail, composé de spécialistes ORL et d’anesthésistes de centres tertiaires, propose de cibler les patients présentant une dominance sympathique, évaluée par un rapport basse fréquence/haute fréquence de la variabilité de la fréquence cardiaque supérieur à 2,0, en plus d’une évaluation de l’intensité des acouphènes et des échelles d’anxiété et de dépression. Les candidats les plus susceptibles de bénéficier du traitement sont ceux avec des acouphènes modérés à sévères associés à insomnie, anxiété ou symptômes de ménopause.\n\nChaque injection doit être réalisée sous guidage échographique en temps réel, avec une solution de lidocaïne à 0,5 %‑1,0 % (environ 5 ml chez l’adulte, 3 ml chez l’adolescent). Les blocs bilatéraux le même jour sont déconseillés. Une cure de base de quatre à cinq séances est préconisée, avec arrêt du traitement si aucune amélioration n’est observée après cinq séances et un plafond de quinze séances par mois. Une surveillance d’au moins trente minutes après chaque injection est requise, et les contre‑indications absolues et relatives ainsi que les complications potentielles sont détaillées dans le texte.\n\nLe consensus insiste sur le fait que le SGB doit être associé à la thérapie cognitivo‑comportementale, à la thérapie sonore et aux traitements médicamenteux lorsque cela est indiqué, sans les remplacer. Il appelle également à un contrôle de qualité, à une formation adaptée des praticiens et à la déclaration systématique des événements indésirables. En cas de gêne auditive persistante, il convient de consulter un ORL.",
+  "mots_cles": [
+    "acouphènes",
+    "bloc ganglionnaire stellaire",
+    "hyperactivité sympathique",
+    "consensus",
+    "traitement"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-26T06:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Oticon_hearing_aids.jpg/1280px-Oticon_hearing_aids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bastique",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oticon_hearing_aids.jpg",
+    "legende": "behind-the-ear hearing aids",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Oticon hearing aids.jpg"
+  },
+  "sources": [
+    {
+      "media": "ma-clinique",
+      "titre": "Le consensus propose des conseils sur le bloc ganglionnaire stellaire pour le traitement des acouphènes",
+      "url": "https://ma-clinique.fr/le-consensus-propose-des-conseils-sur-le-bloc-ganglionnaire-stellaire-pour-le-traitement-des-acouphenes"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
