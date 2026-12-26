@@ -1,0 +1,33 @@
+{
+  "slug": "nicole-betournay-preconise-examens-oculaires-reguliers-preserver",
+  "titre": "Nicole Betournay préconise des examens oculaires réguliers pour préserver la vision",
+  "chapeau": "L'ophtalmologiste Nicole Betournay rappelle que le suivi visuel contribue à la santé globale. Elle insiste sur l'importance d'un examen périodique pour maintenir une bonne acuité.",
+  "corps": "## Un avis d'experte en santé visuelle\nNicole Betournay, ophtalmologiste à la Clinique d'ophtalmologie du Haut Richelieu à Saint‑Jean‑sur‑Richelieu (Québec), souligne que « Faire examiner ses yeux régulièrement permet de maintenir une bonne acuité visuelle ». Elle rappelle que le contrôle périodique du système visuel aide à identifier précocement des affections pouvant compromettre la vue et la santé générale.\n\n## Pourquoi un examen périodique est recommandé\nLes contrôles ophtalmologiques permettent de dépister des pathologies telles que le glaucome, la dégénérescence maculaire, la cataracte ou les altérations liées au diabète. Une détection précoce facilite la prise en charge et limite les risques de perte irréversible de la vision. En outre, certaines maladies systémiques se manifestent d'abord par des signes oculaires, d'où l'intérêt d'un suivi régulier.\n\n## Accès à l'information et aux services\nLe répertoire Index Santé recense gratuitement les services de santé au Québec, y compris les cabinets d'ophtalmologie. Il offre aux patients la possibilité de localiser des professionnels, de consulter des ressources et de prendre rendez-vous. Bien que la plateforme ne remplace pas un avis médical, elle constitue un outil de repérage pour ceux qui souhaitent organiser un examen visuel.\n\n## Consignes en cas de problème visuel\nEn présence d'une baisse soudaine de la vision, d'une douleur oculaire ou d'un œil rouge, il est recommandé de consulter rapidement un ophtalmologiste. En cas d'urgence, le numéro d'appel d'urgence (15 ou 112) doit être composé.",
+  "mots_cles": [
+    "examen oculaire",
+    "acuité visuelle",
+    "ophtalmologiste",
+    "prévention",
+    "santé globale"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-26T14:53:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Handbook_of_Ophthalmology_-_Fig_2.png/1280px-Handbook_of_Ophthalmology_-_Fig_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Author Karl Ernst Theodor Schweigger Translator Porter Farley",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Handbook_of_Ophthalmology_-_Fig_2.png",
+    "legende": "Handbook of Ophthalmology - Fig 2.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Handbook of Ophthalmology - Fig 2.png"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Nicole Betournay, ophtalmologiste (Clinique d'ophtalmologie du Haut Richelieu)",
+      "url": "https://www.indexsante.ca/detail/fiche-10253.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

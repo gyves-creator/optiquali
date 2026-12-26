@@ -1,0 +1,32 @@
+{
+  "slug": "endothelin-2-identifie-facteur-glaucome-hypertensif",
+  "titre": "Endothelin-2 identifié comme facteur du glaucome hypertensif",
+  "chapeau": "À Hong Kong, des chercheurs de la Hong Kong Polytechnic University (PolyU) ont découvert que la protéine endothelin‑2 joue un rôle central dans le lien entre hypertension et perte de vision. Cette avancée éclaire le mécanisme par lequel une pression artérielle élevée peut favoriser le glaucome.",
+  "corps": "## Identification d'EDN2 comme acteur majeur\nUne équipe de la Hong Kong Polytechnic University a mis en évidence l'endothélin‑2 (EDN2), une protéine de signalisation vasculaire, comme facteur clé dans le développement du glaucome chez les patients hypertendus. La découverte repose sur des études expérimentales menées au sein du laboratoire de la PolyU.\n\n## Hypertension, facteur de risque connu du glaucome\nL'hypertension artérielle augmente la probabilité de développer un glaucome, maladie caractérisée par une détérioration progressive du nerf optique et pouvant conduire à la cécité. Bien que le lien soit reconnu, les voies biologiques exactes n'étaient pas clairement définies jusqu'à présent.\n\n## Rôle vasculaire de l'endothélin‑2\nL'EDN2 appartient à la famille des endothelines, des peptides qui régulent le tonus des vaisseaux sanguins. En modulant la circulation sanguine au niveau de l'œil, cette protéine peut influencer la pression intraoculaire et la perfusion du nerf optique, deux paramètres critiques dans la pathogenèse du glaucome.\n\nCette mise en lumière d'EDN2 ouvre la voie à de nouvelles recherches visant à cibler spécifiquement cette voie de signalisation. Les travaux futurs pourront explorer si des traitements modulant l'endothélin‑2 pourraient réduire le risque de perte de vision chez les patients souffrant d'hypertension.\n\nLes résultats, publiés le 26 décembre 2026, offrent ainsi un éclairage inédit sur la relation entre la santé vasculaire et les maladies oculaires, tout en soulignant l'importance d'une prise en charge globale de l'hypertension pour prévenir les complications visuelles.",
+  "mots_cles": [
+    "hypertension",
+    "glaucome",
+    "endothelin-2",
+    "PolyU",
+    "Hong Kong"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-26T14:53:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hkpolyu.jpg/1280px-Hkpolyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Simon Shek",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Hkpolyu.jpg",
+    "legende": "Hong Kong Polytechnic University Local at Hung Hom, Kowloon.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "News-Medical.Net",
+      "titre": "Discovery of vascular signaling pathway offers hope for reducing vision loss risk in hypertensive patients",
+      "url": "https://www.news-medical.net/news/20261226/Discovery-of-vascular-signaling-pathway-offers-hope-for-reducing-vision-loss-risk-in-hypertensive-patients.aspx"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
