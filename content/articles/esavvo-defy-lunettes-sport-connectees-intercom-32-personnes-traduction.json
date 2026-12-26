@@ -1,0 +1,33 @@
+{
+  "slug": "esavvo-defy-lunettes-sport-connectees-intercom-32-personnes-traduction",
+  "titre": "Esavvo Defy : lunettes de sport connectées avec intercom 32 personnes et traduction temps réel",
+  "chapeau": "Esavvo a présenté les Defy, des lunettes de soleil sportives intégrant musique, intercom pour 32 participants et traduction instantanée. Le dispositif associe protection UV, stockage audio et assistance IA, avec un prix de lancement annoncé à 349 $.",
+  "corps": "Esavvo a dévoilé les Defy, des lunettes de sport connectées qui combinent protection solaire et fonctions de communication avancées. Elles intègrent un système sur puce (SoC) BES2800BP, 64 Go de stockage interne et une batterie de 170 mAh offrant jusqu’à cinq heures d’autonomie. Le poids de la monture est de 55 g.\n\n## Intercom pour 32 participants\nLes Defy permettent de créer un \"Team Intercom\" réunissant jusqu’à 32 coéquipiers. Le système s’appuie sur quatre microphones classiques et un microphone à conduction osseuse, ce qui réduit le bruit ambiant et maintient la clarté des voix jusqu’à 32 km/h (environ 20 mph). Les commandes vocales restent fonctionnelles jusqu’à 25 km/h (15 mph).\n\n## Musique, stockage et assistance IA\nDeux haut-parleurs intégrés aux branches diffusent le son provenant de fichiers audio MP3, WAV ou AAC transférés via USB‑C. La lecture se contrôle à la voix ou à l’aide de boutons situés sur la branche. Un assistant IA accessible depuis les lunettes répond aux questions, fournit les prévisions météo et compile un bilan d’entraînement à partir des données d’Android Health, d’Apple Health ou de Strava.\n\n## Traduction en temps réel et options de verres\nLes Defy offrent la traduction instantanée de conversations dans 11 langues. Les verres sont interchangeables, disponibles en version solaire ou photochromique, et bénéficient de traitements antireflet, antitraces et antirayures. Aucun dispositif de caméra n’est présent, ce qui élimine les préoccupations liées à la vie privée évoquées pour d’autres modèles connectés.\n\n## Tarifs et disponibilité\nLe prix de vente conseillé est de 349 $, avec une offre de réservation à 1,99 $ donnant accès à un tarif VIP de 249 $ lors du lancement de la campagne Kickstarter prévue en janvier 2027, après présentation au CES. Les lunettes sont proposées en monture noire, blanche ou transparente.",
+  "mots_cles": [
+    "lunettes connectées",
+    "intercom sport",
+    "traduction temps réel",
+    "stockage audio",
+    "Esavvo Defy"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-26T07:23:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2008-07-27_Sunglasses.jpg/1280px-2008-07-27_Sunglasses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ildar Sagdejev ( Specious )",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2008-07-27_Sunglasses.jpg",
+    "legende": "Womens' sunglasses.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2008-07-27 Sunglasses.jpg"
+  },
+  "sources": [
+    {
+      "media": "Notebookcheck",
+      "titre": "Les lunettes de soleil connectées Esavvo Defy dévoilées avec musique intégrée, intercom pour 32 personnes, traduction en temps réel et micro à conduction osseuse",
+      "url": "https://www.notebookcheck.biz/Les-lunettes-de-soleil-connectees-Esavvo-Defy-devoilees-avec-musique-integree-intercom-pour-32-personnes-traduction-en-temps-reel-et-micro-a-conduction-osseuse.1488238.0.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
