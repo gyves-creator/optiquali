@@ -1,0 +1,32 @@
+{
+  "slug": "specsavers-brownhills-distribue-27-colis-hiver-abri",
+  "titre": "Specsavers Brownhills distribue 27 colis d’hiver aux sans‑abri",
+  "chapeau": "Au Royaume-Uni, le magasin Specsavers de Brownhills a créé 27 paquets d’hiver destinés aux personnes sans domicile. L’initiative inclut également un dispositif offrant des soins oculaires et auditifs gratuits aux mêmes bénéficiaires.",
+  "corps": "## 27 colis d’hiver préparés\nLe point de vente de Brownhills, géré localement, a assemblé vingt‑sept paquets contenant des bonnets, des gants, un carnet et un stylo. Chaque colis comporte également une notice présentant le programme Charity VIP, qui propose des consultations gratuites en optique et en audiologie aux personnes en situation d’itinérance. Les équipes ont ajouté des cartes de vœux et des chocolats pour renforcer l’aspect festif.\n\n## Plus de 200 £ collectés pour la banque alimentaire\nParallèlement, le magasin a organisé des jeux de Noël et une vente de gâteaux, récoltant plus de deux cents livres sterling. Cette somme a servi à acheter des denrées alimentaires demandées par la banque locale, The Lamp, afin de soutenir les besoins nutritionnels de la communauté.\n\n## Charity VIP : soins gratuits pour les sans‑abri\nLe dispositif Charity VIP, disponible dans tous les magasins Specsavers du Royaume-Uni et de la République d’Irlande, permet à toute personne sans domicile fixe de prendre rendez‑vous sans frais pour des examens de la vue et de l’audition. Le programme vise à lever les obstacles d’accès aux soins de santé courants.\n\n## Soutien communautaire et partenariat local\nLe magasin a bénéficié du soutien du magasin du hospice de Birmingham, qui a fourni des bonnets et des écharpes supplémentaires. Le directeur du point de vente, Ibrahim Hussain, a souligné la volonté de l’équipe d’allier bienveillance et praticité dans la composition des colis, ainsi que la gratitude envers les partenaires locaux pour la réussite de l’action.\n\nLes personnes intéressées peuvent prendre rendez‑vous via le site internet de Specsavers ou contacter directement le magasin au 01543 363790.",
+  "mots_cles": [
+    "homelessness",
+    "soins gratuits",
+    "colis d’hiver",
+    "Specsavers"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-26T11:54:59+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/State_University_of_New_York_College_of_Optometry_East_24th_Street_Campus.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:State_University_of_New_York_College_of_Optometry_East_24th_Street_Campus.webp",
+    "legende": "Photo from 1970 depicting the State University of New York College of Optometry's campus at 100 East 24th Street.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:State University of New York College of Optometry East 24th Street Campus.webp"
+  },
+  "sources": [
+    {
+      "media": "Express & Star",
+      "titre": "Local opticians provides food, comfort and free health care to those in need this winter",
+      "url": "https://www.expressandstar.com/your-world/local-opticians-provides-food-comfort-and-free-health-care-to-those-in-need-this-winter-9527211"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
