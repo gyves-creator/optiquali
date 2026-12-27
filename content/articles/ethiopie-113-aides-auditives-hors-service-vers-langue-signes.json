@@ -1,0 +1,32 @@
+{
+  "slug": "ethiopie-113-aides-auditives-hors-service-vers-langue-signes",
+  "titre": "Éthiopie : 113 aides auditives hors service, vers la langue des signes",
+  "chapeau": "En Éthiopie, 113 des 520 aides auditives distribuées aux élèves sont déjà hors d’usage. Le prochain pari des autorités s’oriente vers des applications de langue des signes, mais leur financement reste incertain.",
+  "corps": "## 520 aides auditives distribuées, 113 hors service\nEn juin 2025, la Fédération des associations éthiopiennes de personnes handicapées, soutenue par Ethio Telecom, a remis 520 aides auditives à des élèves du primaire et du secondaire. Au moment du signalement, 113 appareils étaient déjà hors de service. Le dysfonctionnement ne provenait pas du matériel, mais des coûts de maintenance et de l’absence de budget dédié aux réparations et aux mises à jour.\n\n## Plus de 2 000 aides encore nécessaires\nLe même rapport indique qu’il faut encore plus de 2 000 aides auditives pour couvrir les besoins des établissements scolaires. Cette demande souligne la difficulté de maintenir un parc d’appareils sans financement récurrent pour l’entretien.\n\n## Des applications de langue des signes comme alternative\nFace à ces limites, les décideurs envisagent de remplacer les aides auditives par des solutions logicielles. Un étudiant diplômé de l’Université d’Addis‑Abeba a développé depuis 2010 un système traduisant le texte amharique en langue des signes éthiopienne, avec des versions actualisées en 2011, 2018 et 2021. Au Kenya, une société commercialise un avatar capable de transformer la parole et le texte en langue des signes kenyane, avec le soutien d’une agence nationale d’innovation.\n\nPour garantir la pertinence de ces outils, le texte recommande d’inscrire trois lignes dans le budget : un test réalisé par des signants sourds, un plan de réparation et de mise à jour financé pendant toute la durée du contrat, et la désignation claire des partenaires sourds responsables du contrôle qualité. Sans ces garanties, le risque est que l’application, comme les aides auditives, devienne rapidement inutilisable.",
+  "mots_cles": [
+    "aides auditives",
+    "langue des signes",
+    "Ethiopie",
+    "logiciel d’accessibilité"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-27T17:53:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Addis_Ababa_University_fountain.jpg/1280px-Addis_Ababa_University_fountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Radosław Botev",
+    "licence": "CC BY 3.0 pl",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Addis_Ababa_University_fountain.jpg",
+    "legende": "Fountain in the garden of Addis Ababa University, Ethiopia",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Addis Ababa University fountain.jpg"
+  },
+  "sources": [
+    {
+      "media": "Capital Newspaper",
+      "titre": "113 broken hearing aids, and the lesson for the next device",
+      "url": "https://capitalethiopia.com/2026/12/27/113-broken-hearing-aids-and-the-lesson-for-the-next-device/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
