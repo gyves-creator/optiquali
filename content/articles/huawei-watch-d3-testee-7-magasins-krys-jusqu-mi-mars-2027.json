@@ -1,0 +1,33 @@
+{
+  "slug": "huawei-watch-d3-testee-7-magasins-krys-jusqu-mi-mars-2027",
+  "titre": "Huawei Watch D3 testée dans 7 magasins Krys jusqu'à mi‑mars 2027",
+  "chapeau": "Krys Group lance un projet pilote de la Huawei Watch D3, montre connectée mesurant la tension artérielle, dans sept de ses points de vente. Le dispositif, certifié CE et vendu 449,99 €, bénéficie d’un accompagnement dédié des opticiens.",
+  "corps": "## 7 points de vente Krys équipés de la Huawei Watch D3\nKrys Group a choisi sept magasins, dont ceux du réseau Le Collectif des Lunetiers, pour commercialiser la Huawei Watch D3 jusqu’à la mi‑mars 2027. Selon le groupe, il s’agit du seul réseau d’opticiens à proposer ce dispositif médical en France. Le prix public conseillé de la montre est de 449,99 €.\n\n## Un dispositif médical certifié pour la mesure de la tension\nLa Huawei Watch D3 intègre un petit bracelet gonflable qui se resserre autour du poignet, reproduisant le principe du brassard tensiomètre. La mesure de la pression artérielle est validée selon la norme clinique ISO 81060‑2 et porte le marquage CE (CE 0197). En plus de la tension, la montre suit 11 indicateurs de santé, dont l’électrocardiogramme (ECG), la saturation en oxygène (SpO₂) et la détection de chute. Elle est compatible avec les smartphones iPhone et Android.\n\n## Un accompagnement dédié des opticiens\nDans le cadre du test, chaque client bénéficie d’un entretien d’environ 40 minutes avec l’opticien. Le personnel aide à choisir la montre, à la prendre en main, à interpréter les relevés et oriente vers le médecin traitant ou le cardiologue en cas de valeurs inhabituelles. Le directeur de la stratégie, de l’innovation et de la RSE de Krys Group, Sylvain Pierson, rappelle que « Bien accompagné, cet objet devient un relais vers le soignant, jamais un substitut ».\n\nRégis Ruhlmann, directeur des ventes France de Huawei CBG, indique que l’hypertension touche un adulte sur trois en France, soit 17 millions de personnes, dont plus de 6 millions ne sont pas au courant de leur état. Le pilote vise à affiner le parcours client, former les équipes et mesurer l’intérêt des porteurs pour la santé connectée. Krys Group décidera ensuite d’un éventuel déploiement plus large dans son réseau.",
+  "mots_cles": [
+    "Huawei Watch D3",
+    "Krys",
+    "tension artérielle",
+    "dispositif médical",
+    "montre connectée"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-27T13:53:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Two_Central_mall_shop_Optical_88_Store_glasses_window_display_June_2026_N13P_04.jpg/1280px-HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Two_Central_mall_shop_Optical_88_Store_glasses_window_display_June_2026_N13P_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "FOSBOR 330 BOBE TZEMMK",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Two_Central_mall_shop_Optical_88_Store_glasses_window_display_June_2026_N13P_04.jpg",
+    "legende": "HK SKD TKO 寶琳 Po Lam 新都城中心商場 Metro City Plaza MCP Two Central mall shop Optical 88 Store glasses window display in June 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK SKD TKO 寶琳 Po Lam 新都城中心商場 Metro City Plaza MCP Two Central mall shop Optical 88 Store glasses window display June 2026 N13P 04.jpg"
+  },
+  "sources": [
+    {
+      "media": "lecafedugeek",
+      "titre": "HUAWEI WATCH D3 : la montre qui mesure la tension arrive chez 7 opticiens Krys",
+      "url": "https://lecafedugeek.fr/huawei-watch-d3-krys-opticien/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
