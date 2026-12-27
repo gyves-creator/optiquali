@@ -1,0 +1,32 @@
+{
+  "slug": "endothelin-2-identifie-cible-contre-perte-vision-liee-hypertension",
+  "titre": "Endothelin‑2 identifié comme cible contre la perte de vision liée à l’hypertension",
+  "chapeau": "Des chercheurs de l’Université polytechnique de Hong Kong ont mis en évidence le rôle de l’endothéline‑2 dans la dégénérescence rétinienne chez les patients hypertendus. L’inactivation génétique et le blocage pharmacologique de ce facteur améliorent la fonction et le flux sanguin de la rétine chez le rat hypertendu.",
+  "corps": "## EDN2, une protéine de signalisation vasculaire\nL’hypertension est reconnue comme facteur de risque du glaucome, mais le lien exact avec la perte de vision restait flou. Une équipe de l’Université polytechnique de Hong Kong (PolyU) a identifié l’endothéline‑2 (EDN2), une protéine impliquée dans la régulation vasculaire, comme acteur central de la neuroinflammation rétinienne liée à l’hypertension.\n\n## Expériences sur des rats hypertendus\nDans des modèles de rats spontanément hypertendus, les chercheurs ont observé une détérioration progressive de la rétine, tant au niveau fonctionnel que structurel, même en l’absence d’une pression intraoculaire élevée. La suppression génétique d’EDN2 et le blocage du récepteur de type A de l’endothéline ont restauré le calibre vasculaire, augmenté le flux sanguin et limité les marqueurs de neuroinflammation. Ces interventions ont permis d’améliorer la fonction rétinienne et de freiner la dégénérescence.\n\n## Vers de nouvelles thérapies ciblées\nL’étude, intitulée « La neuroinflammation médiée par l’endothéline‑2 entraîne un dysfonctionnement rétinien hypertensif », a été publiée dans la revue *Hypertension* et figure sur sa couverture. Les résultats suggèrent qu’EDN2, jusqu’alors peu étudiée, pourrait constituer une cible thérapeutique viable. Les auteurs évoquent la perspective de développer des thérapies géniques localisées ou des produits biologiques visant à prévenir la perte de vision chez les patients hypertendus. En cas de symptômes visuels inhabituels, il reste recommandé de consulter un ophtalmologiste ou, en urgence, de composer le 15 ou le 112.",
+  "mots_cles": [
+    "endothéline-2",
+    "hypertension",
+    "rétine",
+    "glaucome",
+    "neuroinflammation"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-27T06:23:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hkpolyu.jpg/1280px-Hkpolyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Simon Shek",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Hkpolyu.jpg",
+    "legende": "Hong Kong Polytechnic University Local at Hung Hom, Kowloon.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "ma-clinique",
+      "titre": "La découverte de la voie de signalisation vasculaire offre un espoir de réduire le risque de perte de vision chez les patients hypertendus",
+      "url": "https://ma-clinique.fr/la-decouverte-de-la-voie-de-signalisation-vasculaire-offre-un-espoir-de-reduire-le-risque-de-perte-de-vision-chez-les-patients-hypertendus"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

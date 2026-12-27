@@ -1,0 +1,33 @@
+{
+  "slug": "anthony-afflelou-35-ans-prend-tete-groupe-afflelou",
+  "titre": "Anthony Afflelou, 35 ans, prend la tête du groupe Afflelou",
+  "chapeau": "Anthony Afflelou, 35 ans, a officiellement succédé à son père au poste de président‑directeur général du groupe Alain Afflelou. Le jeune dirigeant a ainsi consolidé une transition amorcée en 2022.",
+  "corps": "Le groupe Alain Afflelou, acteur majeur de la distribution d’optique en France, a confirmé le passage de la direction à la deuxième génération. Anthony Afflelou, né en 1991, occupe désormais le poste de PDG, après avoir été nommé président en novembre 2022 puis directeur général en juin 2022.\n\n## Un parcours international avant la prise de fonction\n\nDiplômé de KEDGE Business School à Bordeaux, où il a suivi un cursus en entrepreneuriat (2011‑2014), le futur dirigeant a d’abord exercé à l’étranger. Il a travaillé dans la publicité digitale à Londres pour Teads, puis a intégré le groupe Afflelou à Madrid en 2015. En charge de projets de communication interne, il a contribué à l’amélioration de l’extranet et a géré un magasin d’optique, ce qui lui a permis de connaître le métier de terrain. Son parcours l’a ensuite mené à Genève, où il a occupé le poste de manager des ventes internationales, avant de revenir à Londres en 2018 pour diriger le marketing de l’enseigne jusqu’en mars 2021.\n\n## Retour progressif et prise de la direction générale\n\nAprès plusieurs années à occuper différents postes – marketing, communication et ventes – Anthony a repris la direction générale du marketing et de la communication en mars 2021. Il a été promu directeur général en juin 2022, puis a assumé la fonction de PDG quelques mois plus tard. Son père, Alain Afflelou, aujourd’hui retraité, a souligné la pertinence de ce choix, déclarant : \"Il est très, très bon.\" Le fondateur conserve toutefois un bureau au siège de La Défense et continue d’échanger avec son fils sur les décisions stratégiques.\n\n## Une succession préparée depuis le départ du père\n\nAlain Afflelou, qui s’apprête à fêter ses 80 ans, avait imposé à son fils de connaître l’entreprise en profondeur avant d’en prendre la direction. Cette exigence a conduit Anthony à cumuler expériences commerciales, projets digitaux et responsabilités de magasin, afin d’appréhender les réalités du métier d’opticien‑lunetier. La transition s’est ainsi déroulée de façon progressive, sans rupture soudaine, conformément aux consignes du fondateur.",
+  "mots_cles": [
+    "Anthony Afflelou",
+    "Alain Afflelou",
+    "direction générale",
+    "optique",
+    "succession"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-27T06:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/HK_SKD_TKO_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E6%9D%B1%E6%B8%AF%E5%9F%8E_East_Point_City_mall_shop_JINS_Eyewear_store_May_2002_Px3_07.jpg/1280px-HK_SKD_TKO_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E6%9D%B1%E6%B8%AF%E5%9F%8E_East_Point_City_mall_shop_JINS_Eyewear_store_May_2002_Px3_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "SATIEMOMO Sumwickoo",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_Tseung_Kwan_O_%E5%9D%91%E5%8F%A3_Hang_Hau_%E6%9D%B1%E6%B8%AF%E5%9F%8E_East_Point_City_mall_shop_JINS_Eyewear_store_May_2002_Px3_07.jpg",
+    "legende": "HK SKD TKO Tseung Kwan O zh:坑口 Hang Hau zh:東港城 East Point City mall shop JINS Eyewear store in May 2002",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK SKD TKO Tseung Kwan O 坑口 Hang Hau 東港城 East Point City mall shop JINS Eyewear store May 2002 Px3 07.jpg"
+  },
+  "sources": [
+    {
+      "media": "Gala",
+      "titre": "Alain Afflelou, son fils Anthony a repris les rênes de l’entreprise familiale : grande école de commerce à Bordeaux, expériences dans la vente à Londres et Madrid ...",
+      "url": "https://www.gala.fr/l_actu/news_de_stars/alain-afflelou-son-fils-anthony-a-repris-les-renes-de-l-entreprise-familiale-grande-ecole-de-commerce-a-bordeaux-experiences-dans-la-vente-a-londres-et-madrid-zoom-sur-le-parcours-bien-rempli-du-pdg-de-35-ans-20261227"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
