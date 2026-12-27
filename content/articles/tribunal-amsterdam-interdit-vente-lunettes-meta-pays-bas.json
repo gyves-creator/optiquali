@@ -1,0 +1,32 @@
+{
+  "slug": "tribunal-amsterdam-interdit-vente-lunettes-meta-pays-bas",
+  "titre": "Tribunal d’Amsterdam interdit la vente des lunettes Meta aux Pays-Bas",
+  "chapeau": "Un juge d’Amsterdam a ordonné à Meta d’arrêter immédiatement la commercialisation de ses lunettes à caméra sur le territoire néerlandais. La décision, rendue le 24 décembre, bloque aussi l’utilisation d’enregistrements de résidents pour entraîner des modèles d’intelligence artificielle.",
+  "corps": "## Interdiction de vente effective dès le 24 décembre\nLe tribunal d’Amsterdam a prononcé une mesure provisoire qui oblige Meta à cesser toute distribution de ses lunettes connectées aux Pays-Bas, que ce soit en vente directe ou via des revendeurs. Les modèles concernés comprennent des montures commercialisées sous les marques Ray‑Ban et Oakley, appartenant au groupe Luxottica. Aucun rappel n’est prévu ; les utilisateurs déjà en possession des appareils peuvent les garder.\n\n## Sanction financière en cas de non‑respect\nSi Meta ne se conforme pas à l’arrêt, la décision prévoit une amende de 100 000 euros par jour à compter du 18 janvier 2027, avec un plafond fixé à 10 millions d’euros. Cette pression économique vise à garantir l’application immédiate de l’interdiction.\n\n## Fondements juridiques et revendications des associations\nL’action a été initiée par les fondations Offlimits et Firewall ainsi que par l’association de consommateurs Consumentenbond. Le tribunal a estimé que les lunettes, malgré leur apparence ordinaire, pouvaient être utilisées pour filmer des personnes à leur insu, violant ainsi le Règlement général sur la protection des données (RGPD). Deux violations ont été relevées : le traitement des enregistrements publiés sur les plateformes Meta pour entraîner des IA, et le traitement de ces données par l’assistant Meta AI, sans base légale clairement établie.\n\n## Décision provisoire et suite possible\nLa mesure a été rendue en référé, ce qui signifie qu’elle est temporaire et susceptible d’être réexaminée lors d’un procès complet. Les demandes contre le fabricant de montures Luxottica ont été rejetées faute d’arguments suffisants, mais la procédure contre Meta se poursuit, l’entreprise annonçant son intention de faire appel.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Meta",
+    "RGPD",
+    "vente interdite",
+    "vie privée"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-27T10:24:57+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Android-MT",
+      "titre": "Lunettes connectées Meta : un tribunal d’Amsterdam interdit leur vente aux Pays-Bas",
+      "url": "https://android-mt.ouest-france.fr/news/lunettes-connectees-meta-un-tribunal-damsterdam-interdit-leur-vente-aux-pays-bas/237300/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
