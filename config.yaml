@@ -62,6 +62,8 @@ breves:
   fenetre_heures: 24     # l'actualité optique est plus lente que l'actualité générale
 
 ia:
+  persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
+    Ton de la presse professionnelle spécialisée en optique-lunetterie : précis, documenté, sobre. Vocabulaire du métier exact (verres unifocaux et progressifs, traitements, ordonnance, équipement, réseaux de soins, 100 % Santé), expliqué en quelques mots pour le grand public. Tu montres ce que l'information change pour le porteur de lunettes et pour l'opticien. Phrases nettes, pas de sensationnalisme, pas d'emphase.
   fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
                   # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Ordre voulu : Groq 120b, Gemini (payant), puis Groq qwen et 20b.
     - nom: groq
