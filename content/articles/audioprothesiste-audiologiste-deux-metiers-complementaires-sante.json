@@ -1,0 +1,31 @@
+{
+  "slug": "audioprothesiste-audiologiste-deux-metiers-complementaires-sante",
+  "titre": "Audioprothésiste et audiologiste : deux métiers complémentaires en santé auditive",
+  "chapeau": "L’audioprothésiste et l’audiologiste interviennent tous deux dans la prise en charge des troubles auditifs, mais leurs champs d’action diffèrent. Cette distinction repose sur des expertises et des connaissances spécifiques à chaque profession.",
+  "corps": "## Rôle de l’audioprothésiste\nL’audioprothésiste est le professionnel chargé de l’évaluation des besoins en aides auditives et de leur adaptation. Après réception d’une prescription médicale, il réalise les mesures acoustiques, propose le dispositif le plus adapté et assure le suivi technique du dispositif. Son expertise porte sur les technologies des appareils, les réglages personnalisés et le confort d’utilisation pour le porteur.\n\n## Missions de l’audiologiste\nL’audiologiste, quant à lui, effectue les examens diagnostiques de l’audition. Il réalise des audiogrammes, identifie le type et le degré de perte auditive et établit le bilan fonctionnel. Son champ d’action inclut également la prévention, le dépistage précoce et la rééducation auditive, notamment par des exercices d’entraînement auditif.\n\n## Collaboration et visibilité en ligne\nLes deux professions sont répertoriées dans le répertoire Index Santé, un annuaire gratuit qui recense les services de santé au Québec, publics et privés. L’inscription permet aux praticiens d’être visibles auprès du public et de recevoir des demandes de rendez‑vous. Le répertoire précise que les informations présentées ne remplacent pas un avis médical et ne constituent pas un diagnostic.\n\n## Distinction pratique pour les patients\nPour un usager, la différence se traduit par le moment où il consulte chaque professionnel. L’audiologiste intervient en première ligne pour diagnostiquer la perte auditive, tandis que l’audioprothésiste intervient ensuite pour fournir et ajuster l’appareil auditif prescrit. En cas de gêne auditive, il est recommandé de consulter un professionnel de la santé auditive pour obtenir un avis adapté.",
+  "mots_cles": [
+    "audioprothésiste",
+    "audiologiste",
+    "santé auditive",
+    "Index Santé"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-27T13:23:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg/1280px-Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Audioprothésiste",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg",
+    "legende": "audioprothésiste Paris 16",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Sébastien Lanthier, audioprothésiste",
+      "url": "https://www.indexsante.ca/detail/fiche-7372.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
