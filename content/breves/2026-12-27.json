@@ -68,5 +68,14 @@
       "Sonia Morin, audioprothésiste",
       "Sonia Morin, audioprothésiste"
     ]
+  },
+  {
+    "titre": "Google Glass présentées en 2013 à un groupe restreint de développeurs",
+    "texte": "En 2013, Google a introduit ses premières lunettes connectées, les Google Glass, auprès d’un cercle limité de développeurs et de passionnés. Cette diffusion restreinte a permis de tester les fonctions de réalité étendue avant un déploiement plus large.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-27T18:08:52+00:00",
+    "titres_sources": [
+      "Android XR : les trois types d’appareils de réalité étendue de Google"
+    ]
   }
 ]
