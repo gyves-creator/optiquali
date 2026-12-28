@@ -1,0 +1,33 @@
+{
+  "slug": "engo-lance-engo3-lunettes-connectees-dediees-sportifs",
+  "titre": "Engo lance les Engo3, lunettes connectées dédiées aux sportifs",
+  "chapeau": "La marque grenobloise Engo présente les Engo3, une monture connectée pensée pour les coureurs et les cyclistes. Le dispositif projette en couleur les données d’entraînement sans caméra ni micro, tout en restant léger et autonome pendant près de vingt heures.",
+  "corps": "## Engo3 : une monture connectée pour la performance sportive\nEngo, fabricant français basé à Grenoble, dévoile la troisième génération de ses lunettes connectées, les Engo3. Conçues spécifiquement pour les pratiquants de course à pied et de cyclisme, ces lunettes affichent directement dans le champ de vision des indicateurs tels que la fréquence cardiaque, l’allure ou les phases d’entraînement fractionné. L’affichage se fait par projection sur les verres, évitant ainsi le recours à une montre ou à un compteur externe.\n\n## Affichage couleur et options de verres\nContrairement à la version précédente, les Engo2, qui ne proposaient qu’un affichage monochrome, les Engo3 projettent les informations en couleur, offrant une meilleure lisibilité. La luminosité a été renforcée et le contrôle devient plus intuitif. En option, les verres peuvent être dotés d’un traitement photochromique, c’est‑à‑dire qu’ils s’assombrissent automatiquement selon l’intensité lumineuse ambiante.\n\n## Confort, autonomie et limites fonctionnelles\nLes Engo3 se distinguent par leur poids très réduit, ce qui limite la pression sur le nez lors de longues sorties. La batterie annoncée permet une utilisation d’environ vingt heures, soit une journée complète d’entraînement ou plusieurs séances consécutives. Le dispositif ne comporte ni caméra ni microphone, ce qui élimine les risques de surveillance non désirée. En revanche, il ne supporte pas encore de verres correcteurs et la compatibilité avec d’autres écosystèmes, comme l’Apple Watch, reste limitée.\n\n## Positionnement sur le marché des lunettes connectées\nDans un secteur où des géants technologiques comme Meta proposent des solutions similaires, Engo mise sur un positionnement « sport‑first » en privilégiant la simplicité d’usage, la protection de la vie privée et le confort. La nouvelle mouture renforce ainsi la place de la marque parmi les acteurs français qui développent des solutions dédiées aux activités physiques.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Engo3",
+    "sport",
+    "affichage couleur",
+    "autonomie"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-28T06:24:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Eyeglasses_%28AM_71518-4%29.jpg/1280px-Eyeglasses_%28AM_71518-4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-4).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-4).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Voix du Nord",
+      "titre": "Lunettes connectées : le français Engo en met plein la vue",
+      "url": "https://www.lavoixdunord.fr/instant/1767181/article/2026-12-28/lunettes-connectees-le-francais-engo-en-met-plein-la-vue"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
