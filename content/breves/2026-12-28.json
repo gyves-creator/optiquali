@@ -72,5 +72,23 @@
     "titres_sources": [
       "Cession d’un magasin d’optique : fonds, enseigne et partenariat avec un audioprothésiste."
     ]
+  },
+  {
+    "titre": "Nouvelle offre d'ophtalmologie à Montpon-Ménestérol via télémédecine",
+    "texte": "La maison de santé de Montpon-Ménestérol lance un service d’ophtalmologie combinant téléconsultation et présence d’orthoptistes, ce qui raccourcit les délais d’accès et évite les déplacements. Les opticiens pourront orienter leurs patients vers ces consultations à distance.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-28T11:53:43+00:00",
+    "titres_sources": [
+      "Montpon-Ménestérol : la maison de santé propose une nouvelle offre de soins en ophtalmologie"
+    ]
+  },
+  {
+    "titre": "Alain Finkielkraut se plaint d'une remarque sur son appareil auditif",
+    "texte": "Lors de l’émission 20H Haddad sur LCI, le philosophe Alain Finkielkraut a réagi à une remarque de la journaliste Margot Haddad concernant son appareil auditif, en demandant plusieurs fois qu’on répète la question. Il a indiqué ne pas avoir entendu la formulation.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-28T11:53:43+00:00",
+    "titres_sources": [
+      "«Les gens n’ont pas besoin de savoir» : Alain Finkielkraut s’agace après une remarque de Margot Haddad sur son appareil auditif"
+    ]
   }
 ]
