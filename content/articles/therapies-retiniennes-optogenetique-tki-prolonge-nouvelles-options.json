@@ -1,0 +1,33 @@
+{
+  "slug": "therapies-retiniennes-optogenetique-tki-prolonge-nouvelles-options",
+  "titre": "Thérapies rétiniennes : optogénétique, TKI prolongé et nouvelles options pour la DMLA sèche",
+  "chapeau": "Aux États‑Unis, la Food and Drug Administration (FDA) a lancé l’examen d’une thérapie optogénétique pour la rétine. En 2026, plusieurs approches – un inhibiteur de tyrosine kinase (TKI) à libération prolongée, la thérapie génique, la photobiomodulation et un implant sous‑rétinien – ont élargi les traitements disponibles contre la dégénérescence maculaire liée à l’âge (DMLA) sèche.",
+  "corps": "## Thérapie optogénétique en phase d’évaluation FDA\nL’optogénétique, technique qui utilise la lumière pour contrôler l’activité cellulaire, a franchi une étape décisive en étant soumise à l’examen de la FDA. Cette démarche ouvre la voie à un éventuel dispositif thérapeutique destiné aux affections rétiniennes, dont la DMLA sèche, qui reste jusqu’à présent difficile à traiter.\n\n## Inhibiteur de tyrosine kinase à libération prolongée supérieur à l’aflibercept\nUn nouveau traitement à base d’inhibiteur de tyrosine kinase (TKI) formulé en libération prolongée a montré une efficacité supérieure à celle de l’aflibercept, anti‑VEGF largement utilisé en ophtalmologie. Cette performance suggère une alternative possible pour les patients nécessitant des injections fréquentes.\n\n## Gene therapy, photobiomodulation et implant sous‑rétinien élargissent le panel thérapeutique\nEn 2026, la thérapie génique a poursuivi son développement, offrant une approche ciblée pour corriger des mutations génétiques impliquées dans la DMLA sèche. Parallèlement, la photobiomodulation, qui utilise la lumière de faible intensité pour stimuler les cellules rétiniennes, a été testée avec des résultats prometteurs. Enfin, un implant placé sous la rétine a été présenté comme une option supplémentaire, visant à délivrer des traitements directement au site de la dégénérescence.\n\nCes avancées, toutes présentées au cours de la même année, constituent un élargissement notable des solutions disponibles contre la forme sèche de la DMLA, une pathologie qui demeure la première cause de perte de vision chez les personnes âgées dans de nombreux pays.",
+  "mots_cles": [
+    "rétine",
+    "DMLA sèche",
+    "optogénétique",
+    "TKI",
+    "thérapie génique"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-28T14:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Depiction_of_a_woman_suffering_from_Age-related_Macular_Degeneration_%28AMD%29.png/1280px-Depiction_of_a_woman_suffering_from_Age-related_Macular_Degeneration_%28AMD%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "https://www.myupchar.com/en",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Depiction_of_a_woman_suffering_from_Age-related_Macular_Degeneration_(AMD).png",
+    "legende": "This is a depiction of a woman suffering from Age-related Macular Degeneration (AMD). A normal macula has been in shown in comparison with the two types of macular degeneration - dry and wet.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Depiction of a woman suffering from Age-related Macular Degeneration (AMD).png"
+  },
+  "sources": [
+    {
+      "media": "Ophthalmology Times",
+      "titre": "Modern Retina 2026 year in review: 15 developments that defined retina",
+      "url": "https://www.ophthalmologytimes.com/view/modern-retina-2026-year-in-review-15-developments-that-defined-retina"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
