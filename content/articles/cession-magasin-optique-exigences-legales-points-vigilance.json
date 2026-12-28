@@ -1,0 +1,32 @@
+{
+  "slug": "cession-magasin-optique-exigences-legales-points-vigilance",
+  "titre": "Cession d’un magasin d’optique : exigences légales et points de vigilance",
+  "chapeau": "La vente d’un point de vente d’optique doit respecter le droit commun du fonds de commerce tout en tenant compte de la double nature du métier. Les aspects liés aux contrats, aux marques et aux partenariats, notamment avec les audioprothésistes, nécessitent une rédaction précise de l’acte.",
+  "corps": "## Valeur du fonds et éléments exclus du transfert\nLa cession d’un magasin d’optique s’appuie sur le cadre général du fonds de commerce, mais la valeur réelle repose sur des composantes non couvertes par le droit commun. Le professionnel diplômé, le tiers payant et les accords de remboursement figurent parmi les critères déterminants. Le chiffre d’affaires, dépendant des prescriptions et des remboursements, implique le respect de règles spécifiques dont la violation peut compromettre la vente.\n\n## Contrats, licences et marques à détailler\nUn arrêt de la cour d’appel, confirmé par la Cour de cassation le 18 février 2026, précise que la clause « clientèle et tous les accessoires » ne suffit pas à transférer les contrats liés à l’exploitation. Les conventions avec les fournisseurs, les accords de distribution sélective et les licences de marque ne sont transférés que s’ils sont explicitement mentionnés. L’article 1690 du Code civil et l’article L.141‑5 du Code de commerce encadrent ces exigences. Pour les opticiens qui distribuent des montures de marque, il est indispensable d’inscrire dans l’acte une annexe nominative listant les verriers, les distributeurs, la centrale d’achat, le logiciel, le matériel financé, les réseaux de soins, l’enseigne et l’audioprothésiste, avec le sort de chaque contrat, l’accord du cocontractant et la répartition des sommes dues.\n\n## Partenariat avec un audioprothésiste\nDe nombreux points de vente d’optique accueillent ou projettent d’accueillir un audioprothésiste. Le partenariat doit être formalisé séparément, car il repose souvent sur des conditions contractuelles sommaires. La cession ne transfère pas automatiquement ce type d’accord ; il faut donc prévoir une clause spécifique décrivant les modalités de collaboration, les droits d’accès aux locaux et les éventuelles obligations financières.\n\n## Rôle de l’opticien diplômé dans la transaction\nL’article L.4362‑9 du Code de la santé publique, issu de la loi du 17 mars 2014, réserve la délivrance des verres correcteurs et des lentilles aux personnes autorisées à exercer la profession d’opticien‑lunetier. Ainsi, un investisseur non diplômé peut acquérir le fonds à condition qu’un opticien habilité assure la délivrance. Lorsque le cédant est le seul diplômé du magasin, il devient crucial d’inclure le recrutement d’un opticien dans les conditions de la cession afin de garantir la continuité du service.",
+  "mots_cles": [
+    "cession magasin optique",
+    "fonds de commerce",
+    "contrats distribution",
+    "audioprothésiste partenariat"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-28T13:23:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Marques_italiennes-Tour_Auto_Optic_2000.jpg/1280px-Marques_italiennes-Tour_Auto_Optic_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Y.Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marques_italiennes-Tour_Auto_Optic_2000.jpg",
+    "legende": "Tour Auto Optic 2000 (2018)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marques italiennes-Tour Auto Optic 2000.jpg"
+  },
+  "sources": [
+    {
+      "media": "Village de la Justice",
+      "titre": "Cession d’un magasin d’optique : fonds, enseigne et partenariat avec un audioprothésiste.",
+      "url": "https://www.village-justice.com/articles/cession-magasin-optique-fonds-enseigne-partenariat-avec-audioprothesiste,60847.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

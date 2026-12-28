@@ -1,0 +1,33 @@
+{
+  "slug": "elehear-atteint-100-000-utilisateurs-allonge-delai-retour-100-jours",
+  "titre": "ELEHEAR atteint 100 000 utilisateurs et allonge le délai de retour à 100 jours aux États‑Unis",
+  "chapeau": "L’entreprise américaine d’aides auditives intelligentes ELEHEAR a dépassé la barre des 100 000 usagers mondiaux trois ans après son lancement aux États‑Unis. Elle prolonge dès aujourd’hui la période de retour gratuit à 100 jours pour les achats effectués sur son site américain.",
+  "corps": "## 100 000 utilisateurs en trois ans\nELEHEAR, société spécialisée dans les aides auditives dotées d’intelligence artificielle, annonce que son nombre d’utilisateurs globaux a franchi les 100 000, soit un peu plus de trois ans après son entrée sur le marché américain. Le groupe Facebook de la marque compte désormais plus de 6 000 membres, dont les retours ont contribué à l’évolution des produits et du service client.\n\n## Retour gratuit étendu à 100 jours\nPour célébrer ce jalon, l’entreprise prolonge la fenêtre de retour gratuit, qui passe de 45 à 100 jours, à compter du jour de livraison. Cette mesure s’applique aux aides auditives achetées sur le site elehear.com aux États‑Unis et couvre également les commandes déjà livrées, dès lors qu’elles restent dans le nouveau délai. Les achats réalisés auprès d’autres distributeurs, comme Amazon ou Best Buy, restent soumis aux conditions de retour propres à chaque revendeur.\n\n## Service de réglage à distance\nEn 2026, ELEHEAR a lancé le service Live Remote Fitting, anciennement ElePro™ Plus, destiné aux utilisateurs de la série ELEHEAR Beyond dans plusieurs États. Ce dispositif connecte l’usager à un professionnel de l’audition agréé via une session en ligne, permettant d’ajuster en temps réel les paramètres de l’appareil sans déplacement en cabinet. Le service complète le nouveau délai de retour, offrant ainsi aux nouveaux porteurs le temps nécessaire pour s’habituer aux aides auditives, processus qui peut durer de trois à quatre semaines selon les recommandations de la société.\n\nLe National Institute on Deafness and Other Communication Disorders (NIDCD) estime qu’environ 28,8 millions d’adultes américains pourraient bénéficier d’une aide auditive, mais moins d’un tiers des plus de 70 ans ayant une perte auditive l’utilisent réellement. ELEHEAR mise donc sur l’accessibilité et le suivi à distance pour encourager l’adoption de ses solutions.",
+  "mots_cles": [
+    "aides auditives",
+    "intelligence artificielle",
+    "retour gratuit",
+    "États‑Unis",
+    "réglage à distance"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-28T13:23:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Namias_Hall_-_New_England_College_of_Optometry_-_Boston%2C_Mass_-_DSC06081.jpg/1280px-Namias_Hall_-_New_England_College_of_Optometry_-_Boston%2C_Mass_-_DSC06081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daderot",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Namias_Hall_-_New_England_College_of_Optometry_-_Boston,_Mass_-_DSC06081.jpg",
+    "legende": "New England College of Optometry - 424 Beacon Street, Boston, Massachusetts, USA.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Namias Hall - New England College of Optometry - Boston, Mass - DSC06081.jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo Finance",
+      "titre": "AI Hearing Aid Brand ELEHEAR Surpasses 100,000 Users in Just Three Years",
+      "url": "https://finance.yahoo.com/healthcare/articles/ai-hearing-aid-brand-elehear-130000884.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
