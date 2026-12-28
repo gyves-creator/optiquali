@@ -25,5 +25,25 @@
     "titres_sources": [
       "La question pas si bête : Lunettes connectées, peut-on tout filmer ?"
     ]
+  },
+  {
+    "titre": "Signes d'alerte de perte auditive au quotidien",
+    "texte": "Des difficultés comme augmenter le volume de la télévision, demander à son entourage de répéter ou peiner à suivre une conversation peuvent indiquer une perte auditive. Les patients sont ainsi encouragés à solliciter un dépistage auprès d’un professionnel de l’audition pour confirmer le diagnostic.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-28T08:23:53+00:00",
+    "titres_sources": [
+      "Perte auditive : ces signes du quotidien qui doivent alerter [Publi-info]",
+      "Perte auditive : ces signes du quotidien qui doivent alerter [Publi-info]"
+    ]
+  },
+  {
+    "titre": "Le dépistage auditif recommandé comme réflexe santé",
+    "texte": "Le contrôle de l’audition, souvent négligé comparé à la vue ou aux dents, permet de détecter précocement une perte auditive silencieuse. Un dépistage précoce pourrait conduire à une prise en charge adaptée par l’audioprothésiste.",
+    "rubrique": "audition",
+    "publie_le": "2026-12-28T08:23:53+00:00",
+    "titres_sources": [
+      "Audition : le bon réflexe, c’est le dépistage [Publi-info]",
+      "Audition : le bon réflexe, c’est le dépistage [Publi-info]"
+    ]
   }
 ]
