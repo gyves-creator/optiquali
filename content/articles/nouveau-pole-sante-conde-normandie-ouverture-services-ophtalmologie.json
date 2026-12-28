@@ -1,0 +1,32 @@
+{
+  "slug": "nouveau-pole-sante-conde-normandie-ouverture-services-ophtalmologie",
+  "titre": "Nouveau pôle de santé à Condé‑en‑Normandie : ouverture des services d’ophtalmologie et d’orthophonie",
+  "chapeau": "Le pôle de santé de Condé‑en‑Normandie, réaménagé fin décembre, accueille dès le 4 janvier deux jeunes ophtalmologistes et deux orthophonistes. Cette première implantation locale répond à un besoin exprimé par les habitants, qui devaient auparavant se rendre à Caen pour ces consultations.",
+  "corps": "Le centre médical de la petite ville de 6 000 habitants a été modernisé et inauguré à la fin du mois de décembre. Le réaménagement a permis d’attirer quatre jeunes praticiens fraîchement diplômés, deux en ophtalmologie et deux en orthophonie, qui débuteront leurs consultations le 4 janvier. Les deux disciplines étaient absentes depuis plusieurs années, obligeant les résidents à parcourir la distance jusqu’à Caen pour un examen ophtalmologique ou une prise en charge orthophonique.\n\n## 70 000 € de l’ARS et 145 000 € de l’intercommunal\n\nLe financement du projet repose sur un apport de 70 000 € de l’Agence régionale de santé (ARS) et de 145 000 € de la communauté de communes de la Vire au Noireau. Cette dernière a choisi d’investir dans le domaine de la santé malgré le fait que la compétence ne relève pas habituellement de ses attributions. L’enveloppe financière a servi à rénover les locaux, à équiper les salles de consultation et à créer un cadre de travail attractif pour les jeunes médecins.\n\n## Premières consultations d’ophtalmologie dès le 4 janvier\n\nLes deux ophtalmologistes commenceront à recevoir des patients le 4 janvier, offrant ainsi un accès local aux examens de la vue, aux dépistages de pathologies oculaires et aux prescriptions de verres correcteurs. L’orthophonie, quant à elle, propose des bilans de la parole et du langage, utiles notamment pour les enfants et les adultes présentant des troubles de la communication.\n\nLe cadre de travail mis en avant par les praticiens repose sur la coopération et le partage d’expérience entre collègues. Cette dynamique collaborative est présentée comme un atout pour le lancement de leurs activités professionnelles. Le pôle de santé, situé à proximité du centre commercial Vaullegard, bénéficie d’une visibilité accrue, facilitant l’accès des patients.\n\nEn complément, le site propose un podcast présentant le développement du pôle de santé.",
+  "mots_cles": [
+    "pôle de santé",
+    "ophtalmologie",
+    "orthophonie",
+    "Condé-en-Normandie",
+    "investissement"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-28T06:53:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/FranceNormandieCondeSurNoireauEgliseStMartin.jpg/1280px-FranceNormandieCondeSurNoireauEgliseStMartin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ikmo-ned",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FranceNormandieCondeSurNoireauEgliseStMartin.jpg",
+    "legende": "Condé-sur-Noireau (Normandie, France). L'église Saint-Martin.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "ici",
+      "titre": "“Je n’ai pas le souvenir d’ophtalmo à Condé en Normandie” : deux médecins arrivent en janvier",
+      "url": "https://www.ici.fr/emissions/ici-matin-info-ici-normandie-calvados-orne/je-n-ai-pas-le-souvenir-d-ophtalmo-a-conde-en-normandie-deux-medecins-arrivent-en-janvier-1385031"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
