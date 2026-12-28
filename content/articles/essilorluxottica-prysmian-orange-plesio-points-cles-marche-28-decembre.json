@@ -1,0 +1,33 @@
+{
+  "slug": "essilorluxottica-prysmian-orange-plesio-points-cles-marche-28-decembre",
+  "titre": "EssilorLuxottica, Prysmian, Orange et Plesio : points clés du marché au 28 décembre 2026",
+  "chapeau": "Les annonces du 28 décembre touchent plusieurs acteurs cotés, dont le fabricant de lunettes EssilorLuxottica, le groupe de câbles Prysmian, l’opérateur Orange et la société de distribution Plesio. Elles concernent une suspension judiciaire, une acquisition industrielle, un joint‑venture de data‑centres et un projet de retrait de la cote.",
+  "corps": "## EssilorLuxottica : suspension de la vente de lunettes connectées Meta aux Pays‑Bas\nUn tribunal néerlandais a ordonné l’arrêt immédiat de la commercialisation des lunettes connectées développées par Meta sur le territoire néerlandais. Cette décision, qui concerne le principal acteur mondial de l’optique‑lunetterie, pourrait impacter les prévisions de chiffre d’affaires liées à ce nouveau segment de produits connectés.\n\n## Prysmian : rachat de la fibre optique de TKH Group pour 225 M€\nLe groupe italien Prysmian, spécialisé dans les câbles, a finalisé l’acquisition des activités de fibre optique de TKH Group ainsi que des actifs associés. L’opération, entièrement financée en numéraire, s’évalue à une valeur d’entreprise de 225 millions d’euros. Elle vise à renforcer les capacités industrielles du groupe dans le secteur des réseaux numériques, un segment en pleine expansion.\n\n## Orange : création d’une coentreprise de data‑centres avec Morrison\nOrange a signé un accord définitif avec Morrison, société d’investissement dans les infrastructures, pour créer une joint‑venture dédiée aux data‑centres en France. Le partenariat s’inscrit dans la montée de la demande en services cloud et en intelligence artificielle, et devrait permettre à l’opérateur de diversifier ses revenus tout en partageant les investissements liés aux infrastructures numériques.\n\n## Plesio : projet de retrait de la cote et prise de contrôle par France Retail Holdings\nAnciennement Casino, le groupe de distribution Plesio a conclu un accord définitif visant à modifier son plan de sauvegarde accélérée et à renforcer sa structure financière. L’opération pourrait conduire France Retail Holdings à détenir plus de 90 % du capital, ouvrant la voie à une offre publique de retrait suivie d’un retrait obligatoire. Les actionnaires minoritaires attendent des précisions sur le prix de rachat et le calendrier de mise en œuvre.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "Prysmian",
+    "Orange",
+    "Plesio",
+    "marché optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-28T18:53:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ray-Ban_Stories_charging_mechanism.jpg/1280px-Ray-Ban_Stories_charging_mechanism.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "cavebear42",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Stories_charging_mechanism.jpg",
+    "legende": "Ray-Ban Stories charging mechanism shown disconnected.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ray-Ban Stories charging mechanism.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Revenu",
+      "titre": "Bourse : les valeurs à suivre à Paris et en Europe ce lundi 28 décembre 2026",
+      "url": "https://www.lerevenu.com/reussir-bourse/points-marches/bourse-les-valeurs-a-suivre-a-paris-et-en-europe-ce-lundi-28-decembre-2026/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
