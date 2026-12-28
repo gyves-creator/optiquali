@@ -1,0 +1,32 @@
+{
+  "slug": "signes-quotidiens-perte-auditive-negliger",
+  "titre": "Signes quotidiens d’une perte auditive à ne pas négliger",
+  "chapeau": "Des situations courantes comme augmenter le volume de la télévision ou demander à répéter peuvent révéler une baisse d’audition. L’audioprothésiste Alain Chekroun rappelle que reconnaître ces signaux tôt facilite la prise en charge.",
+  "corps": "De nombreux foyers constatent que le volume de la télévision doit être remonté régulièrement. Cette hausse, souvent perçue comme un simple inconfort, figure parmi les premiers indices d’une perte auditive progressive.\n\n## Difficulté à suivre les conversations dans le bruit\n\nDemander à son entourage de répéter, peiner à comprendre un dialogue dans un restaurant bruyant ou lors d’un repas de famille, sont autant de situations où le cerveau compense en s’appuyant sur le contexte. Cette stratégie demande concentration et peut masquer les premiers troubles, selon Alain Chekroun, audioprothésiste expert et formateur chez Audika.\n\n## L’entourage comme premier détecteur\n\nLes proches remarquent souvent que la télévision est trop forte ou que les échanges deviennent plus compliqués. Le patient, lui, a tendance à attribuer ces difficultés à un manque de clarté chez les interlocuteurs. Chekroun précise : \"Le premier signal, c’est clairement la télévision, ou la radio\".\n\nLa perte auditive s’installe généralement de façon progressive, sans que la personne concernée en prenne immédiatement conscience. Le cerveau s’adapte, reconstitue les mots manquants, mais ce mécanisme peut conduire à ignorer les premiers signes. Une détection précoce, même sans ordonnance, permet d’intervenir plus facilement. L’audioprothésiste recommande de consulter un centre spécialisé en audiologie dès l’apparition de ces signaux.\n\n\"Bien entendre, c’est important.\" rappelle Chekroun, insistant sur le lien entre audition et vie sociale. En cas de doute, un dépistage auditif peut confirmer la baisse et ouvrir la voie à des solutions adaptées, comme des aides auditives personnalisées.",
+  "mots_cles": [
+    "perte auditive",
+    "signes",
+    "audioprothésiste",
+    "dépistage",
+    "audition"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-28T10:23:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg/1280px-Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lionel Allorge",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg",
+    "legende": "Raymond Patenôtre street in Rambouillet , France .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Perte auditive : ces signes du quotidien qui doivent alerter [Publi-info]",
+      "url": "https://www.sudouest.fr/publi-infos/perte-auditive-ces-signes-du-quotidien-qui-doivent-alerter-publi-info-32045006.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
