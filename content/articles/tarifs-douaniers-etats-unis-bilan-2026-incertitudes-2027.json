@@ -1,0 +1,33 @@
+{
+  "slug": "tarifs-douaniers-etats-unis-bilan-2026-incertitudes-2027",
+  "titre": "Tarifs douaniers aux États‑Unis : bilan 2026 et incertitudes pour 2027",
+  "chapeau": "Aux États‑Unis, l'année 2026 a été marquée par une série de révisions tarifaires touchant les importations d'articles d'optique. Les acteurs du secteur surveillent désormais la perspective d'une nouvelle vague de droits de douane prévue pour 2027 sous le régime Section 301.",
+  "corps": "## Tarifs appliqués en 2026\nL'administration américaine a poursuivi en 2026 les ajustements tarifaires initiés l'année précédente. Ces modifications concernent les produits importés destinés aux lunettes, aux verres correcteurs et aux équipements associés. Les augmentations de droits douaniers ont entraîné des variations de prix à l'importation, impactant les chaînes d'approvisionnement des distributeurs et des fabricants étrangers.\n\nLes experts du secteur évoquent la possibilité d'une nouvelle série de droits de douane, cette fois‑ci invoquant les dispositions du **Section 301** du Trade Act. Cette procédure permet aux États‑Unis d'imposer des tarifs en réponse à des pratiques commerciales jugées déloyales, notamment lorsqu'ils identifient une « excess capacity structurelle » dans le pays exportateur. Le texte de la dépêche indique que les autorités américaines envisagent d'appliquer ces mesures aux produits optiques, sans préciser les taux ni les dates d'entrée en vigueur.\n\nPour les opticiens et les importateurs, la perspective d'une hausse supplémentaire des droits de douane signifie potentiellement une augmentation du coût d'achat des montures, des verres et des équipements de laboratoire. Ces coûts peuvent se répercuter sur les prix de vente aux consommateurs, selon les stratégies commerciales de chaque enseigne. Les acteurs du marché restent attentifs aux annonces officielles afin d'ajuster leurs prévisions d'approvisionnement et leurs marges.\n\nLe **Section 301** est un instrument de la United States Trade Representative (USTR) utilisé depuis plusieurs années pour régler des différends commerciaux. Son activation repose sur des enquêtes qui déterminent si des pratiques étrangères nuisent à l'industrie américaine. Dans le cas présent, le terme « structural excess capacity » désigne une capacité de production jugée excessive dans le pays exportateur, susceptible de créer une concurrence déloyale.\n\nLes discussions se poursuivent au sein de l'industrie, qui attend des clarifications sur la portée exacte des futurs droits et sur les produits concernés.",
+  "mots_cles": [
+    "tarifs douaniers",
+    "industrie optique",
+    "Section 301",
+    "États‑Unis",
+    "importations"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-29T13:23:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Contact_lens_case_for_Hydrogen_Peroxide_solution_showing_bubbles.jpg/1280px-Contact_lens_case_for_Hydrogen_Peroxide_solution_showing_bubbles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Multicherry",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Contact_lens_case_for_Hydrogen_Peroxide_solution_showing_bubbles.jpg",
+    "legende": "Contact lens case designed for use with a \"one-step\" hydrogen peroxide-based solution and the bubbles produced. This includes a catalytic disc at the bottom to neutralise the peroxide over time. (This",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Contact lens case for Hydrogen Peroxide solution showing bubbles.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "2026 Year-End Tariff Review and a Look at What the Optical Industry Faces in 2027",
+      "url": "http://www.visionmonday.com/eyecare/article/2026-year-end-tariff-review-and-a-look-at-what-the-optical-industry-faces-in-2027/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
