@@ -1,0 +1,32 @@
+{
+  "slug": "essai-danois-semaglutide-oral-glaucome-angle-ouvert",
+  "titre": "Essai danois : sémaglutide oral pour le glaucome à angle ouvert",
+  "chapeau": "Un protocole d’essai clinique randomisé, en double aveugle, est lancé au Rigshospitalet de Copenhague pour évaluer l’effet du sémaglutide oral chez des patients atteints de glaucome primitif à angle ouvert dont la pression intraoculaire est déjà contrôlée. Le médicament, déjà approuvé pour le diabète de type 2 et la perte de poids, est étudié comme éventuel neuroprotecteur des cellules ganglionnaires de la rétine.",
+  "corps": "Le glaucome à angle ouvert (GPAO) représente la forme la plus fréquente de la maladie et demeure la première cause de cécité irréversible dans le monde. Environ 80,5 millions de personnes de 40 ans et plus vivaient avec ce type de glaucome en 2024. Même lorsque la pression intraoculaire est maîtrisée, une partie des patients continue de perdre la vision, suggérant l’implication de mécanismes neurodégénératifs au niveau des cellules ganglionnaires de la rétine (RGC).\n\n## Essai clinique randomisé à Copenhague\nLe protocole, publié dans BMJ Open, prévoit un essai en double aveugle, contrôlé par placebo, mené au Rigshospitalet. Il réunit neuf institutions de recherche situées au Danemark, en Slovénie, en Suède, en Australie et au Royaume‑Uni. Les participants, diagnostiqués de GPAO avec pression intraoculaire sous traitement, recevront soit du sémaglutide oral, soit un placebo, en complément des soins habituels.\n\n## Sémaglutide, agoniste GLP‑1 déjà utilisé en diabète et obésité\nLe sémaglutide appartient à la classe des agonistes des récepteurs du peptide‑1 de type glucagon (GLP‑1RA). Ces molécules sont reconnues pour leurs effets antihyperglycémiques et leur capacité à induire une perte de poids. Des études in vitro ont montré que certains GLP‑1RA réduisent l’inflammation du tissu nerveux et améliorent la fonction mitochondriale, deux facteurs potentiellement protecteurs pour les RGC. Chez l’homme, les données d’observations de populations diabétiques suggèrent une association entre l’usage de GLP‑1RA et un risque moindre de développer un glaucome, sans toutefois établir de lien de causalité.\n\n## Mécanismes et facteurs de risque du GPAO\nOutre la pression intraoculaire élevée, le vieillissement, les antécédents familiaux, un apport sanguin insuffisant et l’inflammation contribuent à la progression du GPAO. Les chercheurs envisagent également que des altérations du métabolisme énergétique des cellules puissent jouer un rôle, d’où l’intérêt d’évaluer des traitements capables d’améliorer la fonction mitochondriale, comme le sémaglutide.",
+  "mots_cles": [
+    "glaucome",
+    "sémaglutide",
+    "étude clinique",
+    "GLP‑1",
+    "neuroprotection"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-29T06:23:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Takeoff_%288725559246%29.jpg/1280px-Takeoff_%288725559246%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lisa Risager from Denmark",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Takeoff_(8725559246).jpg",
+    "legende": "Takeoff",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "ma-clinique",
+      "titre": "Le glaucome peut encore endommager la vision après une chute de la pression oculaire. Le sémaglutide pourrait-il aider ?",
+      "url": "https://ma-clinique.fr/le-glaucome-peut-encore-endommager-la-vision-apres-une-chute-de-la-pression-oculaire-le-semaglutide-pourrait-il-aider"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

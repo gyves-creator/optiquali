@@ -1,0 +1,36 @@
+{
+  "slug": "lunettes-connectees-usage-vie-privee-cadre-legal-france",
+  "titre": "Lunettes connectées : usage, vie privée et cadre légal en France",
+  "chapeau": "Environ 500 000 Français possèdent déjà des lunettes équipées d’une petite caméra. La CNIL rappelle les obligations de respect de la vie privée, tandis que les Pays‑Bas interdisent la vente de ces appareils dès janvier 2027.",
+  "corps": "## 500 000 Français équipés de lunettes connectées\nLes modèles les plus répandus ressemblent à des montures classiques, mais intègrent une caméra discrète dans chaque branche. Un simple bouton permet d’enregistrer une séquence qui est ensuite transférée sur le smartphone de l’utilisateur. Cette fonctionnalité séduit pour la réalisation de vidéos immersives lors d’activités sportives ou de moments conviviaux.\n\n## Vente interdite aux Pays‑Bas dès janvier 2027\nÀ l’international, la législation varie. Les autorités néerlandaises ont décidé d’interdire la commercialisation de ces lunettes à compter de janvier 2027, invoquant les risques liés à la captation d’images sans consentement. En France, aucune interdiction générale n’est prévue pour le moment.\n\n## Obligations CNIL : informer et désactiver la captation\nLa Commission nationale de l’informatique et des libertés (CNIL) rappelle que les utilisateurs doivent prévenir les personnes filmées et désactiver la fonction d’enregistrement dès qu’elle n’est plus nécessaire. Dans les espaces publics, la captation d’une foule est tolérée, mais dans les lieux privés – boutiques, domiciles, transports – un accord préalable est requis.\n\n## Diffusion pénalisée, enregistrement toléré\nLe droit à la vie privée et le droit à l’image protègent les personnes filmées. En France, la diffusion non autorisée d’une vidéo constitue l’infraction principale, alors que l’acte d’enregistrement, s’il respecte les conditions de la CNIL, n’est pas sanctionné. Plusieurs femmes ont récemment déposé plainte après avoir été filmées à leur insu, illustrant la sensibilité du sujet auprès du public, dont près de deux tiers le jugent dangereux.",
+  "mots_cles": [
+    "lunettes connectées",
+    "vie privée",
+    "CNIL",
+    "législation"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-29T06:23:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Google_Glass_Explorer_Edition.jpeg/1280px-Google_Glass_Explorer_Edition.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ted Eytan",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Glass_Explorer_Edition.jpeg",
+    "legende": "Google's augmented reality head mounted display as glass form",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "\"Ce qui est puni, c'est surtout la diffusion des vidéos\" : Lunettes connectées : peut-on filmer quelqu'un à son insu ?",
+      "url": "https://www.tf1info.fr/societe/ce-qui-est-puni-c-est-surtout-la-diffusion-des-videos-lunettes-connectees-peut-on-filmer-quelqu-un-a-son-insu-2485154.html"
+    },
+    {
+      "media": "TF1",
+      "titre": "La question pas si bête : Lunettes connectées, peut-on tout filmer ?",
+      "url": "https://www.tf1.fr/tf1/bonjour-la-matinale-tf1/videos/la-question-pas-si-bete-lunettes-connectees-peut-on-tout-filmer_xt-20261228-2724.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
