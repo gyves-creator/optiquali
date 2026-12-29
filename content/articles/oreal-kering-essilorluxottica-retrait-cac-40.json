@@ -1,0 +1,33 @@
+{
+  "slug": "oreal-kering-essilorluxottica-retrait-cac-40",
+  "titre": "L'Oréal, Kering et EssilorLuxottica en retrait sur le CAC 40",
+  "chapeau": "Les actions L'Oréal, Kering et EssilorLuxottica ont reculé de plus d'un pour cent lors de la séance du 28 décembre 2026. Cette évolution place le secteur du luxe en dernière position du principal indice français.",
+  "corps": "## L'Oréal perd 1,21 % en séance\nL'action du groupe de cosmétiques a chuté de 1,21 % pour s'établir à 450,90 € contre 456,40 € à la clôture précédente. Elle occupe la 38ᵉ place sur 40 du CAC 40, indice qui recule de 0,04 % sur la même période. Le titre se maintient au‑dessus de sa moyenne mobile sur 50 jours (445,37 €), soit un écart de 1,24 %, mais reste sous la moyenne mobile sur 20 jours (456,80 €). Le volume d’échanges est inférieur à la médiane des vingt dernières séances.\n\n## Kering et EssilorLuxottica parmi les titres les plus touchés\nLes deux dernières places du classement sont occupées par Kering et EssilorLuxottica, chacune affichant une baisse de 1,29 %. EssilorLuxottica, leader mondial de la lunetterie et des verres correcteurs, voit ainsi son cours suivre la tendance négative du segment du luxe. Le mouvement quotidien moyen du titre sur les soixante dernières séances est de 1,27 %, ce qui situe la variation actuelle dans la fourchette habituelle.\n\nLes ventes de cosmétiques en Chine ont reculé de 3,3 % en glissement annuel en novembre 2026, selon les statistiques officielles, alors que le commerce de détail mondial n’enregistre qu’une hausse de 0,5 %. L'Oréal avait indiqué, pour les neuf premiers mois de 2026, une progression de son e‑commerce d’environ 17 %. Le groupe avait également signalé un risque de change négatif de 1,2 % à la fin septembre. Sur trois mois, l'action L'Oréal reste en hausse de 17,12 %.\n\n## Repères techniques\nLe prochain support technique identifié se situe à 435 €, tandis que la résistance se trouve à 464,85 €.",
+  "mots_cles": [
+    "L'Oréal",
+    "EssilorLuxottica",
+    "CAC 40",
+    "luxury sector",
+    "optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-29T15:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/March%C3%A9_couvert_de_Nancy_%28enseigne%2C_la_nuit%29.jpg/1280px-March%C3%A9_couvert_de_Nancy_%28enseigne%2C_la_nuit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean (Jean' on Flickr) .",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_couvert_de_Nancy_(enseigne,_la_nuit).jpg",
+    "legende": "Signage of Nancy 's covered market , by night.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marché couvert de Nancy (enseigne, la nuit).jpg"
+  },
+  "sources": [
+    {
+      "media": "ideal-investisseur",
+      "titre": "L'action L'Oréal cède 1,2 % avec Kering et EssilorLuxottica, le luxe lanterne du CAC 40",
+      "url": "https://www.ideal-investisseur.fr/actions-b/laction-loreal-cede-12-avec-kering-et-essilorluxottica-le-luxe-lanterne-du-cac-40/32536.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
