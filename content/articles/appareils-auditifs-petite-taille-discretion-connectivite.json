@@ -1,0 +1,32 @@
+{
+  "slug": "appareils-auditifs-petite-taille-discretion-connectivite",
+  "titre": "Appareils auditifs : petite taille, discrétion et connectivité",
+  "chapeau": "Les nouvelles aides auditives allient taille réduite, invisibilité relative et fonctions numériques. Elles offrent ainsi une alternative moderne aux modèles jugés trop visibles.",
+  "corps": "## Discrétion adaptée aux besoins individuels\nLes dernières générations d’appareils auditifs se déclinent en deux familles principales. Certains se placent entièrement dans le conduit auditif, tandis que d’autres, dits « behind‑ear », comportent une petite unité derrière l’oreille reliée à l’insertion par un fil fin. Cette diversité montre qu’un dispositif ne doit pas être totalement intra‑auriculaire pour rester discret. Les professionnels soulignent que la perception de la discrétion varie d’une personne à l’autre : « La discrétion est un principe très subjectif », rappelle Brian Garzino, audioprothésiste chez Audika.\n\n## Connectivité, batterie rechargeable et intelligence artificielle\nLes modèles récents intègrent des technologies autrefois réservées aux smartphones. La batterie rechargeable élimine le besoin de piles jetables, et la connexion Bluetooth permet de recevoir appels et musique directement dans l’appareil. Certains dispositifs, comme le Blink Air d’Audika, utilisent également l’intelligence artificielle pour adapter le traitement du son en temps réel. Cette combinaison de fonctions renforce l’aspect technologique du dispositif, le rendant moins perçu comme une simple prothèse.\n\n## Accompagnement pour lever les appréhensions\nLe premier rendez‑vous chez l’audioprothésiste comprend un échange sur les attentes et les éventuelles craintes liées à l’apparence du dispositif. Une démonstration sur l’oreille du patient, parfois accompagnée d’un miroir, aide à visualiser le niveau de visibilité. L’objectif, selon l’expert, est que l’utilisateur « oublie son appareil » afin qu’il s’intègre naturellement dans le quotidien. L’adaptation nécessite toutefois un temps d’ajustement neurologique, pendant lequel le cerveau réapprend à traiter les sons perçus.\n\nEn cas de perte auditive ou de gêne auditive, il est recommandé de consulter un audioprothésiste ou un médecin ORL.",
+  "mots_cles": [
+    "appareils auditifs",
+    "discrétion",
+    "connectivité",
+    "rechargeable",
+    "Audika"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-29T10:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg/1280px-Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lionel Allorge",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg",
+    "legende": "Raymond Patenôtre street in Rambouillet , France .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Appareils auditifs : petits, discrets et connectés [Publi-info]",
+      "url": "https://www.sudouest.fr/publi-infos/appareils-auditifs-petits-discrets-et-connectes-publi-info-32051012.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
