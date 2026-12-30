@@ -1,0 +1,32 @@
+{
+  "slug": "j-j-achete-ollin-biosciences-elargit-portefeuille-ophtalmo",
+  "titre": "J&J achète Ollin Biosciences, élargit portefeuille ophtalmo",
+  "chapeau": "Aux États‑Unis, Johnson & Johnson a finalisé l’achat d’Ollin Biosciences pour un paiement initial de 2,2 milliards de dollars. L’opération intègre le candidat‑médicament OLN324, en phase 3, destiné aux maladies vasculaires de la rétine.",
+  "corps": "## Acquisition finalisée pour 2,2 milliards de dollars\nJohnson & Johnson, groupe pharmaceutique américain, a conclu le rachat d’Ollin Biosciences, société de biotechnologie en phase clinique. Le montant versé à l’avance s’élève à 2,2 milliards de dollars, avec la perspective de paiements supplémentaires liés à des jalons réglementaires et commerciaux.\n\n## OLN324, un traitement en phase 3 pour les maladies rétiniennes\nLe principal atout de l’opération est le programme OLN324, une protéine de fusion bispécifique étudiée en phase 3. Ce médicament cible les maladies vasculaires de la rétine, notamment la dégénérescence maculaire humide, forme la plus fréquente de la dégénérescence liée à l’âge, et l’œdème maculaire diabétique, complication fréquente du diabète. La phase 3 indique que le produit a déjà passé les essais précliniques et les premiers stades d’essais cliniques, et qu’il est désormais évalué sur un large groupe de patients pour confirmer son efficacité et sa sécurité.\n\nL’intégration d’Ollin Biosciences renforce le portefeuille ophtalmologique de Johnson & Johnson, déjà présent avec plusieurs dispositifs et traitements. En ajoutant un candidat‑médicament avancé, le groupe élargit son offre potentielle pour les praticiens et les patients confrontés à des pathologies rétiniennes graves. En France, la commercialisation de tels traitements dépendra de l’évaluation de l’Agence nationale de sécurité du médicament et des produits de santé (ANSM), distincte du processus de la Food and Drug Administration (FDA) aux États‑Unis.\n\nSi les essais de phase 3 confirment les bénéfices attendus, OLN324 pourrait rejoindre le marché après approbation réglementaire. Les professionnels de la lunetterie suivront l’évolution de ce produit, qui pourrait offrir une nouvelle option thérapeutique aux patients nécessitant des traitements anti‑VEGF ou d’autres interventions pour la dégénérescence maculaire humide et l’œdème maculaire diabétique.",
+  "mots_cles": [
+    "Johnson & Johnson",
+    "Ollin Biosciences",
+    "acquisition",
+    "ophtalmologie",
+    "OLN324"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-30T10:24:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Johnson_%26_Johnson_HQ_-_IMG_2615.JPG/1280px-Johnson_%26_Johnson_HQ_-_IMG_2615.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daderot",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnson_%26_Johnson_HQ_-_IMG_2615.JPG",
+    "legende": "Headquarters of the Johnson &amp; Johnson Company, One Johnson &amp; Johnson Plaza, New Brunswick, New Jersey, USA. Architect: Henry N. Cobb of the I. M. Pei Company, built 1983.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "Johnson & Johnson Completes Acquisition of Ollin Biosciences, Strengthening Ophthalmology Pipeline",
+      "url": "http://www.visionmonday.com/eyecare/article/johnson-and-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
