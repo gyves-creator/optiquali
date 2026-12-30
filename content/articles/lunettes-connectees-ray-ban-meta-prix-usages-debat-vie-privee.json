@@ -1,0 +1,32 @@
+{
+  "slug": "lunettes-connectees-ray-ban-meta-prix-usages-debat-vie-privee",
+  "titre": "Lunettes connectées Ray‑Ban Meta : prix, usages et débat vie privée",
+  "chapeau": "Les modèles Ray‑Ban Meta, équipés d’intelligence artificielle, sont commercialisés en France entre 349 € et 579 €. Leur déploiement suscite un débat sur la protection des données, notamment aux Pays‑Bas, tout en offrant des fonctions d’assistance aux malvoyants.",
+  "corps": "Les lunettes Ray‑Ban Meta, intégrant une intelligence artificielle, sont proposées aux consommateurs français à des tarifs compris entre 349 € et 579 €. Ces appareils connectés affichent des informations en temps réel et permettent d’interagir vocalement avec le dispositif.\n\n## Prix des lunettes connectées en France\nLe positionnement tarifaire de ces modèles place la technologie IA dans la gamme de prix habituelle des lunettes de marque. Le coût inclut le matériel de détection, les capteurs et le logiciel d’assistance.\n\n## Débat sur la protection des données aux Pays‑Bas\nLes autorités néerlandaises ont demandé l’interdiction de ces lunettes, invoquant des risques pour la vie privée. Le souci porte sur la capacité de l’appareil à collecter et à transmettre des informations sur l’environnement de l’utilisateur.\n\n## Fonctionnalités d’aide pour les malvoyants\nSelon les informations diffusées, les lunettes connectées peuvent « Elles permettent notamment de poser des questions sur ce qui est autour de soi ». Cette fonction vise à offrir une assistance aux personnes ayant une déficience visuelle, en leur fournissant des réponses audio sur les objets et les situations rencontrés.\n\nL’arrivée des lunettes s’inscrit dans une vague d’appareils du quotidien enrichis d’intelligence artificielle, comme des colliers virtuels ou des brosses à dents connectées. Cette tendance montre que les technologies d’assistance se multiplient, tout en soulevant des questions de confidentialité et d’usage responsable.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Ray‑Ban Meta",
+    "intelligence artificielle",
+    "vie privée",
+    "malvoyants"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-30T11:23:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ray-Ban_Stories.jpg/1280px-Ray-Ban_Stories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "cavebear42",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Stories.jpg",
+    "legende": "Ray-Ban Stories smart glasses sitting on a table.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "Collier connecté, brosse à dents à 500 euros, lunettes intelligentes… Comment l’intelligence artificielle a envahi notre quotidien en 2026",
+      "url": "https://www.tf1info.fr/high-tech/collier-connecte-brosse-a-dents-a-500-euros-lunettes-intelligentes-comment-l-intelligence-artificielle-a-envahi-notre-quotidien-en-2026-2485511.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
