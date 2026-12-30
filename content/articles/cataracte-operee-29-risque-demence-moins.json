@@ -1,0 +1,33 @@
+{
+  "slug": "cataracte-operee-29-risque-demence-moins",
+  "titre": "Cataracte opérée : 29 % de risque de démence en moins",
+  "chapeau": "Une analyse de la cohorte américaine Adult Changes in Thought, publiée dans JAMA Internal Medicine, montre une association entre la chirurgie de la cataracte et une réduction de 29 % du risque de développer une démence. Les auteurs précisent que le résultat provient d’une étude observationnelle et qu’il reste à confirmer.",
+  "corps": "## 29 % de réduction du risque de démence observée\nL’étude porte sur 3 038 participants âgés de 65 ans ou plus, tous porteurs d’une cataracte. Parmi eux, 1 382 ont subi une opération du cristallin pendant un suivi moyen de 7,8 ans. Au total, 853 sujets ont développé une forme de démence, dont 709 ont été diagnostiqués avec la maladie d’Alzheimer. Après ajustement sur l’âge, le niveau d’études, le tabagisme, le génotype APOE et d’autres facteurs de santé, les chercheurs ont constaté que les patients opérés présentaient un risque de démence inférieur de 29 % comparé à ceux qui ne l’étaient pas.\n\n## Analyse de la cohorte Adult Changes in Thought\nLa cohorte, initiée en 1994, suit des membres de Kaiser Permanente Washington recrutés sans démence dans la région de Seattle. Les diagnostics de démence reposent sur des évaluations cognitives répétées tous les deux ans, ce qui renforce la fiabilité des résultats par rapport à de simples déclarations. Les auteurs ont également inclus un groupe témoin de patients opérés du glaucome, afin de vérifier que le simple fait de consulter un ophtalmologiste ne pouvait expliquer l’effet observé.\n\n## Limites de l’étude observationnelle\nLes chercheurs soulignent que, malgré le groupe témoin, le biais du « patient en bonne santé » ne peut être éliminé : les personnes qui se font opérer pourraient être globalement plus attentives à leur santé. De plus, la cohorte provient d’une seule région américaine, avec une majorité de participants blancs assurés par le même régime, ce qui restreint la généralisation à d’autres populations. L’étude ne mesure pas directement la stimulation cognitive ni l’exposition à la lumière bleue, deux hypothèses avancées pour expliquer le lien entre vision restaurée et fonction cérébrale.\n\nEn 2024, la Commission Lancet sur la prévention de la démence a intégré la perte de vision non traitée parmi les 14 facteurs de risque modifiables, en l’attribuant à environ 2 % des cas mondiaux. Cette reconnaissance officielle renforce l’intérêt pour des interventions visuelles, comme les lunettes ou la chirurgie, même si aucune preuve actuelle ne justifie d’envisager la cataracte comme prévention directe de la démence. La chirurgie reste indiquée avant tout pour restaurer une vision fonctionnelle, selon le jugement de l’ophtalmologiste.",
+  "mots_cles": [
+    "cataracte",
+    "démence",
+    "étude observationnelle",
+    "risque",
+    "ophtalmologie"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2026-12-30T07:24:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ophthalmology_Rotation.jpg/1280px-Ophthalmology_Rotation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hodge120",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmology_Rotation.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmology Rotation.jpg"
+  },
+  "sources": [
+    {
+      "media": "Daily Geek Show",
+      "titre": "29 % de risque de démence en moins après une opération de la cataracte, ce que montre vraiment la cohorte ACT",
+      "url": "https://dailygeekshow.com/cataracte-operation-risque-demence/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

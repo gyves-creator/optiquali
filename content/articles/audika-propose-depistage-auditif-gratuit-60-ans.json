@@ -1,0 +1,32 @@
+{
+  "slug": "audika-propose-depistage-auditif-gratuit-60-ans",
+  "titre": "Audika propose un dépistage auditif gratuit dès 60 ans",
+  "chapeau": "Audika offre un bilan auditif gratuit, sans engagement, d’une durée de 30 à 45 minutes, destiné aux personnes autour de 60 ans ou plus tôt en cas de gêne. Le test suit un protocole exclusif évaluant la perception des sons, la sensibilité et la compréhension de la parole, et conduit à un éventuel suivi ORL.",
+  "corps": "Audika, réseau de centres spécialisés, met à disposition un dépistage auditif gratuit et sans engagement. La séance, réalisée dans des cabines équipées des dernières technologies audiologiques, dure généralement entre trente et quarante‑cinq minutes. Elle débute par un échange sur les habitudes de vie, les éventuelles gênes ressenties et les antécédents auditifs.\n\n## Signes du quotidien pouvant révéler une perte auditive\n\nUne hausse progressive du volume de la télévision, des difficultés à suivre une conversation dans un restaurant ou le besoin fréquent de demander à son interlocuteur de répéter sont des indicateurs courants. Souvent, ce sont les proches qui remarquent ces changements avant la personne concernée.\n\n## Évaluation en trois axes\n\nLe protocole exclusif d’Audika mesure trois points essentiels. D’abord, la capacité à percevoir les sons, tant aux fréquences graves qu’aux hautes fréquences. Ensuite, la sensibilité sonore, qui peut être altérée même en cas de perte légère. Enfin, la compréhension de la parole est testée à l’écoute calme et en présence de bruit, un critère crucial pour les situations de communication quotidienne.\n\n## Suite du bilan et orientation médicale\n\nLes résultats sont présentés au patient à l’aide d’un audiogramme, graphique représentant le niveau d’audition selon les fréquences. En cas de perte nécessitant une prise en charge, l’équipe d’Audika oriente le patient vers un médecin ORL pour un diagnostic médical et, le cas échéant, une prescription d’appareillage. Un mois d’essai gratuit d’aides auditives peut être proposé après la prescription.\n\nVictor Saas, audioprothésiste chez Audika au Bouscat, recommande de réaliser le premier bilan autour de soixante ans, ou plus tôt dès l’apparition de gêne. Il rappelle que la baisse auditive est souvent très progressive et que le cerveau s’y adapte rapidement, d’où l’importance de ne pas attendre les difficultés majeures pour consulter.",
+  "mots_cles": [
+    "audition",
+    "dépistage",
+    "Audika",
+    "perte auditive",
+    "audiogramme"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-30T07:24:28+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg/1280px-Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lionel Allorge",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg",
+    "legende": "Raymond Patenôtre street in Rambouillet , France .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Santé. Audition : le bon réflexe, c'est le dépistage",
+      "url": "https://www.ledauphine.com/paroles-de-partenaires/2026/12/30/audition-le-bon-reflexe-c-est-le-depistage"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
