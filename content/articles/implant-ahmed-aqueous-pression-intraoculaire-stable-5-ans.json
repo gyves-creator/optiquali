@@ -1,0 +1,32 @@
+{
+  "slug": "implant-ahmed-aqueous-pression-intraoculaire-stable-5-ans",
+  "titre": "Implant Ahmed Aqueous : pression intraoculaire stable sur 5 ans",
+  "chapeau": "Une étude britannique publiée dans le British Journal of Ophthalmology montre que l’implant Ahmed Aqueous Drainage (AADI) maintient une pression intraoculaire stable pendant plus de cinq ans chez les patients atteints de glaucome réfractaire. Sur 282 yeux étudiés, la pression moyenne est passée de 33,1 mmHg à 16,5 mmHg, avec un taux d’échec de 34,4 % au bout de cinq ans.",
+  "corps": "## 282 patients suivis pendant plus de 5 ans\nL’analyse porte sur des adultes de plus de 18 ans opérés entre 2012 et 2018, puis revus pendant au moins cinq années. L’échantillon comprend 282 yeux, avec un âge moyen de 45,2 ans et une majorité masculine (68 %). Les formes de glaucome les plus fréquentes étaient le glaucome à fermeture d’angle secondaire (30 %), le glaucome à angle ouvert secondaire (25 %) et le glaucome à angle ouvert primaire (22 %).\n\n## Pression intraoculaire réduite de 33,1 à 16,5 mmHg\nAvant l’intervention, la pression intraoculaire (PIO) moyenne était de 33,1 mmHg. Cinq ans après l’implantation de l’AADI, la PIO moyenne était de 16,5 mmHg, soit une baisse de près de la moitié. Le critère d’échec, incluant une PIO supérieure à 21 mmHg, une réduction inférieure à 20 % du niveau de base, une PIO ≤ 5 mmHg, la nécessité d’une nouvelle chirurgie du glaucome, l’apparition d’une complication ou la perte de vision, était atteint dans 34,4 % des cas (IC 29,2‑40,3). Les yeux atteints de glaucome secondaire présentaient un risque d’échec réduit de 32 % (HR = 0,68).\n\n## Complications et facteurs de risque\nLa complication la plus fréquente était la décompensation endothéliale cornéenne, observée chez 32 yeux (11 %). Une hypotension tardive (PIO ≤ 5 mmHg) était rapportée dans quatre yeux (1,4 %). Ces données soulignent que, malgré une efficacité durable sur la pression, la détérioration des cellules endothéliales reste un problème de sécurité à long terme. Aucun autre facteur démographique (âge, sexe) n’a montré d’influence significative sur le taux d’échec.\n\nL’étude confirme que l’implant Ahmed Aqueous Drainage constitue une option viable pour le contrôle de la pression intraoculaire chez les patients pour qui les traitements médicaux et laser sont inefficaces, tout en rappelant la nécessité d’une surveillance régulière de la santé cornéenne.",
+  "mots_cles": [
+    "glaucome réfractaire",
+    "implant AADI",
+    "pression intraoculaire",
+    "complications cornéennes"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-30T10:53:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Amanda-clear-soft-contact-lens-in-blister-pack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Roshalens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amanda-clear-soft-contact-lens-in-blister-pack.jpg",
+    "legende": "A clear Amanda soft prescription contact lens immersed in its packaging solution inside a transparent plastic blister pack. This photograph shows the physical appearance of soft contact lens packaging",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Amanda-clear-soft-contact-lens-in-blister-pack.jpg"
+  },
+  "sources": [
+    {
+      "media": "Medical Dialogues",
+      "titre": "Ahmed Aqueous Drainage Implant Maintains IOP Control Over Five Years, finds study",
+      "url": "https://medicaldialogues.in/ophthalmology/news/ahmed-aqueous-drainage-implant-maintains-iop-control-over-five-years-finds-study-184803"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
