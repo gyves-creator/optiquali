@@ -1,0 +1,33 @@
+{
+  "slug": "atol-macon-accueille-services-audioprothesiste-experimente",
+  "titre": "Atol Mâcon accueille les services d’un audioprothésiste expérimenté",
+  "chapeau": "L’opticien Atol, présent dans la galerie d’Auchan au nord de Mâcon et au parc des..., renforce son offre en intégrant les prestations d’un audioprothésiste. Sébastien Timour, fort de 22 ans d’expérience, devient prestataire pour les deux points de vente.",
+  "corps": "## Deux magasins Atol élargissent leur gamme de services\nL’enseigne Atol, réseau d’opticiens implanté dans plusieurs villes françaises, ouvre en décembre 2026 un partenariat avec l’audioprothésiste diplômé d’État Sébastien Timour. Les deux points de vente concernés se trouvent dans la galerie marchande d’Auchan au nord de Mâcon et au parc des..., deux sites fréquentés par la clientèle locale.\n\n## Un professionnel avec plus de deux décennies d’expérience\nSébastien Timour justifie son nouveau rôle par une carrière de 22 ans, dont 8 ans d’activité dans le bassin mâconnais. Son parcours inclut la prise en charge de patients nécessitant des aides auditives, la réalisation d’audiogrammes et l’adaptation de prothèses auditives. En tant que prestataire, il proposera ces services directement dans les magasins Atol, permettant aux clients d’accéder à une prise en charge auditive au même endroit que leurs besoins en optique.\n\nL’arrivée d’un audioprothésiste au sein des deux boutiques crée une offre combinée optique‑audition. Les porteurs de lunettes ou de lentilles pourront ainsi être orientés vers un professionnel de l’audition sans quitter le magasin. Cette mutualisation des services répond à la demande croissante de solutions de santé visuelle et auditive intégrées, tout en simplifiant le parcours client.\n\n## Positionnement d’Atol sur le marché local\nAtol, présent dans le secteur de l’optique depuis plusieurs années, développe son réseau de services complémentaires. L’ajout d’une expertise auditive renforce la visibilité de la marque dans la région de Mâcon et participe à la diversification de son offre commerciale.",
+  "mots_cles": [
+    "optique",
+    "audioprothésiste",
+    "Atol",
+    "Mâcon",
+    "services"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-30T15:53:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Optician_shop%2C_Noovosibirsk_1.jpg/1280px-Optician_shop%2C_Noovosibirsk_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "К.Артём.1",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optician_shop,_Noovosibirsk_1.jpg",
+    "legende": "Optician shop in Novosibirsk.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optician shop, Noovosibirsk 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Journal de Saône-et-Loire",
+      "titre": "Mâcon - Crêches-sur-Saône Deux opticiens Atol s’attachent les services d’un audioprothésiste",
+      "url": "https://www.lejsl.com/economie/2026/12/30/deux-opticiens-atol-s-attachent-les-services-d-un-audioprothesiste"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
