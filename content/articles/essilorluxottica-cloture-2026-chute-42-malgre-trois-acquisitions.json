@@ -1,0 +1,32 @@
+{
+  "slug": "essilorluxottica-cloture-2026-chute-42-malgre-trois-acquisitions",
+  "titre": "EssilorLuxottica clôture 2026 avec une chute de 42 % malgré trois acquisitions majeures",
+  "chapeau": "L'action du groupe mondial de l'optique a terminé la journée à 156,85 €, soit une baisse de 0,51 % en séance. Le cours affiche une perte de 42,08 % sur douze mois, alors que la société poursuit son programme d’acquisitions.",
+  "corps": "## Action EssilorLuxottica à 156,85 € à la clôture\nL'action EssilorLuxottica a terminé la séance du 30 décembre à 156,85 €, en retrait de 0,51 % tandis que le CAC 40 recule de 0,32 %. Sur l’ensemble de l’année, le titre a perdu 42,08 %, malgré une progression de 8,47 % sur les trois derniers mois. Sur le mois écoulé, la valeur a chuté de 9,39 % et demeure sous sa moyenne mobile à 200 jours (MM200) fixée à 170,20 €, soit un écart de 7,84 %. Le support technique de 156,25 € a été franchi à la baisse, atteignant 155,30 €, avant de remonter au-dessus de ce niveau.\n\n## Acquisitions de fin d'année\nLe 2 décembre, EssilorLuxottica a conclu un accord pour acquérir 65 % de Mazzucchelli, fournisseur italien spécialisé dans l’acétate utilisé pour les montures. Le même groupe a prolongé, le 16 décembre, sa licence de lunettes avec la marque Armani jusqu’en 2042. Le 24 décembre, il a annoncé le rachat de New Look Vision, chaîne canadienne de 500 magasins, dont la finalisation est prévue au second semestre 2027.\n\n## Programme de rachat d’actions\nSur les douze derniers mois, la société a racheté pour 1,3 milliard d’euros d’actions, représentant 1,7 % de sa capitalisation, selon la déclaration du 18 décembre. Cette opération s’inscrit dans la politique de retour de valeur aux actionnaires, même si le cours reste largement inférieur à son niveau de l’an dernier.",
+  "mots_cles": [
+    "EssilorLuxottica",
+    "action",
+    "acquisitions",
+    "bourse optique"
+  ],
+  "rubrique": "marche",
+  "publie_le": "2026-12-31T15:54:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Optician_shop%2C_Novosibirsk_2.jpg/1280px-Optician_shop%2C_Novosibirsk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "К.Артём.1",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optician_shop,_Novosibirsk_2.jpg",
+    "legende": "Optician shop in Novosibirsk.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optician shop, Novosibirsk 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Idéal Investisseur",
+      "titre": "L'action EssilorLuxottica boucle 2026 sur -42 % en un an, malgré ses rachats de décembre",
+      "url": "https://www.ideal-investisseur.fr/actions-b/laction-essilorluxottica-boucle-2026-sur-42-en-un-an-malgre-ses-rachats-de-decembre/32639.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

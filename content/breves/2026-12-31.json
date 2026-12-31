@@ -37,5 +37,25 @@
       "Comment ce nouveau centre d’audition a été créé à Villeneuve-en-Retz",
       "Comment ce nouveau centre d’audition a été créé à Villeneuve-en-Retz"
     ]
+  },
+  {
+    "titre": "Tiaret : ouverture d’un nouveau bloc d’urgences ophtalmiques",
+    "texte": "Un nouveau bloc d’urgences et de salles d’intervention a été inauguré la semaine dernière à l’EHS d’ophtalmologie de Tiaret. Il renforce la prise en charge immédiate des urgences ophtalmologiques et constitue un nouveau relais pour les opticiens de la région.",
+    "rubrique": "sante",
+    "publie_le": "2026-12-31T15:54:12+00:00",
+    "titres_sources": [
+      "Tiaret : L’EHS d’ophtalmologie s’agrandit",
+      "Tiaret : L’EHS d’ophtalmologie s’agrandit"
+    ]
+  },
+  {
+    "titre": "Lunettes IA testées pour mesurer la gravité de la paralysie faciale",
+    "texte": "Des chercheurs de l’université Cornell ont testé des lunettes connectées équipées d’IA, dépourvues de caméra, sur 22 patients atteints de paralysie faciale. L’intelligence artificielle a attribué des scores de gravité proches de ceux obtenus par les évaluations cliniques, ouvrant la voie à un outil d’évaluation objective.",
+    "rubrique": "lunettes",
+    "publie_le": "2026-12-31T15:54:12+00:00",
+    "titres_sources": [
+      "Des chercheurs testent des lunettes connectées avec IA pour évaluer la paralysie faciale",
+      "Des chercheurs testent des lunettes connectées avec IA pour évaluer la paralysie faciale"
+    ]
   }
 ]
