@@ -1,0 +1,33 @@
+{
+  "slug": "tension-acouphenes-vin-chaud-dr-valinducq-repond-telespectateurs",
+  "titre": "Tension, acouphènes et vin chaud : le Dr Valinducq répond aux téléspectateurs",
+  "chapeau": "Le médecin Vincent Valinducq a expliqué, dans une capsule diffusée sur TF1+, si le stress peut provoquer des acouphènes et si le vin chaud réchauffe réellement les oreilles. Les réponses s’appuient sur les connaissances actuelles en audiologie.",
+  "corps": "## Tension et acouphènes : ce que disent les spécialistes\nLe Dr Vincent Valinducq a rappelé que les acouphènes, perçus comme des bourdonnements ou sifflements, peuvent être aggravés par le stress. La tension psychologique augmente la production de cortisol, une hormone qui influence la circulation sanguine de l’oreille interne. Cette relation n’est pas un diagnostic, mais une observation fréquemment citée dans la littérature médicale. En cas de perception persistante d’acouphènes, il conseille de consulter un ophtalmologiste ou un ORL pour un examen complet.\n\n## Vin chaud : effet réel ou mythe ?\nSur la question du vin chaud, le médecin a précisé que la chaleur du liquide ne se transmet pas directement à l’oreille interne. Boire une boisson chaude peut procurer une sensation de chaleur générale, mais il n’existe aucune preuve scientifique d’un effet bénéfique ciblé sur l’audition. Les conseils de consommation restent ceux de l’Assurance maladie : modération et vigilance quant à l’alcool.\n\n## Accéder à la vidéo et poursuivre l’information\nL’interview complète est disponible en streaming sur la plateforme TF1+, sous le numéro 117. Les téléspectateurs y retrouvent les réponses détaillées du Dr Valinducq ainsi que d’autres questions liées à la santé auditive. Cette diffusion illustre la volonté des médias de rendre accessibles des informations médicales vérifiées, tout en rappelant que seul un professionnel de santé peut établir un diagnostic.\n\nEn cas de nouveaux symptômes auditifs – perte soudaine d’audition, douleur ou œil rouge – il faut appeler le 15 ou le 112 et consulter rapidement un médecin.",
+  "mots_cles": [
+    "acouphènes",
+    "tension",
+    "vin chaud",
+    "audition",
+    "TV"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-31T06:23:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Music_Under_New_York_Auditions_%2814038084388%29.jpg/1280px-Music_Under_New_York_Auditions_%2814038084388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Music_Under_New_York_Auditions_(14038084388).jpg",
+    "legende": "A selection of 60 soloists and groups performed in Grand Central Terminal Tuesday during the Metropolitan Transportation Authority’s 27th annual auditions for its Music Under New York program. The aud",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Music Under New York Auditions (14038084388).jpg"
+  },
+  "sources": [
+    {
+      "media": "TF1",
+      "titre": "Allô le doc : La tension donne des acouphènes ? Le vin chaud donne chaud ? Vincent vous répond",
+      "url": "https://www.tf1.fr/tf1/bonjour-la-matinale-tf1/videos/allo-le-doc-la-tension-donne-des-acouphenes-le-vin-chaud-donne-chaud-vincent-vous-repond_xt-20261230-8367.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
