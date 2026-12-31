@@ -1,0 +1,33 @@
+{
+  "slug": "initiatives-mondiales-secteur-optique-2026-acces-education-durabilite",
+  "titre": "Initiatives mondiales du secteur de l'optique en 2026 : accès, éducation et durabilité",
+  "chapeau": "Aux États‑Unis, le secteur de la vision intensifie ses actions sociales en 2026, de l’accès aux soins oculaires aux programmes éducatifs. Les entreprises s’appuient sur des objectifs ESG (Environnement, Social, Gouvernance) pour ancrer le don et la protection de l’environnement dans leur mission.",
+  "corps": "## Accès élargi aux soins et aux lunettes\nDes acteurs de l’industrie optique, implantés notamment à Newark (New Jersey), ont élargi leurs programmes d’accès aux services ophtalmologiques et aux lunettes. L’objectif déclaré est de réduire les barrières financières et géographiques qui limitent la prise en charge des troubles visuels, tant pour les adultes que pour les enfants.\n\n## Dépistage précoce chez les nourrissons\nEn 2026, plusieurs organisations ont lancé des campagnes de dépistage de maladies oculaires chez les nouveau‑nés. Ces actions visent à identifier rapidement des affections comme le glaucome congénital ou la cataracte infantile, afin d’intervenir avant que la perte de vision ne s’installe.\n\n## Soutien à l’éducation et aux communautés vulnérables\nDes initiatives ciblent les étudiants et les populations en difficulté, en proposant des ateliers de sensibilisation et des dons de matériel. Le but est de renforcer la connaissance des risques de perte de vision évitable et de faciliter l’accès à des lunettes correctrices dans les milieux défavorisés.\n\n## Engagement environnemental et aide en cas de catastrophe\nParallèlement aux actions sociales, le secteur a déclaré des jalons en matière de durabilité, incluant la restauration d’écosystèmes affectés et le soutien aux victimes de catastrophes naturelles. Ces projets sont présentés comme des compléments aux engagements ESG, intégrés à la stratégie globale des marques.",
+  "mots_cles": [
+    "industrie optique",
+    "accès aux soins",
+    "dépistage infantile",
+    "éducation visuelle",
+    "développement durable"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-31T13:17:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Two_Central_mall_shop_Optical_88_Store_glasses_window_display_June_2026_N13P_02.jpg/1280px-HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Two_Central_mall_shop_Optical_88_Store_glasses_window_display_June_2026_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "FOSBOR 330 BOBE TZEMMK",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Two_Central_mall_shop_Optical_88_Store_glasses_window_display_June_2026_N13P_02.jpg",
+    "legende": "HK SKD TKO 寶琳 Po Lam 新都城中心商場 Metro City Plaza MCP Two Central mall shop Optical 88 Store glasses window display in June 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:HK SKD TKO 寶琳 Po Lam 新都城中心商場 Metro City Plaza MCP Two Central mall shop Optical 88 Store glasses window display June 2026 N13P 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "BUSINESS",
+      "titre": "Optical Industry’s 2026 Social Purpose Efforts: Expanding Access, Education and Impact",
+      "url": "http://www.visionmonday.com/eyecare/article/optical-industrys-2026-social-purpose-efforts-expanding-access-education-and-impact/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
