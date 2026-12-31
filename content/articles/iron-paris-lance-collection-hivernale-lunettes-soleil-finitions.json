@@ -1,0 +1,32 @@
+{
+  "slug": "iron-paris-lance-collection-hivernale-lunettes-soleil-finitions",
+  "titre": "IRON Paris lance une collection hivernale de lunettes de soleil aux finitions plaquées or",
+  "chapeau": "La maison IRON Paris présente une gamme de lunettes de soleil conçues pour l’hiver, mêlant montures sculptées et traitements anti‑reflets. Les modèles, proposés en plusieurs finitions, sont vendus entre 229 et 738 euros.",
+  "corps": "## Rubber, modèle pilote à 229 €\nLe modèle Rubber, disponible en édition limitée, propose une monture pilote en acétate noir mat ou havana, agrémentée d’un double pont en métal brossé. Le détail métallique se décline en argent ou en plaqué or 24 carats, avec des manchons assortis. Les verres dégradés anti‑reflets (taille 53 mm, pont 18 mm, branches 145 mm) offrent une protection UV 3, adaptée aux reflets du sol enneigé.\n\n## Sienna, monture papillon en or 24 carats à 555 €\nPensée pour les femmes, la monture Sienna de la collection Art Déco se caractérise par une forme papillon en métal plaqué or 24 carats, disponible en or jaune, or rose ou bicolore. Les verres de taille 53 mm, le pont de 19 mm et les branches de 145 mm sont traités anti‑reflets, garantissant une protection solaire efficace.\n\n## Arc, inspiration vintage à 415 €\nDans la gamme Renaissance, le modèle Arc propose une silhouette féminine en métal, mêlant références vintage et géométrie contemporaine. Les verres élargis (57 mm) et le pont de 18 mm offrent une couverture visuelle importante, tandis que les branches de 145 mm assurent un maintien stable.\n\n## Akiva, combinaison métal‑acétate à 475 €\nLe modèle unisexe Akiva, de la collection Ytro, associe métal et acétate dans une forme carrée à pont unique. Disponible en or brillant, argent mat antique et marron brillant, il intègre une protection solaire UV 3. Les verres de taille 51 mm et le pont de 24 mm sont conçus pour un usage quotidien, même sous des conditions de forte réflexion hivernale.\n\nCes nouvelles références illustrent la volonté d’IRON Paris de proposer des lunettes de soleil adaptées aux exigences visuelles de la saison froide, tout en conservant un positionnement haut de gamme grâce à des finitions plaquées or et à des traitements de surface avancés.",
+  "mots_cles": [
+    "lunettes de soleil",
+    "montures plaquées or",
+    "verres anti-reflets",
+    "protection UV"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2026-12-31T10:23:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Paris%2C_Eiffelturm%2C_Teleskop_--_2014_--_1272.jpg/1280px-Paris%2C_Eiffelturm%2C_Teleskop_--_2014_--_1272.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris,_Eiffelturm,_Teleskop_--_2014_--_1272.jpg",
+    "legende": "Telescope on the observation deck of the Eiffel Tower , Paris , France The Eiffel Tower is the most famous landmark in Paris. It was built for the 1889 World’s Fair to mark the 100th anniversary of th",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris, Eiffelturm, Teleskop -- 2014 -- 1272.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "PARIS : IRON Paris – Les lunettes de soleil s’i…",
+      "url": "https://presseagence.fr/paris-iron-paris-les-lunettes-de-soleil-simposent-dans-les-vestiaires-dhiver/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
