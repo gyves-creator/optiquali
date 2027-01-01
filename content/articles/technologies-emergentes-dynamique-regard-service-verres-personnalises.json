@@ -1,0 +1,32 @@
+{
+  "slug": "technologies-emergentes-dynamique-regard-service-verres-personnalises",
+  "titre": "Technologies émergentes et dynamique du regard au service des verres personnalisés",
+  "chapeau": "L'intelligence artificielle, les capteurs portables et les verres auto‑ajustables sont mobilisés pour affiner la précision visuelle à toutes les distances. VMAIL Weekend a récemment présenté la dynamique du regard comme levier d'individualisation des verres dans les pratiques d'optique.",
+  "corps": "## Lentilles assistées par intelligence artificielle\nDes équipes de recherche et des start‑ups intègrent des algorithmes d'IA dans la conception des verres de prescription. Ces systèmes analysent de grands ensembles de mesures optiques et de données de patients afin de proposer des surfaces de courbure et des traitements de revêtement optimisés pour la vision de près, intermédiaire et de loin. L’objectif affiché est de réduire les écarts entre la correction théorique et la perception réelle du porteur.\n\n## Suivi du regard et verres auto‑ajustables\nDes dispositifs portables capables de suivre le point de fixation de l’œil en temps réel sont testés dans des cabinets d’optique. En combinant ces données avec des moteurs miniaturisés intégrés aux verres, certains prototypes modifient dynamiquement leur puissance en fonction de la direction du regard. Cette approche vise à offrir une adaptation instantanée, notamment lors du passage du bureau à la lecture ou à la conduite.\n\n## Adoption clinique de la dynamique du regard\nVMAIL Weekend a défini la « dynamique du regard » comme l’ensemble des mouvements oculaires mesurés et exploités pour ajuster la puissance optique. Selon les informations publiées, plusieurs cabinets d’optique utilisent déjà ces technologies pour affiner les réglages de verres progressifs et pour personnaliser les traitements anti‑reflet. Les praticiens rapportent une amélioration de la satisfaction des porteurs, même si les dispositifs restent en phase de validation.\n\nLes auteurs de l’article soulignent que les avancées en IA, en capteurs miniaturisés et en matériaux à réponse active devraient continuer à transformer la dynamique du regard. Les prochains développements pourraient permettre une automatisation complète du processus de personnalisation, du diagnostic initial à la fabrication du verre, tout en conservant le rôle du professionnel de l’optique comme conseiller et contrôleur de la conformité des produits.",
+  "mots_cles": [
+    "gaze dynamics",
+    "lentilles intelligentes",
+    "technologies portables",
+    "optique personnalisée"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-01T13:48:59+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Medical_Instruments_Ophthalmology_Rougine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Sarindam7 at en.wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Medical_Instruments_Ophthalmology_Rougine.JPG",
+    "legende": "Medical Instruments Ophthalmology Rougine",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Medical Instruments Ophthalmology Rougine.JPG"
+  },
+  "sources": [
+    {
+      "media": "TECHNOLOGY",
+      "titre": "A Deeper Look Into Gaze Dynamics: Newer Technologies and What’s Next",
+      "url": "http://www.visionmonday.com/scene-and-heard/todays-read/article/a-deeper-look-into-gaze-dynamics-newer-technologies-and-whats-next/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
