@@ -1,0 +1,32 @@
+{
+  "slug": "even-realities-integre-lunettes-connectees-g2-007-first-light",
+  "titre": "Even Realities intègre ses lunettes connectées G2 dans 007 First Light",
+  "chapeau": "Even Realities a officialisé son partenariat avec le studio IO Interactive pour intégrer les lunettes connectées Even G2 dans le jeu vidéo 007 First Light. Cette intégration permet aux joueurs d’accéder à un gadget virtuel reproduisant les fonctions imaginées pour le personnage de James Bond.",
+  "corps": "## Collaboration entre Even Realities et IO Interactive\nEven Realities, entreprise technologique basée à Shenzhen, a conclu un accord avec le développeur de jeux vidéo IO Interactive, connu pour la série Hitman. Le partenariat, soutenu également par Amazon MGM Studios, vise à faire entrer les lunettes connectées Even G2 dans l’univers du nouveau titre 007 First Light, premier jeu dédié à un James Bond exclusivement vidéoludique.\n\n## Mode ECHO : fonctions fictives dans le gameplay\nDans 007 First Light, les lunettes Even G2 sont accessibles depuis le chariot de gadgets du protagoniste. Une fois activées, elles déclenchent le mode ECHO – « Environmental Cartography and Haptic Overlay ». Ce mode crée une cartographie en temps réel de l’environnement, détecte les ennemis à travers la fumée ou les obstacles, et projette les trajectoires prévisionnelles des patrouilles. En combat, il met en évidence les points faibles des protections ennemies, permettant au joueur de viser les zones vulnérables pour déclencher des coups critiques, à l’exception des affrontements contre les boss. Le système consomme l’énergie des gadgets de Bond et offre une autonomie d’une minute par charge dans les zones d’intrusion ou de combat.\n\nCes capacités restent purement virtuelles. Even Realities précise que les fonctions décrites dans le jeu ne sont pas présentes sur les modèles Even G2 commercialisés. Le produit réel se concentre sur une application mobile destinée à la gestion des paramètres de la lunette, telle que le réglage du volume, la connexion Bluetooth et le suivi d’activité.\n\nLes lunettes Even G2 sont ainsi intégrées comme un élément de gameplay, offrant aux joueurs une expérience immersive tout en distinguant clairement les performances réelles du produit des possibilités fictives proposées dans le scénario du jeu.",
+  "mots_cles": [
+    "lunettes connectées",
+    "Even G2",
+    "007 First Light",
+    "jeu vidéo",
+    "partenariat"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2027-01-01T07:23:53+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/IO_Interactive_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Thwalle at Norwegian Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:IO_Interactive_sign.jpg",
+    "legende": "Plaketten på utsiden av IO Interactives gamle lokaler.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Mag Jeux High-Tech",
+      "titre": "Jeu vidéo et high-tech, James Bond adopte les lunettes Even G2 dans 007 First Light",
+      "url": "https://lemagjeuxhightech.com/actualites/jeu-video-et-high-tech-james-bond-adopte-les-lunettes-even-g2-dans-007-first-light/99085/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

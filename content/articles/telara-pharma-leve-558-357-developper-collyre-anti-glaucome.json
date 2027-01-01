@@ -1,0 +1,33 @@
+{
+  "slug": "telara-pharma-leve-558-357-developper-collyre-anti-glaucome",
+  "titre": "Telara Pharma lève 558 357 € pour développer un collyre anti‑glaucome",
+  "chapeau": "Telara Pharma, start‑up du parc scientifique de Barcelone, a réuni 558 357 euros auprès de 51 investisseurs pour financer le développement d’un collyre à base de cilastatine destiné au glaucome. Le produit, qui vise à protéger les cellules nerveuses de la rétine, n’a pas encore été testé chez l’homme et la société prépare son dossier pour un premier essai clinique.",
+  "corps": "Le glaucome est une maladie oculaire caractérisée par une atteinte progressive du nerf optique, qui relie l’œil au cerveau. Cette détérioration entraîne une perte de champ visuel irréversible et constitue une cause majeure de cécité dans le monde.\n\n## Financement de 558 357 € auprès de 51 investisseurs\n\nÀ Barcelone, Telara Pharma a levé 558 357 euros grâce à 51 investisseurs via la plateforme Startupxplore, un espace de financement participatif dédié aux jeunes entreprises. Le réseau d’investisseurs privés Esade BAN a servi de référence pour attirer les participants. La société, implantée au parc scientifique de Barcelone et dirigée par Teresa Tarragó, utilise ces fonds pour préparer le dossier de demande d’un premier essai clinique chez l’humain.\n\n## Collyre à base de cilastatine en phase préclinique\n\nLe produit en cours de développement est un collyre, c’est‑à‑dire des gouttes ophtalmiques, contenant la molécule de cilastatine. Telara Pharma ambitionne que ce collyre protège directement les cellules nerveuses de la rétine, limitant ainsi les dommages liés au glaucome. Aucun essai n’a encore été réalisé sur des patients ; l’efficacité et la sécurité du collyre restent donc à démontrer. La prochaine étape consiste à soumettre un dossier aux autorités sanitaires pour obtenir l’autorisation d’un essai de phase I.\n\nLes patients déjà suivis pour un glaucome sont invités à poursuivre leur traitement habituel et à consulter leur ophtalmologiste en cas de doute. Les essais précoces présentent un taux d’échec élevé, ce qui impose une prudence particulière avant toute mise sur le marché.",
+  "mots_cles": [
+    "glaucome",
+    "collyre",
+    "cilastatine",
+    "Telara Pharma",
+    "investissement"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2027-01-01T07:24:02+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Retina_font_sample.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Klever",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Retina_font_sample.jpg",
+    "legende": "voorbeeld van het lettertype \"Retina\"",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Retina font sample.jpg"
+  },
+  "sources": [
+    {
+      "media": "leconseilpatrimoine.fr",
+      "titre": "Barcelone : 51 investisseurs financent Telara Pharma et son collyre contre le glaucome",
+      "url": "https://www.leconseilpatrimoine.fr/radar/actualites/telara-pharma-collyre-glaucome/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
