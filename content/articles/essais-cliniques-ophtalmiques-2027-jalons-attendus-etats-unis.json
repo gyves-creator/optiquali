@@ -1,0 +1,33 @@
+{
+  "slug": "essais-cliniques-ophtalmiques-2027-jalons-attendus-etats-unis",
+  "titre": "Essais cliniques ophtalmiques 2027 : jalons attendus aux États‑Unis",
+  "chapeau": "Aux États‑Unis, la Food and Drug Administration (FDA) n’a pas fixé de date de décision pour plusieurs traitements oculaires en cours. Les données d’études de phase III et II prévues pour le troisième et le quatrième trimestre 2027 constituent les prochains repères du secteur.",
+  "corps": "## Absence de date de décision de la FDA\nLa FDA n’a pas communiqué de calendrier pour l’approbation de nouveaux médicaments destinés à la presbytie, au glaucome ou à l’atrophie géographique. Un comité consultatif a examiné une requête le 30 octobre 2026, soit un an après la réception d’une lettre de réponse complète de l’agence.\n\n## Données attendues du programme ARCHER II\nLe médicament expérimental vonaprument est en phase III. Les résultats intermédiaires du mois 24, appelés « top‑line data », sont prévus pour le troisième trimestre 2027. Ces informations permettront d’évaluer l’efficacité et la sécurité du produit avant toute éventuelle soumission d’un dossier d’autorisation.\n\n## Résultats du programme GALAXY en vue\nLe composé xelafaslatide, étudié en phase II dans le cadre de l’essai GALAXY, doit fournir ses premières données de phase II d’ici le quatrième trimestre 2027. Cette étape constitue le dernier jalon avant le passage éventuel en phase III.\n\n## Cross‑linking cornéen investigatif\nUn dispositif de cross‑linking épithélium‑on, destiné à ralentir la progression du kératocône, a achevé son programme de phase III.\n\nCes étapes s’inscrivent dans un contexte où les changements de remboursement du programme Medicare aux États‑Unis influencent les stratégies de mise sur le marché. Les professionnels de l’optique devront suivre ces échéances pour anticiper les éventuelles nouveautés en matière de verres correcteurs ou de traitements complémentaires. La FDA reste l’autorité de référence aux États‑Unis, différente des procédures d’autorisation européennes ou françaises.",
+  "mots_cles": [
+    "presbytie",
+    "glaucome",
+    "kératocône",
+    "essais cliniques",
+    "FDA"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-01T11:23:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Spectacles_%28clothing%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "David Ring",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Spectacles_(clothing).jpg",
+    "legende": "Drawing of the Thesaurus concept : 'spectacles'. Devices to compensate for defective vision or to protect the eyes from light, dust, and the like, consisting usually of two lenses set in a frame that ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Spectacles (clothing).jpg"
+  },
+  "sources": [
+    {
+      "media": "Optometry Times",
+      "titre": "What to watch in 2027: The eye care pipeline for optometrists",
+      "url": "https://www.optometrytimes.com/view/what-to-watch-in-2027-the-eye-care-pipeline-for-optometrists"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
