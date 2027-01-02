@@ -16,5 +16,24 @@
     "titres_sources": [
       "Ces lunettes qui vous filment à votre insu"
     ]
+  },
+  {
+    "titre": "Interdiction aux Pays‑Bas de lunettes connectées équipées de caméras",
+    "texte": "Selon une information, les Pays‑Bas auraient interdit, le 24 décembre, la commercialisation de lunettes munies de caméras développées par Meta, invoquant le risque de filmer des tiers à leur insu. Cette mesure pourrait inciter les distributeurs français à renforcer le contrôle de conformité des équipements connectés.",
+    "rubrique": "lunettes",
+    "publie_le": "2027-01-02T07:53:32+00:00",
+    "titres_sources": [
+      "\"Je n'arrivais plus à manger\" : comment des femmes sont filmées à leur insu à l'aide de lunettes connectées",
+      "\"Je n'arrivais plus à manger\" : comment des femmes sont filmées à leur insu à l'aide de lunettes connectées"
+    ]
+  },
+  {
+    "titre": "Recherche française sur stimulation auditive par signaux lumineux",
+    "texte": "Des chercheurs français, dirigés par Jérémie Barral, travailleraient depuis 2019 à la stimulation du système auditif à l’aide de signaux lumineux, dans le but de concevoir une nouvelle génération d’implants cochléaires. Cette approche pourrait offrir aux patients une alternative aux dispositifs acoustiques classiques.",
+    "rubrique": "audition",
+    "publie_le": "2027-01-02T07:53:32+00:00",
+    "titres_sources": [
+      "Stimuler le système auditif grâce à des signaux lumineux ? Des chercheurs français travaillent sur cette possibilité"
+    ]
   }
 ]
