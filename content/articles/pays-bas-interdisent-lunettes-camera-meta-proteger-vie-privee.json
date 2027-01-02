@@ -1,0 +1,32 @@
+{
+  "slug": "pays-bas-interdisent-lunettes-camera-meta-proteger-vie-privee",
+  "titre": "Les Pays-Bas interdisent les lunettes à caméra de Meta pour protéger la vie privée",
+  "chapeau": "Les autorités néerlandaises ont décidé de bloquer la commercialisation des lunettes connectées équipées de caméras développées par Meta. En France, la CNIL rappelle les risques liés à l’enregistrement d’images à l’insu des personnes filmées.",
+  "corps": "## Interdiction néerlandaise des lunettes à caméra\nLe gouvernement des Pays‑Bas a officiellement prohibé la vente sur son territoire des modèles de lunettes connectées intégrant une caméra, conçus par la société Meta. Cette décision vise à prévenir les enregistrements vidéo réalisés sans le consentement des tiers, une pratique jugée incompatible avec la législation nationale sur la protection des données personnelles. La mesure s’applique à l’ensemble des modèles commercialisés en ligne, quel que soit leur prix, qui varie de quelques dizaines à plusieurs centaines d’euros.\n\n## Alerte CNIL sur les risques de vie privée\nEn France, la Commission nationale de l’informatique et des libertés (CNIL) a publié un avis de vigilance concernant ces dispositifs. Elle souligne que la capacité d’enregistrement caché peut entraîner des atteintes graves à la vie privée, notamment la diffusion non autorisée d’images. La CNIL recommande aux usagers de rester attentifs aux fonctionnalités de leurs lunettes et, en cas de suspicion d’abus, de conserver les preuves et de déposer plainte auprès du procureur de la République. Les professionnels de l’optique sont invités à informer leurs clients des enjeux liés à ces produits, sans toutefois réaliser de diagnostic médical.\n\nCes développements s’inscrivent dans un contexte où les lunettes connectées, qui combinent affichage de données et captation d’images, gagnent en popularité malgré les débats éthiques. La restriction néerlandaise et l’avertissement de la CNIL illustrent la vigilance accrue des autorités européennes face aux technologies capables d’enregistrer l’environnement de façon discrète.",
+  "mots_cles": [
+    "lunettes connectées",
+    "vie privée",
+    "Meta",
+    "CNIL",
+    "interdiction"
+  ],
+  "rubrique": "lunettes",
+  "publie_le": "2027-01-02T06:53:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Nokia621",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "legende": "Entrance sign at Meta's headquarters complex in Menlo Park, California",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "Ces lunettes qui vous filment à votre insu",
+      "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-ces-lunettes-qui-vous-filment-a-votre-insu-29975-2486060.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
