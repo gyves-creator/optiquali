@@ -1,0 +1,31 @@
+{
+  "slug": "implant-prima-lecture-possible-patients-atteints-dmla-avancee",
+  "titre": "Implant PRIMA : lecture possible pour les patients atteints de DMLA avancée",
+  "chapeau": "Un dispositif photovoltaïque sous‑rétinien, nommé PRIMA, a permis à des personnes atteintes de dégénérescence maculaire de reconnaître des lettres. Cette innovation vise à compenser la perte de vision centrale, sans restaurer une vision naturelle complète.",
+  "corps": "Le PRIMA est une petite puce implantée sous la rétine, conçue pour les formes avancées de dégénérescence maculaire liée à l’âge (DMLA). La maladie détruit les cellules photoréceptrices de la macula, région centrale indispensable à la lecture, à la reconnaissance des visages et aux détails. En l’absence de ces cellules, la vision centrale disparaît tandis que la vision périphérique demeure généralement intacte.\n\n## Un dispositif photovoltaïque sous la rétine\nLe principe repose sur une puce qui transforme la lumière captée par des lunettes équipées d’une caméra en signaux lumineux infrarouges. Ces signaux sont ensuite convertis en impulsions électriques capables de stimuler les cellules rétiniennes encore fonctionnelles. Le traitement ne ralentit pas la progression de la DMLA ; il cherche à remplacer les fonctions perdues en transmettant des informations visuelles au cerveau.\n\n## Premiers résultats cliniques : reconnaissance de lettres\nLors des premiers essais cliniques, des patients ont pu distinguer des formes et identifier des lettres grâce au système PRIMA, tout en conservant leur vision périphérique naturelle. Des fonctions de grossissement numérique intégrées aux lunettes facilitent la perception de certains détails. L’apprentissage de l’interprétation de la vision artificielle est nécessaire, tout comme l’utilisation d’équipements spécifiques.\n\nAu‑delà des mesures d’acuité visuelle, la capacité à lire des caractères ou à consulter un document pourrait améliorer l’autonomie des personnes présentant une déficience visuelle importante. Les chercheurs poursuivent l’évaluation de la sécurité, de la durabilité de l’implant et de son impact réel dans la vie quotidienne.\n\nIl est rappelé que toute perte de vision, douleur oculaire ou œil rouge doit être examinée par un ophtalmologiste, et qu’une perte brutale de la vue constitue une urgence médicale (appel au 15 ou 112).",
+  "mots_cles": [
+    "DMLA",
+    "implant rétinien",
+    "lecture",
+    "vision centrale"
+  ],
+  "rubrique": "sante",
+  "publie_le": "2027-01-02T06:23:59+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/A_scene_as_it_might_be_viewed_by_a_person_with_age-related_macular_degeneration_EDS05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Auteur inconnu",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_scene_as_it_might_be_viewed_by_a_person_with_age-related_macular_degeneration_EDS05.JPG",
+    "legende": "A scene as it might be viewed by a person with age-related macular degeneration. Description: A scene as it might be viewed by a person with age-related macular degeneration. Credit: National Eye Inst",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Entrevue",
+      "titre": "Cécité : un implant électronique permet à des patients atteints de dégénérescence maculaire de retrouver une capacité de lecture",
+      "url": "https://entrevue.fr/sante/cecite-un-implant-electronique-permet-a-des-patients-atteints/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
